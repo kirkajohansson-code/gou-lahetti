@@ -1,0 +1,225 @@
+{
+  "id": "seed-espoo-1",
+  "slug": "bistro-o-mat-tapiola",
+  "osmId": null,
+  "name": "Bistro O Mat Tapiola",
+  "venueType": "restaurant",
+  "descriptionFi": "Bistro O Mat Tapiola tarjoaa laadukasta pohjoismaista ruokaa parhaista raaka-aineista.",
+  "descriptionEn": "Bistro O Mat Tapiola offers high-quality Nordic cuisine made from the finest ingredients.",
+  "cuisines": [
+    "nordic"
+  ],
+  "address": "Länsituuli 5",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1763,
+    "lng": 24.8054
+  },
+  "website": "https://www.bistroomat.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern nordic restaurant interior",
+  "rating": 4.6,
+  "reviewCount": 448,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Graavilohi ja tillikastike",
+          "nameEn": "Gravlax with dill sauce",
+          "descriptionFi": "Suolakurkkua, tillikastiketta ja paahdettua ruisleipää.",
+          "descriptionEn": "Pickled cucumber, dill sauce, and toasted rye bread.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nordic salmon gravlax appetizer",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Sienikeitto",
+          "nameEn": "Mushroom soup",
+          "descriptionFi": "Paistettuja metsäsieniä ja tryffeluoilua.",
+          "descriptionEn": "Sautéed wild mushrooms and truffle oil.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy wild mushroom soup",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Paistettu siika",
+          "nameEn": "Pan-seared pikeperch",
+          "descriptionFi": "Uunijuureksia, voikastiketta ja tilliä.",
+          "descriptionEn": "Roasted root vegetables, butter sauce, and dill.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared pikeperch with vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Poroannos",
+          "nameEn": "Reindeer fillet",
+          "descriptionFi": "Sienimuusia, puolukkaa ja perunapyreetä.",
+          "descriptionEn": "Mushroom puree, lingonberries, and mashed potatoes.",
+          "priceCents": 2890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "reindeer fillet with lingonberries",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Lammastatun",
+          "nameEn": "Lamb shank",
+          "descriptionFi": "Hitaasti haudutettua lammasta ja punaviinikastiketta.",
+          "descriptionEn": "Slow-cooked lamb with red wine reduction.",
+          "priceCents": 2650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "slow cooked lamb shank",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Marjapiirakka",
+          "nameEn": "Berry tart",
+          "descriptionFi": "Paistettua pohjaa, metsämarjoja ja vaniljajäätelöä.",
+          "descriptionEn": "Pastry crust, wild berries, and vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nordic berry tart dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse lisä",
+              "nameEn": "Choose extra",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Lisää vaniljajäätelö",
+                  "nameEn": "Add vanilla ice cream",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Lisää kuohukerma",
+                  "nameEn": "Add whipped cream",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:52:25.675342+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

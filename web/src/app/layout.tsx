@@ -1,0 +1,27 @@
+import type { Metadata } from "next";
+import "./globals.css";
+import { CartProvider } from "@/context/CartContext";
+import { CartDrawer } from "@/components/CartDrawer";
+
+export const metadata: Metadata = {
+  title: "Gou Helsinki — Ruokaa ja tuotteita kotiovellesi",
+  description:
+    "Helsingin ravintolat, kahvilat, kaupat ja apteekit nopeasti kotiovellesi.",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="fi">
+      <body className="min-h-screen bg-white text-[#202125]">
+        <CartProvider>
+          {children}
+          <CartDrawer />
+        </CartProvider>
+      </body>
+    </html>
+  );
+}

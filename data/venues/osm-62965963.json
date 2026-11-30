@@ -1,0 +1,231 @@
+{
+  "id": "osm-62965963",
+  "slug": "bastard-burgers",
+  "osmId": "node/62965963",
+  "name": "Bastard Burgers",
+  "venueType": "fast_food",
+  "descriptionFi": "Bastard Burgers - laadukkaita burgereita ja ranskalaisia Helsingin sydämessä.",
+  "descriptionEn": "High-quality burgers and fries in the heart of Helsinki.",
+  "cuisines": [
+    "burger"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1695291,
+    "lng": 24.9329201
+  },
+  "website": "https://bastardburgers.com/fi/restaurants/kamppi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "juicy beef burger with melting cheese on dark background",
+  "rating": 4.7,
+  "reviewCount": 193,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 09:00-24:00; Fr-Sa 09:00-02:00; Su 10:00-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bastard_classic",
+          "nameFi": "Bastard Classic",
+          "nameEn": "Bastard Classic",
+          "descriptionFi": "Naudanpihvi, cheddar, suolakurkut, sipuli ja Bastard-kastike.",
+          "descriptionEn": "Beef patty, cheddar, pickles, onion and Bastard sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger with pickles and onion",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNoZWVzZWJ1cmdlciUyMHdpdGglMjBwaWNrbGVzJTIwYW5kJTIwb25pb258ZW58MHwwfHx8MTc5NjA3OTk1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bacon_cheddar_deluxe",
+          "nameFi": "Bacon Cheddar Deluxe",
+          "nameEn": "Bacon Cheddar Deluxe",
+          "descriptionFi": "Naudanpihvi, rapea pekoni, extra cheddar ja kastike.",
+          "descriptionEn": "Beef patty, crispy bacon, extra cheddar and sauce.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "bacon cheeseburger with melting cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1625683257212-116d74981941?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmFjb24lMjBjaGVlc2VidXJnZXIlMjB3aXRoJTIwbWVsdGluZyUyMGNoZWVzZXxlbnwwfDB8fHwxNzk2MDc5OTU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spicy_bastard",
+          "nameFi": "Spicy Bastard",
+          "nameEn": "Spicy Bastard",
+          "descriptionFi": "Naudanpihvi, jalapeno, chili-majoneesi ja sipuli.",
+          "descriptionEn": "Beef patty, jalapeno, chili mayo and onion.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "spicy burger with jalapenos",
+          "imageUrl": "https://images.unsplash.com/photo-1513185158878-8d8c2a2a3da3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3BpY3klMjBidXJnZXIlMjB3aXRoJTIwamFsYXBlbm9zfGVufDB8MHx8fDE3OTYwNzk5NTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vege_bastard",
+          "nameFi": "Vege Bastard",
+          "nameEn": "Vege Bastard",
+          "descriptionFi": "Kasvispihvi, vegaaninen juusto, tomaatti ja kastike.",
+          "descriptionEn": "Veggie patty, vegan cheese, tomato and sauce.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "veggie burger with tomato and vegan cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1576843776838-032ac46fbb93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZ2llJTIwYnVyZ2VyJTIwd2l0aCUyMHRvbWF0byUyMGFuZCUyMHZlZ2FuJTIwY2hlZXNlfGVufDB8MHx8fDE3OTYwNzk5NjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "fries_classic",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ranskalaiset.",
+          "descriptionEn": "Crispy french fries.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries in a basket",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXMlMjBpbiUyMGElMjBiYXNrZXR8ZW58MHwwfHx8MTc5NjA3OTk2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "onion_rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Leivitettyjä sipulirenkaita.",
+          "descriptionEn": "Battered onion rings.",
+          "priceCents": 590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "golden crispy onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1612487439058-0564e17f761b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwY3Jpc3B5JTIwb25pb24lMjByaW5nc3xlbnwwfDB8fHwxNzk2MDc5OTYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cola",
+          "nameFi": "Cola",
+          "nameEn": "Cola",
+          "descriptionFi": "0.5l kylmä Cola.",
+          "descriptionEn": "0.5l cold Cola.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of cola with ice",
+          "imageUrl": "https://images.unsplash.com/photo-1517959105821-eaf2591984ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjBvZiUyMGNvbGElMjB3aXRoJTIwaWNlfGVufDB8MHx8fDE3OTYwNzk5NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lemonade",
+          "nameFi": "Sitruunajuoma",
+          "nameEn": "Lemonade",
+          "descriptionFi": "Raikas sitruunajuoma.",
+          "descriptionEn": "Refreshing lemonade.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of lemonade with lemon slice",
+          "imageUrl": "https://images.unsplash.com/photo-1507281549113-040fcfef650e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjBvZiUyMGxlbW9uYWRlJTIwd2l0aCUyMGxlbW9uJTIwc2xpY2V8ZW58MHwwfHx8MTc5NjA3OTk2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:17:43.947406+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/fi/fin/helsinki/restaurant/bastard-burgers-kamppi",
+  "hasOwnOrdering": false
+}

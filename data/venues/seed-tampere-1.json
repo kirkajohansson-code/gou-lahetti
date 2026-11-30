@@ -1,0 +1,281 @@
+{
+  "id": "seed-tampere-1",
+  "slug": "siipiweikot-tampere",
+  "osmId": null,
+  "name": "Siipiweikot Tampella",
+  "venueType": "restaurant",
+  "descriptionFi": "Siipiweikot Tampella tarjoaa parhaat amerikkalaiset kanansiivet ja täyteläiset burgerit Tampereen sydämessä.",
+  "descriptionEn": "Siipiweikot Tampella offers the best American chicken wings and juicy burgers in the heart of Tampere.",
+  "cuisines": [
+    "wings",
+    "american"
+  ],
+  "address": "Aleksanterinkatu 26",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4979,
+    "lng": 23.7675
+  },
+  "website": "https://www.siipiweikot.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "american chicken wings and burgers restaurant interior",
+  "rating": 4.7,
+  "reviewCount": 404,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "wings_category",
+      "nameFi": "Siivet",
+      "nameEn": "Wings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "wing_classic_6",
+          "nameFi": "Klassiset siivet (6 kpl)",
+          "nameEn": "Classic Wings (6 pcs)",
+          "descriptionFi": "Kuusi rapeaa kanansiipeä suosikkikastikkeessasi.",
+          "descriptionEn": "Six crispy chicken wings in your favorite sauce.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy buffalo chicken wings",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "sauce_selection",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Choose your sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "buffalo",
+                  "nameFi": "Buffalo",
+                  "nameEn": "Buffalo",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "bbq",
+                  "nameFi": "BBQ",
+                  "nameEn": "BBQ",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "honey_mustard",
+                  "nameFi": "Hunajasinappi",
+                  "nameEn": "Honey Mustard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wing_party_12",
+          "nameFi": "Party-siivet (12 kpl)",
+          "nameEn": "Party Wings (12 pcs)",
+          "descriptionFi": "Suuri annos rapeita siipiä kaveriporukalle.",
+          "descriptionEn": "A large portion of crispy wings for your crew.",
+          "priceCents": 2190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "large platter of chicken wings",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "sauce_selection",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Choose your sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "buffalo",
+                  "nameFi": "Buffalo",
+                  "nameEn": "Buffalo",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "bbq",
+                  "nameFi": "BBQ",
+                  "nameEn": "BBQ",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burger_category",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "burger_classic",
+          "nameFi": "Siipiweikko Burger",
+          "nameEn": "Siipiweikko Burger",
+          "descriptionFi": "Mehevä naudanpihvi, cheddar-juusto, salaatti ja erikoiskastike.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, lettuce, and special sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger with lettuce",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "standard",
+                  "nameFi": "Standard",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra_large",
+                  "nameFi": "Extra Large",
+                  "nameEn": "Extra Large",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "burger_bbq_chicken",
+          "nameFi": "BBQ Chicken Burger",
+          "nameEn": "BBQ Chicken Burger",
+          "descriptionFi": "Grillattu broilerin filee, BBQ-kastike ja sipuli.",
+          "descriptionEn": "Grilled chicken fillet, BBQ sauce, and onion.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "bbq chicken burger",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_category",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Kultaisen keltaiset ja rapeat ranskalaiset.",
+          "descriptionEn": "Golden and crispy french fries.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "french fries in a basket",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "side_onion_rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Rapeaksi leivetyt sipulirenkaat.",
+          "descriptionEn": "Crispy battered onion rings.",
+          "priceCents": 590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1612487439058-0564e17f761b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwb25pb24lMjByaW5nc3xlbnwwfDB8fHwxNzk2MDc5OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:54:27.049181+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "seed-espoo-2",
+  "slug": "naughty-brgr-iso-omena",
+  "osmId": null,
+  "name": "Naughty BRGR Iso Omena",
+  "venueType": "fast_food",
+  "descriptionFi": "Naughty BRGR Iso Omena - Mehevät gourmet-hampurilaiset ja ranskalaiset.",
+  "descriptionEn": "Naughty BRGR Iso Omena - Juicy gourmet burgers and fries.",
+  "cuisines": [
+    "burger"
+  ],
+  "address": "Piispansilta 11",
+  "postalCode": "02230",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1614,
+    "lng": 24.7386
+  },
+  "website": "https://www.naughtybrgr.com",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "gourmet juicy beef burger with melted cheese",
+  "rating": 4.7,
+  "reviewCount": 178,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Hampurilaiset",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_naughty_burger",
+          "nameFi": "Classic Naughty Burger",
+          "nameEn": "Classic Naughty Burger",
+          "descriptionFi": "Laadukas naudanlihapihvi, cheddar-juusto, maustekurkut, sipuli ja erikoiskastike.",
+          "descriptionEn": "Premium beef patty, cheddar cheese, pickles, onion and special sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger with pickles and onion",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNoZWVzZWJ1cmdlciUyMHdpdGglMjBwaWNrbGVzJTIwYW5kJTIwb25pb258ZW58MHwwfHx8MTc5NjA3OTk1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bacon_cheddar_burger",
+          "nameFi": "Bacon & Cheddar Burger",
+          "nameEn": "Bacon & Cheddar Burger",
+          "descriptionFi": "Kaksi kerrosta cheddar-juustoa ja rapeaa pekonia.",
+          "descriptionEn": "Double cheddar cheese and crispy bacon.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "bacon cheeseburger with melted cheddar",
+          "imageUrl": "https://images.unsplash.com/photo-1550317138-10000687a72b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmFjb24lMjBjaGVlc2VidXJnZXIlMjB3aXRoJTIwbWVsdGVkJTIwY2hlZGRhcnxlbnwwfDB8fHwxNzk2MDc5OTYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vege_naughty_burger",
+          "nameFi": "Vege Naughty",
+          "nameEn": "Vege Naughty",
+          "descriptionFi": "Kasvispihvi, vegaaninen juusto, salaatti ja vegaaninen kastike.",
+          "descriptionEn": "Veggie patty, vegan cheese, lettuce and vegan sauce.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "veggie burger with vegan cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1610970878459-a0e464d7592b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZ2llJTIwYnVyZ2VyJTIwd2l0aCUyMHZlZ2FuJTIwY2hlZXNlfGVufDB8MHx8fDE3OTYwNzk5NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "onion_rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Leivitettyjä ja rapeita sipulirenkaita.",
+          "descriptionEn": "Breaded and crispy onion rings.",
+          "priceCents": 590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1612487439058-0564e17f761b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwb25pb24lMjByaW5nc3xlbnwwfDB8fHwxNzk2MDc5OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cola",
+          "nameFi": "Cola",
+          "nameEn": "Cola",
+          "descriptionFi": "0.5l kylmä Coca-Cola.",
+          "descriptionEn": "0.5l cold Coca-Cola.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of cola with ice",
+          "imageUrl": "https://images.unsplash.com/photo-1517959105821-eaf2591984ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjBvZiUyMGNvbGElMjB3aXRoJTIwaWNlfGVufDB8MHx8fDE3OTYwNzk5NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:52:36.295033+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

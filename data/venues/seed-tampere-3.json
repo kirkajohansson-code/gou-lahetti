@@ -1,0 +1,257 @@
+{
+  "id": "seed-tampere-3",
+  "slug": "pellas-cafe-tampere",
+  "osmId": null,
+  "name": "Pella's Cafe",
+  "venueType": "cafe",
+  "descriptionFi": "Pella's Cafe - Kodikas kahvila ja leipomo Tampereen sydämessä.",
+  "descriptionEn": "Pella's Cafe - A cozy cafe and bakery in the heart of Tampere.",
+  "cuisines": [
+    "coffee_shop",
+    "bakery"
+  ],
+  "address": "Hämeenkatu 14",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4981,
+    "lng": 23.7623
+  },
+  "website": "https://www.pellascafe.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior Tampere",
+  "rating": 4.7,
+  "reviewCount": 553,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Leivonnaiset & Aamiainen",
+      "nameEn": "Pastries & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla.",
+          "descriptionEn": "A traditional Finnish cinnamon bun.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kaurapuuro ja marjakuorrute",
+          "nameEn": "Oatmeal with Berry Topping",
+          "descriptionFi": "Täyteläinen kaurapuuro ja tuoreita marjoja.",
+          "descriptionEn": "Creamy oatmeal with fresh berry topping.",
+          "priceCents": 750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oatmeal with berries breakfast",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Käsintehty croissant",
+          "nameEn": "Handmade Croissant",
+          "descriptionFi": "Rapea ja voinen ranskalainen leivonnainen.",
+          "descriptionEn": "Flaky and buttery French pastry.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "golden crispy croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1623334044303-241021148842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwY3Jpc3B5JTIwY3JvaXNzYW50fGVufDB8MHx8fDE3OTYwNzk5NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Kahvit & Juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milk coffee.",
+          "priceCents": 480,
+          "vatRate": 14.0,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Maito",
+              "nameEn": "Milk",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Tavallinen",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Kauramaito (+0,50€)",
+                  "nameEn": "Oat Milk (+0.50€)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_3",
+                  "nameFi": "Mantelimaito (+0,50€)",
+                  "nameEn": "Almond Milk (+0.50€)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Suodatinkahvi",
+          "nameEn": "Filter Coffee",
+          "descriptionFi": "Tuoretta ja laadukasta suodatinkahvia.",
+          "descriptionEn": "Fresh and high-quality filter coffee.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "freshly brewed filter coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Päivän Keitto",
+          "nameEn": "Soup of the Day",
+          "descriptionFi": "Tarkista päivän saatavuus. Tarjoillaan leivän kanssa.",
+          "descriptionEn": "Check daily availability. Served with bread.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "delicious creamy soup bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Iso annos (+3,50€)",
+                  "nameEn": "Large portion (+3.50€)",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:54:53.679504+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

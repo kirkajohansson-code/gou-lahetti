@@ -1,0 +1,249 @@
+{
+  "id": "osm-339989946",
+  "slug": "bla-bla-bla-vantaa",
+  "osmId": "node/339989946",
+  "name": "Bla Bla Bla",
+  "venueType": "cafe",
+  "descriptionFi": "Kodikas kahvila Tikkurailta. Tarjoilemme tuoreita leivonnaisia, täyteläisiä lounasannoksia ja laadukkaita kahveja.",
+  "descriptionEn": "Cozy cafe in Tikkurila. We serve fresh pastries, hearty lunch options, and high-quality coffees.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Tikkuraitti 13",
+  "postalCode": "01300",
+  "city": "Vantaa",
+  "coordinates": {
+    "lat": 60.2935634,
+    "lng": 25.0355365
+  },
+  "website": "https://www.blablabla.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.5,
+  "reviewCount": 67,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-19:00; Sa 11:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_pastries",
+      "nameFi": "Aamupala & Leivonnaiset",
+      "nameEn": "Breakfast & Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen ja pehmeä kanelipulla.",
+          "descriptionEn": "Traditional and soft cinnamon bun.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "swedish cinnamon bun cardamom",
+          "imageUrl": "https://images.unsplash.com/photo-1593872570782-6c6e7069e67e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3dlZGlzaCUyMGNpbm5hbW9uJTIwYnVuJTIwY2FyZGFtb218ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Kaurapuuro ja marjat",
+          "nameEn": "Oatmeal with Berries",
+          "descriptionFi": "Kermainen kaurapuuro ja sesongin marjoja.",
+          "descriptionEn": "Creamy oatmeal served with seasonal berries.",
+          "priceCents": 750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oatmeal porridge with blueberries and raspberries",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_savory",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Kaurapasta ja kasvikset",
+          "nameEn": "Oat Pasta with Vegetables",
+          "descriptionFi": "Paistettuja sesongin kasviksia ja täyteläistä kastiketta.",
+          "descriptionEn": "Sautéed seasonal vegetables with a rich sauce.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable pasta dish",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Klassinen Club Sandwich",
+          "nameEn": "Classic Club Sandwich",
+          "descriptionFi": "Kanaa, pekonia, salaattia ja majoneesia paahtoleivällä.",
+          "descriptionEn": "Chicken, bacon, lettuce, and mayo on toasted bread.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "club sandwich with fries",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_standard",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Suuri annos",
+                  "nameEn": "Large Portion",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Erikoiskahvia ja höyrytettyä maitoa.",
+          "descriptionEn": "Specialty coffee and steamed milk.",
+          "priceCents": 480,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_milk",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_dairy",
+                  "nameFi": "Lehmänmaito",
+                  "nameEn": "Dairy milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_oat",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Tuoremehu",
+          "nameEn": "Fresh Juice",
+          "descriptionFi": "Päivän tuorepuristettu appelsiinimehu.",
+          "descriptionEn": "Freshly squeezed orange juice of the day.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh orange juice in glass",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:53:05.801750+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

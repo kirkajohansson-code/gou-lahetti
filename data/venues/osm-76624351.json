@@ -1,0 +1,231 @@
+{
+  "id": "osm-76624351",
+  "slug": "pueblo",
+  "osmId": "node/76624351",
+  "name": "Pueblo",
+  "venueType": "restaurant",
+  "descriptionFi": "Aito meksikolainen maku Helsingin sydämessä. Pueblo tarjoaa tuoreita raaka-aineita ja autenttisia reseptejä.",
+  "descriptionEn": "Authentic Mexican flavors in the heart of Helsinki. Pueblo offers fresh ingredients and authentic recipes.",
+  "cuisines": [
+    "mexican"
+  ],
+  "address": "Eerikinkatu",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1652785,
+    "lng": 24.9295242
+  },
+  "website": "https://pueblobar.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "mexican restaurant interior colorful",
+  "rating": 4.9,
+  "reviewCount": 433,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "tacos",
+      "nameFi": "Tacos",
+      "nameEn": "Tacos",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "taco_beef",
+          "nameFi": "Bœuf de Taco",
+          "nameEn": "Beef Taco",
+          "descriptionFi": "Kolme pehmeää tortillalettua, maustettua naudanlihaa, tuoretta korianteria ja salsaa.",
+          "descriptionEn": "Three soft tortillas, seasoned beef, fresh cilantro, and salsa.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef tacos street food",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "taco_chicken",
+          "nameFi": "Kanakataco",
+          "nameEn": "Chicken Taco",
+          "descriptionFi": "Maustettua kanaa, avokadomoussea ja limeä.",
+          "descriptionEn": "Spiced chicken, avocado mousse, and lime.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken tacos avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "taco_vege",
+          "nameFi": "Kasvistaco",
+          "nameEn": "Vegetarian Taco",
+          "descriptionFi": "Paistettua mustapapua, maissia ja tuoretta salsaa.",
+          "descriptionEn": "Fried black beans, corn, and fresh salsa.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetarian black bean tacos",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "quesadilla_cheese",
+          "nameFi": "Quesadilla",
+          "nameEn": "Quesadilla",
+          "descriptionFi": "Paistettu tortillaleipä täytettynä runsaalla juustolla ja chilillä.",
+          "descriptionEn": "Toasted tortilla filled with plenty of cheese and chili.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cheese quesadilla",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "burrito_beef",
+          "nameFi": "Naudanliha-Burrito",
+          "nameEn": "Beef Burrito",
+          "descriptionFi": "Suuri tortilla täytetty riisillä, pavuilla, naudanlihalla ja juustolla.",
+          "descriptionEn": "Large tortilla filled with rice, beans, beef, and cheese.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef burrito large",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "nachos_supreme",
+          "nameFi": "Nachos Supreme",
+          "nameEn": "Nachos Supreme",
+          "descriptionFi": "Rapeita nachochipsejä, guacamolea, salsaa ja sulatettua juustoa.",
+          "descriptionEn": "Crispy nachos topped with guacamole, salsa, and melted cheese.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nachos supreme with guacamole",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_options",
+      "nameFi": "Lisätäytteet",
+      "nameEn": "Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_guacamole",
+          "nameFi": "Lisää Guacamolea",
+          "nameEn": "Extra Guacamole",
+          "descriptionFi": "Lisää täyteläistä avokadomoussea annoksesi päälle.",
+          "descriptionEn": "Add extra creamy avocado mousse to your dish.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh guacamole bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "extra_cheese",
+          "nameFi": "Lisää Juustoa",
+          "nameEn": "Extra Cheese",
+          "descriptionFi": "Lisää sulatettua meksikolaista juustoa.",
+          "descriptionEn": "Add extra melted Mexican cheese.",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:18:34.526308+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

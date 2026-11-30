@@ -1,0 +1,264 @@
+{
+  "id": "osm-60133792",
+  "slug": "atelje-finne",
+  "osmId": "node/60133792",
+  "name": "Ateljé Finne",
+  "venueType": "restaurant",
+  "descriptionFi": "Ateljé Finne tarjoaa modernia suomalaista bistro-ruokaa parhaista raaka-aineista valmistettuna.",
+  "descriptionEn": "Ateljé Finne offers modern Finnish bistro cuisine made from the finest ingredients.",
+  "cuisines": [
+    "Finnish Bistro"
+  ],
+  "address": "Arkadiankatu 14",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1710841,
+    "lng": 24.9286467
+  },
+  "website": "https://www.ateljefinne.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern finnish bistro restaurant interior",
+  "rating": 4.9,
+  "reviewCount": 438,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 17:00-23:00; Fr-Sa 16:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "starter_1",
+          "nameFi": "Paahdettu punajuuri ja vuohenjuusto",
+          "nameEn": "Roasted Beetroot and Goat Cheese",
+          "descriptionFi": "Paahdettua punajuurta, pehmeää vuohenjuustoa, pähkinärouhetta ja balsamicoa.",
+          "descriptionEn": "Roasted beetroot, soft goat cheese, nut crumble, and balsamic glaze.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "roasted beetroot goat cheese salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "starter_2",
+          "nameFi": "Graavilohi ja tillikastike",
+          "nameEn": "Gravlax Salmon with Dill Sauce",
+          "descriptionFi": "Perinteistä graavilohta, tillikastiketta ja ruosteista leipää.",
+          "descriptionEn": "Traditional gravlax salmon, dill sauce, and rye bread.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon gravlax dill sauce rye bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "main_1",
+          "nameFi": "Yrtityrnu-glaseerattu lohi",
+          "nameEn": "Sea Buckthorn Glazed Salmon",
+          "descriptionFi": "Paistettua lohta, lanttunaamia, uunijuureksia ja voikastiketta.",
+          "descriptionEn": "Pan-seared salmon, turnip puree, roasted root vegetables, and butter sauce.",
+          "priceCents": 2690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glazed salmon with vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "main_2",
+          "nameFi": "Härän sisäfilee",
+          "nameEn": "Beef Tenderloin",
+          "descriptionFi": "Mureaa härän sisäfileetä, perunamuusia ja punaviinikastiketta.",
+          "descriptionEn": "Tender beef tenderloin, mashed potatoes, and red wine reduction.",
+          "priceCents": 3450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef tenderloin mashed potatoes red wine sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "doneness",
+              "nameFi": "Kypsyysaste",
+              "nameEn": "Doneness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "medium_rare",
+                  "nameFi": "Medium-rare",
+                  "nameEn": "Medium-rare",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "medium",
+                  "nameFi": "Medium",
+                  "nameEn": "Medium",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "main_3",
+          "nameFi": "Sienirisotto",
+          "nameEn": "Mushroom Risotto",
+          "descriptionFi": "Samettista risottoa, metsäsieniä ja parmesaania.",
+          "descriptionEn": "Creamy risotto with wild mushrooms and parmesan cheese.",
+          "priceCents": 1950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mushroom risotto parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "dessert_1",
+          "nameFi": "Mustikkapiirakka",
+          "nameEn": "Blueberry Pie",
+          "descriptionFi": "Lämmin mustikkapiirakka ja vaniljajäätelö.",
+          "descriptionEn": "Warm blueberry pie served with vanilla ice cream.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry pie vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra_scoop",
+              "nameFi": "Lisää jäätelöä",
+              "nameEn": "Extra scoop of ice cream",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "yes",
+                  "nameFi": "Kyllä",
+                  "nameEn": "Yes",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                },
+                {
+                  "id": "no",
+                  "nameFi": "Ei kiitos",
+                  "nameEn": "No thanks",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dessert_2",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaafondant ja vadelmasiirappi.",
+          "descriptionEn": "Warm chocolate fondant with raspberry syrup.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate fondant raspberry",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:16:16.565220+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

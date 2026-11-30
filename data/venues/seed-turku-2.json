@@ -1,0 +1,201 @@
+{
+  "id": "seed-turku-2",
+  "slug": "ravintola-blanko-turku",
+  "osmId": null,
+  "name": "Ravintola Blanko",
+  "venueType": "restaurant",
+  "descriptionFi": "Blanko tarjoaa kansainvälisiä makuja Turun sydämessä. Laadukkaat raaka-aineet ja moderni otteist.",
+  "descriptionEn": "Blanko offers international flavors in the heart of Turku. High-quality ingredients and a modern touch.",
+  "cuisines": [
+    "International"
+  ],
+  "address": "Aurakatu 1",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4494,
+    "lng": 22.2683
+  },
+  "website": "https://www.blanko.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern restaurant interior aesthetic",
+  "rating": 4.7,
+  "reviewCount": 344,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Blanko Signature Burger",
+          "nameEn": "Blanko Signature Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, briossisämpylä, karamellisoitu sipuli ja truffelimajoneesi.",
+          "descriptionEn": "Juicy beef patty, brioche bun, caramelized onion, and truffle mayo.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet beef burger with truffle mayo",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Klassinen Margherita Pizza",
+          "nameEn": "Classic Margherita Pizza",
+          "descriptionFi": "Täyteläinen tomaattikastike, mozzarella, tuore basilika ja oliiviöljy.",
+          "descriptionEn": "Rich tomato sauce, mozzarella, fresh basil, and olive oil.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "neapolitan margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Aasialainen Currykulho",
+          "nameEn": "Asian Curry Bowl",
+          "descriptionFi": "Mausteinen kookosmaitokurry, kasviksia ja jasmiiniriisiä.",
+          "descriptionEn": "Spicy coconut milk curry, seasonal vegetables, and jasmine rice.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai coconut curry bowl with vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Caesar Salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja klassinen Caesar-kastike.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and classic Caesar dressing.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic caesar salad with parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Halloumi Salaatti",
+          "nameEn": "Halloumi Salad",
+          "descriptionFi": "Paistettua halloumi-juustoa, kvinoaa, avokadoa ja chiliä.",
+          "descriptionEn": "Grilled halloumi cheese, quinoa, avocado, and chili.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled halloumi salad with avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate fondant and vanilla ice cream.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate lava cake with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:53:59.548140+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

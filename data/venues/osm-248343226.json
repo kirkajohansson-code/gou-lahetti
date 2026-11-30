@@ -1,0 +1,231 @@
+{
+  "id": "osm-248343226",
+  "slug": "mei-lin",
+  "osmId": "node/248343226",
+  "name": "Mei Lin",
+  "venueType": "restaurant",
+  "descriptionFi": "Mei Lin tarjoaa aitoja ja maukkaita kiinalaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Mei Lin offers authentic and delicious Chinese flavors in the heart of Helsinki.",
+  "cuisines": [
+    "chinese"
+  ],
+  "address": "Annankatu 29",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1678963,
+    "lng": 24.935711
+  },
+  "website": "https://www.meilin-fi.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "authentic chinese restaurant interior",
+  "rating": 4.3,
+  "reviewCount": 542,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 11:00-21:30; Sa,Su 12:00-21:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Hapanimelä kana",
+          "nameEn": "Sweet and Sour Chicken",
+          "descriptionFi": "Rapeaa kanaa, ananasta, paprikaa ja hapanimeläkastiketta.",
+          "descriptionEn": "Crispy chicken with pineapple, bell pepper, and sweet and sour sauce.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sweet and sour chicken chinese food",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kevätrullat (3 kpl)",
+          "nameEn": "Spring Rolls (3 pcs)",
+          "descriptionFi": "Rapeita kasvisrullia, tarjoillaan makean chilikastikkeen kanssa.",
+          "descriptionEn": "Crispy vegetable rolls served with sweet chili sauce.",
+          "priceCents": 850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chinese spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Gyoza-nyytit",
+          "nameEn": "Gyoza Dumplings",
+          "descriptionFi": "Paistettuja nyyttejä täytetyllä lihalla ja kevätsipulilla.",
+          "descriptionEn": "Pan-fried dumplings filled with meat and spring onion.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chinese gyoza dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kana, maapähkinöitä, chilipaprikaa ja kastiketta.",
+          "descriptionEn": "Spicy chicken with peanuts, bell pepper, and chili sauce.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kung pao chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Nuudeliwokki katkaravulla",
+          "nameEn": "Shrimp Noodle Wok",
+          "descriptionFi": "Paistettuja nuudeleita, katkarapuja, vihanneksia ja soijakastiketta.",
+          "descriptionEn": "Stir-fried noodles with shrimp, vegetables, and soy sauce.",
+          "priceCents": 1750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "shrimp chow mein noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Beefer Pad Thai -tyyliin",
+          "nameEn": "Beef Stir-fry",
+          "descriptionFi": "Naudanlihaa, nuudeleita, kananmunaa ja seesaminsiemeniä.",
+          "descriptionEn": "Beef stir-fry with noodles, egg, and sesame seeds.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef stir fry noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisätäytteet",
+      "nameEn": "Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_7",
+          "nameFi": "Annoskoko: Suuri",
+          "nameEn": "Portion Size: Large",
+          "descriptionFi": "Lisää annoskokoa suosikkiruokaasi.",
+          "descriptionEn": "Increase the portion size of your favorite dish.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "large portion of food",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_8",
+          "nameFi": "Lisää chiliä",
+          "nameEn": "Extra Chili",
+          "descriptionFi": "Lisää tulisuutta annokseesi.",
+          "descriptionEn": "Add more spice to your dish.",
+          "priceCents": 50,
+          "vatRate": 14.0,
+          "imageSearchQuery": "red chili peppers",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:22:49.110093+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

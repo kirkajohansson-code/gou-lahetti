@@ -1,0 +1,232 @@
+{
+  "id": "osm-60068035",
+  "slug": "cafe-java",
+  "osmId": "node/60068035",
+  "name": "Cafe Java",
+  "venueType": "cafe",
+  "descriptionFi": "Cafe Java tarjoaa herkullisia lounasannoksia, tuoreita salaatteja ja laadukkaita kahvihetkiä Helsingin sydämessä.",
+  "descriptionEn": "Cafe Java offers delicious lunch dishes, fresh salads, and high-quality coffee moments in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.169967,
+    "lng": 24.937518
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.6,
+  "reviewCount": 532,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Tu 09:00-21:00; We-Th 09:00-22:00; Fr 09:00-23:00; Sa 10:00-23:30; Su 10:00-19:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "lunch_classics",
+      "nameFi": "Lounasklassikot",
+      "nameEn": "Lunch Classics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Pannukoivun leipä ja munakas",
+          "nameEn": "Sourdough Toast & Omelette",
+          "descriptionFi": "Paahdettua hapanjuurileipää, kaksi kananmunaa, avokadoa ja tuoreita yrttejä.",
+          "descriptionEn": "Toasted sourdough bread, two eggs, avocado, and fresh herbs.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sourdough toast avocado egg breakfast",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Kaurapasta ja metsäsienet",
+          "nameEn": "Oat Pasta with Forest Mushrooms",
+          "descriptionFi": "Gluteenitonta kaurapastaa, paistettuja metsäsieniä, valkosipulia ja timjamia.",
+          "descriptionEn": "Gluten-free oat pasta, sautéed forest mushrooms, garlic, and thyme.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy mushroom pasta vegetarian",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Kana-avokadosalaatti",
+          "nameEn": "Chicken & Avocado Salad",
+          "descriptionFi": "Tuoretta salaattisekoitusta, grillattua kanaa, avokadoa ja siemenmixiä.",
+          "descriptionEn": "Fresh mixed greens, grilled chicken, avocado, and seed mix.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled chicken avocado salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sweet_treats",
+      "nameFi": "Makeat herkut",
+      "nameEn": "Sweet Treats",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Tuore korvapuusti",
+          "nameEn": "Fresh Cinnamon Bun",
+          "descriptionFi": "Itsetehtyä ja pehmeää korvapuustia kardemummalla.",
+          "descriptionEn": "Homemade soft cinnamon bun with cardamom.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh cinnamon bun cardamom",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Mustikkapiirakka",
+          "nameEn": "Blueberry Pie",
+          "descriptionFi": "Perinteinen suomalainen mustikkapiirakka vaniljajäätelöllä.",
+          "descriptionEn": "Traditional Finnish blueberry pie with vanilla ice cream.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry pie vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milk coffee.",
+          "priceCents": 520,
+          "vatRate": 14.0,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_choice",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_cow",
+                  "nameFi": "Lehmänmaito",
+                  "nameEn": "Cow's milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_oat",
+                  "nameFi": "Kaura",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_soy",
+                  "nameFi": "Soija",
+                  "nameEn": "Soy milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:15:57.814219+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,264 @@
+{
+  "id": "osm-288130404",
+  "slug": "s-market",
+  "osmId": "node/288130404",
+  "name": "S-market",
+  "venueType": "grocery",
+  "descriptionFi": "S-market Mannerheimintie 9 - S-market Mannerheimintie 9",
+  "descriptionEn": "S-market Mannerheimintie 9",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Mannerheimintie 9",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1706546,
+    "lng": 24.9386883
+  },
+  "website": "https://www.s-kaupat.fi/myymala/s-market-sokos-helsinki/552109076",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "smarket grocery store storefront",
+  "rating": 4.9,
+  "reviewCount": 125,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "24/7",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Meijerituotteet ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_valio_1l",
+          "nameFi": "Valio Kulta Maito 1l",
+          "nameEn": "Valio Kulta Milk 1l",
+          "descriptionFi": "Tuoretta ja täyteläistä maitoa.",
+          "descriptionEn": "Fresh and creamy milk.",
+          "priceCents": 159,
+          "vatRate": 14.0,
+          "imageSearchQuery": "valio gold milk 1l",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "butter_sula",
+          "nameFi": "Sula Voita 200g",
+          "nameEn": "Sula Butter 200g",
+          "descriptionFi": "Pehmeää ja laadukasta voita.",
+          "descriptionEn": "Soft and high-quality butter.",
+          "priceCents": 389,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salted butter block",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "oat_milk_finnish",
+          "nameFi": "Oddlygood Kaura-juoma 1l",
+          "nameEn": "Oddlygood Oat Drink 1l",
+          "descriptionFi": "Kasvipohjainen kaurajuoma.",
+          "descriptionEn": "Plant-based oat drink.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_fresh",
+      "nameFi": "Leipomo",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "rye_bread_slice",
+          "nameFi": "Ruisleipä Viipale",
+          "nameEn": "Rye Bread Slice",
+          "descriptionFi": "Perinteistä suomalaista ruisleipää.",
+          "descriptionEn": "Traditional Finnish rye bread.",
+          "priceCents": 120,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish rye bread slice",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "bread_size",
+              "nameFi": "Valitse määrä",
+              "nameEn": "Select quantity",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "1_slice",
+                  "nameFi": "1 kpl",
+                  "nameEn": "1 pc",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "3_slices",
+                  "nameFi": "3 kpl",
+                  "nameEn": "3 pcs",
+                  "priceDeltaCents": 240,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "croissant_plain",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Croissant Sandwich",
+          "descriptionFi": "Tuore croissant täytteellä.",
+          "descriptionEn": "Fresh croissant with filling.",
+          "priceCents": 449,
+          "vatRate": 14.0,
+          "imageSearchQuery": "croissant sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "produce_fresh",
+      "nameFi": "Hedelmät ja vihannekset",
+      "nameEn": "Produce",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "banana_kg",
+          "nameFi": "Banaani (kg)",
+          "nameEn": "Banana (kg)",
+          "descriptionFi": "Makeita ja kypsiä banaaneja.",
+          "descriptionEn": "Sweet and ripe bananas.",
+          "priceCents": 289,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh bananas",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "avocado_single",
+          "nameFi": "Avokado (kpl)",
+          "nameEn": "Avocado (pc)",
+          "descriptionFi": "Yksi kypsä avokado.",
+          "descriptionEn": "One ripe avocado.",
+          "priceCents": 149,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ripe avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "ripeness",
+              "nameFi": "Kypsyysaste",
+              "nameEn": "Ripeness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "hard",
+                  "nameFi": "Kova",
+                  "nameEn": "Hard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "soft",
+                  "nameFi": "Pehmeä",
+                  "nameEn": "Soft",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:24:30.698894+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

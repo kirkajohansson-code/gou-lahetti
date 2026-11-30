@@ -1,0 +1,255 @@
+{
+  "id": "osm-235416001",
+  "slug": "k-market",
+  "osmId": "node/235416001",
+  "name": "K-Market",
+  "venueType": "grocery",
+  "descriptionFi": "K-Market Eerikinkatu -tuoreita päivittäistavaroita ja helposti nautittavia välipaloja.",
+  "descriptionEn": "K-Market Eerikinkatu -fresh groceries and easy snacks.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Eerikinkatu 39",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.16422,
+    "lng": 24.9261944
+  },
+  "website": "https://www.k-market.fi/kaupat/eerikinkatu/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kmarket grocery store interior",
+  "rating": 4.7,
+  "reviewCount": 588,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 07:00-24:00; Su 08:00-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bakery_snacks",
+      "nameFi": "Leipomotuotteet & Välipalat",
+      "nameEn": "Bakery & Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Mehevä ja perinteinen suomalainen korvapuusti.",
+          "descriptionEn": "A moist and traditional Finnish cinnamon bun.",
+          "priceCents": 245,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Sämpylä kinkulla",
+          "nameEn": "Ham Sandwich Roll",
+          "descriptionFi": "Tuore sämpylä laadukkaalla kinkulla ja leivän alla.",
+          "descriptionEn": "Fresh roll with high-quality ham and butter.",
+          "priceCents": 495,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ham sandwich roll",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Bagel ja tuorejuusto",
+          "nameEn": "Bagel with Cream Cheese",
+          "descriptionFi": "Pehmeä bagel täytettynä täyteläisellä tuorejuustolla.",
+          "descriptionEn": "Soft bagel filled with rich cream cheese.",
+          "priceCents": 580,
+          "vatRate": 14.0,
+          "imageSearchQuery": "bagel with cream cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "ready_meals",
+      "nameFi": "Valmisruoat",
+      "nameEn": "Ready Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Lohikeitto",
+          "nameEn": "Salmon Soup",
+          "descriptionFi": "Kermainen lohikeitto perunalla ja tillillä.",
+          "descriptionEn": "Creamy salmon soup with potatoes and dill.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy salmon soup",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Kana-riisiboksi",
+          "nameEn": "Chicken & Rice Box",
+          "descriptionFi": "Helppo ja täyttävä kana-riisiruoka.",
+          "descriptionEn": "Easy and filling chicken and rice meal.",
+          "priceCents": 745,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken and rice meal box",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Kasvissosekeitto",
+          "nameEn": "Vegetable Soup",
+          "descriptionFi": "Terveellinen ja kevyt kasvissosekeitto.",
+          "descriptionEn": "Healthy and light vegetable puree soup.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable puree soup",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_007",
+          "nameFi": "Appelsiinimehu",
+          "nameEn": "Orange Juice",
+          "descriptionFi": "Tuorepuristettu tyylinen appelsiinimehu.",
+          "descriptionEn": "Freshly squeezed style orange juice.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "orange juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1613478223719-2ab802602423?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b3JhbmdlJTIwanVpY2UlMjBnbGFzc3xlbnwwfDB8fHwxNzk2MDc5OTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_small",
+                  "nameFi": "Pieni (0.2l)",
+                  "nameEn": "Small (0.2l)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Iso (0.5l)",
+                  "nameEn": "Large (0.5l)",
+                  "priceDeltaCents": 80,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_008",
+          "nameFi": "Klassinen Coca-Cola",
+          "nameEn": "Classic Coca-Cola",
+          "descriptionFi": "Kylmä ja virkistävä Coca-Cola.",
+          "descriptionEn": "Cold and refreshing Coca-Cola.",
+          "priceCents": 290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "coca cola can",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:22:14.067665+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-347468826",
+  "slug": "tikkurilan-uusi-apteekki-vantaa",
+  "osmId": "node/347468826",
+  "name": "Tikkurilan Uusi Apteekki",
+  "venueType": "pharmacy",
+  "descriptionFi": "Uusi Apteekki tarjoaa laajan valikoiman apteekkituotteita, hyvinvointituotteita ja päivittäistavaroita kotiinkuljetuksella.",
+  "descriptionEn": "Uusi Apteekki offers a wide selection of pharmacy products, wellness items, and daily essentials delivered to your door.",
+  "cuisines": [
+    "Pharmacy & Wellness"
+  ],
+  "address": "Talvikkitie 37",
+  "postalCode": "01300",
+  "city": "Vantaa",
+  "coordinates": {
+    "lat": 60.2934328,
+    "lng": 25.033139
+  },
+  "website": "https://www.tikkurilanuusiapteekki.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern pharmacy interior shelves",
+  "rating": 4.6,
+  "reviewCount": 101,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-20:00; Sa 09:00-17:00; Su 10:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Ennaltaehkäisy ja vitamiinit",
+      "nameEn": "Prevention & Vitamins",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_1",
+          "nameFi": "Monivitamiini (30 kpl)",
+          "nameEn": "Multivitamin (30 pcs)",
+          "descriptionFi": "Kattava monivitamiini päivittäiseen käyttöön.",
+          "descriptionEn": "Comprehensive multivitamin for daily use.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "multivitamin bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_2",
+          "nameFi": "D-vitamiini kapselit (50 kpl)",
+          "nameEn": "Vitamin D capsules (50 pcs)",
+          "descriptionFi": "Laadukas D-vitamiini vahvistamaan vastustuskykyä.",
+          "descriptionEn": "High-quality Vitamin D to boost immunity.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vitamin d capsules",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_3",
+          "nameFi": "Magnesiumtabletit (60 kpl)",
+          "nameEn": "Magnesium tablets (60 pcs)",
+          "descriptionFi": "Auttaa lihasten ja hermoston toimintaan.",
+          "descriptionEn": "Supports muscle and nervous system function.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "magnesium supplement bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Ensiapu ja hygienia",
+      "nameEn": "First Aid & Hygiene",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_4",
+          "nameFi": "Desinfiointiaine spray (100 ml)",
+          "nameEn": "Disinfectant spray (100 ml)",
+          "descriptionFi": "Tehokas käsiin ja pinnoille tarkoitettu desinfiointi.",
+          "descriptionEn": "Effective disinfectant for hands and surfaces.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hand sanitizer spray bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_5",
+          "nameFi": "Laastaripakkaus",
+          "nameEn": "Plaster pack",
+          "descriptionFi": "Erilaisia laastareita pieniin haavoihin.",
+          "descriptionEn": "Various plasters for minor wounds.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "adhesive bandages pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Ihonhoito",
+      "nameEn": "Skincare",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_6",
+          "nameFi": "Kosteuttava perusvoide (200 ml)",
+          "nameEn": "Moisturizing basic cream (200 ml)",
+          "descriptionFi": "Lempeä voide herkälle iholle.",
+          "descriptionEn": "Gentle cream for sensitive skin.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "moisturizing skin cream tube",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Tuoksu",
+              "nameEn": "Scent",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Kieletön",
+                  "nameEn": "Unscented",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Kevyesti hajustettu",
+                  "nameEn": "Lightly scented",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:53:32.467797+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

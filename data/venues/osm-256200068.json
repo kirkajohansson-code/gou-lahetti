@@ -1,0 +1,232 @@
+{
+  "id": "osm-256200068",
+  "slug": "unicafe-kaivopiha",
+  "osmId": "node/256200068",
+  "name": "UniCafe Kaivopiha",
+  "venueType": "restaurant",
+  "descriptionFi": "UniCafe Kaivopiha tarjoaa täyteläisiä ja ravitsevia lounas- ja päivällisannoksia.",
+  "descriptionEn": "UniCafe Kaivopiha offers hearty and nutritious lunch and dinner options.",
+  "cuisines": [
+    "Finnish",
+    "Casual Dining"
+  ],
+  "address": "Mannerheimintie 3 B",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.169365,
+    "lng": 24.9408135
+  },
+  "website": "https://unicafe.fi/restaurants/kaivopiha/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern cafeteria interior bright",
+  "rating": 4.5,
+  "reviewCount": 92,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-19:45; Sa 11:30-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Päivän lounas & Kotiruoka",
+      "nameEn": "Daily Lunch & Home Cooking",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Lohikeitto ja ruisleipä",
+          "nameEn": "Salmon Soup and Rye Bread",
+          "descriptionFi": "Klassista kermasta lohikeittoa ja rapeaa ruisleipää.",
+          "descriptionEn": "Classic creamy salmon soup served with crispy rye bread.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy salmon soup with rye bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Jauhelihan täytetyt perunat",
+          "nameEn": "Stuffed Potatoes with Minced Meat",
+          "descriptionFi": "Suuria uuniperunoita täytettynä mausteisella jauhelihalla ja sipulilla.",
+          "descriptionEn": "Large baked potatoes stuffed with seasoned minced meat and onions.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "stuffed baked potato with minced meat",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvispataa ja riisiä",
+          "nameEn": "Vegetable Stew and Rice",
+          "descriptionFi": "Ravitseva kasvispata sesongin kasviksilla.",
+          "descriptionEn": "Nutritious vegetable stew with seasonal vegetables.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hearty vegetable stew with rice",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Salaatit ja kevyet",
+      "nameEn": "Salads & Light Bites",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kana-avokado salaatti",
+          "nameEn": "Chicken Avocado Salad",
+          "descriptionFi": "Tuoretta salaattia, grillattua kanaa ja täyteläistä avokadoa.",
+          "descriptionEn": "Fresh salad with grilled chicken and creamy avocado.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken avocado salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kreikkalainen salaatti",
+          "nameEn": "Greek Salad",
+          "descriptionFi": "Fetaa, oliiveja, kurkkua ja tomaattia.",
+          "descriptionEn": "Feta cheese, olives, cucumber, and tomato.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek salad with feta cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Juomat ja jälkiruoat",
+      "nameEn": "Drinks & Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla.",
+          "descriptionEn": "Traditional Finnish cinnamon bun.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_7",
+          "nameFi": "Appelsiinimehu",
+          "nameEn": "Orange Juice",
+          "descriptionFi": "Tuorepuristettu appelsiinimehu.",
+          "descriptionEn": "Freshly squeezed orange juice.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of orange juice",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_8",
+          "nameFi": "Maustamaton maito",
+          "nameEn": "Unsweetened Milk",
+          "descriptionFi": "Kylmä ja raikas maitojuoma.",
+          "descriptionEn": "Cold and refreshing milk drink.",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of milk",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:23:19.505471+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

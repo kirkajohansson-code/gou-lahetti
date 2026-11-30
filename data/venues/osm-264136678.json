@@ -1,0 +1,279 @@
+{
+  "id": "osm-264136678",
+  "slug": "k-supermarket",
+  "osmId": "node/264136678",
+  "name": "K-Supermarket",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita elintarvikkeita ja päivittäistavaroita suoraan K-Supermarketista.",
+  "descriptionEn": "Fresh groceries and daily essentials delivered directly from K-Supermarket.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Urho Kekkosen katu 1 A 24",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1695115,
+    "lng": 24.9328813
+  },
+  "website": "https://www.k-ruoka.fi/kauppa/k-supermarket-kamppi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "k supermarket storefront",
+  "rating": 4.6,
+  "reviewCount": 334,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 06:30-22:00; Sa 07:00-22:00; Su 10:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Meierituotteet ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_oat_oatley",
+          "nameFi": "Oatley kaurajuoma 1L",
+          "nameEn": "Oatley Oat Drink 1L",
+          "descriptionFi": "Herkullinen ja kermainen kaurajuoma.",
+          "descriptionEn": "Delicious and creamy oat drink.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "butter_valio",
+          "nameFi": "Valio Voimvoi 200g",
+          "nameEn": "Valio Butter 200g",
+          "descriptionFi": "Aitoa suomalaista voita leivän päälle.",
+          "descriptionEn": "Authentic Finnish butter for your bread.",
+          "priceCents": 489,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salted butter block",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "yogurt_greek",
+          "nameFi": "Kreikkalainen jogurtti 1kg",
+          "nameEn": "Greek Yogurt 1kg",
+          "descriptionFi": "Paksua ja täyteläistä jogurttia.",
+          "descriptionEn": "Thick and creamy yogurt.",
+          "priceCents": 549,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek yogurt tub",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_500g",
+                  "nameFi": "500g",
+                  "nameEn": "500g",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_1kg",
+                  "nameFi": "1kg",
+                  "nameEn": "1kg",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bakery_and_bread",
+      "nameFi": "Leipä ja leivonnaiset",
+      "nameEn": "Bakery & Bread",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sourdough_bread",
+          "nameFi": "Hapanjuurileipä",
+          "nameEn": "Sourdough Bread",
+          "descriptionFi": "Rapea kuori ja pehmeä sisus.",
+          "descriptionEn": "Crusty crust and soft interior.",
+          "priceCents": 429,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sourdough bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_butter",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Butter Croissant",
+          "descriptionFi": "Tuoretta ja voista leivottua.",
+          "descriptionEn": "Freshly baked with butter.",
+          "priceCents": 299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "butter croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "baguette_french",
+          "nameFi": "Ranskalainen patonki",
+          "nameEn": "French Baguette",
+          "descriptionFi": "Klassinen patonki täydellistä voileipää varten.",
+          "descriptionEn": "Classic baguette perfect for sandwiches.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "french baguette",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "produce_fresh",
+      "nameFi": "Hedelmät ja vihannekset",
+      "nameEn": "Fruits & Vegetables",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "banana_kg",
+          "nameFi": "Banaani (kg)",
+          "nameEn": "Banana (kg)",
+          "descriptionFi": "Makea ja energinen välipala.",
+          "descriptionEn": "Sweet and energetic snack.",
+          "priceCents": 289,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh bananas",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "avocado_ripe",
+          "nameFi": "Avokado (kpl)",
+          "nameEn": "Avocado (pc)",
+          "descriptionFi": "Täydellisen kypsä avokado.",
+          "descriptionEn": "Perfectly ripe avocado.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ripe avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "ripeness",
+              "nameFi": "Kypsyysaste",
+              "nameEn": "Ripeness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "hard",
+                  "nameFi": "Kova",
+                  "nameEn": "Hard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "soft",
+                  "nameFi": "Pehmeä",
+                  "nameEn": "Soft",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:23:39.185544+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

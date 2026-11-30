@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+web/.next/
+web/out/
+pipeline/.venv/
+__pycache__/
+*.pyc
+
+# Environment & secrets
+.env
+.env.local
+web/.env.local
+pipeline/.env
+firebase-service-account.json
+*.pem
+
+# Local caches & logs
+.DS_Store
+*.log
+.firebase/

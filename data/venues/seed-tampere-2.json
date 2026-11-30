@@ -1,0 +1,201 @@
+{
+  "id": "seed-tampere-2",
+  "slug": "ravintola-bertha-tampere",
+  "osmId": null,
+  "name": "Ravintola Bertha",
+  "venueType": "restaurant",
+  "descriptionFi": "Ravintola Bertha tarjoaa modernia pohjoismaista keittiötä parhaista paikallisista raaka-aineista.",
+  "descriptionEn": "Restaurant Bertha offers modern Nordic cuisine made from the finest local ingredients.",
+  "cuisines": [
+    "nordic"
+  ],
+  "address": "Rautatienkatu 14",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4985,
+    "lng": 23.7726
+  },
+  "website": "https://www.bertha.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern nordic restaurant interior",
+  "rating": 4.7,
+  "reviewCount": 610,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starter_nordic",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Graavilohi ja tillikastike",
+          "nameEn": "Gravlax with dill sauce",
+          "descriptionFi": "Suolapaprikalla maustettu lohi, tillikastike ja ruiscracker.",
+          "descriptionEn": "Cured salmon with dill sauce and rye cracker.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nordic gravlax salmon dill sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Paahdettu punajuuri",
+          "nameEn": "Roasted beetroot",
+          "descriptionFi": "Paahdettua punajuurta, vuohenjuustoa ja pähkinöitä.",
+          "descriptionEn": "Roasted beetroot, goat cheese, and nuts.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "roasted beetroot goat cheese salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_course_nordic",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Poro ja paahdettu lanttu",
+          "nameEn": "Reindeer and roasted turnip",
+          "descriptionFi": "Miedosti savustettua poroa, paahdettua lanttua ja puolukkaa.",
+          "descriptionEn": "Lightly smoked reindeer, roasted turnip, and lingonberries.",
+          "priceCents": 2690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "reindeer meat roasted vegetables nordic",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Paistettu siika",
+          "nameEn": "Pan-seared pikeperch",
+          "descriptionFi": "Paistettua siikaa, voikastiketta ja uunijuureksia.",
+          "descriptionEn": "Pan-seared pikeperch with butter sauce and roasted root vegetables.",
+          "priceCents": 2250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared pikeperch nordic cuisine",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dessert_nordic",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Mustikkapiirakka",
+          "nameEn": "Blueberry pie",
+          "descriptionFi": "Lämmin mustikkapiirakka ja vaniljajäätelö.",
+          "descriptionEn": "Warm blueberry pie with vanilla ice cream.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish blueberry pie vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Tyräjälkiruoka",
+          "nameEn": "Cultured milk dessert",
+          "descriptionFi": "Kevyt tyräjälkiruoka ja metsämansikat.",
+          "descriptionEn": "Light cultured milk dessert with wild strawberries.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nordic berry dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:54:39.082800+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

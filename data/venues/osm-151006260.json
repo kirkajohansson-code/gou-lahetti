@@ -1,0 +1,255 @@
+{
+  "id": "osm-151006260",
+  "slug": "ravintola-china",
+  "osmId": "node/151006260",
+  "name": "Ravintola China",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja aasialaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic Asian flavors in the heart of Helsinki.",
+  "cuisines": [
+    "Chinese"
+  ],
+  "address": "Annankatu 25",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1672949,
+    "lng": 24.9365563
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "chinese restaurant interior aesthetic",
+  "rating": 4.6,
+  "reviewCount": 290,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 12:00-23:00; Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Alkupalat",
+      "nameEn": "Appetizers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kevätrullat (3 kpl)",
+          "nameEn": "Spring Rolls (3 pcs)",
+          "descriptionFi": "Rapeita kevätrolleja, täytettynä kasviksilla ja tarjoiltu makealla chilikastikkeella.",
+          "descriptionEn": "Crispy spring rolls filled with vegetables, served with sweet chili sauce.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Siitake-nuudelisalaatti",
+          "nameEn": "Shiitake Noodle Salad",
+          "descriptionFi": "Kylmä nuudelisalaatti, siitake-sienillä ja seesamiöljyllä.",
+          "descriptionEn": "Cold noodle salad with shiitake mushrooms and sesame oil.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "asian noodle salad shiitake",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kana-annos maapähkinöillä, chilillä ja vihanneksilla.",
+          "descriptionEn": "Spicy chicken dish with peanuts, chili, and vegetables.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kung pao chicken dish",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Sweet & Sour -katkarapu",
+          "nameEn": "Sweet & Sour Prawns",
+          "descriptionFi": "Friteerattuja katkarapuja makeahkossa kastikkeessa ja ananaksessa.",
+          "descriptionEn": "Fried prawns in sweet and sour sauce with pineapple.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sweet and sour prawns",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Paistetut nuudelit",
+          "nameEn": "Fried Noodles",
+          "descriptionFi": "Paistettuja nuudeleita tuoreilla vihanneksilla ja soijakastikkeella.",
+          "descriptionEn": "Fried noodles with fresh vegetables and soy sauce.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable fried noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Pekingin ankka",
+          "nameEn": "Peking Duck",
+          "descriptionFi": "Rapeaa ankan nahkaa ja mureaa lihaa, tarjoillaan ohessa ohuen lettun.",
+          "descriptionEn": "Crispy duck skin and tender meat, served with thin pancakes.",
+          "priceCents": 2290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "peking duck pancakes",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisätarvikkeet",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_7",
+          "nameFi": "Riisi tai nuudelit",
+          "nameEn": "Rice or Noodles",
+          "descriptionFi": "Valitse lisukkeeksi joko höyrytetty jasmiiniriisi tai paistetut nuudelit.",
+          "descriptionEn": "Choose between steamed jasmine rice or fried noodles.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "steamed jasmine rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse pohja",
+              "nameEn": "Choose base",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Jasmiiniriisi",
+                  "nameEn": "Jasmine Rice",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Paistetut nuudelit",
+                  "nameEn": "Fried Noodles",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_8",
+          "nameFi": "Extra kastike",
+          "nameEn": "Extra Sauce",
+          "descriptionFi": "Lisää annokseen suosikkikastikkeet.",
+          "descriptionEn": "Add your favorite sauces to your dish.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "asian sauce dipping bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:20:11.704113+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

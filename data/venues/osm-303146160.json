@@ -1,0 +1,263 @@
+{
+  "id": "osm-303146160",
+  "slug": "momochi",
+  "osmId": "node/303146160",
+  "name": "Momochi",
+  "venueType": "cafe",
+  "descriptionFi": "Momochi on tunnelmallinen japanilainen kahvila Helsingin sydämessä. Tarjoamme laadukkaita matcha-juomia, tuoreita sushirullia ja herkullisia japanilaisia välipaloja.",
+  "descriptionEn": "Momochi is a cozy Japanese cafe in the heart of Helsinki. We offer high-quality matcha drinks, fresh sushi rolls, and delicious Japanese snacks.",
+  "cuisines": [
+    "japanese",
+    "cafe"
+  ],
+  "address": "Mannerheimintie 20",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1694785,
+    "lng": 24.9378326
+  },
+  "website": "https://momochi.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "japanese cafe interior aesthetic",
+  "rating": 4.9,
+  "reviewCount": 148,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-20:00; Sa 11:00-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "matcha_latte",
+          "nameFi": "Matcha Latte",
+          "nameEn": "Matcha Latte",
+          "descriptionFi": "Hienojakoista japanilaista matcha-teetä ja täyteläistä maitoa.",
+          "descriptionEn": "Premium Japanese matcha tea with creamy milk.",
+          "priceCents": 540,
+          "vatRate": 14.0,
+          "imageSearchQuery": "matcha latte art",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "iced_hojicha",
+          "nameFi": "Iced Hojicha Latte",
+          "nameEn": "Iced Hojicha Latte",
+          "descriptionFi": "Paahdettua vihreää teetä ja jääkylmää maitoa.",
+          "descriptionEn": "Roasted green tea latte served over ice.",
+          "priceCents": 590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "iced hojicha latte",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "thai_tea",
+          "nameFi": "Thai Tea",
+          "nameEn": "Thai Tea",
+          "descriptionFi": "Perinteinen makea ja mausteinen thaimaalainen jääte.",
+          "descriptionEn": "Traditional sweet and spiced Thai iced tea.",
+          "priceCents": 520,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai iced tea",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "nameFi": "Ruoka",
+      "nameEn": "Food",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon_maki",
+          "nameFi": "Lohi-maki",
+          "nameEn": "Salmon Maki",
+          "descriptionFi": "Tuoretta lohta ja merilevää riisirullassa.",
+          "descriptionEn": "Fresh salmon and seaweed in a rice roll.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon maki sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "avocado_maki",
+          "nameFi": "Avokado-maki",
+          "nameEn": "Avocado Maki",
+          "descriptionFi": "Pehmeää avokadoa ja merilevää.",
+          "descriptionEn": "Creamy avocado and seaweed.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado maki sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "fluffy_pancakes",
+          "nameFi": "Japanilaiset ilmapannukakut",
+          "nameEn": "Japanese Soufflé Pancakes",
+          "descriptionFi": "Todella kuohkeat ja pehmeät pannukakut.",
+          "descriptionEn": "Incredibly fluffy and soft Japanese pancakes.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "japanese souffle pancakes",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "snacks",
+      "nameFi": "Välipalat",
+      "nameEn": "Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mochi_set",
+          "nameFi": "Mochi-setti",
+          "nameEn": "Mochi Set",
+          "descriptionFi": "Kolme erilaista makeaa mochi-leivosta.",
+          "descriptionEn": "Three different sweet mochi treats.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "japanese mochi dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "onigiri_salmon",
+          "nameFi": "Lohi-Onigiri",
+          "nameEn": "Salmon Onigiri",
+          "descriptionFi": "Perinteinen riisipallo lohitäytteellä.",
+          "descriptionEn": "Traditional rice ball with salmon filling.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon onigiri",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_choice",
+              "nameFi": "Valitse maito",
+              "nameEn": "Choose milk",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "oat",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "soy",
+                  "nameFi": "Soijamaito",
+                  "nameEn": "Soy milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "cow",
+                  "nameFi": "Lehmänmaito",
+                  "nameEn": "Cow milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:26:10.276699+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/fi/fin/helsinki/restaurant/momochi-forum-sf",
+  "hasOwnOrdering": false
+}

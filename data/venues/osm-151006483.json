@@ -1,0 +1,217 @@
+{
+  "id": "osm-151006483",
+  "slug": "sekel",
+  "osmId": "node/151006483",
+  "name": "Sekel",
+  "venueType": "restaurant",
+  "descriptionFi": "Sekel tarjoaa modernia ja laadukasta bistro-ruokaa Helsingin sydämessä. Nauti rennosta tunnelmasta ja parhaista raaka-aineista.",
+  "descriptionEn": "Sekel offers modern and high-quality bistro cuisine in the heart of Helsinki. Enjoy a relaxed atmosphere and the finest ingredients.",
+  "cuisines": [
+    "Bistro",
+    "Modern European"
+  ],
+  "address": "Bulevardi 7",
+  "postalCode": "00120",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.164867,
+    "lng": 24.9381002
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern bistro restaurant interior aesthetic",
+  "rating": 4.5,
+  "reviewCount": 213,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starter_001",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Paistettu siika ja fenkoli",
+          "nameEn": "Pan-seared Perch and Fennel",
+          "descriptionFi": "Paistettua siikaa, fenkolimurskaa, voikastetta ja tilliä.",
+          "descriptionEn": "Pan-seared perch, fennel puree, butter sauce, and dill.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared perch fennel puree",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Burrata ja tomaatti",
+          "nameEn": "Burrata and Tomato",
+          "descriptionFi": "Kermainen burrata, mehukas tomaatti, basilikaöljy ja paahdettu leipä.",
+          "descriptionEn": "Creamy burrata, juicy tomato, basil oil, and toasted bread.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "burrata tomato basil oil",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_002",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Härän sisäfilee",
+          "nameEn": "Beef Tenderloin",
+          "descriptionFi": "Mureaa härän sisäfileetä, perunamuusia, paistettuja juureksia ja punaviinikastiketta.",
+          "descriptionEn": "Tender beef tenderloin, mashed potatoes, roasted root vegetables, and red wine reduction.",
+          "priceCents": 2890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef tenderloin mashed potatoes red wine sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Sienirisotto",
+          "nameEn": "Mushroom Risotto",
+          "descriptionFi": "Samettista risottoa metsäsienosilla, parmesaanilla ja tryffeliöljyllä.",
+          "descriptionEn": "Creamy risotto with wild mushrooms, parmesan, and truffle oil.",
+          "priceCents": 1950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mushroom risotto truffle oil",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Lohen uunipastetti",
+          "nameEn": "Salmon Pasta",
+          "descriptionFi": "Paistettua lohta, kermaista kermaviilikastiketta, tuoretta pinaattia ja sitruunaa.",
+          "descriptionEn": "Pan-fried salmon, creamy dill sauce, fresh spinach, and lemon.",
+          "priceCents": 2100,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon creamy pasta spinach",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dessert_003",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku, vaniljajäätelö ja marjakastike.",
+          "descriptionEn": "Warm chocolate fondant, vanilla ice cream, and berry sauce.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate fondant vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_007",
+          "nameFi": "Sitruunajäätelö",
+          "nameEn": "Lemon Sorbet",
+          "descriptionFi": "Raikas sitruunasorbetti ja tuoretta minttua.",
+          "descriptionEn": "Refreshing lemon sorbet and fresh mint.",
+          "priceCents": 850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "lemon sorbet mint",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:20:28.264977+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

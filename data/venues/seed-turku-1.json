@@ -1,0 +1,250 @@
+{
+  "id": "seed-turku-1",
+  "slug": "ravintola-smor-turku",
+  "osmId": null,
+  "name": "Ravintola Smör",
+  "venueType": "restaurant",
+  "descriptionFi": "Ravintola Smör tarjoaa hienostunutta pohjoismaista fine dining -elämyskokonaisuutta parhaista raaka-aineista.",
+  "descriptionEn": "Restaurant Smör offers a sophisticated Nordic fine dining experience featuring the finest seasonal ingredients.",
+  "cuisines": [
+    "nordic",
+    "fine_dining"
+  ],
+  "address": "Läntinen Rantakatu 3",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4501,
+    "lng": 22.2669
+  },
+  "website": "https://www.smor.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fine dining nordic restaurant plating",
+  "rating": 4.3,
+  "reviewCount": 412,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starter_cat",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Graavilohi ja tillikastike",
+          "nameEn": "Gravlax Salmon with Dill Sauce",
+          "descriptionFi": "Haudutettua lohta, tillikastiketta, fenkolia ja lehtikapraa.",
+          "descriptionEn": "Cured salmon, dill sauce, fennel, and sea buckthorn.",
+          "priceCents": 1850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nordic salmon gravlax fine dining",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Sienikeitto",
+          "nameEn": "Wild Mushroom Soup",
+          "descriptionFi": "Paahdettua metsäsienikeittoa ja tryffeluoilua.",
+          "descriptionEn": "Roasted wild mushroom soup with truffle oil.",
+          "priceCents": 1600,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy wild mushroom soup fine dining",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_cat",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Pohjoismainen Karjus",
+          "nameEn": "Nordic Beef Tenderloin",
+          "descriptionFi": "Hitaasti haudutettua naudan sisäfileetä, juureksia ja punaviinikastiketta.",
+          "descriptionEn": "Slow-cooked beef tenderloin, roasted root vegetables, and red wine reduction.",
+          "priceCents": 3800,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef tenderloin fine dining plating",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_std",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Herkkusuu",
+                  "nameEn": "Extra Large",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Paistettu Siika",
+          "nameEn": "Pan-seared Whitefish",
+          "descriptionFi": "Paistettua siikaa, voikastiketta, uusia perunoita ja tilliä.",
+          "descriptionEn": "Pan-seared whitefish, butter sauce, new potatoes, and dill.",
+          "priceCents": 2900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared whitefish nordic style",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dessert_cat",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Marjajäätelö",
+          "nameEn": "Wild Berry Sorbet",
+          "descriptionFi": "Paikallisia metsämarjoja ja kermavaahtoa.",
+          "descriptionEn": "Local wild berries and whipped cream.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "berry sorbet fine dining dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_topping",
+              "nameFi": "Lisätäytteet",
+              "nameEn": "Extra Toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_honey",
+                  "nameFi": "Hunaja",
+                  "nameEn": "Honey",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_nuts",
+                  "nameFi": "Pähkinät",
+                  "nameEn": "Nuts",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate fondant and vanilla ice cream.",
+          "priceCents": 1400,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate fondant dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:53:47.450907+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

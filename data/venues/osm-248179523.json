@@ -1,0 +1,279 @@
+{
+  "id": "osm-248179523",
+  "slug": "alepa",
+  "osmId": "node/248179523",
+  "name": "Alepa",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita elintarvikkeita ja päivittäistavaroita kotiisi.",
+  "descriptionEn": "Fresh groceries and daily essentials delivered to your door.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Pohjoinen Hesperiankatu 5",
+  "postalCode": "00260",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1777972,
+    "lng": 24.9276191
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "aldis grocery store aisle",
+  "rating": 4.5,
+  "reviewCount": 317,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-22:00; Su 10:00-22:00; Sa 09:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_eggs",
+      "nameFi": "Meierituotteet ja kananmunat",
+      "nameEn": "Dairy and Eggs",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_whole_1l",
+          "nameFi": "Valio Täysmaito 1l",
+          "nameEn": "Valio Whole Milk 1l",
+          "descriptionFi": "Tuoretta ja täyteläistä täysmaitoa.",
+          "descriptionEn": "Fresh and creamy whole milk.",
+          "priceCents": 159,
+          "vatRate": 14.0,
+          "imageSearchQuery": "carton of whole milk",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "butter_salted_200g",
+          "nameFi": "Herkku Voi 200g",
+          "nameEn": "Herkku Butter 200g",
+          "descriptionFi": "Suolattua voita leivän päälle tai ruoanlaittoon.",
+          "descriptionEn": "Salted butter for bread or cooking.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salted butter block",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "eggs_12pk",
+          "nameFi": "Luomukananmunat 12 kpl",
+          "nameEn": "Organic Eggs 12 pcs",
+          "descriptionFi": "Luomukananmunia pakkauksessa.",
+          "descriptionEn": "Organic eggs in a pack.",
+          "priceCents": 429,
+          "vatRate": 14.0,
+          "imageSearchQuery": "dozen organic eggs",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_bread",
+      "nameFi": "Leipä ja leivonnaiset",
+      "nameEn": "Bakery and Bread",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sourdough_bread",
+          "nameFi": "Hapanjuurileipä",
+          "nameEn": "Sourdough Bread",
+          "descriptionFi": "Rapeakuorinen ja mehevä hapanjuurileipä.",
+          "descriptionEn": "Crusty and soft sourdough bread.",
+          "priceCents": 399,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sourdough bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "slice_option",
+              "nameFi": "Leikkaustapa",
+              "nameEn": "Slicing preference",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "sliced",
+                  "nameFi": "Viipaloituna",
+                  "nameEn": "Sliced",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "whole",
+                  "nameFi": "Kokonaisena",
+                  "nameEn": "Whole loaf",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rye_bread_sliced",
+          "nameFi": "Ruisleipä viipaleina",
+          "nameEn": "Rye Bread Slices",
+          "descriptionFi": "Perinteistä suomalaista ruisleipää.",
+          "descriptionEn": "Traditional Finnish rye bread.",
+          "priceCents": 289,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish rye bread slices",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "produce_vegetables",
+      "nameFi": "Kasvikset",
+      "nameEn": "Vegetables",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bananas_kg",
+          "nameFi": "Banaani (kg)",
+          "nameEn": "Banana (kg)",
+          "descriptionFi": "Makeita ja kypsiä banaaneja.",
+          "descriptionEn": "Sweet and ripe bananas.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh bananas",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cucumber_pc",
+          "nameFi": "Kurkku kpl",
+          "nameEn": "Cucumber pc",
+          "descriptionFi": "Tuore kurkku.",
+          "descriptionEn": "Fresh cucumber.",
+          "priceCents": 129,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh cucumber",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cherry_tomatoes_pack",
+          "nameFi": "Kirsikkatomaatit 250g",
+          "nameEn": "Cherry Tomatoes 250g",
+          "descriptionFi": "Makeita kirsikkatomaatteja.",
+          "descriptionEn": "Sweet cherry tomatoes.",
+          "priceCents": 299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cherry tomatoes in a bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "ripeness",
+              "nameFi": "Kypsyysaste",
+              "nameEn": "Ripeness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "red",
+                  "nameFi": "Punaisia (kypsiä)",
+                  "nameEn": "Red (ripe)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "green",
+                  "nameFi": "Vihreitä (kiinteitä)",
+                  "nameEn": "Green (firm)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T22:22:32.923929+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}
