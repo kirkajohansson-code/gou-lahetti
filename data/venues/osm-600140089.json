@@ -1,0 +1,226 @@
+{
+  "id": "osm-600140089",
+  "slug": "kellotorni",
+  "osmId": "node/600140089",
+  "name": "Kellotorni",
+  "venueType": "restaurant",
+  "descriptionFi": "Kellotorni tarjoaa klassisia suomalaisia makuja ja moderneja bistro-annoksia keskellä Helsingin sydäntä.",
+  "descriptionEn": "Kellotorni offers classic Finnish flavors and modern bistro dishes in the heart of Helsinki.",
+  "cuisines": [
+    "Finnish",
+    "Bistro"
+  ],
+  "address": "Kaivokatu 1",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1710823,
+    "lng": 24.9422469
+  },
+  "website": "https://kellotorni.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy restaurant interior helsinki city center",
+  "rating": 4.7,
+  "reviewCount": 304,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:00-24:00; Fr-Sa 10:00-02:00; Su 13:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Perinteinen lihapullapata",
+          "nameEn": "Traditional Meatball Stew",
+          "descriptionFi": "Meheviä lihapullia, perunamuusia ja paistettuja sipuleita.",
+          "descriptionEn": "Juicy meatballs served with mashed potatoes and fried onions.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "swedish meatballs with mashed potatoes and gravy",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Paistettu lohi ja uunijuurekset",
+          "nameEn": "Pan-seared Salmon and Roasted Root Vegetables",
+          "descriptionFi": "Rapeapintainen lohifilee, uunijuureksia ja tillikastiketta.",
+          "descriptionEn": "Crispy salmon fillet, roasted root vegetables and dill sauce.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared salmon with roasted vegetables and dill sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Helsingin burger",
+          "nameEn": "Helsinki Burger",
+          "descriptionFi": "Naudanlihapihvi, cheddar-juusto, karamellisoitu sipuli ja briossisämpylä.",
+          "descriptionEn": "Beef patty, cheddar cheese, caramelized onion and brioche bun.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet beef cheeseburger with brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads_and_soups",
+      "nameFi": "Salaatit ja keitot",
+      "nameEn": "Salads and Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kermainen herkkusienikeitto",
+          "nameEn": "Creamy Mushroom Soup",
+          "descriptionFi": "Tuoreita herkkusieniä ja yrttistä kermaa.",
+          "descriptionEn": "Fresh button mushrooms in a creamy herb sauce.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy mushroom soup with herbs",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, parmesaania, krutonkeja ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, parmesan, croutons and Caesar dressing.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic caesar salad with parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Leipäjuusto ja lakkitahna",
+          "nameEn": "Leipäjuusto with Cloudberry Jam",
+          "descriptionFi": "Lämmin leipäjuusto ja aito suomalainen kuukkasilla.",
+          "descriptionEn": "Warm squeaky cheese served with authentic Finnish cloudberry jam.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish leipäjuusto with cloudberry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_group_1",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:49:08.920142+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

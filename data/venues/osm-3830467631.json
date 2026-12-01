@@ -1,0 +1,249 @@
+{
+  "id": "osm-3830467631",
+  "slug": "koskikeskuksen-apteekki-tampere",
+  "osmId": "node/3830467631",
+  "name": "Koskikeskuksen apteekki",
+  "venueType": "pharmacy",
+  "descriptionFi": "Laaja valikoima apteekkituotteita, hygieniaartikkeleita ja päivittäistavaroita.",
+  "descriptionEn": "A wide selection of pharmacy products, hygiene items, and daily essentials.",
+  "cuisines": [
+    "pharmacy"
+  ],
+  "address": "Hatanpään valtatie 1",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.495701,
+    "lng": 23.7665686
+  },
+  "website": "https://www.koskikeskuksenapteekki.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern pharmacy interior",
+  "rating": 4.3,
+  "reviewCount": 609,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-20:00; Sa 10:00-18:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_pain",
+      "nameFi": "Särkylääkkeet ja vitamiinit",
+      "nameEn": "Pain Relief & Vitamins",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_ibuprofen",
+          "nameFi": "Ibuprofeeni 400 mg (pakkaus)",
+          "nameEn": "Ibuprofen 400 mg (pack)",
+          "descriptionFi": "Tehokas särkylääke lievittämään kipua ja kuumetta.",
+          "descriptionEn": "Effective pain reliever for pain and fever.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ibuprofen blister pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_vitamin_c",
+          "nameFi": "C-vitamiini poretabletti (20 kpl)",
+          "nameEn": "Vitamin C effervescent tablets (20 pcs)",
+          "descriptionFi": "Vahvista immuunijärjestelmääsi poretableteilla.",
+          "descriptionEn": "Strengthen your immune system with effervescent tablets.",
+          "priceCents": 649,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vitamin c effervescent tablets",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_hygiene",
+      "nameFi": "Hygienia ja ihonhoito",
+      "nameEn": "Hygiene & Skincare",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_hand_sanitizer",
+          "nameFi": "Käsihuuhde 50 ml",
+          "nameEn": "Hand Sanitizer 50 ml",
+          "descriptionFi": "Nopeasti kuivuva ja ihoa hellävarainen käsidesi.",
+          "descriptionEn": "Fast-drying and gentle hand sanitizer.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "small hand sanitizer bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_moisturizer",
+          "nameFi": "Perusvoide 200 ml",
+          "nameEn": "Basic Moisturizer 200 ml",
+          "descriptionFi": "Kosteuttaa kuivaa ihoa tehokkaasti.",
+          "descriptionEn": "Effectively moisturizes dry skin.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white moisturizing cream tube",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_200ml",
+                  "nameFi": "200 ml",
+                  "nameEn": "200 ml",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_500ml",
+                  "nameFi": "500 ml",
+                  "nameEn": "500 ml",
+                  "priceDeltaCents": 850,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "category_first_aid",
+      "nameFi": "Ensiapu",
+      "nameEn": "First Aid",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_plasters",
+          "nameFi": "Laastari - eri koot",
+          "nameEn": "Plasters - various sizes",
+          "descriptionFi": "Suojaa pieniä haavoja ja naarmuja.",
+          "descriptionEn": "Protect small wounds and scratches.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "adhesive bandages",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size_plaster",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 100,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_thermometer",
+          "nameFi": "Digitaalinen kuumemittari",
+          "nameEn": "Digital Thermometer",
+          "descriptionFi": "Nopea ja tarkka kuumemittari kotikäyttöön.",
+          "descriptionEn": "Fast and accurate thermometer for home use.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "digital medical thermometer",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:48:16.106443+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

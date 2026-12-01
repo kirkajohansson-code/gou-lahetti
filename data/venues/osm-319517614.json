@@ -1,0 +1,239 @@
+{
+  "id": "osm-319517614",
+  "slug": "mango",
+  "osmId": "node/319517614",
+  "name": "Mango",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs vaatevalikoima suoraan Mango-myymälästä. Löydät meiltä sesongin kuumimmat trendit.",
+  "descriptionEn": "Stylish fashion selection directly from Mango. Discover the season's hottest trends.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1692113,
+    "lng": 24.9338468
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "mango fashion clothing store interior",
+  "rating": 4.4,
+  "reviewCount": 50,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_1",
+      "nameFi": "Naisten uutuudet",
+      "nameEn": "Women's New Arrivals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Klassinen pellavamekko",
+          "nameEn": "Classic Linen Dress",
+          "descriptionFi": "Kevyt ja hengittävä pellavamekko kesäiseen tyyliin.",
+          "descriptionEn": "Lightweight and breathable linen dress for a summer look.",
+          "priceCents": 4990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "woman wearing beige linen summer dress",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Oversize neulepusero",
+          "nameEn": "Oversize Knit Sweater",
+          "descriptionFi": "Mukava ja pehmeä neule, joka sopii täydellisesti kerrospukeutumiseen.",
+          "descriptionEn": "Comfortable and soft knit sweater, perfect for layering.",
+          "priceCents": 3990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oversized knit sweater beige",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "High-waist farkut",
+          "nameEn": "High-waist Jeans",
+          "descriptionFi": "Tyylikkäät korkeavyötäröiset farkut, materiaali: puuvilla.",
+          "descriptionEn": "Stylish high-waist jeans, material: cotton.",
+          "priceCents": 5990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "high waist blue denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_group_size",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_size_34",
+                  "nameFi": "34",
+                  "nameEn": "34",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_size_36",
+                  "nameFi": "36",
+                  "nameEn": "36",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_size_38",
+                  "nameFi": "38",
+                  "nameEn": "38",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_size_40",
+                  "nameFi": "40",
+                  "nameEn": "40",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "category_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Nahkainen olkalaukku",
+          "nameEn": "Leather Shoulder Bag",
+          "descriptionFi": "Minimalistinen ja ajaton laukku jokapäiväiseen käyttöön.",
+          "descriptionEn": "Minimalist and timeless bag for everyday use.",
+          "priceCents": 7990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist leather shoulder bag black",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Aurinkolasit",
+          "nameEn": "Sunglasses",
+          "descriptionFi": "Tyylikkäät aurinkolasit UV-suojalla.",
+          "descriptionEn": "Stylish sunglasses with UV protection.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fashionable sunglasses",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_3",
+      "nameFi": "Miesten mallisto",
+      "nameEn": "Men's Collection",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Puuvillainen kauluspaita",
+          "nameEn": "Cotton Shirt",
+          "descriptionFi": "Tyylikäs ja laadukas kauluspaita arkikäyttöön.",
+          "descriptionEn": "Stylish and high-quality shirt for everyday wear.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "men's white cotton button up shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:38:44.031765+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

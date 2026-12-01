@@ -1,0 +1,201 @@
+{
+  "id": "osm-3385995400",
+  "slug": "amarillo-tampere",
+  "osmId": "node/3385995400",
+  "name": "Amarillo",
+  "venueType": "restaurant",
+  "descriptionFi": "Amarillo - Hatanpään valtatie. Mausteista ja meksikolaistyylistä ruokaa Tampereen sydämessä.",
+  "descriptionEn": "Amarillo - Hatanpään valtatie. Spicy and Mexican-style food in the heart of Tampere.",
+  "cuisines": [
+    "Mexican"
+  ],
+  "address": "Hatanpään valtatie",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4963175,
+    "lng": 23.7670326
+  },
+  "website": "https://www.raflaamo.fi/fi/ravintola/tampere/amarillo-ilves-tampere/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "mexican restaurant interior restaurant food",
+  "rating": 4.9,
+  "reviewCount": 277,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-24:00; Fr 11:00-02:00; Sa 12:00-02:00; Su 12:00-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "burrito_beef",
+          "nameFi": "Beef Burrito",
+          "nameEn": "Beef Burrito",
+          "descriptionFi": "Täyteläinen burrito täytettynä naudanlihalla, riisillä, pavuilla ja tuoreella salsalla.",
+          "descriptionEn": "Hearty burrito filled with beef, rice, beans, and fresh salsa.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef burrito mexican food",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "quesadilla_chicken",
+          "nameFi": "Kana Quesadilla",
+          "nameEn": "Chicken Quesadilla",
+          "descriptionFi": "Paistettu tortillaleipä täytettynä juustolla ja maustetulla kanalla.",
+          "descriptionEn": "Toasted tortilla filled with melted cheese and seasoned chicken.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken quesadilla",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "nachos_supreme",
+          "nameFi": "Nachos Supreme",
+          "nameEn": "Nachos Supreme",
+          "descriptionFi": "Rapeita nachochipsejä, joiden päällä on sulaa juustoa, salsaa ja kermaviiliä.",
+          "descriptionEn": "Crispy nachos topped with melted cheese, salsa, and sour cream.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nachos supreme mexican",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "tacos",
+      "nameFi": "Tacot",
+      "nameEn": "Tacos",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "taco_set_3",
+          "nameFi": "3 kpl Tacot",
+          "nameEn": "3pcs Tacos",
+          "descriptionFi": "Kolme rapeaa tacoa täytettynä jauhelihalla ja tuoreilla kasviksilla.",
+          "descriptionEn": "Three crispy tacos filled with minced meat and fresh vegetables.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hard shell beef tacos",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "soft_taco_veg",
+          "nameFi": "Kasvis-taco",
+          "nameEn": "Vegetarian Taco",
+          "descriptionFi": "Pehmeä tortilla täytettynä mustilla pavuilla, avokadolla ja salsalla.",
+          "descriptionEn": "Soft tortilla filled with black beans, avocado, and salsa.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "soft vegetarian taco avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "guacamole_extra",
+          "nameFi": "Lisää Guacamolea",
+          "nameEn": "Extra Guacamole",
+          "descriptionFi": "Lisää annoksesi täyteläisellä avokadotäytteellä.",
+          "descriptionEn": "Add extra creamy avocado topping to your dish.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh guacamole bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:46:55.034587+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "osm-1542107412",
+  "slug": "zarillo-tampere",
+  "osmId": "node/1542107412",
+  "name": "Zarillo",
+  "venueType": "restaurant",
+  "descriptionFi": "Zarillo tarjoaa meheviä ja laadukkaita burgereita Tampereen sydämessä.",
+  "descriptionEn": "Zarillo offers juicy and high-quality burgers in the heart of Tampere.",
+  "cuisines": [
+    "burger"
+  ],
+  "address": "Otavalankatu 9",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4966738,
+    "lng": 23.7715198
+  },
+  "website": "https://www.zarillo.fi/ravintolat/zarillo-otavalankatu",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "juicy gourmet beef burger with melting cheese",
+  "rating": 4.4,
+  "reviewCount": 48,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 11:00-21:00; Tu 10:30-23:00; We,Th 11:00-22:00; Fr 11:00-23:00; Sa 12:00-23:00; Su 12:00-20:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Zarillo Signature Burger",
+          "nameEn": "Zarillo Signature Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juustoa, karamellisoitua sipulia ja erikoiskastiketta briossisämpylässä.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, caramelized onions, and special sauce in a brioche bun.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet cheeseburger with caramelized onions",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Bacon BBQ Burger",
+          "nameEn": "Bacon BBQ Burger",
+          "descriptionFi": "Naudanlihapihvi, rapeaa pekonia, BBQ-kastiketta ja sipulirenkaita.",
+          "descriptionEn": "Beef patty, crispy bacon, BBQ sauce, and onion rings.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "bbq bacon cheeseburger",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Vegetarian Halloumi Burger",
+          "nameEn": "Vegetarian Halloumi Burger",
+          "descriptionFi": "Paistettua halloumi-juustoa, avokadoa, rucolaa ja chilimajoneesia.",
+          "descriptionEn": "Fried halloumi cheese, avocado, arugula, and chili mayonnaise.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "halloumi burger with avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Mozzarella tikut",
+          "nameEn": "Mozzarella Sticks",
+          "descriptionFi": "Kolme rapeaa ja juustoisia mozzarellatikkua.",
+          "descriptionEn": "Three crispy and cheesy mozzarella sticks.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mozzarella sticks",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Coca-Cola",
+          "nameEn": "Coca-Cola",
+          "descriptionFi": "0,35 l kylmä Coca-Cola.",
+          "descriptionEn": "0.35l cold Coca-Cola.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of coca cola",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:41:02.706754+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

@@ -1,0 +1,240 @@
+{
+  "id": "osm-12710224533",
+  "slug": "chang-khao-espoo",
+  "osmId": "node/12710224533",
+  "name": "Chang Khao",
+  "venueType": "restaurant",
+  "descriptionFi": "Chang Khao tarjoaa aitoja ja maukkaita aasialaisia makuja Espoon sydämessä.",
+  "descriptionEn": "Chang Khao offers authentic and delicious Asian flavors in the heart of Espoo.",
+  "cuisines": [
+    "Thai"
+  ],
+  "address": "Mäntyviita 6",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1792723,
+    "lng": 24.8128421
+  },
+  "website": "http://changkhao-thai.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "thai food restaurant aesthetic",
+  "rating": 4.9,
+  "reviewCount": 369,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pad_thai_classic",
+          "nameFi": "Pad Thai",
+          "nameEn": "Pad Thai",
+          "descriptionFi": "Klassinen paistettu nuudeliannossä kookosmausteella, kananmunalla, maapähkinöillä ja limellä.",
+          "descriptionEn": "Classic stir-fried rice noodles with coconut spices, egg, peanuts, and lime.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "authentic pad thai noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "green_curry_chicken",
+          "nameFi": "Vihreä kana-curry",
+          "nameEn": "Green Chicken Curry",
+          "descriptionFi": "Tulinen vihreä curry kookosmaidolla, bambunversoilla ja tuoreilla yrteillä. Tarjoillaan jasmiiniriisin kanssa.",
+          "descriptionEn": "Spicy green curry with coconut milk, bamboo shoots, and fresh herbs. Served with jasmine rice.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai green chicken curry with jasmine rice",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "red_curry_vegetable",
+          "nameFi": "Punainen kasviscurry",
+          "nameEn": "Red Vegetable Curry",
+          "descriptionFi": "Mausteinen punainen curry kauden kasviksilla ja kookosmaidolla.",
+          "descriptionEn": "Spicy red curry with seasonal vegetables and coconut milk.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai red vegetable curry",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spring_rolls",
+          "nameFi": "Kevätrullat",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeaksi paistetut kasvisrullat, tarjoillaan makean chilikastikkeen kanssa.",
+          "descriptionEn": "Crispy fried vegetable spring rolls, served with sweet chili sauce.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_satay",
+          "nameFi": "Kana-satay",
+          "nameEn": "Chicken Satay",
+          "descriptionFi": "Grillattuja kanavartaita ja maapähkinäkastiketta.",
+          "descriptionEn": "Grilled chicken skewers served with peanut sauce.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken satay with peanut sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mango_sticky_rice",
+          "nameFi": "Mango ja tahmeaa riisiä",
+          "nameEn": "Mango Sticky Rice",
+          "descriptionFi": "Perinteinen thaimaalainen jälkiruoka: makeaa mangoa ja kookosmaitoon keitettyä tahmeaa riisiä.",
+          "descriptionEn": "Traditional Thai dessert: sweet mango and sticky rice cooked in coconut milk.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai mango sticky rice dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "options_pad_thai",
+      "nameFi": "Valitse proteiini",
+      "nameEn": "Choose Protein",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_chicken",
+          "nameFi": "Kana",
+          "nameEn": "Chicken",
+          "descriptionFi": "Sisältyy hintaan",
+          "descriptionEn": "Included",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cooked chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "opt_shrimp",
+          "nameFi": "Katkarapu (+3,50 €)",
+          "nameEn": "Shrimp (+3.50 €)",
+          "descriptionFi": "Lisää ravintorikkautta",
+          "descriptionEn": "Add more flavor",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh shrimp",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:10:51.852250+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

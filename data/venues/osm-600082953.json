@@ -1,0 +1,256 @@
+{
+  "id": "osm-600082953",
+  "slug": "tiedekahvila",
+  "osmId": "node/600082953",
+  "name": "Tiedekahvila",
+  "venueType": "cafe",
+  "descriptionFi": "Tervetuloa Tiedekahvilaan! Tarjoamme laadukkaita kahveja, tuoreita leivonnaisia ja herkullisia lounasannoksia keskellä Helsinkiä.",
+  "descriptionEn": "Welcome to Tiedekahvila! We offer high-quality coffees, fresh pastries, and delicious lunch options in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Kirkkokatu",
+  "postalCode": "00170",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1708694,
+    "lng": 24.957661
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior with wooden tables and coffee cups",
+  "rating": 4.7,
+  "reviewCount": 221,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 10:00-15:00; Tu-Fr 09:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_classic",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Pehmeä ja kermainen maitokahvi.",
+          "descriptionEn": "Smooth and creamy milk coffee.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "filter_coffee",
+          "nameFi": "Suodatinkahvi",
+          "nameEn": "Filter Coffee",
+          "descriptionFi": "Päivän tuoretta suodatinkahvia.",
+          "descriptionEn": "Freshly brewed filter coffee of the day.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "freshly brewed filter coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pastries",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_plain",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Croissant Sandwich",
+          "descriptionFi": "Rapea croissant täytetyllä kinkku-juustolla.",
+          "descriptionEn": "Flaky croissant filled with ham and cheese.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ham and cheese croissant sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "blueberry_muffin",
+          "nameFi": "Mustikkamuffin",
+          "nameEn": "Blueberry Muffin",
+          "descriptionFi": "Mehevä kotitekoinen mustikkamuffin.",
+          "descriptionEn": "Juicy homemade blueberry muffin.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry muffin",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "soup_of_the_day",
+          "nameFi": "Päivän keitto",
+          "nameEn": "Soup of the Day",
+          "descriptionFi": "Maidollinen ja täyttävä päivän keitto leivällä.",
+          "descriptionEn": "Creamy and filling soup of the day served with bread.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy vegetable soup with bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "bread_choice",
+              "nameFi": "Valitse leipä",
+              "nameEn": "Choose bread",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "rye_bread",
+                  "nameFi": "Ruisleipä",
+                  "nameEn": "Rye bread",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "baguette",
+                  "nameFi": "Baguette",
+                  "nameEn": "Baguette",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "salad_bowl",
+          "nameFi": "Tiedekahvilan salaattikulho",
+          "nameEn": "Science Cafe Salad Bowl",
+          "descriptionFi": "Tuoretta sesongin salaattia ja proteiinilisällä.",
+          "descriptionEn": "Fresh seasonal salad with protein topping.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh mediterranean salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "protein_choice",
+              "nameFi": "Valitse proteiini",
+              "nameEn": "Choose protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "chicken",
+                  "nameFi": "Kana",
+                  "nameEn": "Chicken",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "tofu",
+                  "nameFi": "Tofu",
+                  "nameEn": "Tofu",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra_egg",
+                  "nameFi": "Lisää kananmuna",
+                  "nameEn": "Add egg",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:48:24.934844+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

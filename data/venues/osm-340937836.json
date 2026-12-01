@@ -1,0 +1,232 @@
+{
+  "id": "osm-340937836",
+  "slug": "qulma",
+  "osmId": "node/340937836",
+  "name": "Qulma",
+  "venueType": "cafe",
+  "descriptionFi": "Qulma on viihtyisä kahvila Helsingin sydämessä, tarjoillen laadukkaita kahveja, tuoreita leivonnaisia ja herkullisia lounasannoksia.",
+  "descriptionEn": "Qulma is a cozy cafe in the heart of Helsinki, serving high-quality coffees, fresh pastries, and delicious lunch options.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Mariankatu 13",
+  "postalCode": "00170",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1715619,
+    "lng": 24.9567948
+  },
+  "website": "https://www.qulma.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.7,
+  "reviewCount": 207,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_pastries",
+      "nameFi": "Aamupala & Leivonnaiset",
+      "nameEn": "Breakfast & Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_classic",
+          "nameFi": "Klassinen voileipäcroissant",
+          "nameEn": "Classic Butter Croissant",
+          "descriptionFi": "Rapea ja voinen ranskalainen croissant.",
+          "descriptionEn": "Flaky and buttery French croissant.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh butter croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "blueberry_muffin",
+          "nameFi": "Mustikkamuffinssi",
+          "nameEn": "Blueberry Muffin",
+          "descriptionFi": "Mehevä kotitekoinen mustikkamuffinssi.",
+          "descriptionEn": "Juicy homemade blueberry muffin.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry muffin",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_savory",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa, kananmunaa ja chilihiutaleita.",
+          "descriptionEn": "Toasted sourdough bread, avocado, egg, and chili flakes.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast with egg",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salmon_bagel",
+          "nameFi": "Lohi-bagel",
+          "nameEn": "Salmon Bagel",
+          "descriptionFi": "Tuoretta lohta, tuorejuustoa ja tilliä.",
+          "descriptionEn": "Fresh salmon, cream cheese, and dill.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon bagel cream cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_classic",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milk coffee.",
+          "priceCents": 520,
+          "vatRate": 14.0,
+          "imageSearchQuery": "caffe latte cup",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_type",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "oat_milk",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "soy_milk",
+                  "nameFi": "Soijamaito",
+                  "nameEn": "Soy milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "almond_milk",
+                  "nameFi": "Mantelimaito",
+                  "nameEn": "Almond milk",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "filter_coffee",
+          "nameFi": "Suodatinkahvi",
+          "nameEn": "Filter Coffee",
+          "descriptionFi": "Päivän tuore suodatinkahvi.",
+          "descriptionEn": "Freshly brewed filter coffee of the day.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "freshly brewed filter coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:41:43.098959+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

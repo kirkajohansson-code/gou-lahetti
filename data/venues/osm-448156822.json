@@ -1,0 +1,256 @@
+{
+  "id": "osm-448156822",
+  "slug": "samovar",
+  "osmId": "node/448156822",
+  "name": "Samovar",
+  "venueType": "restaurant",
+  "descriptionFi": "Samovar tarjoilee aitoja, perinteisiä venäläisiä makuja Helsingin sydämessä. Nauti meheväistä piirakoista, täyteläisistä keitoista ja klassisista kylmistä alkupaloista.",
+  "descriptionEn": "Samovar offers authentic, traditional Russian flavors in the heart of Helsinki. Enjoy hearty pies, rich soups, and classic cold appetizers.",
+  "cuisines": [
+    "russian"
+  ],
+  "address": "Sofiankatu",
+  "postalCode": "00170",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1686704,
+    "lng": 24.9522829
+  },
+  "website": "http://www.asrestaurants.com/FI/ravintolat/samovar",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "authentic russian cuisine table setting",
+  "rating": 4.6,
+  "reviewCount": 612,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "\"for request only\"",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_1",
+      "nameFi": "Alkupalat ja keitot",
+      "nameEn": "Appetizers & Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Borsch-keitto",
+          "nameEn": "Borscht Soup",
+          "descriptionFi": "Perinteinen punajuurikeitto, joka tarjoillaan smetanan ja tuoreen tillin kera.",
+          "descriptionEn": "Traditional beet soup served with sour cream and fresh dill.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "russian borscht soup with sour cream",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Salatit: Olivier",
+          "nameEn": "Olivier Salad",
+          "descriptionFi": "Venäläinen klassikkosalaatti perunasta, herneistä, porkkanasta ja keitetystä kananmunasta.",
+          "descriptionEn": "Classic Russian salad with potatoes, peas, carrots, and boiled eggs.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "russian olivier salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_2",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Pelmeni-nyytit",
+          "nameEn": "Pelmeni Dumplings",
+          "descriptionFi": "Käsintehtyjä lihanyyttejä voissa ja sipulissa, tarjoillaan smetanan kera.",
+          "descriptionEn": "Handmade meat dumplings in butter and onions, served with sour cream.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "russian pelmeni dumplings with sour cream",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Beef Stroganoff",
+          "nameEn": "Beef Stroganoff",
+          "descriptionFi": "Mureaa naudanlihaa kermaviilikastikkeessa, tarjoillaan perunamuusin kera.",
+          "descriptionEn": "Tender beef in a creamy sauce, served with mashed potatoes.",
+          "priceCents": 1850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef stroganoff with mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_3",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Pirožki",
+          "nameEn": "Pirozhki",
+          "descriptionFi": "Paistettuja täytettyjä leivonnaisia. Valitse suosikkitäytteesi.",
+          "descriptionEn": "Fried stuffed pastries. Choose your favorite filling.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "russian pirozhki pastries",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_group_1",
+              "nameFi": "Valitse täyte",
+              "nameEn": "Choose filling",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_1",
+                  "nameFi": "Liha",
+                  "nameEn": "Meat",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_2",
+                  "nameFi": "Sienet",
+                  "nameEn": "Mushroom",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_3",
+                  "nameFi": "Kaali",
+                  "nameEn": "Cabbage",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Blini-pannukakku",
+          "nameEn": "Blini Crepes",
+          "descriptionFi": "Ohuita venäläisiä pannukakkuja hilloilla.",
+          "descriptionEn": "Thin Russian crepes served with jam.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "russian blini crepes with jam",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_group_2",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "Pieni (3 kpl)",
+                  "nameEn": "Small (3 pcs)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Suuri (5 kpl)",
+                  "nameEn": "Large (5 pcs)",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:45:26.886231+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

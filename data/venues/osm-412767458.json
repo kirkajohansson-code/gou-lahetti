@@ -1,0 +1,225 @@
+{
+  "id": "osm-412767458",
+  "slug": "shubha-kamana",
+  "osmId": "node/412767458",
+  "name": "Shubha Kamana",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja nepalalaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic Nepalese flavors in the heart of Helsinki.",
+  "cuisines": [
+    "nepalese"
+  ],
+  "address": "Dagmarinkatu 5",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1736064,
+    "lng": 24.929707
+  },
+  "website": "http://www.shubhakamana.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "nepalese food platter momos dal bhat",
+  "rating": 4.5,
+  "reviewCount": 148,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 10:30-15:00; Tu-Fr 10:30-22:00; Sa 12:00-22:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "momos",
+      "nameFi": "Momo-nyytit",
+      "nameEn": "Momos",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "momo_veg",
+          "nameFi": "Kasvis-momo",
+          "nameEn": "Vegetable Momo",
+          "descriptionFi": "Höyrytettyjä tai paistettuja kasvisnyyttejä, tarjoillaan mausteisen chutneen kanssa.",
+          "descriptionEn": "Steamed or fried vegetable dumplings served with spicy chutney.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nepalese vegetable momos",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "momo_chicken",
+          "nameFi": "Kana-momo",
+          "nameEn": "Chicken Momo",
+          "descriptionFi": "Meheviä kananyyttejä mausteisella täytteellä.",
+          "descriptionEn": "Juicy chicken dumplings with spiced filling.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nepalese chicken momos",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "dal_bhat",
+          "nameFi": "Dal Bhat",
+          "nameEn": "Dal Bhat",
+          "descriptionFi": "Nepalin kansallisruoka: linssimuhennosta, riisiä, curry-vihanneksia ja aamu-salaattia.",
+          "descriptionEn": "Nepal's national dish: lentil soup, rice, vegetable curry, and fresh salad.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nepalese dal bhat set",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lamb_curry",
+          "nameFi": "Lampacurry",
+          "nameEn": "Lamb Curry",
+          "descriptionFi": "Hitaasti haudutettua lampaanlihaa aromikkaassa maustekastikkeessa.",
+          "descriptionEn": "Slow-cooked lamb in a rich and aromatic spice gravy.",
+          "priceCents": 1850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nepalese lamb curry",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "naan_bread",
+          "nameFi": "Naan-leipä",
+          "nameEn": "Naan Bread",
+          "descriptionFi": "Tuoretta ja pehmeää naan-leipää.",
+          "descriptionEn": "Fresh and soft naan bread.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh naan bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "naan_type",
+              "nameFi": "Valitse tyyppi",
+              "nameEn": "Select type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "plain_naan",
+                  "nameFi": "Perinteinen",
+                  "nameEn": "Plain",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "garlic_naan",
+                  "nameFi": "Valkosipuli",
+                  "nameEn": "Garlic",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rice_extra",
+          "nameFi": "Lisäriisi",
+          "nameEn": "Extra Rice",
+          "descriptionFi": "Lisäannos höyrytettyä jasmiiniriisiä.",
+          "descriptionEn": "Extra portion of steamed jasmine rice.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "steamed jasmine rice",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:43:54.613114+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

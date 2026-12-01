@@ -1,0 +1,249 @@
+{
+  "id": "osm-3295628523",
+  "slug": "lidl-tampere-2",
+  "osmId": "node/3295628523",
+  "name": "Lidl",
+  "venueType": "grocery",
+  "descriptionFi": "Lidl Tampere Hallituskatu - Tuoreet päivittäistavarat kotiovellesi.",
+  "descriptionEn": "Lidl Tampere Hallituskatu - Fresh groceries delivered to your door.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Hallituskatu 14",
+  "postalCode": "33200",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4964715,
+    "lng": 23.7562707
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "lidl supermarket storefront",
+  "rating": 4.8,
+  "reviewCount": 342,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-21:00; Sa 08:00-21:00; Su 10:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_bakery_001",
+      "nameFi": "Leipomo",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_bread_001",
+          "nameFi": "Ruisleipä (viipale)",
+          "nameEn": "Rye Bread (slice)",
+          "descriptionFi": "Perinteistä suomalaista tummaa ruisleipää.",
+          "descriptionEn": "Traditional Finnish dark rye bread.",
+          "priceCents": 120,
+          "vatRate": 14.0,
+          "imageSearchQuery": "rye bread slice",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_pastry_001",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Herkullinen ja pehmeä kanelipulla.",
+          "descriptionEn": "Delicious and soft cinnamon bun.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_dairy_002",
+      "nameFi": "Meijerituotteet",
+      "nameEn": "Dairy Products",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_milk_001",
+          "nameFi": "Klassinen Täysmaito 1L",
+          "nameEn": "Whole Milk 1L",
+          "descriptionFi": "Tuoretta ja täyteläistä maitoa.",
+          "descriptionEn": "Fresh and creamy whole milk.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "whole milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size_001",
+              "nameFi": "Pakkauskoko",
+              "nameEn": "Package Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_size_1l",
+                  "nameFi": "1 litra",
+                  "nameEn": "1 liter",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_size_2l",
+                  "nameFi": "2 litraa",
+                  "nameEn": "2 liters",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prod_yogurt_001",
+          "nameFi": "Maustamaton Kreikkalainen Jogurtti",
+          "nameEn": "Plain Greek Yogurt",
+          "descriptionFi": "Paksua ja proteiinipitoista jogurttia.",
+          "descriptionEn": "Thick and high-protein yogurt.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek yogurt tub",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_produce_003",
+      "nameFi": "Hedelmät ja vihannekset",
+      "nameEn": "Fruits and Vegetables",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_banana_001",
+          "nameFi": "Banaani (kpl)",
+          "nameEn": "Banana (pc)",
+          "descriptionFi": "Makea ja energinen välipala.",
+          "descriptionEn": "Sweet and energetic snack.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "single banana",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_ripeness_001",
+              "nameFi": "Kypsyysaste",
+              "nameEn": "Ripeness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_green",
+                  "nameFi": "Vihreä (kiinteä)",
+                  "nameEn": "Green (firm)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_yellow",
+                  "nameFi": "Keltainen (kypsä)",
+                  "nameEn": "Yellow (ripe)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prod_apple_001",
+          "nameFi": "Punainen Omena",
+          "nameEn": "Red Apple",
+          "descriptionFi": "Makea ja rapea omena.",
+          "descriptionEn": "Sweet and crunchy apple.",
+          "priceCents": 89,
+          "vatRate": 14.0,
+          "imageSearchQuery": "red apple",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:46:04.509556+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

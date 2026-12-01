@@ -1,0 +1,249 @@
+{
+  "id": "osm-446883699",
+  "slug": "kulmakahvi-48",
+  "osmId": "node/446883699",
+  "name": "Kulmakahvi 48",
+  "venueType": "cafe",
+  "descriptionFi": "Kulmakahvi 48 tarjoaa laadukkaita kahveja, tuoreita leivonnaisia ja herkullisia lounasannoksia Helsingin sydämessä.",
+  "descriptionEn": "Kulmakahvi 48 offers high-quality coffees, fresh pastries, and delicious lunch options in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1640135,
+    "lng": 24.9266209
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.3,
+  "reviewCount": 188,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-17:30; Sa,Su 08:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "kahvi_ja_juomat",
+      "nameFi": "Kahvi ja juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_01",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi, jossa on täyteläinen maito.",
+          "descriptionEn": "Velvety milk coffee with a rich texture.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "americano_01",
+          "nameFi": "Americano",
+          "nameEn": "Americano",
+          "descriptionFi": "Tuoretta espressoa ja kuumaa vettä.",
+          "descriptionEn": "Fresh espresso with hot water.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "black americano coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "leivonnaiset",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korvapuusti_01",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla.",
+          "descriptionEn": "A traditional Finnish cinnamon bun.",
+          "priceCents": 380,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_01",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Savory Croissant",
+          "descriptionFi": "Rapea croissant täytetyllä kinkulla ja juustolla.",
+          "descriptionEn": "Flaky croissant filled with ham and cheese.",
+          "priceCents": 850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ham and cheese croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "lisatäytteet",
+              "nameFi": "Valitse täytteet",
+              "nameEn": "Choose toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_cheese",
+                  "nameFi": "Lisää juustoa",
+                  "nameEn": "Extra cheese",
+                  "priceDeltaCents": 120,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra_ham",
+                  "nameFi": "Lisää kinkkua",
+                  "nameEn": "Extra ham",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lounas",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salaatti_01",
+          "nameFi": "Kaurasalaatti",
+          "nameEn": "Oat Salad",
+          "descriptionFi": "Tuoretta salaattia, avokadoa ja paahdettua kaurahiutaleita.",
+          "descriptionEn": "Fresh salad with avocado and toasted oats.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "healthy avocado salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "annoskoko",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "normaali",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "suuri",
+                  "nameFi": "Suuri annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "toast_01",
+          "nameFi": "Avocado Toast",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää ja avokadoa.",
+          "descriptionEn": "Toasted sourdough bread with avocado.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast sourdough",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:44:52.108292+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

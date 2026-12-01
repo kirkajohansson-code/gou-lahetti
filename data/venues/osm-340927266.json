@@ -1,0 +1,279 @@
+{
+  "id": "osm-340927266",
+  "slug": "dong-bei-house",
+  "osmId": "node/340927266",
+  "name": "Dong Bei House",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja ja maukkaita kiinalaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic and flavorful Chinese tastes in the heart of Helsinki.",
+  "cuisines": [
+    "chinese"
+  ],
+  "address": "Rauhankatu 15",
+  "postalCode": "00170",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.17169,
+    "lng": 24.9541231
+  },
+  "website": "https://www.dongbeihouse.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "chinese food restaurant interior",
+  "rating": 4.9,
+  "reviewCount": 74,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-21:00, Sa-Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main-dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kung-pao-chicken",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kana-annos, jossa on paahdettuja maapähkinöitä, chiliä ja vihanneksia.",
+          "descriptionEn": "Spicy chicken dish with roasted peanuts, chili, and vegetables.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kung pao chicken with peanuts",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sweet-and-sour-pork",
+          "nameFi": "Makea ja hapan -porsas",
+          "nameEn": "Sweet and Sour Pork",
+          "descriptionFi": "Rapeaksi paistettua porsaanlihaa klassisessa makeassa ja happamassa kastikkeessa.",
+          "descriptionEn": "Crispy fried pork in a classic sweet and sour sauce.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sweet and sour pork chinese food",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vegetable-fried-rice",
+          "nameFi": "Kasvispaistettu riisi",
+          "nameEn": "Vegetable Fried Rice",
+          "descriptionFi": "Maustettu paistettu riisi, jossa on tuoreita kasviksia ja kevätsipulia.",
+          "descriptionEn": "Seasoned fried rice with fresh vegetables and spring onions.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable fried rice",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "specialties",
+      "nameFi": "Erikoisuudet",
+      "nameEn": "Specialties",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mapo-tofu",
+          "nameFi": "Mapo Tofu",
+          "nameEn": "Mapo Tofu",
+          "descriptionFi": "Sichuanilainen klassikko: pehmeää tofua mausteisessa lihakastikkeessa.",
+          "descriptionEn": "Sichuan classic: soft tofu in a spicy minced meat sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mapo tofu sichuan style",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "dumplings-set",
+          "nameFi": "Höyrytetyt nyytit (6 kpl)",
+          "nameEn": "Steamed Dumplings (6 pcs)",
+          "descriptionFi": "Kuusi mehevää höyrytettyä nyyttiä, täytettynä porsaanlihalla ja inkiväärillä.",
+          "descriptionEn": "Six juicy steamed dumplings filled with pork and ginger.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "steamed pork dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "steamed-rice",
+          "nameFi": "Höyrytetty riisi",
+          "nameEn": "Steamed Rice",
+          "descriptionFi": "Pehmeää ja kuumaa jasmiiniriisiä.",
+          "descriptionEn": "Soft and hot jasmine rice.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "jasmine rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier-group-size",
+      "nameFi": "Valitse annoskoko",
+      "nameEn": "Choose portion size",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "size-regular",
+          "nameFi": "Normaali",
+          "nameEn": "Regular",
+          "descriptionFi": "Standard annoskoko.",
+          "descriptionEn": "Standard portion size.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "none",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "size-large",
+          "nameFi": "Iso",
+          "nameEn": "Large",
+          "descriptionFi": "Suurempi, täyttävämpi annos.",
+          "descriptionEn": "Larger, more filling portion.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "none",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier-group-toppings",
+      "nameFi": "Lisää täytteitä",
+      "nameEn": "Add toppings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra-egg",
+          "nameFi": "Lisää kananmuna",
+          "nameEn": "Add egg",
+          "descriptionFi": "Paistettu tai keitetty kananmuna.",
+          "descriptionEn": "Fried or boiled egg.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "none",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "extra-chili",
+          "nameFi": "Lisää chiliä",
+          "nameEn": "Extra chili",
+          "descriptionFi": "Lisää tulisuutta.",
+          "descriptionEn": "Add more spice.",
+          "priceCents": 50,
+          "vatRate": 14.0,
+          "imageSearchQuery": "none",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:41:28.116494+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

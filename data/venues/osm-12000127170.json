@@ -1,0 +1,256 @@
+{
+  "id": "osm-12000127170",
+  "slug": "bloom-espoo",
+  "osmId": "node/12000127170",
+  "name": "Bloom",
+  "venueType": "flowers",
+  "descriptionFi": "Kauniita ja tuoreita kukkia jokaiseen tilanteeseen.",
+  "descriptionEn": "Beautiful and fresh flowers for every occasion.",
+  "cuisines": [
+    "flowers"
+  ],
+  "address": "Espoo keskusta",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1757983,
+    "lng": 24.8037332
+  },
+  "website": "https://ekukka.fi/wp2/kukkakaupat/espoo/flowerhouse/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "beautiful flower bouquet aesthetic",
+  "rating": 4.3,
+  "reviewCount": 202,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-19:00; Sa 11:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquet_category",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Klassinen Ruusu-kimppu",
+          "nameEn": "Classic Rose Bouquet",
+          "descriptionFi": "Tyylikäs valikoima punaisia ruusuja, jotka sopivat täydellisesti lahjaksi.",
+          "descriptionEn": "A stylish selection of red roses, perfect as a gift.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "red rose bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Pastellien Unelma",
+          "nameEn": "Pastel Dream",
+          "descriptionFi": "Pehmeitä pastellivärejä sisältävä sekoitus eukalyptusta ja neilikoita.",
+          "descriptionEn": "A soft pastel-colored mix of eucalyptus and carnations.",
+          "priceCents": 2890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pastel flower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kesän Kukkaloisto",
+          "nameEn": "Summer Bloom",
+          "descriptionFi": "Värikäs ja pirteä sesongin kukka-asetelma.",
+          "descriptionEn": "A colorful and bright seasonal flower arrangement.",
+          "priceCents": 3990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "colorful summer flower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "single_flower_category",
+      "nameFi": "Yksittäiset kukat",
+      "nameEn": "Single Flowers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Yksittäinen Tulipesia",
+          "nameEn": "Single Tulip",
+          "descriptionFi": "Kaunis ja yksinkertainen tulppaani.",
+          "descriptionEn": "A beautiful and simple tulip.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "single tulip flower",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "color_option",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1",
+                  "nameFi": "Punainen",
+                  "nameEn": "Red",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2",
+                  "nameFi": "Keltainen",
+                  "nameEn": "Yellow",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_3",
+                  "nameFi": "Valkoinen",
+                  "nameEn": "White",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Auringonkukka",
+          "nameEn": "Sunflower",
+          "descriptionFi": "Kirkas ja iloinen auringonkukka.",
+          "descriptionEn": "A bright and cheerful sunflower.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "single sunflower",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "gift_category",
+      "nameFi": "Lahjapaketit",
+      "nameEn": "Gift Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Romanttinen Paketti",
+          "nameEn": "Romantic Set",
+          "descriptionFi": "Pieni kukkakimppu ja laadukas suklaa.",
+          "descriptionEn": "A small flower bouquet and premium chocolate.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "flowers and chocolate gift box",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_option",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:10:07.568510+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,242 @@
+{
+  "id": "osm-600394450",
+  "slug": "roberts-coffee-jugend",
+  "osmId": "node/600394450",
+  "name": "Robert’s Coffee Jugend",
+  "venueType": "cafe",
+  "descriptionFi": "Robert's Coffee Jugend - klassinen kahvilakokemus Helsingin sydämessä.",
+  "descriptionEn": "Robert's Coffee Jugend - a classic cafe experience in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1679711,
+    "lng": 24.9504496
+  },
+  "website": "https://robertscoffee.com/en/cafe/roberts-coffee-jugend/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.2,
+  "reviewCount": 261,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 10:00-19:00; Su 10:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "kahvit_and_juomat",
+      "nameFi": "Kahvit ja juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_classic",
+          "nameFi": "Caffè Latte",
+          "nameEn": "Caffè Latte",
+          "descriptionFi": "Pehmeä ja kermainen maitokahvi.",
+          "descriptionEn": "Smooth and creamy milk coffee.",
+          "priceCents": 540,
+          "vatRate": 14.0,
+          "imageSearchQuery": "caffe latte cup",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "hot_chocolate_special",
+          "nameFi": "Suklaadrinkki",
+          "nameEn": "Hot Chocolate",
+          "descriptionFi": "Täyteläinen ja kuuma suklaajuoma.",
+          "descriptionEn": "Rich and hot chocolate drink.",
+          "priceCents": 620,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hot chocolate with foam",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "leivonnaiset_and_herkut",
+      "nameFi": "Leivonnaiset ja herkut",
+      "nameEn": "Pastries & Treats",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "blueberry_pie",
+          "nameFi": "Mustikkapiirakka",
+          "nameEn": "Blueberry Pie",
+          "descriptionFi": "Kotitekoinen maku, tuoreilla mustikoilla.",
+          "descriptionEn": "Homemade taste with fresh blueberries.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry pie slice",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chocolate_muffin",
+          "nameFi": "Suklaamuffinssi",
+          "nameEn": "Chocolate Muffin",
+          "descriptionFi": "Mehevä suklaamuffinssi.",
+          "descriptionEn": "Moist chocolate muffin.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate muffin",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "suolaiset_snacks",
+      "nameFi": "Suolaiset välipalat",
+      "nameEn": "Savory Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "club_sandwich",
+          "nameFi": "Club Sandwich",
+          "nameEn": "Club Sandwich",
+          "descriptionFi": "Klassinen kerrosleipä kanalla ja pekonilla.",
+          "descriptionEn": "Classic club sandwich with chicken and bacon.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "club sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra_cheese",
+              "nameFi": "Lisää juustoa",
+              "nameEn": "Add cheese",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_cheese_option",
+                  "nameFi": "Juustoviipale",
+                  "nameEn": "Cheese slice",
+                  "priceDeltaCents": 120,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "croissant_ham_cheese",
+          "nameFi": "Kinkku-juustocroissant",
+          "nameEn": "Ham & Cheese Croissant",
+          "descriptionFi": "Leivonnainen täytetty kinkulla ja juustolla.",
+          "descriptionEn": "Pastry filled with ham and cheese.",
+          "priceCents": 850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ham and cheese croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "standard_size",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large_size",
+                  "nameFi": "Iso annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:50:40.204580+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

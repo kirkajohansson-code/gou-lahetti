@@ -1,0 +1,233 @@
+{
+  "id": "osm-448156834",
+  "slug": "ravintola-emo",
+  "osmId": "node/448156834",
+  "name": "Ravintola EMO",
+  "venueType": "restaurant",
+  "descriptionFi": "Ravintola EMO tarjoaa modernia suomalaista bistro-ruokaa parhaista raaka-aineista.",
+  "descriptionEn": "Restaurant EMO offers modern Finnish bistro cuisine made from the finest ingredients.",
+  "cuisines": [
+    "Finnish",
+    "Bistro"
+  ],
+  "address": "Kasarmikatu 44",
+  "postalCode": "00130",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1662395,
+    "lng": 24.947522
+  },
+  "website": "https://emo-ravintola.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern bistro restaurant interior",
+  "rating": 4.3,
+  "reviewCount": 77,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:30-00:00; Sa 14:00-01:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistettu siika ja voikastike",
+          "nameEn": "Pan-seared Perch with Butter Sauce",
+          "descriptionFi": "Paistettua siikaa, uunijuureksia ja tillivoikastetta.",
+          "descriptionEn": "Pan-seared perch served with roasted root vegetables and dill butter sauce.",
+          "priceCents": 2450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared perch with roasted vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Härän sisäfilee ja perunamuusi",
+          "nameEn": "Beef Tenderloin and Mashed Potatoes",
+          "descriptionFi": "Mureaa härän sisäfileetä, samettista perunamuusia ja punaviinikastiketta.",
+          "descriptionEn": "Tender beef tenderloin, creamy mashed potatoes, and red wine reduction.",
+          "priceCents": 3290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef tenderloin with mashed potatoes and red wine sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvispari ja kukkakaalipuuro",
+          "nameEn": "Seasonal Vegetables and Cauliflower Puree",
+          "descriptionFi": "Paahdettuja sesongin kasviksia ja kukkakaalipyreetä.",
+          "descriptionEn": "Roasted seasonal vegetables served with cauliflower puree.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "roasted seasonal vegetables with cauliflower puree",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads_starters",
+      "nameFi": "Salaatit ja alkuruoat",
+      "nameEn": "Salads & Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Karpalolla maustettu vuohijuusto",
+          "nameEn": "Goat Cheese with Cranberry",
+          "descriptionFi": "Paistettua vuohijuustoa, karpalokastiketta ja rucolaa.",
+          "descriptionEn": "Warm goat cheese with cranberry sauce and arugula.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "warm goat cheese salad with cranberry",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kevätpalkonen ja pekonimurut",
+          "nameEn": "Spring Pea Salad with Bacon Bits",
+          "descriptionFi": "Tuoreita herneitä, minttua ja rapeaa pekonia.",
+          "descriptionEn": "Fresh spring peas, mint, and crispy bacon bits.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pea salad with mint and bacon",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suomalainen mustikkapiirakka",
+          "nameEn": "Finnish Blueberry Pie",
+          "descriptionFi": "Lämmin mustikkapiirakka ja vaniljajäätelö.",
+          "descriptionEn": "Warm blueberry pie served with vanilla ice cream.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish blueberry pie with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_icecream",
+              "nameFi": "Valitse lisä",
+              "nameEn": "Choose extra",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_vanilla",
+                  "nameFi": "Vaniljajäätelö",
+                  "nameEn": "Vanilla Ice Cream",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_cream",
+                  "nameFi": "Kermavaahto",
+                  "nameEn": "Whipped Cream",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_none",
+                  "nameFi": "Ei lisuketta",
+                  "nameEn": "No extra",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:45:58.428710+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "osm-533711728",
+  "slug": "kahvila-runo-tampere",
+  "osmId": "node/533711728",
+  "name": "Kahvila Runo",
+  "venueType": "cafe",
+  "descriptionFi": "Kahvila Runo tarjoaa tunnelmallisia herkkuja ja laadukkaita kahveja Tampereen sydämessä.",
+  "descriptionEn": "Café Runo offers atmospheric treats and high-quality coffees in the heart of Tampere.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Ojakatu 3",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5010818,
+    "lng": 23.7673319
+  },
+  "website": "https://kahvilaruno.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy aesthetic cafe interior with wooden tables and plants",
+  "rating": 4.8,
+  "reviewCount": 202,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-20:00; Su 10:00-20:00; Sa 09:00-19:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_pastries",
+      "nameFi": "Aamupala & Leivonnaiset",
+      "nameEn": "Breakfast & Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_classic",
+          "nameFi": "Klassinen voileipäcroissant",
+          "nameEn": "Classic Butter Croissant",
+          "descriptionFi": "Rapea ja voinen ranskalainen croissant.",
+          "descriptionEn": "Crispy and buttery French croissant.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh golden butter croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "blueberry_muffin",
+          "nameFi": "Mustikkamuffinssi",
+          "nameEn": "Blueberry Muffin",
+          "descriptionFi": "Mehevä muffinssi tuoreilla mustikoilla.",
+          "descriptionEn": "Moist muffin with fresh blueberries.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry muffin close up",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_salads",
+      "nameFi": "Lounas & Salaatit",
+      "nameEn": "Lunch & Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa, kananmunaa ja chiliä.",
+          "descriptionEn": "Toasted sourdough bread, avocado, egg, and chili.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast with poached egg",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "caesar_salad",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "oat_latte",
+          "nameFi": "Kauramaito Latte",
+          "nameEn": "Oat Milk Latte",
+          "descriptionFi": "Pehmeä ja kermainen latte kauramaidolla.",
+          "descriptionEn": "Smooth and creamy latte made with oat milk.",
+          "priceCents": 540,
+          "vatRate": 14.0,
+          "imageSearchQuery": "latte art oat milk coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "iced_tea",
+          "nameFi": "Jäätee",
+          "nameEn": "Iced Tea",
+          "descriptionFi": "Raikas ja virkistävä jäätee.",
+          "descriptionEn": "Refreshing iced tea.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of iced tea with lemon",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:13:17.886244+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

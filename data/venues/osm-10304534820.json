@@ -1,0 +1,203 @@
+{
+  "id": "osm-10304534820",
+  "slug": "ravintola-goat-espoo",
+  "osmId": "node/10304534820",
+  "name": "Ravintola GOAT",
+  "venueType": "fast_food",
+  "descriptionFi": "Ravintola GOAT tarjoaa parhaat burgerit, tacot ja pizzat Espoossa!",
+  "descriptionEn": "Restaurant GOAT offers the best burgers, tacos, and pizzas in Espoo!",
+  "cuisines": [
+    "pizza",
+    "tacos",
+    "burger"
+  ],
+  "address": "Länsituuli 12",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1758924,
+    "lng": 24.8049324
+  },
+  "website": "http://www.restaurantgoat.com",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fast food restaurant interior aesthetic",
+  "rating": 4.5,
+  "reviewCount": 272,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-We 11:00-20:00; Th-Sa 11:00-23:00; Su 12:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "goat_signature_burger",
+          "nameFi": "GOAT Signature Burger",
+          "nameEn": "GOAT Signature Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar, salaatti, tomaatti ja erikoiskastike.",
+          "descriptionEn": "Juicy beef patty, cheddar, lettuce, tomato, and special sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "juicy cheeseburger with cheddar and lettuce",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "crispy_chicken_burger",
+          "nameFi": "Rapea kanaburgeri",
+          "nameEn": "Crispy Chicken Burger",
+          "descriptionFi": "Leivitetty kananrintapala, majoneesi ja pikkelöity kurkku.",
+          "descriptionEn": "Breaded chicken breast, mayo, and pickled cucumber.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy chicken burger with mayo",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "tacos",
+      "nameFi": "Tacot",
+      "nameEn": "Tacos",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "beef_tacos",
+          "nameFi": "Bœuf Tacot (3 kpl)",
+          "nameEn": "Beef Tacos (3 pcs)",
+          "descriptionFi": "Kolme pehmeää tortillaa, maustettua naudanlihaa, salsaa ja kermaviiliä.",
+          "descriptionEn": "Three soft tortillas, seasoned beef, salsa, and sour cream.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "soft beef tacos with salsa and sour cream",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vege_tacos",
+          "nameFi": "Kasvis-tacot",
+          "nameEn": "Veggie Tacos",
+          "descriptionFi": "Mustapapumössöä, avokadoa, salsaa ja tuoretta korianteria.",
+          "descriptionEn": "Black bean mash, avocado, salsa, and fresh cilantro.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetarian black bean tacos with avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pepperoni_pizza",
+          "nameFi": "Pepperoni Pizza",
+          "nameEn": "Pepperoni Pizza",
+          "descriptionFi": "Klassinen pepperoni, mozzarella ja tomaattikastike.",
+          "descriptionEn": "Classic pepperoni, mozzarella, and tomato sauce.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepperoni pizza with melted mozzarella",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "margherita_pizza",
+          "nameFi": "Margherita Pizza",
+          "nameEn": "Margherita Pizza",
+          "descriptionFi": "Tomaattikastike, mozzarella ja tuore basilika.",
+          "descriptionEn": "Tomato sauce, mozzarella, and fresh basil.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "margherita pizza with fresh basil",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:08:40.764408+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

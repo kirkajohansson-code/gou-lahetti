@@ -1,0 +1,225 @@
+{
+  "id": "osm-872093166",
+  "slug": "cake-house-cafe-tampere",
+  "osmId": "node/872093166",
+  "name": "Cake House Café",
+  "venueType": "cafe",
+  "descriptionFi": "Cake House Café tarjoaa herkullisia kahvihetkiä ja tuoreita leivonnaisia Tampereen sydämessä.",
+  "descriptionEn": "Cake House Café offers delicious coffee moments and fresh pastries in the heart of Tampere.",
+  "cuisines": [
+    "coffee_shop"
+  ],
+  "address": "Keskustori 1",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4973813,
+    "lng": 23.7619783
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior with coffee and pastries",
+  "rating": 4.4,
+  "reviewCount": 109,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-19:00; Sa,Su 11:00-19:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "coffee_drinks",
+      "nameFi": "Kahvi ja Juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_classic",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Pehmeä ja kermainen maitokahvi.",
+          "descriptionEn": "Smooth and creamy milk coffee.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "iced_americano",
+          "nameFi": "Jääkylmä Americano",
+          "nameEn": "Iced Americano",
+          "descriptionFi": "Raikas ja vahva kylmä musta kahvi.",
+          "descriptionEn": "Refreshing and strong iced black coffee.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "iced americano glass",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pastries_bakery",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_almond",
+          "nameFi": "Mantelikroissant",
+          "nameEn": "Almond Croissant",
+          "descriptionFi": "Täyteläinen ja rapea mantelileivonnainen.",
+          "descriptionEn": "Rich and crispy almond pastry.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "almond croissant pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "blueberry_muffin",
+          "nameFi": "Mustikkamuffinssi",
+          "nameEn": "Blueberry Muffin",
+          "descriptionFi": "Mehevä muffinssi aidoilla mustikoilla.",
+          "descriptionEn": "Juicy muffin with real blueberries.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry muffin",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "savory_snacks",
+      "nameFi": "Suolaiset",
+      "nameEn": "Savory Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää ja täyteläistä avokadoa.",
+          "descriptionEn": "Toasted sourdough bread with creamy avocado.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast breakfast",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "add_egg",
+              "nameFi": "Lisää proteiinia",
+              "nameEn": "Add protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "egg_poached",
+                  "nameFi": "Keitetty kananmuna",
+                  "nameEn": "Poached egg",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                },
+                {
+                  "id": "egg_fried",
+                  "nameFi": "Paistettu kananmuna",
+                  "nameEn": "Fried egg",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cheese_sandwich",
+          "nameFi": "Juustoleipä",
+          "nameEn": "Cheese Sandwich",
+          "descriptionFi": "Lämmin voileipä laadukkaalla juustolla.",
+          "descriptionEn": "Warm sandwich with high-quality cheese.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled cheese sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:18:49.472943+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

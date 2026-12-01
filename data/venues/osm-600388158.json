@@ -1,0 +1,217 @@
+{
+  "id": "osm-600388158",
+  "slug": "daddy-greens-pizzabar",
+  "osmId": "node/600388158",
+  "name": "Daddy Greens Pizzabar",
+  "venueType": "fast_food",
+  "descriptionFi": "Daddy Greens Pizzabar tarjoaa aitoja artesaanipizzoja ja laadukkaita fast food -klassikoita Helsingin sydämessä.",
+  "descriptionEn": "Daddy Greens Pizzabar offers authentic artisan pizzas and high-quality fast food classics in the heart of Helsinki.",
+  "cuisines": [
+    "pizza",
+    "fast_food"
+  ],
+  "address": "Iso Roobertinkatu 26",
+  "postalCode": "00120",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1628421,
+    "lng": 24.9406193
+  },
+  "website": "https://www.daddygreens.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "artisan pizza restaurant interior",
+  "rating": 4.8,
+  "reviewCount": 126,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 16:00-22:00; Fr 11:00-01:00; Sa 12:00-01:00; Su 12:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "piz_margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen tomaattikastike, mozzarella, tuore basilika ja oliiviöljy.",
+          "descriptionEn": "Classic tomato sauce, mozzarella, fresh basil, and olive oil.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic margherita pizza basil",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_pepperoni",
+          "nameFi": "Pepperoni Passion",
+          "nameEn": "Pepperoni Passion",
+          "descriptionFi": "Runsas määrä laadukasta pepperonia, mozzarella ja chiliöljy.",
+          "descriptionEn": "Generous amount of premium pepperoni, mozzarella, and chili oil.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepperoni pizza chili oil",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_truffle_mushroom",
+          "nameFi": "Tryffeli & Sienet",
+          "nameEn": "Truffle & Mushrooms",
+          "descriptionFi": "Valkosipuliöljy, mozzarella, herkkusienet ja tryffeliöljy.",
+          "descriptionEn": "Garlic oil, mozzarella, button mushrooms, and truffle oil.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "truffle mushroom pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_garlic_bread",
+          "nameFi": "Valkosipulileipä",
+          "nameEn": "Garlic Bread",
+          "descriptionFi": "Paahdettua leipää valkosipulivoilla ja yrtteillä.",
+          "descriptionEn": "Toasted bread with garlic butter and herbs.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "garlic bread sticks",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "side_chicken_wings",
+          "nameFi": "Kanansiivet",
+          "nameEn": "Chicken Wings",
+          "descriptionFi": "Rapeaksi paistetut siivet BBQ-kastikkeella.",
+          "descriptionEn": "Crispy fried wings with BBQ sauce.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy bbq chicken wings",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "drk_cola",
+          "nameFi": "Cola",
+          "nameEn": "Cola",
+          "descriptionFi": "33cl kylmä virvoitusjuoma.",
+          "descriptionEn": "33cl chilled soft drink.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "can of cola",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "drk_water",
+          "nameFi": "Vesi",
+          "nameEn": "Water",
+          "descriptionFi": "0.5l kivennäisvesi.",
+          "descriptionEn": "0.5l sparkling water.",
+          "priceCents": 300,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sparkling water bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:49:22.903662+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,239 @@
+{
+  "id": "osm-229157160",
+  "slug": "vain",
+  "osmId": "node/229157160",
+  "name": "Vain",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs ja moderni vaateboutique Helsingin sydämessä. Valikoimamme koostuu kuratoiduista muotituotteista.",
+  "descriptionEn": "A stylish and modern fashion boutique in the heart of Helsinki. Our selection consists of curated fashion items.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Runeberginkatu 8",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1705523,
+    "lng": 24.9252845
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1770226415002-dbbd40327ec7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwbWluaW1hbGlzdCUyMGNsb3RoaW5nJTIwYm91dGlxdWUlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MDgxNzcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern minimalist clothing boutique interior",
+  "rating": 4.4,
+  "reviewCount": 325,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "\"by appointment\"",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "clothing_essentials",
+      "nameFi": "Vaateperus",
+      "nameEn": "Clothing Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Premium Puuvillat-T-paita",
+          "nameEn": "Premium Cotton T-Shirt",
+          "descriptionFi": "Korkealaatuinen ja pehmeä perust-T-paita, joka sopii jokaiseen tilanteeseen.",
+          "descriptionEn": "High-quality and soft basic T-shirt, perfect for any occasion.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist white premium cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1651761179569-4ba2aa054997?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMHdoaXRlJTIwcHJlbWl1bSUyMGNvdHRvbiUyMHQtc2hpcnR8ZW58MHwwfHx8MTc5NjA4MTc3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Oversize-huppari",
+          "nameEn": "Oversize Hoodie",
+          "descriptionFi": "Mukava ja trendikäs oversize-huppari heavy-cotton materiaalista.",
+          "descriptionEn": "Comfortable and trendy oversize hoodie made from heavy cotton.",
+          "priceCents": 7900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist oversized beige hoodie",
+          "imageUrl": "https://images.unsplash.com/photo-1484663548870-2aa675ba38fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMG92ZXJzaXplZCUyMGJlaWdlJTIwaG9vZGllfGVufDB8MHx8fDE3OTYwODE3NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Klassiset Denim-farkut",
+          "nameEn": "Classic Denim Jeans",
+          "descriptionFi": "Ajattomat suorat farkut kestävästä denimistä.",
+          "descriptionEn": "Timeless straight-leg jeans made from durable denim.",
+          "priceCents": 11900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic blue straight leg denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1546635834-78554e816d55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGJsdWUlMjBzdHJhaWdodCUyMGxlZyUyMGRlbmltJTIwamVhbnN8ZW58MHwwfHx8MTc5NjA4MTc3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Minimalistinen ja tyylikäs lompakko aidosta nahasta.",
+          "descriptionEn": "Minimalist and stylish wallet made from genuine leather.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist black leather wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1579014134953-1580d7f123f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMGJsYWNrJTIwbGVhdGhlciUyMHdhbGxldHxlbnwwfDB8fHwxNzk2MDgxNzczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Villapipo",
+          "nameEn": "Wool Beanie",
+          "descriptionFi": "Lämmin ja pehmeä villapipo talven varalle.",
+          "descriptionEn": "Warm and soft wool beanie for the winter season.",
+          "priceCents": 2900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist grey wool beanie",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "special_options",
+      "nameFi": "Lisävalinnat",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_001",
+          "nameFi": "Koko",
+          "nameEn": "Size",
+          "descriptionFi": "Valitse haluamasi koko.",
+          "descriptionEn": "Select your preferred size.",
+          "priceCents": 100,
+          "vatRate": 14.0,
+          "imageSearchQuery": "clothing size icon",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_group",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_s",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_m",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_l",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_xl",
+                  "nameFi": "XL",
+                  "nameEn": "XL",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:36:14.546798+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

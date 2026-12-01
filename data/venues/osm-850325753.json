@@ -1,0 +1,234 @@
+{
+  "id": "osm-850325753",
+  "slug": "ruohonjuuri-tampere",
+  "osmId": "node/850325753",
+  "name": "Ruohonjuuri",
+  "venueType": "grocery",
+  "descriptionFi": "Ruohonjuuri - terveelliset ja luonnonmukaiset elintarvikkeet",
+  "descriptionEn": "Ruohonjuuri - healthy and natural food products",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Hämeenkatu 15",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4977051,
+    "lng": 23.7626017
+  },
+  "website": "https://www.ruohonjuuri.fi/pages/ruohonjuuri-tampere",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "healthy organic grocery store interior",
+  "rating": 4.7,
+  "reviewCount": 599,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-19:00; Sa 10:00-18:00; Su 12:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "veg_dairy",
+      "nameFi": "Kasvipohjaiset maitotuotteet",
+      "nameEn": "Plant-based dairy",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "oat_milk_barista",
+          "nameFi": "Oat Milk Barista (1L)",
+          "nameEn": "Oat Milk Barista (1L)",
+          "descriptionFi": "Kermainen kaurajuoma kahvin ja teen kanssa nautittavaksi.",
+          "descriptionEn": "Creamy oat milk perfect for coffee and tea.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vegan_cheese_slice",
+          "nameFi": "Kasvisjuusto - Siivu",
+          "nameEn": "Vegan Cheese Slice",
+          "descriptionFi": "Maistuvaa kasvipohjaista juustoa voileipiin.",
+          "descriptionEn": "Tasty plant-based cheese for sandwiches.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegan cheese slices",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Pakkauskoko",
+              "nameEn": "Package size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_1",
+                  "nameFi": "100g",
+                  "nameEn": "100g",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_2",
+                  "nameFi": "200g",
+                  "nameEn": "200g",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "superfoods",
+      "nameFi": "Superfoodit ja lisät",
+      "nameEn": "Superfoods and toppings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "chia_seeds",
+          "nameFi": "Chian siemenet",
+          "nameEn": "Chia seeds",
+          "descriptionFi": "Ravinnepitoisia chian siemeniä puuroon tai smoothieen.",
+          "descriptionEn": "Nutrient-rich chia seeds for porridge or smoothies.",
+          "priceCents": 590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chia seeds bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "almond_butter",
+          "nameFi": "Mantelimusta",
+          "nameEn": "Almond butter",
+          "descriptionFi": "Luonnollinen ja täyteläinen mantelimusta.",
+          "descriptionEn": "Natural and rich almond butter.",
+          "priceCents": 750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "almond butter jar",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "snacks",
+      "nameFi": "Terveelliset välipalat",
+      "nameEn": "Healthy snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "energy_bar_vegan",
+          "nameFi": "Vegaaninen energiapatukka",
+          "nameEn": "Vegan energy bar",
+          "descriptionFi": "Luonnollinen välipala päivän aktiiviseen käyttöön.",
+          "descriptionEn": "Natural snack for an active day.",
+          "priceCents": 280,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegan energy bar",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "flavor_selection",
+              "nameFi": "Maku",
+              "nameEn": "Flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "flavor_choco",
+                  "nameFi": "Suklaa",
+                  "nameEn": "Chocolate",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "flavor_berry",
+                  "nameFi": "Marja",
+                  "nameEn": "Berry",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:17:56.446720+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

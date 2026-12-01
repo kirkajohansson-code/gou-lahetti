@@ -1,0 +1,216 @@
+{
+  "id": "osm-6897698770",
+  "slug": "little-bouquet-factory-espoo",
+  "osmId": "node/6897698770",
+  "name": "Little Bouquet Factory",
+  "venueType": "flowers",
+  "descriptionFi": "Kauniita ja tuoreita kukkakimppuja suoraan tehtaalta.",
+  "descriptionEn": "Beautiful and fresh flower bouquets directly from the factory.",
+  "cuisines": [
+    "flowers"
+  ],
+  "address": "Espoo keskusta",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1756276,
+    "lng": 24.8048377
+  },
+  "website": "https://www.littlebouquetfactory.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "flower bouquet aesthetic",
+  "rating": 4.3,
+  "reviewCount": 288,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-20:00; Sa 09:00-18:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquet_seasonal",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "seasonal_mix_01",
+          "nameFi": "Vuodenajan kukkakimppu",
+          "nameEn": "Seasonal Flower Bouquet",
+          "descriptionFi": "Teemakimppu, joka koostuu parhaista sesongin kukista.",
+          "descriptionEn": "A themed bouquet consisting of the best seasonal flowers.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "colorful seasonal flower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "white_elegance_01",
+          "nameFi": "Valkoinen eleganssi",
+          "nameEn": "White Elegance",
+          "descriptionFi": "Tyylikäs valkoisten ruusujen ja eukalyptuksen yhdistelmä.",
+          "descriptionEn": "A stylish combination of white roses and eucalyptus.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white rose bouquet with eucalyptus",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "wildflower_dream_01",
+          "nameFi": "Niittykukkien unelma",
+          "nameEn": "Wildflower Dream",
+          "descriptionFi": "Rento ja luonnollinen kimppu niittykukkia.",
+          "descriptionEn": "A relaxed and natural bouquet of wildflowers.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "wildflower bouquet aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "gift_sets",
+      "nameFi": "Lahjasetit",
+      "nameEn": "Gift Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "rose_box_01",
+          "nameFi": "Ruusulaatikko",
+          "nameEn": "Rose Box",
+          "descriptionFi": "Premium-ruusuja tyylikkäässä lahjalaatikossa.",
+          "descriptionEn": "Premium roses in a stylish gift box.",
+          "priceCents": 4990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "luxury rose box gift",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mini_bouquet_01",
+          "nameFi": "Pieni ilonpilvi",
+          "nameEn": "Little Joy",
+          "descriptionFi": "Söpö ja pieni kukkakimppu pieneksi yllätykseksi.",
+          "descriptionEn": "A cute and small flower bouquet for a little surprise.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "small mini flower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisävalinnat",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "card_option",
+          "nameFi": "Onnittelukortti",
+          "nameEn": "Greeting Card",
+          "descriptionFi": "Lisää henkilökohtainen viesti kimpun mukaan.",
+          "descriptionEn": "Add a personal message to your bouquet.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blank greeting card",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vase_option",
+          "nameFi": "Maljakko",
+          "nameEn": "Vase",
+          "descriptionFi": "Tyylikäs lasimaljakko kukkia varten.",
+          "descriptionEn": "A stylish glass vase for your flowers.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist glass vase",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:05:39.658723+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

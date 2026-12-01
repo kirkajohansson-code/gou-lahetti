@@ -1,0 +1,249 @@
+{
+  "id": "osm-11081411036",
+  "slug": "s-market-espoo",
+  "osmId": "node/11081411036",
+  "name": "S-market",
+  "venueType": "grocery",
+  "descriptionFi": "S-market Länsituuli - Tuoreita päivittäistavaroita ja helposti valmistettavia ruokatuotteita.",
+  "descriptionEn": "S-market Länsituuli - Fresh groceries and easy-to-prepare food products.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Länsituuli 7",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1756005,
+    "lng": 24.8053926
+  },
+  "website": "https://www.s-kaupat.fi/myymala/s-market-tapiola/726499904",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "s grocery store interior",
+  "rating": 4.4,
+  "reviewCount": 63,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 07:00-22:00; Su 09:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Meijerituotteet ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Valio Saimaa Täysmaito 1L",
+          "nameEn": "Valio Saimaa Whole Milk 1L",
+          "descriptionFi": "Tuoretta ja täyteläistä täysmaitoa.",
+          "descriptionEn": "Fresh and creamy whole milk.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Arla Luomu Kananmuna 10 kpl",
+          "nameEn": "Arla Organic Eggs 10 pcs",
+          "descriptionFi": "Luomukananmunia.",
+          "descriptionEn": "Organic eggs.",
+          "priceCents": 389,
+          "vatRate": 14.0,
+          "imageSearchQuery": "organic eggs pack",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "ready_to_eat",
+      "nameFi": "Valmisruoat",
+      "nameEn": "Ready to Eat",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Herkku Lihapullat kastikkeessa",
+          "nameEn": "Herkku Meatballs in Sauce",
+          "descriptionFi": "Meheviä lihapullia perinteisessä kastikkeessa.",
+          "descriptionEn": "Juicy meatballs in a traditional sauce.",
+          "priceCents": 549,
+          "vatRate": 14.0,
+          "imageSearchQuery": "meatballs in gravy",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Salaattiannos - Valitse pohja",
+          "nameEn": "Salad Bowl - Choose your base",
+          "descriptionFi": "Tuoretta salaattia täyteläillä lisukkeilla.",
+          "descriptionEn": "Fresh salad with hearty toppings.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_base",
+              "nameFi": "Valitse pohja",
+              "nameEn": "Choose your base",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1",
+                  "nameFi": "Vihreä salaatti",
+                  "nameEn": "Green Salad",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2",
+                  "nameFi": "Rucola",
+                  "nameEn": "Arugula",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "nameFi": "Leipomo",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Ruisleipä (viipale)",
+          "nameEn": "Rye Bread (slice)",
+          "descriptionFi": "Perinteistä suomalaista ruisleipää.",
+          "descriptionEn": "Traditional Finnish rye bread.",
+          "priceCents": 120,
+          "vatRate": 14.0,
+          "imageSearchQuery": "rye bread slice",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Määrä",
+              "nameEn": "Quantity",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_single",
+                  "nameFi": "1 kpl",
+                  "nameEn": "1 pc",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_multi",
+                  "nameFi": "5 kpl",
+                  "nameEn": "5 pcs",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Makea ja pehmeä korvapuusti.",
+          "descriptionEn": "Sweet and soft cinnamon bun.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:09:34.537755+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

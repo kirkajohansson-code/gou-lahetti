@@ -1,0 +1,223 @@
+{
+  "id": "osm-11957836233",
+  "slug": "yeppo-soonsoo-espoo",
+  "osmId": "node/11957836233",
+  "name": "Yeppo & Soonsoo",
+  "venueType": "beauty",
+  "descriptionFi": "Yeppo & Soonsoo tarjoaa laadukkaita kauneudenhoitopalveluita ja ihonhoitotuotteita Espoon keskustassa.",
+  "descriptionEn": "Yeppo & Soonsoo offers high-quality beauty treatments and skincare products in the center of Espoo.",
+  "cuisines": [],
+  "address": "Espoo keskusta",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1752024,
+    "lng": 24.8042005
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "beauty salon aesthetic interior",
+  "rating": 4.7,
+  "reviewCount": 620,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "treatments",
+      "nameFi": "Hoitopalvelut",
+      "nameEn": "Treatments",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "facial_glow",
+          "nameFi": "Hehkuva kasvohoito",
+          "nameEn": "Glow Facial Treatment",
+          "descriptionFi": "Syväpuhdistava ja kosteuttava hoito, joka antaa kasvoille luonnollista hehkua.",
+          "descriptionEn": "Deep cleansing and hydrating treatment that gives your face a natural glow.",
+          "priceCents": 5900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "woman receiving facial treatment",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "eyebrow_design",
+          "nameFi": "Kulmakarvojen muotoilu",
+          "nameEn": "Eyebrow Design",
+          "descriptionFi": "Ammattitaitoinen kulmakarvojen muotoilu ja viimeistely.",
+          "descriptionEn": "Professional eyebrow shaping and finishing.",
+          "priceCents": 2500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "eyebrow shaping service",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lash_lift",
+          "nameFi": "Ripsien laminointi",
+          "nameEn": "Lash Lift",
+          "descriptionFi": "Nostaa ja kaareuttaa omat ripsesi näyttämään tuuheammilta.",
+          "descriptionEn": "Lifts and curls your natural lashes for a fuller look.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "eyelash lift treatment",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "skincare_products",
+      "nameFi": "Tuotteet",
+      "nameEn": "Products",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "serum_vit_c",
+          "nameFi": "C-vitamiiniseerumi",
+          "nameEn": "Vitamin C Serum",
+          "descriptionFi": "Tehokas seerumi kirkastamaan ihon sävyä ja suojaamaan ympäristön vaikutuksilta.",
+          "descriptionEn": "Effective serum to brighten skin tone and protect against environmental factors.",
+          "priceCents": 3200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vitamin c serum bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "moisturizer_hydra",
+          "nameFi": "Kosteuttava kasvovoide",
+          "nameEn": "Hydrating Face Cream",
+          "descriptionFi": "Kevyt ja imeytyvä voide kuivalle ja normaalille iholle.",
+          "descriptionEn": "Lightweight and absorbing cream for dry and normal skin.",
+          "priceCents": 2800,
+          "vatRate": 14.0,
+          "imageSearchQuery": "face moisturizer cream jar",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_50ml",
+                  "nameFi": "50 ml",
+                  "nameEn": "50 ml",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_100ml",
+                  "nameFi": "100 ml",
+                  "nameEn": "100 ml",
+                  "priceDeltaCents": 1200,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisäpalvelut",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_massage",
+          "nameFi": "Pään hieronta",
+          "nameEn": "Head Massage",
+          "descriptionFi": "Rentouttava lisä hoitoon.",
+          "descriptionEn": "A relaxing addition to your treatment.",
+          "priceCents": 1500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "head massage spa",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:09:51.314981+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

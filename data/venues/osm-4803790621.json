@@ -1,0 +1,225 @@
+{
+  "id": "osm-4803790621",
+  "slug": "koskilinnan-kahvikauppa-tampere",
+  "osmId": "node/4803790621",
+  "name": "Koskilinnan kahvikauppa",
+  "venueType": "cafe",
+  "descriptionFi": "Koskilinnan Kahvikauppa tarjoaa herkullisia kahvihetkiä ja suomalaisia leivonnaisia Tampereen sydämessä.",
+  "descriptionEn": "Koskilinnan Kahvikauppa offers delicious coffee moments and Finnish pastries in the heart of Tampere.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Hatanpään valtatie 2B",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4975457,
+    "lng": 23.7661901
+  },
+  "website": "https://herkkupuoti.mycashflow.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior with coffee and pastries",
+  "rating": 4.8,
+  "reviewCount": 370,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-17:00; Sa 10:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "kahvi_juomat",
+      "nameFi": "Kahvi ja juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_kahvi",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi, jossa on täyteläinen maito ja pehmeä vaahto.",
+          "descriptionEn": "Velvety milk coffee with rich milk and soft foam.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "latte coffee art",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "americno_kahvi",
+          "nameFi": "Americano",
+          "nameEn": "Americano",
+          "descriptionFi": "Vahva ja aromikas musta kahvi.",
+          "descriptionEn": "Strong and aromatic black coffee.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "black americano coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kaakao_lapsille",
+          "nameFi": "Suklaakaakao",
+          "nameEn": "Hot Chocolate",
+          "descriptionFi": "Lämmin ja täyteläinen kaakao.",
+          "descriptionEn": "Warm and rich hot chocolate.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hot chocolate with marshmallows",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "leivonnaiset",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korvapuusti",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen korvapuusti runsaalla kanelilla.",
+          "descriptionEn": "Traditional Finnish cinnamon bun with plenty of cinnamon.",
+          "priceCents": 380,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "karjalanpiirakka",
+          "nameFi": "Karjalanpiirakka ja munavoi",
+          "nameEn": "Karelian Pastry with Egg Butter",
+          "descriptionFi": "Aito karjalanpiirakka ja pehmeä munavoi.",
+          "descriptionEn": "Authentic Karelian pastry with soft egg butter.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "karelian pastry egg butter",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "suolaiset",
+      "nameFi": "Suolaiset",
+      "nameEn": "Savory",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "leipä_avokado",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa ja chilihiutaleita.",
+          "descriptionEn": "Toasted sourdough bread, avocado, and chili flakes.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast sourdough",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "lisatyyppi",
+              "nameFi": "Valitse lisäys",
+              "nameEn": "Choose addition",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "kananmuna",
+                  "nameFi": "Keitetty kananmuna",
+                  "nameEn": "Boiled egg",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                },
+                {
+                  "id": "lohi",
+                  "nameFi": "Kylmäsavulohi",
+                  "nameEn": "Smoked salmon",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:56:05.265811+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

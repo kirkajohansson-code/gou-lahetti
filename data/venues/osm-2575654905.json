@@ -1,0 +1,226 @@
+{
+  "id": "osm-2575654905",
+  "slug": "subway-tampere-2",
+  "osmId": "node/2575654905",
+  "name": "Subway",
+  "venueType": "fast_food",
+  "descriptionFi": "Tuoreita täytettyjä leipiä ja salaatteja.",
+  "descriptionEn": "Freshly made sandwiches and salads.",
+  "cuisines": [
+    "sandwich",
+    "fast_food"
+  ],
+  "address": "Keskustori 1",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4974886,
+    "lng": 23.7619447
+  },
+  "website": "https://www.subway.fi/fi/ravintolat/tampere/tampere-keskustori",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "subway sandwich shop storefront",
+  "rating": 4.8,
+  "reviewCount": 228,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sub_sandwiches",
+      "nameFi": "Sub Sandwiches",
+      "nameEn": "Sub Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sub_tuna_melt",
+          "nameFi": "Tuna Melt",
+          "nameEn": "Tuna Melt",
+          "descriptionFi": "Mehevä tonnikalitäyte sulatetulla juustolla.",
+          "descriptionEn": "Savory tuna filling with melted cheese.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "tuna melt sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sub_chicken_teriyaki",
+          "nameFi": "Chicken Teriyaki",
+          "nameEn": "Chicken Teriyaki",
+          "descriptionFi": "Kanaa teriyakikastikkeella ja tuoreilla kasviksilla.",
+          "descriptionEn": "Chicken with teriyaki sauce and fresh vegetables.",
+          "priceCents": 940,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken teriyaki sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sub_italian_bites",
+          "nameFi": "Italian B.M.T.",
+          "nameEn": "Italian B.M.T.",
+          "descriptionFi": "Pepperonilla ja salamilla täytetty klassikko.",
+          "descriptionEn": "Classic sandwich filled with pepperoni and salami.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "italian pepperoni salami sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sub_salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salad_chicken",
+          "nameFi": "Kana-salaatti",
+          "nameEn": "Chicken Salad",
+          "descriptionFi": "Tuoretta salaattia ja kanaa kastikkeella.",
+          "descriptionEn": "Fresh salad with chicken and dressing.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken garden salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salad_veggie",
+          "nameFi": "Kasvissalaatti",
+          "nameEn": "Veggie Salad",
+          "descriptionFi": "Runsaasti tuoreita kasviksia ja valikoima kastikkeita.",
+          "descriptionEn": "Plenty of fresh vegetables and a variety of dressings.",
+          "priceCents": 920,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh vegetable salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sub_sides",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_cookies",
+          "nameFi": "🍪 Valitse kaksi",
+          "nameEn": "🍪 Choose two",
+          "descriptionFi": "Valitse kaksi pehmeää keksitämme.",
+          "descriptionEn": "Choose two of our soft cookies.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate chip cookies",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "cookie_flavor",
+              "nameFi": "Maku",
+              "nameEn": "Flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "choc_chip",
+                  "nameFi": "Suklaahippu",
+                  "nameEn": "Chocolate Chip",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "double_choc",
+                  "nameFi": "Tuplasuklaa",
+                  "nameEn": "Double Chocolate",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:43:33.777751+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

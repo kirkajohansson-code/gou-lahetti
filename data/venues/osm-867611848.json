@@ -1,0 +1,231 @@
+{
+  "id": "osm-867611848",
+  "slug": "aloha-ramen-tampere",
+  "osmId": "node/867611848",
+  "name": "Aloha Ramen",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja japanilaisia ramen-keittoja ja lisukkeita Tampereen sydämessä.",
+  "descriptionEn": "Authentic Japanese ramen bowls and sides in the heart of Tampere.",
+  "cuisines": [
+    "ramen"
+  ],
+  "address": "Tuomiokirkonkatu 40",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4959395,
+    "lng": 23.7706282
+  },
+  "website": "https://aloharamentampere.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "japanese ramen bowl aesthetic",
+  "rating": 4.2,
+  "reviewCount": 171,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:30-20:00; Fr 10:30-21:00; Sa 13:00-21:00; Su 13:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "ramen_bowls",
+      "nameFi": "Ramen-kulhot",
+      "nameEn": "Ramen Bowls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "tonkotsu_ramen",
+          "nameFi": "Tonkotsu Ramen",
+          "nameEn": "Tonkotsu Ramen",
+          "descriptionFi": "Tuhti ja kermainen porsaanluuliemi, nuudelit, chashu-porsas, kevätsipuli ja maru-muna.",
+          "descriptionEn": "Rich and creamy pork bone broth, noodles, chashu pork, spring onion, and marinated egg.",
+          "priceCents": 1550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "tonkotsu ramen pork chashu",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "miso_ramen",
+          "nameFi": "Miso Ramen",
+          "nameEn": "Miso Ramen",
+          "descriptionFi": "Miedosti maustettu miso-liemi, nuudelit, tofu, maissi ja bambunversoja.",
+          "descriptionEn": "Mildly seasoned miso broth, noodles, tofu, corn, and bamboo shoots.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "miso ramen tofu corn",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "shoyu_ramen",
+          "nameFi": "Shoyu Ramen",
+          "nameEn": "Shoyu Ramen",
+          "descriptionFi": "Kirkas soijapohjainen liemi, nuudelit, kana, nori-merilevä ja kevätsipuli.",
+          "descriptionEn": "Clear soy sauce based broth, noodles, chicken, nori seaweed, and spring onion.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "shoyu ramen chicken nori",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "gyoza",
+          "nameFi": "Gyoza (5 kpl)",
+          "nameEn": "Gyoza (5 pcs)",
+          "descriptionFi": "Paistettuja japanilaisia höyrytettyjä dumplingeja.",
+          "descriptionEn": "Pan-fried Japanese dumplings.",
+          "priceCents": 850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "japanese gyoza dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "edamame",
+          "nameFi": "Edamame",
+          "nameEn": "Edamame",
+          "descriptionFi": "Suolattuja höyrytettyjä edamame-papuja.",
+          "descriptionEn": "Steamed edamame beans with sea salt.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "edamame beans",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_karaage",
+          "nameFi": "Chicken Karaage",
+          "nameEn": "Chicken Karaage",
+          "descriptionFi": "Rapeaksi friteerattuja japanilaisia kanapaloja.",
+          "descriptionEn": "Crispy Japanese fried chicken bites.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken karaage",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "nameFi": "Lisätäytteet",
+      "nameEn": "Extra Toppings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_egg",
+          "nameFi": "Lisämaru-muna",
+          "nameEn": "Extra Marinated Egg",
+          "descriptionFi": "Yksi lisämarinoitu kevätsipulimuna.",
+          "descriptionEn": "One extra marinated soft-boiled egg.",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ajitsuke tamago ramen egg",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "extra_chashu",
+          "nameFi": "Lisäporsas (Chashu)",
+          "nameEn": "Extra Chashu Pork",
+          "descriptionFi": "Lisää mehevää porsaanlihaa.",
+          "descriptionEn": "Extra juicy chashu pork slices.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chashu pork slices",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:18:32.656038+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/fi/fin/tampere/restaurant/aloha-ramen?gclsrc=aw.ds&amp;&amp;utm_source=google&amp;utm_medium=cpc&amp;utm_term=f%3aaggregator_serp%3afeature_id_fprint%3d2281898136451938269&amp;utm_campaign=fin_web_ftu_search_online-local-ad_all_fi&amp;gclid=cjwkcaia_6yfbhbneiwakmxy51ojsvgti-8d5ley-syfbmvaum1tn1aqpbddqa-ttnim3tbflpkbhbocquwqavd_bwe",
+  "hasOwnOrdering": true
+}

@@ -1,0 +1,239 @@
+{
+  "id": "osm-4805611923",
+  "slug": "housukauppa-tampere",
+  "osmId": "node/4805611923",
+  "name": "Housukauppa",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs ja moderni vaatekauppa Tampereen sydämessä.",
+  "descriptionEn": "A stylish and modern fashion boutique in the heart of Tampere.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Aleksanterinkatu 28",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4971298,
+    "lng": 23.7687551
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern fashion boutique interior",
+  "rating": 4.6,
+  "reviewCount": 274,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-19:00; Sa 09:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Yläosat",
+      "nameEn": "Tops",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Luomupuuvillainen T-paita",
+          "nameEn": "Organic Cotton T-Shirt",
+          "descriptionFi": "Pehmeä ja laadukas perustuote jokaiselle kausille.",
+          "descriptionEn": "A soft and high-quality essential for every season.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist white organic cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Oversize-neule",
+          "nameEn": "Oversize Knit Sweater",
+          "descriptionFi": "Tyylikäs ja rento neule mukavalla istuvuudella.",
+          "descriptionEn": "Stylish and relaxed knit sweater with a comfortable fit.",
+          "priceCents": 5990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oversized beige knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Silkkipusero",
+          "nameEn": "Silk Blouse",
+          "descriptionFi": "Hienostunut silkkipusero juhlavampiin tilaisuuksiin.",
+          "descriptionEn": "Sophisticated silk blouse for more formal occasions.",
+          "priceCents": 8900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "elegant silk blouse",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Alaosat",
+      "nameEn": "Bottoms",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "High Waist -farkut",
+          "nameEn": "High Waist Jeans",
+          "descriptionFi": "Klassiset korkealla vyötäröllä varustetut farkut.",
+          "descriptionEn": "Classic high-waisted denim jeans.",
+          "priceCents": 7990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "high waisted blue denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_xs",
+                  "nameFi": "XS",
+                  "nameEn": "XS",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_s",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_m",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_l",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Klassiset Chinot",
+          "nameEn": "Classic Chinos",
+          "descriptionFi": "Monikäyttöiset chinot niin toimistolle kuin vapaa-ajalle.",
+          "descriptionEn": "Versatile chinos for both office and leisure.",
+          "priceCents": 4990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "navy blue chino trousers",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Minimalistinen ja kestävä nahkainen lompakko.",
+          "descriptionEn": "Minimalist and durable leather wallet.",
+          "priceCents": 3500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist brown leather wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:57:16.015150+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

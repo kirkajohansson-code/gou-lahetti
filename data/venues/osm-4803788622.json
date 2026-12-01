@@ -1,0 +1,202 @@
+{
+  "id": "osm-4803788622",
+  "slug": "pure-bite-tampere",
+  "osmId": "node/4803788622",
+  "name": "Pure Bite",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja thaimaalaisia makuja Tampereen sydämessä.",
+  "descriptionEn": "Authentic Thai flavors in the heart of Tampere.",
+  "cuisines": [
+    "thai",
+    "noodle"
+  ],
+  "address": "Hatanpään valtatie 4",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4967108,
+    "lng": 23.7676208
+  },
+  "website": "https://purebite.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "thai food street photography",
+  "rating": 4.6,
+  "reviewCount": 161,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:30-20:00; Sa 12:00-21:00; Su 12:00-18:00; Fr 10:30-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Pad Thai",
+          "nameEn": "Pad Thai",
+          "descriptionFi": "Paistettua nuudelia, kananmunaa, tofuun, maapähkinöitä ja limettiä.",
+          "descriptionEn": "Stir-fried rice noodles with egg, tofu, peanuts, and lime.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pad thai noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Thaimaalainen vihreä curry",
+          "nameEn": "Thai Green Curry",
+          "descriptionFi": "Kookosmaitoa, vihreää currytahnaa, bambunversoja ja tuoreita yrttejä.",
+          "descriptionEn": "Coconut milk, green curry paste, bamboo shoots, and fresh herbs.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai green curry coconut milk",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Red Curry & Kana",
+          "nameEn": "Red Curry with Chicken",
+          "descriptionFi": "Tulinen punainen curry kanaa, vihanneksia ja jasmiiniriisiä.",
+          "descriptionEn": "Spicy red curry with chicken, vegetables, and jasmine rice.",
+          "priceCents": 1550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai red curry chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Nuudeliannokset",
+      "nameEn": "Noodle Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Pad Kee Mao (Drunken Noodles)",
+          "nameEn": "Pad Kee Mao (Drunken Noodles)",
+          "descriptionFi": "Mausteinen leveä nuudeli, basilikaa, chiliä ja vihanneksia.",
+          "descriptionEn": "Spicy wide rice noodles, basil, chili, and vegetables.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pad kee mao drunken noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Nuudelisalaatti",
+          "nameEn": "Noodle Salad",
+          "descriptionFi": "Kylmä nuudelisalaatti tuoreilla yrteillä ja lime-dressingillä.",
+          "descriptionEn": "Cold noodle salad with fresh herbs and lime dressing.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai noodle salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisätäytteet",
+      "nameEn": "Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Valitse proteiini",
+          "nameEn": "Choose Protein",
+          "descriptionFi": "Lisää annokseen kanaa, tofua tai extraa katkarapuja.",
+          "descriptionEn": "Add chicken, tofu, or extra shrimp to your dish.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai protein toppings",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:55:30.746225+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

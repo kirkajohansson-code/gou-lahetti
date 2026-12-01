@@ -1,0 +1,202 @@
+{
+  "id": "osm-548577328",
+  "slug": "16-boom",
+  "osmId": "node/548577328",
+  "name": "16 Boom",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja aasialaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Asian flavors from the heart of Helsinki.",
+  "cuisines": [
+    "asian",
+    "chinese"
+  ],
+  "address": "Snellmaninkatu 16",
+  "postalCode": "00170",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1744676,
+    "lng": 24.9527926
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "chinese food restaurant interior aesthetic",
+  "rating": 4.8,
+  "reviewCount": 305,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Th 11:00-15:00; Fr 11:00-20:00; Sa 12:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kanaruoka, jossa on paahdettuja maapähkinöitä, vihanneksia ja chiliä.",
+          "descriptionEn": "Spicy chicken dish with roasted peanuts, vegetables, and chili.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kung pao chicken asian dish",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Nuudeliwokki katkaravulla",
+          "nameEn": "Shrimp Noodle Wok",
+          "descriptionFi": "Paistettuja nuudeleita, mehukkaita katkarapuja ja tuoreita kasviksia.",
+          "descriptionEn": "Stir-fried noodles with juicy shrimp and fresh vegetables.",
+          "priceCents": 1750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "shrimp stir fry noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Vapauden nuudelit (Vego)",
+          "nameEn": "Vegetarian Noodles",
+          "descriptionFi": "Kasviswokki, jossa on tofuja, bambua ja seesamiöljyä.",
+          "descriptionEn": "Vegetable wok with tofu, bamboo shoots, and sesame oil.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetarian tofu noodle stir fry",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kevätrullat (4 kpl)",
+          "nameEn": "Spring Rolls (4 pcs)",
+          "descriptionFi": "Rapeita kevätrollia täytettynä vihanneksilla. Tarjoillaan sweet chili -kastikkeella.",
+          "descriptionEn": "Crispy spring rolls filled with vegetables. Served with sweet chili sauce.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Siimoja ja chiliä",
+          "nameEn": "Dim Sum",
+          "descriptionFi": "Höyrytettyjä dumpling-täytteitä, jotka sulavat suuhun.",
+          "descriptionEn": "Steamed dumplings with savory fillings.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "steamed dim sum dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisätäytteet",
+      "nameEn": "Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Lisää chiliä",
+          "nameEn": "Extra Chili",
+          "descriptionFi": "Lisää tulisuutta annokseesi.",
+          "descriptionEn": "Add more heat to your dish.",
+          "priceCents": 50,
+          "vatRate": 14.0,
+          "imageSearchQuery": "red chili peppers",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:47:37.182942+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

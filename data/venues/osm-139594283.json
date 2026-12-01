@@ -1,0 +1,202 @@
+{
+  "id": "osm-139594283",
+  "slug": "mcdonald-s-tampere",
+  "osmId": "node/139594283",
+  "name": "McDonald's",
+  "venueType": "fast_food",
+  "descriptionFi": "McDonald's Tampere Hämeenkatu",
+  "descriptionEn": "McDonald's Tampere Hämeenkatu",
+  "cuisines": [
+    "fast_food",
+    "burger"
+  ],
+  "address": "Hämeenkatu 5",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4982277,
+    "lng": 23.7698485
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "mcdonalds burger restaurant storefront",
+  "rating": 4.4,
+  "reviewCount": 280,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Su 00:00-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "big_mac",
+          "nameFi": "Big Mac",
+          "nameEn": "Big Mac",
+          "descriptionFi": "Klassinen McDonald's-burgeri erikoiskastikkeella ja salaatilla.",
+          "descriptionEn": "The classic McDonald's burger with special sauce and lettuce.",
+          "priceCents": 589,
+          "vatRate": 14.0,
+          "imageSearchQuery": "big mac burger",
+          "imageUrl": "https://images.unsplash.com/photo-1548946522-4a313e8972a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmlnJTIwbWFjJTIwYnVyZ2VyfGVufDB8MHx8fDE3OTYwNzk5NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "quarter_pounder",
+          "nameFi": "Quarter Pounder with Cheese",
+          "nameEn": "Quarter Pounder with Cheese",
+          "descriptionFi": "Mehevä naudanlihapihvi ja sulatettu juusto.",
+          "descriptionEn": "Juicy beef patty and melted cheese.",
+          "priceCents": 549,
+          "vatRate": 14.0,
+          "imageSearchQuery": "quarter pounder with cheese burger",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mcchicken",
+          "nameFi": "McChicken",
+          "nameEn": "McChicken",
+          "descriptionFi": "Rapea kananlihapihvi salaatilla ja majoneesilla.",
+          "descriptionEn": "Crispy chicken patty with lettuce and mayonnaise.",
+          "priceCents": 469,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mcdonalds mcchicken burger",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries_medium",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Kultaiset ja rapeat ranskalaiset.",
+          "descriptionEn": "Golden and crispy french fries.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mcdonalds french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1552895638-f7fe08d2f7d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWNkb25hbGRzJTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_nuggets",
+          "nameFi": "Chicken McNuggets",
+          "nameEn": "Chicken McNuggets",
+          "descriptionFi": "6 kpl rapeaa kananlihapihviä.",
+          "descriptionEn": "6 pieces of crispy chicken nuggets.",
+          "priceCents": 429,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mcdonalds chicken nuggets",
+          "imageUrl": "https://images.unsplash.com/photo-1661000415330-c1794119eeab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWNkb25hbGRzJTIwY2hpY2tlbiUyMG51Z2dldHN8ZW58MHwwfHx8MTc5NjA3OTk1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "coca_cola",
+          "nameFi": "Coca-Cola",
+          "nameEn": "Coca-Cola",
+          "descriptionFi": "0,5l kylmä Coca-Cola.",
+          "descriptionEn": "0.5l cold Coca-Cola.",
+          "priceCents": 299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "coca cola glass",
+          "imageUrl": "https://images.unsplash.com/photo-1627260110809-df22a915242b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29jYSUyMGNvbGElMjBnbGFzc3xlbnwwfDB8fHwxNzk2MDc5OTU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:11:44.715228+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-4383611796",
+  "slug": "lautapelikahvila-taverna-tampere",
+  "osmId": "node/4383611796",
+  "name": "Lautapelikahvila Taverna",
+  "venueType": "cafe",
+  "descriptionFi": "Tervetuloa Tavernaan! Tarjoamme rentoa tunnelmaa, lautapelejä ja herkullisia välipaloja.",
+  "descriptionEn": "Welcome to Taverna! We offer a relaxed atmosphere, board games, and delicious snacks.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Rautatienkatu 10",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5001082,
+    "lng": 23.7709958
+  },
+  "website": "https://lautapelikahvila.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy board game cafe interior",
+  "rating": 4.5,
+  "reviewCount": 270,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 16:00-22:00; Tu-Th 15:00-23:00; Fr 15:00-01:00; Sa 13:00-01:00; Su off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sandwich_category",
+      "nameFi": "Sandwichit & Välipalat",
+      "nameEn": "Sandwiches & Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Tavernan Täyteläinen Toast",
+          "nameEn": "Taverna's Hearty Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, kinkkua, juustoa ja aurinkokirsikkatomaattia.",
+          "descriptionEn": "Toasted sourdough bread with ham, cheese, and cherry tomatoes.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ham and cheese sourdough toast",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kasvisleipä Pesto",
+          "nameEn": "Vegetarian Pesto Sandwich",
+          "descriptionFi": "Mozzarellaa, pestoa, rucolaa ja paahdettua paprikaa.",
+          "descriptionEn": "Mozzarella, pesto, arugula, and roasted bell pepper.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mozzarella pesto vegetable sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drink_category",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Kauramaito Latte",
+          "nameEn": "Oat Milk Latte",
+          "descriptionFi": "Pehmeä ja kermainen kahvi laadukkaasta kauramaidosta.",
+          "descriptionEn": "Smooth and creamy coffee made with high-quality oat milk.",
+          "priceCents": 540,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk latte art",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Mansiinatee",
+          "nameEn": "Raspberry Tea",
+          "descriptionFi": "Lämmin ja marjainen teehetki.",
+          "descriptionEn": "A warm and berry-filled tea moment.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "raspberry herbal tea cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sweet_category",
+      "nameFi": "Makeat",
+      "nameEn": "Sweets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Finnish Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla.",
+          "descriptionEn": "A traditional Finnish cinnamon bun.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun cardamom",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_group_1",
+              "nameFi": "Lisää kermavaahtoa",
+              "nameEn": "Add whipped cream",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_1",
+                  "nameFi": "Kermavaahto",
+                  "nameEn": "Whipped cream",
+                  "priceDeltaCents": 80,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_2",
+                  "nameFi": "Ei kermavaahtoa",
+                  "nameEn": "No whipped cream",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Suklaaleivos",
+          "nameEn": "Chocolate Cake",
+          "descriptionFi": "Mehevä suklaaleivos.",
+          "descriptionEn": "Moist chocolate cake.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate cake slice",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:51:55.992877+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

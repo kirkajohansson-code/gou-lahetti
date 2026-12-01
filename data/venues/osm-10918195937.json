@@ -1,0 +1,256 @@
+{
+  "id": "osm-10918195937",
+  "slug": "bypias-espoo-ainoa-espoo",
+  "osmId": "node/10918195937",
+  "name": "Bypias Espoo Ainoa",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs muotivalikoima Bypias Espoo Aino -myymälästä. Löydät meiltä ajattomia klassikoita ja sesongin trendejä.",
+  "descriptionEn": "Stylish fashion selection from Bypias Espoo Aino. Find timeless classics and seasonal trends.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Espoo keskusta",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1755597,
+    "lng": 24.8046977
+  },
+  "website": "https://www.bypias.com/pages/bypias-espoo-ainoa",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern fashion boutique interior",
+  "rating": 4.5,
+  "reviewCount": 438,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Klassikot",
+      "nameEn": "Classics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Valkoinen puuvillapaita",
+          "nameEn": "White Cotton Shirt",
+          "descriptionFi": "Laadukas ja ajaton valkoinen puuvillapaita, joka sopii joka tilanteeseen.",
+          "descriptionEn": "High-quality and timeless white cotton shirt, perfect for any occasion.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist white cotton shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Denim-farkut (Slim Fit)",
+          "nameEn": "Denim Jeans (Slim Fit)",
+          "descriptionFi": "Tyylikkäät ja mukavat slim fit -farkut tummansinisessä sävyssä.",
+          "descriptionEn": "Stylish and comfortable slim fit jeans in dark blue.",
+          "priceCents": 7990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "dark blue slim fit denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Neulepusero",
+          "nameEn": "Knit Sweater",
+          "descriptionFi": "Pehmeä neulepusero, joka pitää sinut lämpimänä tyylillä.",
+          "descriptionEn": "Soft knit sweater that keeps you warm in style.",
+          "priceCents": 5900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist beige knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Nahkavyö",
+          "nameEn": "Leather Belt",
+          "descriptionFi": "Kestävä ja tyylikäs musta nahkavyö.",
+          "descriptionEn": "Durable and stylish black leather belt.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "black leather belt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Aurinkolasit",
+          "nameEn": "Sunglasses",
+          "descriptionFi": "Modernit aurinkolasit, jotka viimeistelevät asun.",
+          "descriptionEn": "Modern sunglasses to complete your look.",
+          "priceCents": 12900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "modern black sunglasses",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Kehysväri",
+              "nameEn": "Frame Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Ruskea",
+                  "nameEn": "Brown",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Uutuudet",
+      "nameEn": "New Arrivals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Oversize T-paita",
+          "nameEn": "Oversize T-shirt",
+          "descriptionFi": "Rentoon tyyliin sopiva laadukas oversize-t-paita.",
+          "descriptionEn": "High-quality oversize t-shirt for a relaxed look.",
+          "priceCents": 2900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oversized beige t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_3",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:08:59.844909+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

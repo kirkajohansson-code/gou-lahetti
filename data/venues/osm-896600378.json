@@ -1,0 +1,225 @@
+{
+  "id": "osm-896600378",
+  "slug": "pancho-villa-tampere",
+  "osmId": "node/896600378",
+  "name": "Pancho Villa",
+  "venueType": "restaurant",
+  "descriptionFi": "Pancho Villa tarjoilee aitoja meksikolaisia makuja Tampereen sydämessä!",
+  "descriptionEn": "Pancho Villa serves authentic Mexican flavors in the heart of Tampere!",
+  "cuisines": [
+    "mexican"
+  ],
+  "address": "Hämeenkatu 7",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4981547,
+    "lng": 23.7693143
+  },
+  "website": "https://panchovilla.fi/ravintolat/tampere-hameenkatu-7",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "mexican restaurant interior tacos margaritas",
+  "rating": 4.8,
+  "reviewCount": 202,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-22:00, Fr 11:00-23:00, Sa 12:00-23:00, Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "tacos_category",
+      "nameFi": "Tacos & Quesadillas",
+      "nameEn": "Tacos & Quesadillas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Street Tacos (3 kpl)",
+          "nameEn": "Street Tacos (3 pcs)",
+          "descriptionFi": "Kolme pehmeää maissitortillaa, täytettynä maustetulla naudanlihalla, sipulilla, korianterilla ja limellä.",
+          "descriptionEn": "Three soft corn tortillas filled with seasoned beef, onion, cilantro, and lime.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef street tacos cilantro lime",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Chicken Quesadilla",
+          "nameEn": "Chicken Quesadilla",
+          "descriptionFi": "Paistettu tortillaleipä täytettynä sulatetulla juustolla, kanalla ja jalapenolla.",
+          "descriptionEn": "Toasted tortilla filled with melted cheese, chicken, and jalapeños.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken quesadilla melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_course_category",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Burrito Supreme",
+          "nameEn": "Burrito Supreme",
+          "descriptionFi": "Suuri tortilla täytettynä riisillä, pavuilla, naudanlihalla, salsalla ja smetanalla.",
+          "descriptionEn": "Large tortilla filled with rice, beans, beef, salsa, and sour cream.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef burrito salsa sour cream",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Enchiladas Verdes",
+          "nameEn": "Enchiladas Verdes",
+          "descriptionFi": "Kaksi kana-enchiladaa hautuvassa vihreässä tomaattisalsassa ja sulatetulla juustolla.",
+          "descriptionEn": "Two chicken enchiladas smothered in green tomatillo salsa and melted cheese.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken enchiladas green salsa",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_category",
+      "nameFi": "Lisukkeet & Dippaukset",
+      "nameEn": "Sides & Dips",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Guacamole & Chips",
+          "nameEn": "Guacamole & Chips",
+          "descriptionFi": "Tuoretta avokadodippiä ja rapeita maissilastuja.",
+          "descriptionEn": "Fresh guacamole dip and crunchy corn chips.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "guacamole and tortilla chips",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Extra Salsa",
+          "nameEn": "Extra Salsa",
+          "descriptionFi": "Valitse tulinen tai miedompi salsa.",
+          "descriptionEn": "Choose spicy or mild salsa.",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mexican salsa bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_group_1",
+              "nameFi": "Valitse tulisuus",
+              "nameEn": "Choose spiciness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1",
+                  "nameFi": "Miedot (Mild)",
+                  "nameEn": "Mild",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2",
+                  "nameFi": "Tulinen (Spicy)",
+                  "nameEn": "Spicy",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:19:07.338840+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/fi/fin/tampere/restaurant/pancho-villa-hmeenkatu-7?srsltid=afmbooo9qvbftabywo3v5uhyeel-lmmqfjqowiuykgr-94hsbsm2_suy",
+  "hasOwnOrdering": true
+}

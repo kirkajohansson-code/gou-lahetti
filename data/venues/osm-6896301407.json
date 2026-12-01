@@ -1,0 +1,271 @@
+{
+  "id": "osm-6896301407",
+  "slug": "polarn-o-pyret-espoo",
+  "osmId": "node/6896301407",
+  "name": "Polarn O. Pyret",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs ja laadukas vaatevalikoima lapsille ja nuorille.",
+  "descriptionEn": "Stylish and high-quality clothing selection for kids and teens.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Espoo keskusta",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1751441,
+    "lng": 24.8042985
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "polarn o pyret kids clothing store",
+  "rating": 4.3,
+  "reviewCount": 475,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_outerwear",
+      "nameFi": "Ulkovaatteet",
+      "nameEn": "Outerwear",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Vedenpitävä talvitakki",
+          "nameEn": "Waterproof Winter Jacket",
+          "descriptionFi": "Lämmin ja kestävä talvitakki ulkoiluun.",
+          "descriptionEn": "Warm and durable winter jacket for outdoor activities.",
+          "priceCents": 8990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kids colorful waterproof winter puffer jacket",
+          "imageUrl": "https://images.unsplash.com/photo-1629459705532-119180da9bdb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a2lkcyUyMGNvbG9yZnVsJTIwd2F0ZXJwcm9vZiUyMHdpbnRlciUyMHB1ZmZlciUyMGphY2tldHxlbnwwfDB8fHwxNzk2MDgzMjMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Lapsen sadevaatteet -setti",
+          "nameEn": "Kids Rainwear Set",
+          "descriptionFi": "Kestävä sadetakki ja housut setti.",
+          "descriptionEn": "Durable rain jacket and trousers set.",
+          "priceCents": 6450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kids yellow rain jacket and trousers set",
+          "imageUrl": "https://images.unsplash.com/photo-1639055711998-e5d2a256ebdd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a2lkcyUyMHllbGxvdyUyMHJhaW4lMjBqYWNrZXQlMjBhbmQlMjB0cm91c2VycyUyMHNldHxlbnwwfDB8fHwxNzk2MDgzMjMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Lämmin fleecepaita",
+          "nameEn": "Warm Fleece Shirt",
+          "descriptionFi": "Pehmeä ja lämmin välikerros.",
+          "descriptionEn": "Soft and warm mid-layer.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kids colorful fleece pullover shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1562949644-5fd7df35ba78?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a2lkcyUyMGNvbG9yZnVsJTIwZmxlZWNlJTIwcHVsbG92ZXIlMjBzaGlydHxlbnwwfDB8fHwxNzk2MDgzMjMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_basics",
+      "nameFi": "Perusvaatteet",
+      "nameEn": "Basics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Puuvillainen T-paita",
+          "nameEn": "Cotton T-shirt",
+          "descriptionFi": "Pehmeä luomupuuvillainen T-paita.",
+          "descriptionEn": "Soft organic cotton T-shirt.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kids organic cotton colorful t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a2lkcyUyMG9yZ2FuaWMlMjBjb3R0b24lMjBjb2xvcmZ1bCUyMHQtc2hpcnR8ZW58MHwwfHx8MTc5NjA4MzIzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Värikkäät sukat (3 kpl)",
+          "nameEn": "Colorful Socks (3 pack)",
+          "descriptionFi": "Mukavat ja kestävät sukat kolmen pakkauksessa.",
+          "descriptionEn": "Comfortable and durable socks in a 3-pack.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kids colorful patterned socks pack",
+          "imageUrl": "https://images.unsplash.com/photo-1615486364462-ef6363adbc18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a2lkcyUyMGNvbG9yZnVsJTIwcGF0dGVybmVkJTIwc29ja3MlMjBwYWNrfGVufDB8MHx8fDE3OTYwODMyMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Leggingsit",
+          "nameEn": "Leggings",
+          "descriptionFi": "Joustavat ja mukavat leggingsit.",
+          "descriptionEn": "Stretchy and comfortable leggings.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kids colorful cotton leggings",
+          "imageUrl": "https://images.unsplash.com/photo-1648834806233-1ba815c578af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a2lkcyUyMGNvbG9yZnVsJTIwY290dG9uJTIwbGVnZ2luZ3N8ZW58MHwwfHx8MTc5NjA4MzIzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_98",
+                  "nameFi": "98",
+                  "nameEn": "98",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_104",
+                  "nameFi": "104",
+                  "nameEn": "104",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_110",
+                  "nameFi": "110",
+                  "nameEn": "110",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "category_accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_007",
+          "nameFi": "Pipo",
+          "nameEn": "Beanie",
+          "descriptionFi": "Lämmin pipo kylmiin päiviin.",
+          "descriptionEn": "Warm beanie for cold days.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kids colorful knit beanie hat",
+          "imageUrl": "https://images.unsplash.com/photo-1626589876475-cb40b35a4d1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a2lkcyUyMGNvbG9yZnVsJTIwa25pdCUyMGJlYW5pZSUyMGhhdHxlbnwwfDB8fHwxNzk2MDgzMjM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_color",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "color_blue",
+                  "nameFi": "Sininen",
+                  "nameEn": "Blue",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "color_pink",
+                  "nameFi": "Vaaleanpunainen",
+                  "nameEn": "Pink",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:00:35.593596+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

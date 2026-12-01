@@ -1,0 +1,201 @@
+{
+  "id": "osm-1014234444",
+  "slug": "taj-indian-restaurant-tampere",
+  "osmId": "node/1014234444",
+  "name": "Taj Indian Restaurant",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja intialaisia makuja Tampereen sydämessä.",
+  "descriptionEn": "Authentic Indian flavors in the heart of Tampere.",
+  "cuisines": [
+    "indian"
+  ],
+  "address": "Itäinenkatu 11",
+  "postalCode": "33210",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5010058,
+    "lng": 23.7595083
+  },
+  "website": "https://www.tajindianrestaurant.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "indian food spread curry naan",
+  "rating": 4.7,
+  "reviewCount": 275,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 11:00-20:00; Sa, Su 12:00-20:00; Mo 11:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "samosa_veg",
+          "nameFi": "Kasvis-Samosat",
+          "nameEn": "Vegetable Samosas",
+          "descriptionFi": "Rapeita täytettyjä leivonnaisia, sisältävät mausteista perunaa ja hernettä.",
+          "descriptionEn": "Crispy pastry filled with spiced potatoes and peas.",
+          "priceCents": 850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable samosa",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_tikka",
+          "nameFi": "Chicken Tikka",
+          "nameEn": "Chicken Tikka",
+          "descriptionFi": "Marinoitua kanaa, joka on grillattu tandoori-uunissa.",
+          "descriptionEn": "Marinated chicken grilled in a traditional tandoor oven.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken tikka masala",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "butter_chicken",
+          "nameFi": "Butter Chicken",
+          "nameEn": "Butter Chicken",
+          "descriptionFi": "Klassinen ja kermainen kana kastikkeessa.",
+          "descriptionEn": "Classic and creamy chicken in a rich tomato-based sauce.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "butter chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "paneer_tikka_masala",
+          "nameFi": "Paneer Tikka Masala",
+          "nameEn": "Paneer Tikka Masala",
+          "descriptionFi": "Paistettua paneer-juustoa mausteisessa kastikkeessa.",
+          "descriptionEn": "Fried paneer cheese in a spicy masala sauce.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "paneer tikka masala",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lamb_rogan_josh",
+          "nameFi": "Lamb Rogan Josh",
+          "nameEn": "Lamb Rogan Josh",
+          "descriptionFi": "Hitaasti haudutettua lammasta perinteisessä kastikkeessa.",
+          "descriptionEn": "Slow-cooked lamb in a traditional aromatic sauce.",
+          "priceCents": 1790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "lamb rogan josh",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "garlic_naan",
+          "nameFi": "Valkosipulinen Naan-leipä",
+          "nameEn": "Garlic Naan",
+          "descriptionFi": "Pehmeä ja tuoksuva naan-leipä valkosipulilla.",
+          "descriptionEn": "Soft and fragrant naan bread with garlic.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "garlic naan",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:38:58.424380+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

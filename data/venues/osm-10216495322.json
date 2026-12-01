@@ -1,0 +1,225 @@
+{
+  "id": "osm-10216495322",
+  "slug": "joe-the-juice-espoo",
+  "osmId": "node/10216495322",
+  "name": "Joe & The Juice",
+  "venueType": "cafe",
+  "descriptionFi": "Joe & The Juice - Espoo Keskus",
+  "descriptionEn": "Joe & The Juice - Espoo Center",
+  "cuisines": [
+    "coffee_shop"
+  ],
+  "address": "Espoo keskusta",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1751102,
+    "lng": 24.8044121
+  },
+  "website": "https://orders.joejuice.com/store/cc676940-85ad-4136-ad31-7f38b5b98d69",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "joe and the juice cafe interior",
+  "rating": 4.6,
+  "reviewCount": 638,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:30-20:00; Sa 09:00-19:00; Su 10:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sandwich_cat",
+      "nameFi": "Sandwichit",
+      "nameEn": "Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Tunny Club",
+          "nameEn": "Tunny Club",
+          "descriptionFi": "Tuoretta tonnikalaa, majoneesia ja salaattia paahtoleivässä.",
+          "descriptionEn": "Fresh tuna, mayo, and salad in toasted bread.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "tuna sandwich club",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Chicken Pesto",
+          "nameEn": "Chicken Pesto",
+          "descriptionFi": "Kanaa, pestoa ja mozzarellaa.",
+          "descriptionEn": "Chicken, pesto, and mozzarella.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken pesto sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "juice_cat",
+      "nameFi": "Mehut ja Smoothiet",
+      "nameEn": "Juices & Smoothies",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Joe's Juice",
+          "nameEn": "Joe's Juice",
+          "descriptionFi": "Signature-sekoitus: omena, porkkana ja inkivääri.",
+          "descriptionEn": "Signature blend: apple, carrot, and ginger.",
+          "priceCents": 590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh orange carrot ginger juice",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Green Detox",
+          "nameEn": "Green Detox",
+          "descriptionFi": "Vihreä smoothie pinaatista ja omenasta.",
+          "descriptionEn": "Green smoothie made from spinach and apple.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "green spinach smoothie",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "coffee_cat",
+      "nameFi": "Kahvi",
+      "nameEn": "Coffee",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Velvety milk coffee.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_option",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Select milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1",
+                  "nameFi": "Täysmaito",
+                  "nameEn": "Whole milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Espresso",
+          "nameEn": "Espresso",
+          "descriptionFi": "Intensiivinen ja täyteläinen espresso.",
+          "descriptionEn": "Intense and rich espresso.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "single espresso shot",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:08:24.807694+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

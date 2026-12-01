@@ -1,0 +1,249 @@
+{
+  "id": "osm-6896301415",
+  "slug": "emotion-ainoa-espoo",
+  "osmId": "node/6896301415",
+  "name": "Emotion Ainoa",
+  "venueType": "beauty",
+  "descriptionFi": "Emotion Ainoa tarjoaa laadukkaita kauneudenhoitotuotteita ja ihonhoitokokonaisuuksia kotiin vietäväksi.",
+  "descriptionEn": "Emotion Ainoa offers high-quality beauty products and skincare sets for your home care routine.",
+  "cuisines": [
+    "Beauty"
+  ],
+  "address": "Espoo keskusta",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1753839,
+    "lng": 24.8042676
+  },
+  "website": "https://hok-elanto.fi/toimipaikat/emotion-ainoa/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1629380108599-ea06489d66f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bHV4dXJ5JTIwc2tpbmNhcmUlMjBwcm9kdWN0cyUyMGFlc3RoZXRpY3xlbnwwfDB8fHwxNzk2MDgzMzIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "luxury skincare products aesthetic",
+  "rating": 4.2,
+  "reviewCount": 585,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "skincare_sets",
+      "nameFi": "Ihonhoitosetit",
+      "nameEn": "Skincare Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "hydrating_glow_kit",
+          "nameFi": "Hydrating Glow -ihonhoitosetti",
+          "nameEn": "Hydrating Glow Skincare Set",
+          "descriptionFi": "Kosteuttava seerumi ja yövoide hehkuvalle iholle.",
+          "descriptionEn": "Hydrating serum and night cream for a glowing complexion.",
+          "priceCents": 4590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "luxury hydrating skincare set",
+          "imageUrl": "https://images.unsplash.com/photo-1601049676869-702ea24cfd58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bHV4dXJ5JTIwaHlkcmF0aW5nJTIwc2tpbmNhcmUlMjBzZXR8ZW58MHwwfHx8MTc5NjA4MzMyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "calming_serum",
+          "nameFi": "Rauhoittava seerumi",
+          "nameEn": "Calming Serum",
+          "descriptionFi": "Herkälle iholle tarkoitettu rauhoittava seerumi.",
+          "descriptionEn": "Soothing serum designed for sensitive skin.",
+          "priceCents": 2850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "calming facial serum bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1576426863848-c21f53c60b19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FsbWluZyUyMGZhY2lhbCUyMHNlcnVtJTIwYm90dGxlfGVufDB8MHx8fDE3OTYwODMzMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "face_masks",
+      "nameFi": "Kasvonaamiot",
+      "nameEn": "Face Masks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "clay_mask_detox",
+          "nameFi": "Detox-savinaamio",
+          "nameEn": "Detox Clay Mask",
+          "descriptionFi": "Puhdistaa huokoset ja tasoittaa ihon tekstuuria.",
+          "descriptionEn": "Cleanses pores and smooths skin texture.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "clay face mask jar",
+          "imageUrl": "https://images.unsplash.com/photo-1626783416763-67a92e5e7266?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xheSUyMGZhY2UlMjBtYXNrJTIwamFyfGVufDB8MHx8fDE3OTYwODMzMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sheet_mask_hyaluron",
+          "nameFi": "Hyaluronihappo-kasvonaamio",
+          "nameEn": "Hyaluronic Acid Sheet Mask",
+          "descriptionFi": "Intensiivinen kosteutus yhdellä kertaa.",
+          "descriptionEn": "Intensive hydration in one go.",
+          "priceCents": 590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hyaluronic acid sheet mask",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "quantity_selection",
+              "nameFi": "Määrä",
+              "nameEn": "Quantity",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "single_pack",
+                  "nameFi": "1 kpl",
+                  "nameEn": "1 pc",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "triple_pack",
+                  "nameFi": "3 kpl (Säästä!)",
+                  "nameEn": "3 pcs (Save!)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "body_care",
+      "nameFi": "Vartalonhoito",
+      "nameEn": "Body Care",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "body_lotion_vanilla",
+          "nameFi": "Vartalovoide Vanilla Dream",
+          "nameEn": "Body Lotion Vanilla Dream",
+          "descriptionFi": "Pehmeä ja tuoksuva vartalovoide.",
+          "descriptionEn": "Soft and fragrant body lotion.",
+          "priceCents": 1850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vanilla scented body lotion",
+          "imageUrl": "https://images.unsplash.com/photo-1707531752044-6271d68ea941?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmFuaWxsYSUyMHNjZW50ZWQlMjBib2R5JTIwbG90aW9ufGVufDB8MHx8fDE3OTYwODMzMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "200ml",
+                  "nameFi": "200 ml",
+                  "nameEn": "200 ml",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "400ml",
+                  "nameFi": "400 ml",
+                  "nameEn": "400 ml",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exfoliating_scrub",
+          "nameFi": "Kuorintavoide",
+          "nameEn": "Exfoliating Scrub",
+          "descriptionFi": "Kuorii hellävaraisesti kuollutta ihosolukkoa.",
+          "descriptionEn": "Gently exfoliates dead skin cells.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "body scrub jar",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:02:07.650797+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

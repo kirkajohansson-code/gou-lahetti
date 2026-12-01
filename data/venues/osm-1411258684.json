@@ -1,0 +1,233 @@
+{
+  "id": "osm-1411258684",
+  "slug": "hook-tampere-tampere",
+  "osmId": "node/1411258684",
+  "name": "Hook Tampere",
+  "venueType": "restaurant",
+  "descriptionFi": "Hook Tampere tarjoaa modernia ja laadukasta katuruokaa Kehräärin sykkeessä.",
+  "descriptionEn": "Hook Tampere offers modern and high-quality street food in the heart of Kehräsaari.",
+  "cuisines": [
+    "Burgers",
+    "Street Food"
+  ],
+  "address": "Kehräsaari 101",
+  "postalCode": "33200",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4955763,
+    "lng": 23.7633944
+  },
+  "website": "https://www.ravintolahook.fi/hook-tampere/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern burger restaurant interior",
+  "rating": 4.2,
+  "reviewCount": 611,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 15:00-23:00; Fr 14:00-01:00; Sa 12:00-01:00; Su 13:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers_cat",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Hook Signature Burger",
+          "nameEn": "Hook Signature Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddarjuusto, karamellisoitu sipuli ja erikoiskastike.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, caramelized onion, and special sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet beef cheeseburger with caramelized onions",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Nugetit & Ranskalaiset",
+          "nameEn": "Nuggets & Fries",
+          "descriptionFi": "Rapeat kananugetit ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy chicken nuggets and salted fries.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken nuggets and french fries combo",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Vegetarian Halloumi Burger",
+          "nameEn": "Vegetarian Halloumi Burger",
+          "descriptionFi": "Paistettua halloumi-juustoa, avokadoa ja chili majoneesia.",
+          "descriptionEn": "Fried halloumi cheese, avocado, and chili mayo.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "halloumi burger with avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_cat",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Klassiset rapeat ranskalaiset.",
+          "descriptionEn": "Classic crispy french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Siivet",
+          "nameEn": "Chicken Wings",
+          "descriptionFi": "6 kpl mausteisia kanansiipiä.",
+          "descriptionEn": "6 pcs spicy chicken wings.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "spicy buffalo chicken wings",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks_cat",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Virvoitusjuoma",
+          "nameEn": "Soft Drink",
+          "descriptionFi": "Valitse laadukas virvoitusjuoma.",
+          "descriptionEn": "Choose a high-quality soft drink.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "assorted soda cans",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "drink_selection",
+              "nameFi": "Valitse maku",
+              "nameEn": "Select flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "cola",
+                  "nameFi": "Cola",
+                  "nameEn": "Cola",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "lemonade",
+                  "nameFi": "Lemonade",
+                  "nameEn": "Lemonade",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "orange",
+                  "nameFi": "Appelsiini",
+                  "nameEn": "Orange",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:40:05.660015+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/fi/fin/tampere/restaurant/hook-tampere",
+  "hasOwnOrdering": true
+}

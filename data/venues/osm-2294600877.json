@@ -1,0 +1,201 @@
+{
+  "id": "osm-2294600877",
+  "slug": "non-la-tampere",
+  "osmId": "node/2294600877",
+  "name": "Nón Lá",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja vietnamilaisia makuja Tampereen sydämessä.",
+  "descriptionEn": "Authentic Vietnamese flavors in the heart of Tampere.",
+  "cuisines": [
+    "vietnamese"
+  ],
+  "address": "Lapintie 4",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5022442,
+    "lng": 23.7648653
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "vietnamese food bowl aesthetic",
+  "rating": 4.3,
+  "reviewCount": 526,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 10:30-20:00; Su 11:30-19:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "soup_category",
+      "nameFi": "Pho-keitot",
+      "nameEn": "Pho Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pho_beef",
+          "nameFi": "Pho Bo",
+          "nameEn": "Pho Bo",
+          "descriptionFi": "Perinteinen naudanliha-nuudelikeitto, jossa on tuoreita yrttejä ja mausteista lientä.",
+          "descriptionEn": "Traditional beef rice noodle soup with fresh herbs and aromatic broth.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vietnamese beef pho soup",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pho_chicken",
+          "nameFi": "Pho Ga",
+          "nameEn": "Pho Ga",
+          "descriptionFi": "Lempeä kananuudelikeitto, joka on täynnä makua.",
+          "descriptionEn": "Mild and flavorful chicken rice noodle soup.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vietnamese chicken pho soup",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_course_category",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bun_cha_meatballs",
+          "nameFi": "Bun Cha",
+          "nameEn": "Bun Cha",
+          "descriptionFi": "Grillattuja lihapullia, riisinuudeleita ja raikkaita yrttejä suolaisessa kastikkeessa.",
+          "descriptionEn": "Grilled pork meatballs, rice vermicelli, and fresh herbs in a savory sauce.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vietnamese bun cha pork meatballs",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spring_rolls",
+          "nameFi": "Kevätkääryleet",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeita kasviskääryleitä tarjoiltuna makean chilikastikkeen kanssa.",
+          "descriptionEn": "Crispy vegetable spring rolls served with sweet chili sauce.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vietnamese crispy spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "rice_bowl_category",
+      "nameFi": "Riisikulhot",
+      "nameEn": "Rice Bowls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "com_ga",
+          "nameFi": "Com Ga",
+          "nameEn": "Com Ga",
+          "descriptionFi": "Paistettua kanaa, jasmiiniriisiä ja tuoreita vihanneksia.",
+          "descriptionEn": "Roasted chicken served with jasmine rice and fresh vegetables.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vietnamese chicken rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "tofu_bowl",
+          "nameFi": "Tofu-kulho",
+          "nameEn": "Tofu Bowl",
+          "descriptionFi": "Paistettua tofua, riisiä ja aasialaisia kasviksia.",
+          "descriptionEn": "Fried tofu with rice and Asian-style vegetables.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vietnamese tofu rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:43:15.687039+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

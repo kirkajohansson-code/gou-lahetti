@@ -1,0 +1,202 @@
+{
+  "id": "osm-4803810521",
+  "slug": "nittaya-thai-laos-restaurant-tampere",
+  "osmId": "node/4803810521",
+  "name": "Nittaya Thai & Laos Restaurant",
+  "venueType": "restaurant",
+  "descriptionFi": "Nittaya Thai & Laos Restaurant tarjoaa aitoja makuja Thaimaasta ja Laosista keskellä Tampereen sydäntä.",
+  "descriptionEn": "Nittaya Thai & Laos Restaurant offers authentic flavors from Thailand and Laos in the heart of Tampere.",
+  "cuisines": [
+    "lao",
+    "thai"
+  ],
+  "address": "Aleksanterinkatu 37",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4956698,
+    "lng": 23.7697381
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "authentic southeast asian food spread",
+  "rating": 4.3,
+  "reviewCount": 146,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Th 11:00-19:00; Fr 11:00-21:00; Sa 12:00-21:00; Su 12:00-20:00; Mo 11:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pad_thai_classic",
+          "nameFi": "Pad Thai",
+          "nameEn": "Pad Thai",
+          "descriptionFi": "Klassinen paistettu nuudeliannossä klassiseen tapaan: tamarindikastike, tofu, kananmuna, maapähkinät ja limetti.",
+          "descriptionEn": "Classic stir-fried rice noodles with tamarind sauce, tofu, egg, peanuts, and lime.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "authentic pad thai noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "laos_laap_chicken",
+          "nameFi": "Laos Laap (Kanatäyte)",
+          "nameEn": "Lao Laap (Chicken)",
+          "descriptionFi": "Perinteinen laoslainen maustettu jauhelihakastike, jossa on yrttejä, chiliä ja riisijauhetta. Tarjoillaan riisin kanssa.",
+          "descriptionEn": "Traditional Lao minced chicken salad with fresh herbs, chili, and toasted rice powder. Served with rice.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "lao laap chicken salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "green_curry_vegetable",
+          "nameFi": "Vihreä curry",
+          "nameEn": "Green Curry",
+          "descriptionFi": "Kermainen vihreä curry tuoreilla yrteillä ja kasviksilla. Mausteinen ja aromikas.",
+          "descriptionEn": "Creamy green curry with fresh herbs and seasonal vegetables. Spicy and aromatic.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai green curry vegetable",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spring_rolls_veg",
+          "nameFi": "Kasviskevänrollit",
+          "nameEn": "Vegetable Spring Rolls",
+          "descriptionFi": "Rapeita kevätrollin täytteitä kasviksilla, tarjoillaan makean chilikastikkeen kanssa.",
+          "descriptionEn": "Crispy vegetable spring rolls served with sweet chili sauce.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_satay",
+          "nameFi": "Kana Satay",
+          "nameEn": "Chicken Satay",
+          "descriptionFi": "Grillattuja kanavartaita maapähkinäkastikkeella.",
+          "descriptionEn": "Grilled chicken skewers served with creamy peanut sauce.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken satay skewers",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mango_sticky_rice",
+          "nameFi": "Mango ja tahmeariisi",
+          "nameEn": "Mango Sticky Rice",
+          "descriptionFi": "Makea ja kermainen klassikko: tahmeariisiä kookosmaidossa ja tuoreen mangon kanssa.",
+          "descriptionEn": "Sweet and creamy classic: sticky rice cooked in coconut milk served with fresh mango.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mango sticky rice dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:56:59.049031+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

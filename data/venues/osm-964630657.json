@@ -1,0 +1,249 @@
+{
+  "id": "osm-964630657",
+  "slug": "ravintola-etrusco-tampere",
+  "osmId": "node/964630657",
+  "name": "Ravintola Etrusco",
+  "venueType": "restaurant",
+  "descriptionFi": "Etrusco tarjoaa aitoja kreikkalaisia makuja Tampereen sydämessä.",
+  "descriptionEn": "Etrusco offers authentic Greek flavors in the heart of Tampere.",
+  "cuisines": [
+    "greek"
+  ],
+  "address": "Tampere keskusta",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4964741,
+    "lng": 23.7712197
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "greek restaurant food platter",
+  "rating": 4.8,
+  "reviewCount": 244,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "mezedes",
+      "nameFi": "Mezedes & Alkupalat",
+      "nameEn": "Mezedes & Appetizers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "tzatziki_dip",
+          "nameFi": "Perinteinen Tzatziki",
+          "nameEn": "Traditional Tzatziki",
+          "descriptionFi": "Klassinen kreikkalainen kastike: kreikkalaista jogurttia, kurkkua, valkosipulia ja oliiviöljyä.",
+          "descriptionEn": "Classic Greek dip: Greek yogurt, cucumber, garlic, and olive oil.",
+          "priceCents": 850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek tzatziki dip with pita",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "dolmades",
+          "nameFi": "Dolmades",
+          "nameEn": "Dolmades",
+          "descriptionFi": "Viisi kappaletta täytettyjä viinikurkkuja, joissa on maustettua riisiä ja yrttejä.",
+          "descriptionEn": "Five stuffed grape leaves with seasoned rice and herbs.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek dolmades stuffed grape leaves",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "souvlaki_plate",
+          "nameFi": "Souvlaki-lautasannos",
+          "nameEn": "Souvlaki Plate",
+          "descriptionFi": "Grillattuja lihavartaita, kreikkalaista salaattia, patatyyppistä perunaa ja tzatzikia.",
+          "descriptionEn": "Grilled meat skewers, Greek salad, roasted potatoes, and tzatziki.",
+          "priceCents": 1690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek souvlaki meat skewers plate",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "moussaka",
+          "nameFi": "Moussaka",
+          "nameEn": "Moussaka",
+          "descriptionFi": "Perinteinen kreikkalainen uuniruoka: kerroksia munakoisoa, jauhelihaa ja bechamel-kastiketta.",
+          "descriptionEn": "Traditional Greek baked dish: layers of eggplant, minced meat, and béchamel sauce.",
+          "priceCents": 1850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek moussaka baked dish",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "greek_salad",
+          "nameFi": "Horiatiki (Kreikkalainen salaatti)",
+          "nameEn": "Horiatiki (Greek Salad)",
+          "descriptionFi": "Tuoreita tomaatteja, kurkkua, punasipulia, oliiveja ja suurta palaa fetajuustoa.",
+          "descriptionEn": "Fresh tomatoes, cucumber, red onion, olives, and a large block of feta cheese.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek salad feta cheese olives",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "salad_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "standard",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gyros_wrap",
+          "nameFi": "Gyros-rulla",
+          "nameEn": "Gyros Wrap",
+          "descriptionFi": "Maustettua lihaa, salaattia, tomaattia ja ranskalaisia käärittynä pitaleivän sisään.",
+          "descriptionEn": "Seasoned meat, salad, tomato, and fries wrapped in pita bread.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek gyros pita wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra_sauce",
+              "nameFi": "Lisää kastiketta",
+              "nameEn": "Extra Sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "none",
+                  "nameFi": "Ei lisätä",
+                  "nameEn": "No extra",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "tzatziki",
+                  "nameFi": "Lisää Tzatzikia",
+                  "nameEn": "Extra Tzatziki",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:38:03.781967+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

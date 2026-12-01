@@ -1,0 +1,202 @@
+{
+  "id": "osm-6896301426",
+  "slug": "bistro-o-mat-espoo",
+  "osmId": "node/6896301426",
+  "name": "Bistro O Mat",
+  "venueType": "restaurant",
+  "descriptionFi": "Bistro O Mat tarjoaa hienostunutta pohjoismaista ja ranskalaista fuusiokeittiötä Espoon sydämessä.",
+  "descriptionEn": "Bistro O Mat offers sophisticated Nordic and French fusion cuisine in the heart of Espoo.",
+  "cuisines": [
+    "nordic",
+    "french"
+  ],
+  "address": "Espoo keskusta",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1754893,
+    "lng": 24.8036225
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fine dining restaurant interior nordic style",
+  "rating": 4.3,
+  "reviewCount": 488,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starter_nordic",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Graavilohi ja tillikastike",
+          "nameEn": "Gravlax with dill sauce",
+          "descriptionFi": "Haudutettua lohta, tillikastiketta, uunipetattia ja leipäjuustoa.",
+          "descriptionEn": "Cured salmon, dill sauce, oven-baked potato and leipäjuusto.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nordic salmon gravlax appetizer",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Sienikeitto",
+          "nameEn": "Wild Mushroom Soup",
+          "descriptionFi": "Paistettuja metsäsieniä, tryffeliöljyä ja paahdettua leipää.",
+          "descriptionEn": "Sautéed wild mushrooms, truffle oil and toasted sourdough.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy wild mushroom soup truffle oil",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_course",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Ranskalainen Naudanytri",
+          "nameEn": "French Beef Tenderloin",
+          "descriptionFi": "Mureaa naudan sisäfileetä, punaviinikastiketta ja paistettuja juureksia.",
+          "descriptionEn": "Tender beef tenderloin, red wine reduction and roasted root vegetables.",
+          "priceCents": 2890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef tenderloin red wine sauce vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Pohjoismainen Ahven",
+          "nameEn": "Nordic Perch",
+          "descriptionFi": "Paistettua ahventa, voikastiketta, uusia perunoita ja fenkolia.",
+          "descriptionEn": "Pan-seared perch, butter sauce, new potatoes and fennel.",
+          "priceCents": 2450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared perch fish dish",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dessert_sweet",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Marjapiirakka",
+          "nameEn": "Berry Tart",
+          "descriptionFi": "Paistettu marjapiirakka, vaniljajäätelöllä ja kermavaahdolla.",
+          "descriptionEn": "Warm berry tart served with vanilla ice cream and whipped cream.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "berry tart vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku, jossa on juokseva täyte. Tarjoillaan marjojen kera.",
+          "descriptionEn": "Warm chocolate lava cake with a molten center, served with berries.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate lava cake dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:04:56.884898+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

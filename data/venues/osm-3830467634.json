@@ -1,0 +1,225 @@
+{
+  "id": "osm-3830467634",
+  "slug": "ensimmainen-apteekki-tampere",
+  "osmId": "node/3830467634",
+  "name": "Ensimmäinen apteekki",
+  "venueType": "pharmacy",
+  "descriptionFi": "Ensimmäinen apteekki tarjoaa laajan valikoiman apteekkituotteita, kuten lääkkeitä, hygieniaartikkeleita ja terveydenhuollon perustarvikkeita kotiin toimitettuna.",
+  "descriptionEn": "Ensimmäinen apteekki offers a wide selection of pharmacy products, including medicines, hygiene items, and basic healthcare supplies delivered to your door.",
+  "cuisines": [
+    "pharmacy"
+  ],
+  "address": "Kuninkaankatu 27",
+  "postalCode": "33200",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4966601,
+    "lng": 23.7578286
+  },
+  "website": "https://www.ensimmainenapteekki.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern pharmacy interior with shelves",
+  "rating": 4.7,
+  "reviewCount": 442,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-20:00; Sa 09:00-19:00; Su 11:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "rx_over_the_counter",
+      "nameFi": "Apteekkituotteet & Lääkkeet",
+      "nameEn": "Pharmacy & Medicines",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Parasetamoli 500mg (20 kpl)",
+          "nameEn": "Paracetamol 500mg (20 pcs)",
+          "descriptionFi": "Kipulääke ja kuumelääke. Tehoaa nopeasti.",
+          "descriptionEn": "Pain reliever and fever reducer. Fast acting.",
+          "priceCents": 690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "paracetamol blister pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Burana 400mg (10 kpl)",
+          "nameEn": "Ibuprofen 400mg (10 pcs)",
+          "descriptionFi": "Tulehduskipulääke kivun ja turvotuksen lievitykseen.",
+          "descriptionEn": "Anti-inflammatory pain reliever for pain and swelling.",
+          "priceCents": 850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ibuprofen tablets pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Sotka-nenäsumute",
+          "nameEn": "Nasal Spray",
+          "descriptionFi": "Lievittää tukkoista nenää tehokkaasti.",
+          "descriptionEn": "Effectively relieves nasal congestion.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nasal spray bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "hygiene_care",
+      "nameFi": "Hygienia ja Terveydenhuolto",
+      "nameEn": "Hygiene & Healthcare",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Desinfiointiaine (70% alkoholi)",
+          "nameEn": "Hand Sanitizer (70% alcohol)",
+          "descriptionFi": "Tehokas käsidesi bakteerien ja virusten poistoon.",
+          "descriptionEn": "Effective hand sanitizer for removing bacteria and viruses.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hand sanitizer bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Laastari - Eri koot",
+          "nameEn": "Adhesive Bandages - Various sizes",
+          "descriptionFi": "Suojaa pieniä haavoja ja naarmuja.",
+          "descriptionEn": "Protects small wounds and scratches.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "adhesive bandages pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vitamins_supplements",
+      "nameFi": "Vitamiinit ja Lisäravinteet",
+      "nameEn": "Vitamins & Supplements",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "D-vitamiini kapselit (30 kpl)",
+          "nameEn": "Vitamin D Capsules (30 pcs)",
+          "descriptionFi": "Tukee vastustuskykyä ja luuston terveyttä.",
+          "descriptionEn": "Supports immunity and bone health.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vitamin d capsules",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:48:35.938751+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

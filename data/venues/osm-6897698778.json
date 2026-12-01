@@ -1,0 +1,240 @@
+{
+  "id": "osm-6897698778",
+  "slug": "voglia-r-collection-espoo",
+  "osmId": "node/6897698778",
+  "name": "Voglia & R-Collection",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs muotivalikoima ja asusteet.",
+  "descriptionEn": "Stylish fashion selection and accessories.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Espoo keskusta",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1749666,
+    "lng": 24.804259
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "luxury fashion boutique interior",
+  "rating": 4.6,
+  "reviewCount": 385,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "clothing_essentials",
+      "nameFi": "Vaatteet",
+      "nameEn": "Clothing",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Klassinen pellavapaita",
+          "nameEn": "Classic Linen Shirt",
+          "descriptionFi": "Korkealaatuinen ja hengittävä pellavapaita kesäiseen tyyliin.",
+          "descriptionEn": "High-quality and breathable linen shirt for a summer style.",
+          "priceCents": 6900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "men's white linen shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Minimalistinen neule",
+          "nameEn": "Minimalist Knitwear",
+          "descriptionFi": "Pehmeä ja ajaton neule eri väreissä.",
+          "descriptionEn": "Soft and timeless knitwear available in various colors.",
+          "priceCents": 8900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist beige knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "High-waist farkut",
+          "nameEn": "High-waist Jeans",
+          "descriptionFi": "Tyylikkäät ja istuvat farkut jokapäiväiseen käyttöön.",
+          "descriptionEn": "Stylish and well-fitting jeans for everyday use.",
+          "priceCents": 11900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "high waist blue denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Käsintehty laadukas nahkalompakko.",
+          "descriptionEn": "Handmade high-quality leather wallet.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "brown leather minimalist wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_color",
+              "nameFi": "Väri",
+              "nameEn": "Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_black",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_tan",
+                  "nameFi": "Ruskea",
+                  "nameEn": "Tan",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Silkkihuivi",
+          "nameEn": "Silk Scarf",
+          "descriptionFi": "Elegantein silkkihuivi asun viimeistelyyn.",
+          "descriptionEn": "Elegant silk scarf to complete your outfit.",
+          "priceCents": 3500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "colorful silk pattern scarf",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Aurinkolasit",
+          "nameEn": "Sunglasses",
+          "descriptionFi": "Modernit aurinkolasit UV-suojalla.",
+          "descriptionEn": "Modern sunglasses with UV protection.",
+          "priceCents": 12900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "stylish black sunglasses",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_std",
+                  "nameFi": "Standardi",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:05:55.555236+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-6896301405",
+  "slug": "k-market-espoo",
+  "osmId": "node/6896301405",
+  "name": "K-Market",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja helposti valmistettavia aterioita.",
+  "descriptionEn": "Fresh groceries and easy-to-prepare meals.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Espoo keskusta",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1751851,
+    "lng": 24.8042917
+  },
+  "website": "https://www.k-ruoka.fi/kauppa/k-market-ainoa",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kmarket grocery store interior",
+  "rating": 4.2,
+  "reviewCount": 442,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 06:30-22:00; Sa 08:00-20:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "ready_meals",
+      "nameFi": "Valmisateriat",
+      "nameEn": "Ready Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Lohikeitto (400g)",
+          "nameEn": "Salmon Soup (400g)",
+          "descriptionFi": "Samettinen ja täyteläinen lohikeitto.",
+          "descriptionEn": "Creamy and rich salmon soup.",
+          "priceCents": 749,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy salmon soup bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1678007698628-0c214c4ef18e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3JlYW15JTIwc2FsbW9uJTIwc291cCUyMGJvd2x8ZW58MHwwfHx8MTc5NjA4MzIxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kana-riisiboksi",
+          "nameEn": "Chicken Rice Box",
+          "descriptionFi": "Mehevä broilerin rintafilee ja riisiä.",
+          "descriptionEn": "Juicy chicken breast with rice.",
+          "priceCents": 899,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken and rice meal box",
+          "imageUrl": "https://images.unsplash.com/photo-1772693471187-6e7d364f99ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMGFuZCUyMHJpY2UlMjBtZWFsJTIwYm94fGVufDB8MHx8fDE3OTYwODMyMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvislasagne",
+          "nameEn": "Vegetable Lasagna",
+          "descriptionFi": "Kasvispohjainen täyteläinen lasagne.",
+          "descriptionEn": "Vegetable-based hearty lasagna.",
+          "priceCents": 699,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable lasagna",
+          "imageUrl": "https://images.unsplash.com/photo-1586197103709-a0b1f31b76ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwbGFzYWduYXxlbnwwfDB8fHwxNzk2MDgzMjEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "nameFi": "Leipomo",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen korvapuusti.",
+          "descriptionEn": "Traditional Finnish cinnamon bun.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1633785587635-a5c1df91fa90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMGNpbm5hbW9uJTIwYnVufGVufDB8MHx8fDE3OTYwODMyMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Ruisleipä",
+          "nameEn": "Rye Bread",
+          "descriptionFi": "Aito ja hapanjuurinen ruisleipä.",
+          "descriptionEn": "Authentic sourdough rye bread.",
+          "priceCents": 429,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish rye bread slice",
+          "imageUrl": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMHJ5ZSUyMGJyZWFkJTIwc2xpY2V8ZW58MHwwfHx8MTc5NjA4MzIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "snacks",
+      "nameFi": "Snacks & Drinks",
+      "nameEn": "Snacks & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Sipsit & Dippi",
+          "nameEn": "Chips & Dip",
+          "descriptionFi": "Suosittu snack-setti.",
+          "descriptionEn": "Popular snack set.",
+          "priceCents": 599,
+          "vatRate": 14.0,
+          "imageSearchQuery": "potato chips and dip bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1647764430080-6000fbe7efee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cG90YXRvJTIwY2hpcHMlMjBhbmQlMjBkaXAlMjBib3dsfGVufDB8MHx8fDE3OTYwODMyMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "dip_choice",
+              "nameFi": "Valitse dippi",
+              "nameEn": "Choose your dip",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1",
+                  "nameFi": "Sour Cream",
+                  "nameEn": "Sour Cream",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2",
+                  "nameFi": "Chili",
+                  "nameEn": "Chili",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:00:14.695736+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

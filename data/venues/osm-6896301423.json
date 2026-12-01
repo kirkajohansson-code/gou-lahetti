@@ -1,0 +1,240 @@
+{
+  "id": "osm-6896301423",
+  "slug": "street-canteen-ainoa-espoo",
+  "osmId": "node/6896301423",
+  "name": "Street Canteen Ainoa",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja malaysialaisia makuja Espoon keskustasta. Street Canteen Ainoa tarjoaa mausteisia ja tuoreita katuruoka-annoksia.",
+  "descriptionEn": "Authentic Malaysian flavors in the heart of Espoo. Street Canteen Ainoa offers spicy and fresh street food specialties.",
+  "cuisines": [
+    "malaysian"
+  ],
+  "address": "Espoo keskusta",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1753459,
+    "lng": 24.8040181
+  },
+  "website": "https://www.streetcanteen.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "malaysian street food nasi lemak satay",
+  "rating": 4.4,
+  "reviewCount": 175,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-21:00; Sa 11:30-21:00; Su 12:00-19:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "nasi_lemak_001",
+          "nameFi": "Nasi Lemak",
+          "nameEn": "Nasi Lemak",
+          "descriptionFi": "Klassinen malaysialainen aamiainen: kookosmaitokeitto, mausteinen sambal-kastike, paistettu kananmuna, kurkkua ja mausteista riisiä.",
+          "descriptionEn": "Classic Malaysian breakfast: coconut milk rice, spicy sambal sauce, fried egg, cucumber, and peanuts.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "authentic nasi lemak with sambal and egg",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "laksa_002",
+          "nameFi": "Laksa Curry",
+          "nameEn": "Laksa Curry",
+          "descriptionFi": "Mausteinen kookospohjainen nuudelikeitto, jossa on katkarapuja, tofuja ja tuoreita yrttejä.",
+          "descriptionEn": "Spicy coconut-based noodle soup with prawns, tofu, and fresh herbs.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "malaysian laksa noodle soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "satay_003",
+          "nameFi": "Kana Satay",
+          "nameEn": "Chicken Satay",
+          "descriptionFi": "Grillattuja kanavartaita tarjoiltuna täyteläisen maapähkinäkastikkeen kera.",
+          "descriptionEn": "Grilled chicken skewers served with a rich peanut sauce.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken satay skewers with peanut sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_starters",
+      "nameFi": "Lisukkeet ja alkupalat",
+      "nameEn": "Sides & Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spring_rolls_004",
+          "nameFi": "Kasviskevät kevätkääryleet",
+          "nameEn": "Vegetable Spring Rolls",
+          "descriptionFi": "Rapeita kevätkääryleitä, joiden täytteenä on maustettua kasvista.",
+          "descriptionEn": "Crispy spring rolls filled with seasoned vegetables.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "fried_rice_005",
+          "nameFi": "Nasi Goreng",
+          "nameEn": "Nasi Goreng",
+          "descriptionFi": "Mausteista paistettua riisiä, jossa on kanaa, vihanneksia ja paistettu kananmuna.",
+          "descriptionEn": "Spicy fried rice with chicken, vegetables, and a fried egg.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "indonesian nasi goreng fried rice",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "teh_tarik_006",
+          "nameFi": "Teh Tarik",
+          "nameEn": "Teh Tarik",
+          "descriptionFi": "Perinteinen malaysialainen 'vettynyt' maitotee.",
+          "descriptionEn": "Traditional Malaysian pulled milk tea.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "malaysian teh tarik milk tea",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "option_size",
+      "nameFi": "Valitse annoskoko",
+      "nameEn": "Choose portion size",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "size_regular",
+          "nameFi": "Normaali",
+          "nameEn": "Regular",
+          "descriptionFi": "Standard annoskoko",
+          "descriptionEn": "Standard portion",
+          "priceCents": 145,
+          "vatRate": 14.0,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "size_large",
+          "nameFi": "Isompi annos",
+          "nameEn": "Large portion",
+          "descriptionFi": "Lisää täyttävyyttä",
+          "descriptionEn": "Extra filling",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:04:05.534194+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

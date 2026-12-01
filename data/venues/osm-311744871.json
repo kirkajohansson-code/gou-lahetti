@@ -1,0 +1,201 @@
+{
+  "id": "osm-311744871",
+  "slug": "noodle-story",
+  "osmId": "node/311744871",
+  "name": "Noodle Story",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja aasialaisia nuudeliannoksia Helsingin sydämessä.",
+  "descriptionEn": "Authentic Asian noodle dishes in the heart of Helsinki.",
+  "cuisines": [
+    "noodle"
+  ],
+  "address": "Fredrikinkatu 36",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1662313,
+    "lng": 24.934114
+  },
+  "website": "https://www.noodlestory.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "asian noodle bowl aesthetic",
+  "rating": 4.7,
+  "reviewCount": 362,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-21:00; Sa-Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_noodles_1",
+      "nameFi": "Nuudeliannokset",
+      "nameEn": "Noodle Bowls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Spicy Miso Ramen",
+          "nameEn": "Spicy Miso Ramen",
+          "descriptionFi": "Mausteinen misokeitto, nuudelit, keitetty kananmuna, kevätsipuli ja bambunversot.",
+          "descriptionEn": "Spicy miso broth, noodles, soft boiled egg, spring onion, and bamboo shoots.",
+          "priceCents": 1550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "spicy miso ramen bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Pad Thai",
+          "nameEn": "Pad Thai",
+          "descriptionFi": "Paistetut riisinuudelit, katkarapu, tofu, maapähkinä ja lime.",
+          "descriptionEn": "Stir-fried rice noodles, shrimp, tofu, peanuts, and lime.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "authentic pad thai shrimp",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Sesame Soy Noodles",
+          "nameEn": "Sesame Soy Noodles",
+          "descriptionFi": "Udon-nuudelit seesamivoissa, paistetut kasvikset ja paistettu tofu.",
+          "descriptionEn": "Udon noodles in sesame butter, stir-fried vegetables, and fried tofu.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "udon sesame soy noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_starters_1",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Gyoza-täyteläiset nyytit",
+          "nameEn": "Pork Gyoza",
+          "descriptionFi": "Viisi kpl höyrytettyjä nyyttejä, joiden täytteenä on porsasta ja sipulia.",
+          "descriptionEn": "Five steamed dumplings filled with pork and onion.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pork gyoza dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Edamame-papu",
+          "nameEn": "Edamame Beans",
+          "descriptionFi": "Suolattuja höyrytettyjä edamame-papuja.",
+          "descriptionEn": "Steamed edamame beans with sea salt.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "steamed edamame beans",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_extras_1",
+      "nameFi": "Lisät",
+      "nameEn": "Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Lisää proteiinia",
+          "nameEn": "Extra Protein",
+          "descriptionFi": "Valitse lisäproteiini annoksesi pariksi.",
+          "descriptionEn": "Choose an extra protein for your bowl.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cooked chicken breast",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:37:01.555076+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-1224551916",
+  "slug": "lidl-tampere",
+  "osmId": "node/1224551916",
+  "name": "Lidl",
+  "venueType": "grocery",
+  "descriptionFi": "Lidl Tampere Rautatienkatu - Tuoreita päivittäistavaroita ja sesongin erikoistuotteita.",
+  "descriptionEn": "Lidl Tampere Rautatienkatu - Fresh groceries and seasonal specialties.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Rautatienkatu 21",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5000725,
+    "lng": 23.7716145
+  },
+  "website": "https://www.lidl.fi/s/fi-FI/myymaelaet/tampere/rautatienkatu-21/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "lidl supermarket storefront",
+  "rating": 4.5,
+  "reviewCount": 512,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 08:00-21:00; Su 10:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bakery_fresh",
+      "nameFi": "Leipomo",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Ruisleipä",
+          "nameEn": "Rye Bread",
+          "descriptionFi": "Perinteistä suomalaista täysjyväruisleipää.",
+          "descriptionEn": "Traditional Finnish whole grain rye bread.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh rye bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Croissant",
+          "nameEn": "Croissant",
+          "descriptionFi": "Voita sisältävä lehtevä croissant.",
+          "descriptionEn": "Flaky croissant made with butter.",
+          "priceCents": 129,
+          "vatRate": 14.0,
+          "imageSearchQuery": "buttery croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dairy_fresh",
+      "nameFi": "Meijerituotteet",
+      "nameEn": "Dairy",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Aitoluomumaito",
+          "nameEn": "Organic Milk",
+          "descriptionFi": "Luomumaito, 1 litra.",
+          "descriptionEn": "Organic milk, 1 liter.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "organic milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Aamupalamaito",
+          "nameEn": "Breakfast Milk",
+          "descriptionFi": "Rasvaton maito aamiaispöytään.",
+          "descriptionEn": "Skimmed milk for breakfast.",
+          "priceCents": 169,
+          "vatRate": 14.0,
+          "imageSearchQuery": "skimmed milk bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "ready_to_eat",
+      "nameFi": "Valmisruoat",
+      "nameEn": "Ready to Eat",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Kana-pastasalaatti",
+          "nameEn": "Chicken Pasta Salad",
+          "descriptionFi": "Maistuva kana-pastasalaatti valmiina nautittavaksi.",
+          "descriptionEn": "Tasty chicken pasta salad ready to eat.",
+          "priceCents": 499,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken pasta salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Marjasekoitus",
+          "nameEn": "Mixed Berries",
+          "descriptionFi": "Pakastemarjoja, täydellinen smoothieen.",
+          "descriptionEn": "Frozen mixed berries, perfect for smoothies.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "frozen mixed berries bag",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:39:30.972798+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

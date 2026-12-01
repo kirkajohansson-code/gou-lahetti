@@ -1,0 +1,201 @@
+{
+  "id": "osm-4563019086",
+  "slug": "uuno-tampere",
+  "osmId": "node/4563019086",
+  "name": "Uuno",
+  "venueType": "restaurant",
+  "descriptionFi": "Uuno tarjoaa aitoja italialaisia makuja Tampereen sydämessä. Tuoreet raaka-aineet ja perinteiset reseptit.",
+  "descriptionEn": "Uuno offers authentic Italian flavors in the heart of Tampere. Fresh ingredients and traditional recipes.",
+  "cuisines": [
+    "italian"
+  ],
+  "address": "Tuomiokirkonkatu 26",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4993047,
+    "lng": 23.7695512
+  },
+  "website": "https://uunopinza.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "authentic italian restaurant interior cozy lighting",
+  "rating": 4.4,
+  "reviewCount": 601,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "antipasti",
+      "nameFi": "Alkupalat",
+      "nameEn": "Appetizers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bruschetta_classic",
+          "nameFi": "Bruschetta Classica",
+          "nameEn": "Classic Bruschetta",
+          "descriptionFi": "Paahdettua hapanjuurileipää, tomaattia, basilikaa ja valkosipulia.",
+          "descriptionEn": "Toasted sourdough bread, tomatoes, basil, and garlic.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic tomato basil bruschetta",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "burrata_salad",
+          "nameFi": "Burrata-salaatti",
+          "nameEn": "Burrata Salad",
+          "descriptionFi": "Pehmeä burrata-juusto, rucolaa, parmankinkkua ja balsamicoa.",
+          "descriptionEn": "Creamy burrata cheese, arugula, prosciutto, and balsamic glaze.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "burrata cheese salad with prosciutto",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "margherita_special",
+          "nameFi": "Margherita Speciale",
+          "nameEn": "Margherita Speciale",
+          "descriptionFi": "Tomaattikastike, mozzarella di bufala, tuore basilika ja laadukas oliiviöljy.",
+          "descriptionEn": "Tomato sauce, buffalo mozzarella, fresh basil, and extra virgin olive oil.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "neapolitan margherita pizza buffalo mozzarella",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "diavola_pizza",
+          "nameFi": "Pizza Diavola",
+          "nameEn": "Pizza Diavola",
+          "descriptionFi": "Tomaattikastike, mozzarella, mausteinen salami ja chili.",
+          "descriptionEn": "Tomato sauce, mozzarella, spicy salami, and chili.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "spicy salami pizza diavola",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "truffle_mushroom_pizza",
+          "nameFi": "Pizza Tartufo",
+          "nameEn": "Pizza Tartufo",
+          "descriptionFi": "Valkosipulinen valkosipulimajoneesi, mozzarella, herkkusieniä ja tryffeliöljyä.",
+          "descriptionEn": "Garlic mayo, mozzarella, mushrooms, and truffle oil.",
+          "priceCents": 1790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "truffle mushroom pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dolci",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "tiramisu_classic",
+          "nameFi": "Tiramisu",
+          "nameEn": "Tiramisu",
+          "descriptionFi": "Aito italialainen kahvi-maskarponejälkiruoka.",
+          "descriptionEn": "Authentic Italian coffee and mascarpone dessert.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic italian tiramisu",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:53:10.472642+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

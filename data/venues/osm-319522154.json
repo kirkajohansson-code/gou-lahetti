@@ -1,0 +1,225 @@
+{
+  "id": "osm-319522154",
+  "slug": "louis-vuitton",
+  "osmId": "node/319522154",
+  "name": "Louis Vuitton",
+  "venueType": "fashion",
+  "descriptionFi": "Luksusmuodin ja asusteiden kuratointi.",
+  "descriptionEn": "Curated luxury fashion and accessories.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1678493,
+    "lng": 24.9454668
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "luxury fashion boutique storefront",
+  "rating": 4.4,
+  "reviewCount": 557,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bags",
+      "nameFi": "Laukut",
+      "nameEn": "Bags",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "lv-speedy-25",
+          "nameFi": "Speedy 25 -laukku",
+          "nameEn": "Speedy 25 Bag",
+          "descriptionFi": "Klassinen monogram-kuvioitu käsilaukku.",
+          "descriptionEn": "Classic monogram patterned handbag.",
+          "priceCents": 18500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "Louis Vuitton Speedy 25 monogram bag",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lv-neverfull",
+          "nameFi": "Neverfull Tote",
+          "nameEn": "Neverfull Tote",
+          "descriptionFi": "Tilava ja tyylikäs arkilaukku.",
+          "descriptionEn": "Spacious and stylish everyday tote.",
+          "priceCents": 16200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "Louis Vuitton Neverfull tote bag",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "lv-wallet-zorro",
+          "nameFi": "Zorro-lompakko",
+          "nameEn": "Zorro Wallet",
+          "descriptionFi": "Tyylikäs nahkalompakko korttien säilytykseen.",
+          "descriptionEn": "Elegant leather wallet for cards.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "Louis Vuitton leather wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lv-silk-scarf",
+          "nameFi": "Silkkihuivi",
+          "nameEn": "Silk Scarf",
+          "descriptionFi": "Ylellinen silkkihuivi kaulalla tai laukussa.",
+          "descriptionEn": "Luxurious silk scarf for neck or bag.",
+          "priceCents": 2900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "Louis Vuitton silk scarf pattern",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "small-leather-goods",
+      "nameFi": "Pienet nahkatavarat",
+      "nameEn": "Small Leather Goods",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "lv-card-holder",
+          "nameFi": "Korttiaskali",
+          "nameEn": "Card Holder",
+          "descriptionFi": "Minimalistinen ja laadukas korttiaskali.",
+          "descriptionEn": "Minimalist and high-quality card holder.",
+          "priceCents": 2400,
+          "vatRate": 14.0,
+          "imageSearchQuery": "Louis Vuitton card holder monogram",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "color-selection",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "color-monogram",
+                  "nameFi": "Monogram",
+                  "nameEn": "Monogram",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "color-black",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lv-key-pouch",
+          "nameFi": "Avainpussi",
+          "nameEn": "Key Pouch",
+          "descriptionFi": "Kompakti pussi avaimille ja kolikoille.",
+          "descriptionEn": "Compact pouch for keys and coins.",
+          "priceCents": 3200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "Louis Vuitton key pouch",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:39:39.891504+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,226 @@
+{
+  "id": "osm-5001100357",
+  "slug": "subway-espoo",
+  "osmId": "node/5001100357",
+  "name": "Subway",
+  "venueType": "fast_food",
+  "descriptionFi": "Tuoreet ja täyteläiset Subway-sandwichit valmistettuna juuri sinulle.",
+  "descriptionEn": "Fresh and flavorful Subway sandwiches made just for you.",
+  "cuisines": [
+    "fast_food",
+    "sandwich"
+  ],
+  "address": "Länsituuli 7",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1755913,
+    "lng": 24.8046935
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "subway sandwich shop interior",
+  "rating": 4.8,
+  "reviewCount": 311,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-21:00; Sa 10:30-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "subway_sandwiches",
+      "nameFi": "Sandwichit",
+      "nameEn": "Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sub_tuna_melt",
+          "nameFi": "Tuna Melt",
+          "nameEn": "Tuna Melt",
+          "descriptionFi": "Mehevä tonnikaljatäyte sulatetulla juustolla.",
+          "descriptionEn": "Savory tuna filling with melted cheese.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "subway tuna melt sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sub_chicken_teriyaki",
+          "nameFi": "Chicken Teriyaki",
+          "nameEn": "Chicken Teriyaki",
+          "descriptionFi": "Kanaa teriyakikastikkeella ja tuoreilla kasviksilla.",
+          "descriptionEn": "Chicken with teriyaki sauce and fresh vegetables.",
+          "priceCents": 940,
+          "vatRate": 14.0,
+          "imageSearchQuery": "subway chicken teriyaki sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sub_italian_bmt",
+          "nameFi": "Italian B.M.T.",
+          "nameEn": "Italian B.M.T.",
+          "descriptionFi": "Runsaasti pepperonia, salamia ja kinkkua.",
+          "descriptionEn": "Loaded with pepperoni, salami, and ham.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "subway italian bmt sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_and_drinks",
+      "nameFi": "Lisätuotteet ja juomat",
+      "nameEn": "Sides and Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_cookies",
+          "nameFi": "Suklaakeksi",
+          "nameEn": "Chocolate Chip Cookie",
+          "descriptionFi": "Pehmeä ja mehevä suklaakeksi.",
+          "descriptionEn": "Soft and chewy chocolate chip cookie.",
+          "priceCents": 290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "subway chocolate chip cookie",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "drink_coke",
+          "nameFi": "Coca-Cola",
+          "nameEn": "Coca-Cola",
+          "descriptionFi": "0.5l kylmä Coca-Cola.",
+          "descriptionEn": "0.5l chilled Coca-Cola.",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "coca cola bottle 0.5l",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "customization",
+      "nameFi": "Muokkaa annostasi",
+      "nameEn": "Customize your meal",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_size",
+          "nameFi": "Valitse koko",
+          "nameEn": "Select Size",
+          "descriptionFi": "Valitse sandwichin koko.",
+          "descriptionEn": "Choose your sandwich size.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "subway bread sizes",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_15cm",
+                  "nameFi": "15 cm",
+                  "nameEn": "15 cm",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_30cm",
+                  "nameFi": "30 cm",
+                  "nameEn": "30 cm",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:58:02.704117+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "osm-600091160",
+  "slug": "espresso-edge",
+  "osmId": "node/600091160",
+  "name": "Espresso Edge",
+  "venueType": "cafe",
+  "descriptionFi": "Espresso Edge tarjoaa laadukkaita kahveja ja herkullisia kahvilatunnelman herkkuja Helsingin sydämessä.",
+  "descriptionEn": "Espresso Edge offers high-quality coffees and delicious cafe treats in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Liisankatu 29",
+  "postalCode": "00170",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1741517,
+    "lng": 24.9513411
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior espresso bar",
+  "rating": 4.3,
+  "reviewCount": 441,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 08:30-17:00; Fr 08:30-15:00; Sa 11:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "coffee_drinks",
+      "nameFi": "Kahvit ja juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_classic",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Pehmeä ja kermainen maitokahvi.",
+          "descriptionEn": "Smooth and creamy milk coffee.",
+          "priceCents": 480,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "oat_latte",
+          "nameFi": "Kauramaito-latte",
+          "nameEn": "Oat Milk Latte",
+          "descriptionFi": "Suosittu kauramaitopohjainen latte.",
+          "descriptionEn": "Popular oat milk based latte.",
+          "priceCents": 520,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk latte art",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "americano",
+          "nameFi": "Americano",
+          "nameEn": "Americano",
+          "descriptionFi": "Vahva ja selkeä espresso vesillä.",
+          "descriptionEn": "Strong and clear espresso with water.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "black americano coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_items",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_classic",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Croissant Sandwich",
+          "descriptionFi": "Rapea croissant täyteläisellä täytteellä.",
+          "descriptionEn": "Flaky croissant with delicious filling.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "savory croissant sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "blueberry_muffin",
+          "nameFi": "Mustikkamuffin",
+          "nameEn": "Blueberry Muffin",
+          "descriptionFi": "Mehevä kotitekoinen mustikkamuffin.",
+          "descriptionEn": "Juicy homemade blueberry muffin.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry muffin",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisätään",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_shot",
+          "nameFi": "Lisäshotti espressoa",
+          "nameEn": "Extra Espresso Shot",
+          "descriptionFi": "Lisää energiaa päivääsi.",
+          "descriptionEn": "Add more energy to your day.",
+          "priceCents": 50,
+          "vatRate": 14.0,
+          "imageSearchQuery": "espresso shot",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:48:52.413625+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

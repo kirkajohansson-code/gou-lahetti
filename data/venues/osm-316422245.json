@@ -1,0 +1,217 @@
+{
+  "id": "osm-316422245",
+  "slug": "ducky-bubble-tea-more",
+  "osmId": "node/316422245",
+  "name": "Ducky Bubble Tea & More",
+  "venueType": "cafe",
+  "descriptionFi": "Tuoreet ja värikkäät Bubble Teet sekä herkulliset välipalat!",
+  "descriptionEn": "Fresh and colorful Bubble Teas and delicious snacks!",
+  "cuisines": [
+    "bubble_tea",
+    "cafe"
+  ],
+  "address": "Unioninkatu 45",
+  "postalCode": "00170",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.175274,
+    "lng": 24.9506357
+  },
+  "website": "https://duckybubbletea.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "bubble tea drink aesthetic",
+  "rating": 4.3,
+  "reviewCount": 415,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-20:00; Fr-Sa 11:00-21:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bubble_tea_drinks",
+      "nameFi": "Bubble Teet",
+      "nameEn": "Bubble Teas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_taro_bubble_tea",
+          "nameFi": "Taro Bubble Tea",
+          "nameEn": "Taro Bubble Tea",
+          "descriptionFi": "Klassinen ja kermainen taro-maku.",
+          "descriptionEn": "Classic and creamy taro flavor.",
+          "priceCents": 690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "taro bubble tea milk tea",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "brown_sugar_milk_tea",
+          "nameFi": "Brown Sugar Milk Tea",
+          "nameEn": "Brown Sugar Milk Tea",
+          "descriptionFi": "Makea ja täyteläinen maitotee fariinisokerilla.",
+          "descriptionEn": "Sweet and rich milk tea with brown sugar.",
+          "priceCents": 750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "brown sugar milk tea boba",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mango_green_tea",
+          "nameFi": "Mango Green Tea",
+          "nameEn": "Mango Green Tea",
+          "descriptionFi": "Raikas vihreä tee ja aito mangon maku.",
+          "descriptionEn": "Refreshing green tea with authentic mango flavor.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mango green tea bubble tea",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "snacks_and_desserts",
+      "nameFi": "Välipalat",
+      "nameEn": "Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mochi_donuts",
+          "nameFi": "Mochi-munkit",
+          "nameEn": "Mochi Donuts",
+          "descriptionFi": "Pehmeitä ja sitkeitä japanilaisia munkkeja.",
+          "descriptionEn": "Soft and chewy Japanese-style donuts.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mochi donuts",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cheese_cake",
+          "nameFi": "Juustokakku",
+          "nameEn": "Cheesecake",
+          "descriptionFi": "Samettinen ja täyteläinen juustokakku.",
+          "descriptionEn": "Velvety and rich cheesecake.",
+          "priceCents": 590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy cheesecake slice",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisätäytteet",
+      "nameEn": "Toppings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_boba",
+          "nameFi": "Lisää tapiokahelmiä",
+          "nameEn": "Extra Tapioca Pearls",
+          "descriptionFi": "Lisää lisää pureskeltavaa juomaasi.",
+          "descriptionEn": "Add more chewiness to your drink.",
+          "priceCents": 120,
+          "vatRate": 14.0,
+          "imageSearchQuery": "black tapioca pearls",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "popping_boba",
+          "nameFi": "Popping Boba",
+          "nameEn": "Popping Boba",
+          "descriptionFi": "Raikas ja räjähtävä hedelmäinen täyte.",
+          "descriptionEn": "Refreshing and bursting fruit toppings.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fruit popping boba",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:37:43.202338+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

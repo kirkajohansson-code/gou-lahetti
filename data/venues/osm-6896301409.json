@@ -1,0 +1,257 @@
+{
+  "id": "osm-6896301409",
+  "slug": "kidia-second-hand-ainoa-espoo",
+  "osmId": "node/6896301409",
+  "name": "Kidia second hand Ainoa",
+  "venueType": "fashion",
+  "descriptionFi": "Kidia Second Hand Ainoa tarjoaa kuratoitua ja laadukasta vintage-muotia Espoon Ainoan ostoskeskuksen sydämessä.",
+  "descriptionEn": "Kidia Second Hand Ainoa offers curated and high-quality vintage fashion in the heart of Ainoa shopping centre, Espoo.",
+  "cuisines": [
+    "Fashion",
+    "Vintage"
+  ],
+  "address": "Länsituuli 5",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.174846,
+    "lng": 24.8036627
+  },
+  "website": "https://www.kidia.fi/ainoa/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1521335629791-ce4aec67dd15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmludGFnZSUyMGNsb3RoaW5nJTIwc3RvcmUlMjBhZXN0aGV0aWN8ZW58MHwwfHx8MTc5NjA4MzI1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "vintage clothing store aesthetic",
+  "rating": 4.3,
+  "reviewCount": 289,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Yläosat",
+      "nameEn": "Tops",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Vintage Silk Blouse",
+          "nameEn": "Vintage Silk Blouse",
+          "descriptionFi": "Tyylikäs ja laadukas silkkipaita, joka sopii niin juhlaan kuin arkipukeutumiseen.",
+          "descriptionEn": "Elegant and high-quality silk blouse, perfect for both celebrations and everyday wear.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vintage silk blouse aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1777462823729-6074bd6aeb9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmludGFnZSUyMHNpbGslMjBibG91c2UlMjBhZXN0aGV0aWN8ZW58MHwwfHx8MTc5NjA4MzI1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Oversized Denim Jacket",
+          "nameEn": "Oversized Denim Jacket",
+          "descriptionFi": "Ajaton farkkutakki, jossa on rento istuvuus.",
+          "descriptionEn": "Timeless denim jacket with a relaxed fit.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oversized vintage denim jacket",
+          "imageUrl": "https://images.unsplash.com/photo-1543076447-215ad9ba6923?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b3ZlcnNpemVkJTIwdmludGFnZSUyMGRlbmltJTIwamFja2V0fGVufDB8MHx8fDE3OTYwODMyNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Graphic Band Tee",
+          "nameEn": "Graphic Band Tee",
+          "descriptionFi": "Klassinen bändipaita, täydellinen rock-lookiin.",
+          "descriptionEn": "Classic band t-shirt, perfect for a rock look.",
+          "priceCents": 2200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vintage graphic band t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1546998590-6a6195049fa7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmludGFnZSUyMGdyYXBoaWMlMjBiYW5kJTIwdC1zaGlydHxlbnwwfDB8fHwxNzk2MDgzMjUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Alaosat",
+      "nameEn": "Bottoms",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "High Waist Linen Trousers",
+          "nameEn": "High Waist Linen Trousers",
+          "descriptionFi": "Mukavat pellavahousut, jotka hengittävät hyvin.",
+          "descriptionEn": "Comfortable linen trousers that breathe well.",
+          "priceCents": 3990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "high waist linen trousers beige",
+          "imageUrl": "https://images.unsplash.com/photo-1688267224746-8b2bf2c70705?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aGlnaCUyMHdhaXN0JTIwbGluZW4lMjB0cm91c2VycyUyMGJlaWdlfGVufDB8MHx8fDE3OTYwODMyNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_3",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Retro Denim Skirt",
+          "nameEn": "Retro Denim Skirt",
+          "descriptionFi": "90-luvun tyylinen farkkuhame.",
+          "descriptionEn": "90s style denim skirt.",
+          "priceCents": 2800,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vintage denim midi skirt",
+          "imageUrl": "https://images.unsplash.com/photo-1778395407599-a35d673b4568?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmludGFnZSUyMGRlbmltJTIwbWlkaSUyMHNraXJ0fGVufDB8MHx8fDE3OTYwODMyNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Leather Handbag",
+          "nameEn": "Leather Handbag",
+          "descriptionFi": "Käsin valittu laadukas nahkalaukku.",
+          "descriptionEn": "Hand-picked high-quality leather handbag.",
+          "priceCents": 5900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vintage leather handbag brown",
+          "imageUrl": "https://images.unsplash.com/photo-1637759292654-a12cb2be085e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmludGFnZSUyMGxlYXRoZXIlMjBoYW5kYmFnJTIwYnJvd258ZW58MHwwfHx8MTc5NjA4MzI1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Väri",
+              "nameEn": "Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Ruskea",
+                  "nameEn": "Brown",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:00:55.765350+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

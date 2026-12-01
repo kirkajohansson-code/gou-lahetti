@@ -1,0 +1,202 @@
+{
+  "id": "osm-3921673075",
+  "slug": "ravinteli-bertha-tampere",
+  "osmId": "node/3921673075",
+  "name": "Ravinteli Bertha",
+  "venueType": "restaurant",
+  "descriptionFi": "Ravintoli Bertha tarjoaa modernia suomalaista bistro-ruokaa parhaista raaka-aineista valmistettuna.",
+  "descriptionEn": "Restaurant Bertha offers modern Finnish bistro cuisine made from the finest ingredients.",
+  "cuisines": [
+    "Bistro",
+    "Finnish"
+  ],
+  "address": "Rautatienkatu 14",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.498968,
+    "lng": 23.7713661
+  },
+  "website": "https://www.bertha.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern bistro restaurant interior",
+  "rating": 4.3,
+  "reviewCount": 364,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Th 12:00-22:00; Fr 12:00-23:00; Sa 16:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bertha_burger",
+          "nameFi": "Berthan Signature Burger",
+          "nameEn": "Bertha's Signature Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, karamelisoitu sipuli, cheddar ja briossisämpylä.",
+          "descriptionEn": "Juicy beef patty, caramelized onion, cheddar, and brioche bun.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet beef burger with cheddar and brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salmon_bowl",
+          "nameFi": "Paistettu lohi ja perunamuusi",
+          "nameEn": "Pan-seared Salmon and Mashed Potatoes",
+          "descriptionFi": "Paistettua lohta, samettista perunamuusia ja paistettuja juureksia.",
+          "descriptionEn": "Pan-seared salmon, creamy mashed potatoes, and roasted root vegetables.",
+          "priceCents": 1850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared salmon with mashed potatoes and roasted vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mushroom_risotto",
+          "nameFi": "Sienirisotto",
+          "nameEn": "Mushroom Risotto",
+          "descriptionFi": "Kermaista risottoa metsäsienillä ja parmesaanilla.",
+          "descriptionEn": "Creamy risotto with forest mushrooms and parmesan.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy mushroom risotto with parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "caesar_salad",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic caesar salad with parmesan and croutons",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "goat_cheese_salad",
+          "nameFi": "Vuohijuusto-salaatti",
+          "nameEn": "Goat Cheese Salad",
+          "descriptionFi": "Paistettua vuohijuustoa, rucolaa, pähkinöitä ja balsamicoa.",
+          "descriptionEn": "Roasted goat cheese, arugula, nuts, and balsamic glaze.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "warm goat cheese salad with arugula and nuts",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "chocolate_lava",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Lava Cake",
+          "descriptionFi": "Lämmin suklaafondant ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate lava cake and vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate lava cake with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:49:25.567404+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

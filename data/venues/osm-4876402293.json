@@ -1,0 +1,226 @@
+{
+  "id": "osm-4876402293",
+  "slug": "clas-ohlson-espoo",
+  "osmId": "node/4876402293",
+  "name": "Clas Ohlson",
+  "venueType": "home",
+  "descriptionFi": "Clas Ohlsonin kotihenkilökunnan suosittelemat kotiruoka-annokset.",
+  "descriptionEn": "Clas Ohlson home staff's recommended home-cooked meals.",
+  "cuisines": [
+    "Kotiruoka",
+    "Home-cooked"
+  ],
+  "address": "Länsituuli 7",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1758524,
+    "lng": 24.8058789
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy home dining table with delicious food",
+  "rating": 4.5,
+  "reviewCount": 411,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-19:00; Su 11:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Lohikeitto ja ruisleipä",
+          "nameEn": "Salmon Soup and Rye Bread",
+          "descriptionFi": "Kermainen lohikeitto tuoreilla tillillä ja rapealla ruisleivällä.",
+          "descriptionEn": "Creamy salmon soup with fresh dill and crispy rye bread.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy finnish salmon soup with dill",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Jauhelihakeitto",
+          "nameEn": "Minced Meat Soup",
+          "descriptionFi": "Perinteinen suomalainen jauhelihakeitto perunalla ja porkkanalla.",
+          "descriptionEn": "Traditional Finnish minced meat soup with potatoes and carrots.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish minced meat soup with vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Lihapullat ja perunamuusi",
+          "nameEn": "Meatballs and Mashed Potatoes",
+          "descriptionFi": "Meheviä lihapullia, pehmeää perunamuusia ja kermakastiketta.",
+          "descriptionEn": "Juicy meatballs, smooth mashed potatoes and cream sauce.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "swedish meatballs with mashed potatoes and gravy",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads_and_sides",
+      "nameFi": "Salaatit ja lisukkeet",
+      "nameEn": "Salads and Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Perunasalaatti",
+          "nameEn": "Potato Salad",
+          "descriptionFi": "Klassinen perunasalaatti sipulilla ja kermaviilillä.",
+          "descriptionEn": "Classic potato salad with onion and sour cream.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic potato salad with onions",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Vihanneslisuke",
+          "nameEn": "Vegetable Side",
+          "descriptionFi": "Paahdettuja sesongin kasviksia.",
+          "descriptionEn": "Roasted seasonal vegetables.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "roasted seasonal vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Leipäjuusto ja hillo",
+          "nameEn": "Leipäjuusto and Jam",
+          "descriptionFi": "Paistettua leipäjuustoa ja mustikkahilloa.",
+          "descriptionEn": "Baked squeaky cheese with blueberry jam.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish leipäjuusto cheese with blueberry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_jam",
+              "nameFi": "Valitse hillo",
+              "nameEn": "Choose jam",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_blueberry",
+                  "nameFi": "Mustikkahillo",
+                  "nameEn": "Blueberry jam",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_strawberry",
+                  "nameFi": "Mansikkahillo",
+                  "nameEn": "Strawberry jam",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:56:02.693429+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

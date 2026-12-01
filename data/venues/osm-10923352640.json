@@ -1,0 +1,225 @@
+{
+  "id": "osm-10923352640",
+  "slug": "aino-apteekki-espoo",
+  "osmId": "node/10923352640",
+  "name": "Aino Apteekki",
+  "venueType": "pharmacy",
+  "descriptionFi": "Aino Apteekki tarjoaa laajan valikoiman apteekkituotteita, kuten lääkkeitä, hygieniaartikkeleita ja terveydenhuollon perustarvikkeita kotiinkuljetuksella.",
+  "descriptionEn": "Aino Apteekki offers a wide selection of pharmacy products, such as medicines, hygiene items, and basic healthcare supplies delivered to your home.",
+  "cuisines": [
+    "pharmacy"
+  ],
+  "address": "Länsituuli 5",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1761227,
+    "lng": 24.8049555
+  },
+  "website": "https://www.ainoapteekki.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "pharmacy interior shelves",
+  "rating": 4.6,
+  "reviewCount": 480,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:30-20:00; Sa 10:00-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_medication",
+      "nameFi": "Kivunlievitys ja kuume",
+      "nameEn": "Pain Relief & Fever",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_paracetamol_500",
+          "nameFi": "Parasetamoli 500 mg (20 kpl)",
+          "nameEn": "Paracetamol 500 mg (20 pcs)",
+          "descriptionFi": "Tehokas kivunlievitys ja kuumeen alentaminen.",
+          "descriptionEn": "Effective pain relief and fever reduction.",
+          "priceCents": 649,
+          "vatRate": 14.0,
+          "imageSearchQuery": "paracetamol tablets blister pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_ibuprofen_400",
+          "nameFi": "Ibuprofeeni 400 mg (20 kpl)",
+          "nameEn": "Ibuprofen 400 mg (20 pcs)",
+          "descriptionFi": "Tulehduskipulääke lievittämään kipua ja turvotusta.",
+          "descriptionEn": "Anti-inflammatory pain reliever for pain and swelling.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ibuprofen tablets blister pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_hygiene",
+      "nameFi": "Hygienia ja ensiapu",
+      "nameEn": "Hygiene & First Aid",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_hand_sanitizer",
+          "nameFi": "Käsihuuhde 50 ml",
+          "nameEn": "Hand Sanitizer 50 ml",
+          "descriptionFi": "Nopeasti kuivuva ja ihoa hellävarainen käsihuuhde.",
+          "descriptionEn": "Fast-drying and gentle hand sanitizer.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "small hand sanitizer bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_plasters",
+          "nameFi": "Laastari - eri koot",
+          "nameEn": "Adhesive Bandages - various sizes",
+          "descriptionFi": "Laadukkaita laastareita pieniin haavoihin.",
+          "descriptionEn": "High-quality bandages for minor wounds.",
+          "priceCents": 299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "adhesive bandages box",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "category_vitamins",
+      "nameFi": "Vitamiinit ja ravintolisät",
+      "nameEn": "Vitamins & Supplements",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_vitamin_c",
+          "nameFi": "C-vitamiini 500 mg (30 kpl)",
+          "nameEn": "Vitamin C 500 mg (30 pcs)",
+          "descriptionFi": "Tukee vastustuskykyä.",
+          "descriptionEn": "Supports the immune system.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vitamin c supplement bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_magnesium",
+          "nameFi": "Magnesium 300 mg (60 kpl)",
+          "nameEn": "Magnesium 300 mg (60 pcs)",
+          "descriptionFi": "Edistää normaalia lihasten toimintaa.",
+          "descriptionEn": "Contributes to normal muscle function.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "magnesium supplement bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:09:16.942949+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

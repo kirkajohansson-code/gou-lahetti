@@ -1,0 +1,256 @@
+{
+  "id": "osm-6896301416",
+  "slug": "annabella-espoo",
+  "osmId": "node/6896301416",
+  "name": "Annabella",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs muotikauppa Espoon keskustassa. Löydät meiltä ajattomia klassikoita ja sesongin kuumimpia trendejä.",
+  "descriptionEn": "Chic fashion boutique in the heart of Espoo. Discover timeless classics and the season's hottest trends.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Espoo keskusta",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1753045,
+    "lng": 24.8042501
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "minimalist boutique interior aesthetic",
+  "rating": 4.7,
+  "reviewCount": 264,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "classic_essentials",
+      "nameFi": "Klassikot",
+      "nameEn": "Classics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Valkoinen puuvillapaita",
+          "nameEn": "White Cotton Shirt",
+          "descriptionFi": "Korkealaatuinen, ajaton valkoinen puuvillapaita, joka sopii joka tilanteeseen.",
+          "descriptionEn": "High-quality, timeless white cotton shirt perfect for any occasion.",
+          "priceCents": 5900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist white cotton button up shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Denim-farkut - Slim Fit",
+          "nameEn": "Denim Jeans - Slim Fit",
+          "descriptionFi": "Tyylikkäät ja mukavat tummansiniset farkut.",
+          "descriptionEn": "Stylish and comfortable dark blue slim fit jeans.",
+          "priceCents": 8990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "dark blue slim fit denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Neutraali neule",
+          "nameEn": "Neutral Knit Sweater",
+          "descriptionFi": "Pehmeä neule kauneimmissa beigen sävyissä.",
+          "descriptionEn": "Soft knit sweater in beautiful beige tones.",
+          "priceCents": 7450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beige minimalist knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Nahkainen vyö",
+          "nameEn": "Leather Belt",
+          "descriptionFi": "Kestävä ja tyylikäs musta nahkavyö.",
+          "descriptionEn": "Durable and stylish black leather belt.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "black leather belt minimalist",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_s",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_m",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_l",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Aurinkolasit - Urban",
+          "nameEn": "Sunglasses - Urban",
+          "descriptionFi": "Modernit aurinkolasit kaupunkikäyttöön.",
+          "descriptionEn": "Modern sunglasses for urban life.",
+          "priceCents": 12900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "modern black sunglasses lifestyle",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "seasonal_drops",
+      "nameFi": "Uutuudet",
+      "nameEn": "New Arrivals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Silkkihattu",
+          "nameEn": "Silk Scarf",
+          "descriptionFi": "Ylellinen silkkihuivi, joka tuo asuun ripauksen luksusta.",
+          "descriptionEn": "Luxurious silk scarf that adds a touch of luxury to your outfit.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "elegant silk patterned scarf",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "color_selection",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "color_blue",
+                  "nameFi": "Sininen",
+                  "nameEn": "Blue",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "color_gold",
+                  "nameFi": "Kulta",
+                  "nameEn": "Gold",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:02:24.818003+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

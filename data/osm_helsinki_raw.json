@@ -939,5 +939,3898 @@
       "lng": 25.0432
     },
     "website": null
+  },
+  {
+    "id": "osm-229157160",
+    "osmId": "node/229157160",
+    "slug": "vain",
+    "name": "Vain",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Runeberginkatu 8",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1705523,
+      "lng": 24.9252845
+    },
+    "website": null,
+    "openingHoursRaw": "\"by appointment\""
+  },
+  {
+    "id": "osm-256198895",
+    "osmId": "node/256198895",
+    "slug": "zara",
+    "name": "Zara",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1689173,
+      "lng": 24.9420771
+    },
+    "website": "https://www.zara.com/fi/en/stores-locator/zara-helsinki-aleksant-s3179",
+    "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-256257993",
+    "osmId": "node/256257993",
+    "slug": "vero-moda",
+    "name": "Vero Moda",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Mannerheimintie 20",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1691342,
+      "lng": 24.9379041
+    },
+    "website": "https://www.veromoda.com/",
+    "openingHoursRaw": "Mo-Fr 10:00-21:00; Sa 10:00-19:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-311744871",
+    "osmId": "node/311744871",
+    "slug": "noodle-story",
+    "name": "Noodle Story",
+    "venueType": "restaurant",
+    "cuisineRaw": "noodle",
+    "address": "Fredrikinkatu 36",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1662313,
+      "lng": 24.934114
+    },
+    "website": "https://www.noodlestory.fi/",
+    "openingHoursRaw": "Mo-Fr 11:00-21:00; Sa-Su 12:00-21:00"
+  },
+  {
+    "id": "osm-311747780",
+    "osmId": "node/311747780",
+    "slug": "teemaa",
+    "name": "Teemaa",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Annankatu 19",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1664027,
+      "lng": 24.9378131
+    },
+    "website": "https://www.teemaa.fi/",
+    "openingHoursRaw": "Mo-Fr 10:00-19:00; Sa-Su 12:00-18:00"
+  },
+  {
+    "id": "osm-316414960",
+    "osmId": "node/316414960",
+    "slug": "burger-king",
+    "name": "Burger King",
+    "venueType": "fast_food",
+    "cuisineRaw": "burger",
+    "address": "Kaivokatu 8",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1701983,
+      "lng": 24.9423457
+    },
+    "website": null,
+    "openingHoursRaw": "24/7"
+  },
+  {
+    "id": "osm-316422245",
+    "osmId": "node/316422245",
+    "slug": "ducky-bubble-tea-more",
+    "name": "Ducky Bubble Tea & More",
+    "venueType": "cafe",
+    "cuisineRaw": "bubble_tea",
+    "address": "Unioninkatu 45",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.175274,
+      "lng": 24.9506357
+    },
+    "website": "https://duckybubbletea.fi/",
+    "openingHoursRaw": "Mo-Th 11:00-20:00; Fr-Sa 11:00-21:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-317766538",
+    "osmId": "node/317766538",
+    "slug": "robert-s-coffee-2",
+    "name": "Robert's Coffee",
+    "venueType": "cafe",
+    "cuisineRaw": "coffee_shop",
+    "address": "Asemahalli, Kaivokatu 1",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1712378,
+      "lng": 24.9415616
+    },
+    "website": "https://robertscoffee.com/",
+    "openingHoursRaw": "Mo-Sa 06:00-23:00; Su 07:00-21:00"
+  },
+  {
+    "id": "osm-318107355",
+    "osmId": "node/318107355",
+    "slug": "pho-viet",
+    "name": "Pho Viet",
+    "venueType": "restaurant",
+    "cuisineRaw": "asian",
+    "address": "Mikonkatu 8",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1695581,
+      "lng": 24.945158
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Sa 10:30-22:30; Su 12:00-22:00"
+  },
+  {
+    "id": "osm-319517612",
+    "osmId": "node/319517612",
+    "slug": "marimekko",
+    "name": "Marimekko",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1691642,
+      "lng": 24.9337059
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 09:00-21:00, Sa 09:00-19:00, Su 12:00-18:00"
+  },
+  {
+    "id": "osm-319517614",
+    "osmId": "node/319517614",
+    "slug": "mango",
+    "name": "Mango",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1692113,
+      "lng": 24.9338468
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-319517615",
+    "osmId": "node/319517615",
+    "slug": "vero-moda-2",
+    "name": "Vero Moda",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1694705,
+      "lng": 24.9337354
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-319517903",
+    "osmId": "node/319517903",
+    "slug": "jack-jill",
+    "name": "Jack & Jill",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1685087,
+      "lng": 24.9440292
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-319519420",
+    "osmId": "node/319519420",
+    "slug": "joe-the-juice",
+    "name": "Joe & The Juice",
+    "venueType": "cafe",
+    "cuisineRaw": "coffee_shop",
+    "address": "Helsinki keskusta",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1690808,
+      "lng": 24.9482888
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 07:30-20:00, 09:00-20:00, 10:00-18:00"
+  },
+  {
+    "id": "osm-319522154",
+    "osmId": "node/319522154",
+    "slug": "louis-vuitton",
+    "name": "Louis Vuitton",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1678493,
+      "lng": 24.9454668
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-319790095",
+    "osmId": "node/319790095",
+    "slug": "fiilinki",
+    "name": "Fiilinki",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1698897,
+      "lng": 24.9372731
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:00-19:00; Sa 10:00-18:00; Su 11:00-18:00"
+  },
+  {
+    "id": "osm-319799748",
+    "osmId": "node/319799748",
+    "slug": "ruusa",
+    "name": "Ruusa",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Fredrikinkatu 26",
+    "postalCode": "00120",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1639933,
+      "lng": 24.937253
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-319887587",
+    "osmId": "node/319887587",
+    "slug": "tacoya",
+    "name": "Tacoya",
+    "venueType": "restaurant",
+    "cuisineRaw": "mexican",
+    "address": "Lapinlahdenkatu 25",
+    "postalCode": "00180",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1672668,
+      "lng": 24.9255102
+    },
+    "website": "https://www.tacoya.fi/",
+    "openingHoursRaw": "Tu-Th 11:00-21:00; Fr 11:00-22:00; Sa 13:00-22:00"
+  },
+  {
+    "id": "osm-319924757",
+    "osmId": "node/319924757",
+    "slug": "imperial-matto",
+    "name": "Imperial Matto",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Fredrikinkatu 41",
+    "postalCode": "00120",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1653175,
+      "lng": 24.9358778
+    },
+    "website": "https://www.facebook.com/imperialmatto",
+    "openingHoursRaw": "Mo-Fr 10:00-17:00; Sa 10:00-14:00"
+  },
+  {
+    "id": "osm-324162964",
+    "osmId": "node/324162964",
+    "slug": "himalaya",
+    "name": "Himalaya",
+    "venueType": "restaurant",
+    "cuisineRaw": "nepalese",
+    "address": "Ratakatu 1a",
+    "postalCode": "00120",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1636579,
+      "lng": 24.9454495
+    },
+    "website": "https://himalaya.fi",
+    "openingHoursRaw": "Mo-Fr 11:00-23:00; Sa-Su 12:00-23:00"
+  },
+  {
+    "id": "osm-324163194",
+    "osmId": "node/324163194",
+    "slug": "ryan-thai",
+    "name": "Ryan Thai",
+    "venueType": "restaurant",
+    "cuisineRaw": "thai",
+    "address": "Helsinki keskusta",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1723443,
+      "lng": 24.9472155
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Su 11:00-21:00"
+  },
+  {
+    "id": "osm-340927266",
+    "osmId": "node/340927266",
+    "slug": "dong-bei-house",
+    "name": "Dong Bei House",
+    "venueType": "restaurant",
+    "cuisineRaw": "chinese",
+    "address": "Rauhankatu 15",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.17169,
+      "lng": 24.9541231
+    },
+    "website": "https://www.dongbeihouse.fi/",
+    "openingHoursRaw": "Mo-Fr 11:00-21:00, Sa-Su 12:00-21:00"
+  },
+  {
+    "id": "osm-340937836",
+    "osmId": "node/340937836",
+    "slug": "qulma",
+    "name": "Qulma",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Mariankatu 13",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1715619,
+      "lng": 24.9567948
+    },
+    "website": "https://www.qulma.fi/",
+    "openingHoursRaw": "Mo-Fr 08:00-17:00"
+  },
+  {
+    "id": "osm-344366665",
+    "osmId": "node/344366665",
+    "slug": "sunday-knitting-club",
+    "name": "Sunday knitting club",
+    "venueType": "home",
+    "cuisineRaw": "",
+    "address": "Liisankatu 21",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1742038,
+      "lng": 24.9534009
+    },
+    "website": "https://sundayknittingclub.com",
+    "openingHoursRaw": "Mo-Fr 10:00-18:00; Sa 10:00-16:00"
+  },
+  {
+    "id": "osm-344366685",
+    "osmId": "node/344366685",
+    "slug": "zen-sushi",
+    "name": "Zen Sushi",
+    "venueType": "restaurant",
+    "cuisineRaw": "japanese",
+    "address": "Snellmaninkatu 16",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1742447,
+      "lng": 24.9528392
+    },
+    "website": "https://zensushi.fi/",
+    "openingHoursRaw": "Mo 11:00-15:00; Tu-Th 11:00-19:00; Fr 11:00-20:00"
+  },
+  {
+    "id": "osm-347379354",
+    "osmId": "node/347379354",
+    "slug": "le-coucou-vert",
+    "name": "Le Coucou Vert",
+    "venueType": "restaurant",
+    "cuisineRaw": "french",
+    "address": "Bulevardi 32",
+    "postalCode": "00120",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1632799,
+      "lng": 24.9344398
+    },
+    "website": "https://www.lecoucouvert.fi/",
+    "openingHoursRaw": "Tu-Fr 17:00-24:00; Sa 16:00-24:00"
+  },
+  {
+    "id": "osm-355150781",
+    "osmId": "node/355150781",
+    "slug": "k-market-3",
+    "name": "K-Market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Liisankatu 19",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1742073,
+      "lng": 24.9540393
+    },
+    "website": "https://www.k-ruoka.fi/kauppa/k-market-liisankatu",
+    "openingHoursRaw": "Mo-Fr 07:00-23:00; Sa,Su 09:00-23:00"
+  },
+  {
+    "id": "osm-389078466",
+    "osmId": "node/389078466",
+    "slug": "classic-pizza",
+    "name": "Classic Pizza",
+    "venueType": "restaurant",
+    "cuisineRaw": "pizza",
+    "address": "Mannerheimintie 18",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1690533,
+      "lng": 24.9390899
+    },
+    "website": "https://classicpizza.fi/",
+    "openingHoursRaw": "Mo-Th 10:30-22:00; Fr 10:30-24:00; Sa 11:00-24:00; Su 11:00-22:00"
+  },
+  {
+    "id": "osm-408111943",
+    "osmId": "node/408111943",
+    "slug": "fuku",
+    "name": "Fuku",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Fredrikinkatu 36",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1662457,
+      "lng": 24.9340908
+    },
+    "website": "https://www.fukuhelsinki.com",
+    "openingHoursRaw": "Mo-Fr 11:00-15:00, 16:30-22:00; Sa 12:00-16:30, 17:00-22:00; Su 13:00-20:00"
+  },
+  {
+    "id": "osm-410088113",
+    "osmId": "node/410088113",
+    "slug": "family",
+    "name": "Family",
+    "venueType": "restaurant",
+    "cuisineRaw": "chinese",
+    "address": "Helsinki keskusta",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1742542,
+      "lng": 24.9507776
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 11:00-22:00; Sa-Su 12:00-22:00"
+  },
+  {
+    "id": "osm-411307530",
+    "osmId": "node/411307530",
+    "slug": "ravintola-savoy",
+    "name": "Ravintola Savoy",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Eteläesplanadi 14",
+    "postalCode": "00130",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1669578,
+      "lng": 24.9472796
+    },
+    "website": "https://savoyhelsinki.fi",
+    "openingHoursRaw": "Tu-Fr 11:30-24:00; Sa 13:30-24:00"
+  },
+  {
+    "id": "osm-412767458",
+    "osmId": "node/412767458",
+    "slug": "shubha-kamana",
+    "name": "Shubha Kamana",
+    "venueType": "restaurant",
+    "cuisineRaw": "nepalese",
+    "address": "Dagmarinkatu 5",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1736064,
+      "lng": 24.929707
+    },
+    "website": "http://www.shubhakamana.fi",
+    "openingHoursRaw": "Mo 10:30-15:00; Tu-Fr 10:30-22:00; Sa 12:00-22:00; Su 12:00-21:00"
+  },
+  {
+    "id": "osm-426911743",
+    "osmId": "node/426911743",
+    "slug": "punavuoren-apteekki",
+    "name": "Punavuoren apteekki",
+    "venueType": "pharmacy",
+    "cuisineRaw": "",
+    "address": "Fredrikinkatu 23",
+    "postalCode": "00120",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1620945,
+      "lng": 24.9403448
+    },
+    "website": "https://www.punavuorenapteekki.fi/",
+    "openingHoursRaw": "Mo-Fr 08:00-19:00; Sa 10:00-16:00"
+  },
+  {
+    "id": "osm-426911744",
+    "osmId": "node/426911744",
+    "slug": "ravintola-annapurna",
+    "name": "Ravintola Annapurna",
+    "venueType": "restaurant",
+    "cuisineRaw": "nepalese",
+    "address": "Fredrikinkatu 23",
+    "postalCode": "00120",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1620091,
+      "lng": 24.9405138
+    },
+    "website": "http://annapurna.fi",
+    "openingHoursRaw": "Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 12:00-23:00; Su 12:00-22:00"
+  },
+  {
+    "id": "osm-426926476",
+    "osmId": "node/426926476",
+    "slug": "kotipizza",
+    "name": "Kotipizza",
+    "venueType": "fast_food",
+    "cuisineRaw": "pizza",
+    "address": "Helsinki keskusta",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1708393,
+      "lng": 24.9564459
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Sa 10:30-22:00; Su 11:00-22:00"
+  },
+  {
+    "id": "osm-446883699",
+    "osmId": "node/446883699",
+    "slug": "kulmakahvi-48",
+    "name": "Kulmakahvi 48",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1640135,
+      "lng": 24.9266209
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 07:00-17:30; Sa,Su 08:00-17:00"
+  },
+  {
+    "id": "osm-448156809",
+    "osmId": "node/448156809",
+    "slug": "dressmann",
+    "name": "Dressmann",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Aleksanterinkatu 13",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1690305,
+      "lng": 24.946727
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-448156822",
+    "osmId": "node/448156822",
+    "slug": "samovar",
+    "name": "Samovar",
+    "venueType": "restaurant",
+    "cuisineRaw": "russian",
+    "address": "Sofiankatu",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1686704,
+      "lng": 24.9522829
+    },
+    "website": "http://www.asrestaurants.com/FI/ravintolat/samovar",
+    "openingHoursRaw": "\"for request only\""
+  },
+  {
+    "id": "osm-448156823",
+    "osmId": "node/448156823",
+    "slug": "pizzeria-via-tribunali",
+    "name": "Pizzeria Via Tribunali",
+    "venueType": "restaurant",
+    "cuisineRaw": "pizza;italian",
+    "address": "Sofiankatu 4",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1684753,
+      "lng": 24.952034
+    },
+    "website": "https://viatribunali.fi/helsinki-keskusta/",
+    "openingHoursRaw": "Mo-Th 11:00-22:00; Fr 11:00-22:30; Sa 12:00-22:30; Su 12:00-20:00"
+  },
+  {
+    "id": "osm-448156834",
+    "osmId": "node/448156834",
+    "slug": "ravintola-emo",
+    "name": "Ravintola EMO",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Kasarmikatu 44",
+    "postalCode": "00130",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1662395,
+      "lng": 24.947522
+    },
+    "website": "https://emo-ravintola.fi/",
+    "openingHoursRaw": "Mo-Fr 11:30-00:00; Sa 14:00-01:00"
+  },
+  {
+    "id": "osm-464729826",
+    "osmId": "node/464729826",
+    "slug": "grillikioski",
+    "name": "Grillikioski",
+    "venueType": "fast_food",
+    "cuisineRaw": "burger",
+    "address": "Mannerheimintie/Kalevankatu",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1681332,
+      "lng": 24.9407253
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-471408633",
+    "osmId": "node/471408633",
+    "slug": "alepa-2",
+    "name": "Alepa",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Liisankatu 14",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1740007,
+      "lng": 24.9549192
+    },
+    "website": "https://alepa.fi/",
+    "openingHoursRaw": "Mo-Sa 06:30-23:00; Su 09:00-23:00"
+  },
+  {
+    "id": "osm-474729622",
+    "osmId": "node/474729622",
+    "slug": "lidl",
+    "name": "Lidl",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Kampinkuja 2",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1682014,
+      "lng": 24.9307903
+    },
+    "website": "https://www.lidl.fi/",
+    "openingHoursRaw": "Mo-Sa 08:00-21:00; Su 11:00-21:00"
+  },
+  {
+    "id": "osm-484268873",
+    "osmId": "node/484268873",
+    "slug": "sushibar-wine",
+    "name": "Sushibar + wine",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Fredrikinkatu 42",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1670915,
+      "lng": 24.9325559
+    },
+    "website": "https://www.sushibar.fi/",
+    "openingHoursRaw": "Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 14:00-23:00; Su 14:00-21:00"
+  },
+  {
+    "id": "osm-528057805",
+    "osmId": "node/528057805",
+    "slug": "farang",
+    "name": "Farang",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.170973,
+      "lng": 24.9333893
+    },
+    "website": "https://www.farang.fi/",
+    "openingHoursRaw": "Mo-Sa 12:00-20:00; Su 14:00-20:00"
+  },
+  {
+    "id": "osm-548577328",
+    "osmId": "node/548577328",
+    "slug": "16-boom",
+    "name": "16 Boom",
+    "venueType": "restaurant",
+    "cuisineRaw": "asian;chinese",
+    "address": "Snellmaninkatu 16",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1744676,
+      "lng": 24.9527926
+    },
+    "website": null,
+    "openingHoursRaw": "Tu-Th 11:00-15:00; Fr 11:00-20:00; Sa 12:00-20:00"
+  },
+  {
+    "id": "osm-564652690",
+    "osmId": "node/564652690",
+    "slug": "k-market-4",
+    "name": "K-Market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Iso Roobertinkatu 20-22",
+    "postalCode": "00120",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1630325,
+      "lng": 24.9411461
+    },
+    "website": "https://www.k-ruoka.fi/kauppa/k-market-roba",
+    "openingHoursRaw": "Mo-Fr 07:00-22:00; Sa 09:00-21:00; Su 12:00-20:00"
+  },
+  {
+    "id": "osm-600082952",
+    "osmId": "node/600082952",
+    "slug": "savotta",
+    "name": "Savotta",
+    "venueType": "restaurant",
+    "cuisineRaw": "regional",
+    "address": "Helsinki keskusta",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1688311,
+      "lng": 24.9526324
+    },
+    "website": "http://www.asrestaurants.com/FI/ravintolat/savotta",
+    "openingHoursRaw": "Mo-Sa 12:00-23:00; Su 17:00-22:00"
+  },
+  {
+    "id": "osm-600082953",
+    "osmId": "node/600082953",
+    "slug": "tiedekahvila",
+    "name": "Tiedekahvila",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Kirkkokatu",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1708694,
+      "lng": 24.957661
+    },
+    "website": null,
+    "openingHoursRaw": "Mo 10:00-15:00; Tu-Fr 09:00-15:00"
+  },
+  {
+    "id": "osm-600082955",
+    "osmId": "node/600082955",
+    "slug": "rodolfo",
+    "name": "Rodolfo",
+    "venueType": "restaurant",
+    "cuisineRaw": "italian",
+    "address": "Kirkkokatu 5",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.171071,
+      "lng": 24.9577282
+    },
+    "website": "https://www.ravintolarodolfo.fi/",
+    "openingHoursRaw": "Mo-Th 11:00-23:00; Fr 11:00-24:00; Sa 14:00-24:00"
+  },
+  {
+    "id": "osm-600091160",
+    "osmId": "node/600091160",
+    "slug": "espresso-edge",
+    "name": "Espresso Edge",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Liisankatu 29",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1741517,
+      "lng": 24.9513411
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Th 08:30-17:00; Fr 08:30-15:00; Sa 11:00-16:00"
+  },
+  {
+    "id": "osm-600140089",
+    "osmId": "node/600140089",
+    "slug": "kellotorni",
+    "name": "Kellotorni",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Kaivokatu 1",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1710823,
+      "lng": 24.9422469
+    },
+    "website": "https://kellotorni.fi/",
+    "openingHoursRaw": "Mo-Th 10:00-24:00; Fr-Sa 10:00-02:00; Su 13:00-22:00"
+  },
+  {
+    "id": "osm-600388158",
+    "osmId": "node/600388158",
+    "slug": "daddy-greens-pizzabar",
+    "name": "Daddy Greens Pizzabar",
+    "venueType": "fast_food",
+    "cuisineRaw": "pizza",
+    "address": "Iso Roobertinkatu 26",
+    "postalCode": "00120",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1628421,
+      "lng": 24.9406193
+    },
+    "website": "https://www.daddygreens.fi/",
+    "openingHoursRaw": "Mo-Th 16:00-22:00; Fr 11:00-01:00; Sa 12:00-01:00; Su 12:00-20:00"
+  },
+  {
+    "id": "osm-600388161",
+    "osmId": "node/600388161",
+    "slug": "moshi-moshi",
+    "name": "Moshi Moshi",
+    "venueType": "restaurant",
+    "cuisineRaw": "sushi",
+    "address": "Iso Roobertinkatu 18",
+    "postalCode": "00120",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1632279,
+      "lng": 24.9417447
+    },
+    "website": "https://www.moshimoshi-restaurant.com/",
+    "openingHoursRaw": "Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa 12:00-22:00; Su 12:00-21:00"
+  },
+  {
+    "id": "osm-600394446",
+    "osmId": "node/600394446",
+    "slug": "picnic-2",
+    "name": "Picnic",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Kasarmikatu 42",
+    "postalCode": "00130",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1660145,
+      "lng": 24.9475498
+    },
+    "website": "https://www.picnic.fi",
+    "openingHoursRaw": "Mo-Fr 07:00-18:00; Sa 09:30-16:00; PH off"
+  },
+  {
+    "id": "osm-600394447",
+    "osmId": "node/600394447",
+    "slug": "ravintola-olo",
+    "name": "Ravintola Olo",
+    "venueType": "restaurant",
+    "cuisineRaw": "finedining",
+    "address": "Pohjoisesplanadi 5",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1680971,
+      "lng": 24.9548772
+    },
+    "website": "https://olo-ravintola.fi/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-600394449",
+    "osmId": "node/600394449",
+    "slug": "gillet-bar-bistro",
+    "name": "Gillet Bar & Bistro",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Kasarmikatu 23",
+    "postalCode": "00130",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.166354,
+      "lng": 24.9479134
+    },
+    "website": "https://www.gillet.fi/",
+    "openingHoursRaw": "Mo-Th 15:00-22:00; Fr-Sa 15:00-23:00"
+  },
+  {
+    "id": "osm-600394450",
+    "osmId": "node/600394450",
+    "slug": "roberts-coffee-jugend",
+    "name": "Robert’s Coffee Jugend",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1679711,
+      "lng": 24.9504496
+    },
+    "website": "https://robertscoffee.com/en/cafe/roberts-coffee-jugend/",
+    "openingHoursRaw": "Mo-Sa 10:00-19:00; Su 10:00-18:00"
+  },
+  {
+    "id": "osm-600396813",
+    "osmId": "node/600396813",
+    "slug": "pizza-express-kruununhaka",
+    "name": "Pizza Express Kruununhaka",
+    "venueType": "fast_food",
+    "cuisineRaw": "pizza",
+    "address": "Helsinki keskusta",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1721472,
+      "lng": 24.9562964
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Th 10:00-22:00; Fr 10:00-24:00; Sa 11:00-24:00; Su 11:00-22:00"
+  },
+  {
+    "id": "osm-600396815",
+    "osmId": "node/600396815",
+    "slug": "mariankatu-18",
+    "name": "Mariankatu 18",
+    "venueType": "cafe",
+    "cuisineRaw": "breakfast;lunch",
+    "address": "Mariankatu 18",
+    "postalCode": "00170",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1722411,
+      "lng": 24.9562847
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 08:00-20:00; Sa 09:00-15:00; Su 10:00-15:00"
+  },
+  {
+    "id": "osm-60246494",
+    "osmId": "node/60246494",
+    "slug": "kilim-espoo",
+    "name": "Kilim",
+    "venueType": "restaurant",
+    "cuisineRaw": "turkish",
+    "address": "Mäntyviita 2",
+    "postalCode": "02110",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1789476,
+      "lng": 24.8113197
+    },
+    "website": "https://www.kilim.fi/",
+    "openingHoursRaw": "Mo-Fr 10:30-15:00 open \"Lunch\"; Sa-Su 12:00-18:00 open \"Lunch\"; Tu-Fr 15:00-22:00; Sa 18:00-22:00; Su 18:00-21:00"
+  },
+  {
+    "id": "osm-82643237",
+    "osmId": "node/82643237",
+    "slug": "tony-s-corner-espoo",
+    "name": "Tony's Corner",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Mäntyviita 6",
+    "postalCode": "02110",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1791716,
+      "lng": 24.8124524
+    },
+    "website": "https://www.tonyscorner.fi/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-460406068",
+    "osmId": "node/460406068",
+    "slug": "ravintola-megobaro-espoo",
+    "name": "Ravintola Megobaro",
+    "venueType": "restaurant",
+    "cuisineRaw": "ukrainian;georgian",
+    "address": "Tapiontori 1",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1765948,
+      "lng": 24.8046387
+    },
+    "website": "https://www.megobaro.fi",
+    "openingHoursRaw": "Mo-Th 15:00-22:00; Fr 15:00-23:00; Sa 13:00-23:00; Su 13:00-21:00"
+  },
+  {
+    "id": "osm-553318872",
+    "osmId": "node/553318872",
+    "slug": "tapiolan-apteekki-espoo",
+    "name": "Tapiolan Apteekki",
+    "venueType": "pharmacy",
+    "cuisineRaw": "",
+    "address": "Länsituuli 7",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1757805,
+      "lng": 24.8053785
+    },
+    "website": "https://www.tapiolanapteekki.fi/",
+    "openingHoursRaw": "Mo-Fr 08:00-21:00; Sa 09:00-19:00; Su 10:00-18:00; PH 10:00-18:00"
+  },
+  {
+    "id": "osm-819023515",
+    "osmId": "node/819023515",
+    "slug": "picnic-espoo",
+    "name": "Picnic",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Länsituulentie 6",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1757102,
+      "lng": 24.8025612
+    },
+    "website": "https://www.picnic.fi",
+    "openingHoursRaw": "Mo-Fr 08:00-19:00; Sa 09:00-18:00; Su 10:00-17:00"
+  },
+  {
+    "id": "osm-819023542",
+    "osmId": "node/819023542",
+    "slug": "etola-tapiola-espoo",
+    "name": "Etola Tapiola",
+    "venueType": "home",
+    "cuisineRaw": "",
+    "address": "Merituulentie",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1750938,
+      "lng": 24.8019979
+    },
+    "website": "https://www.etola.net",
+    "openingHoursRaw": "Mo-Fr 10:00-19:00; Sa 10:00-16:00"
+  },
+  {
+    "id": "osm-970985212",
+    "osmId": "node/970985212",
+    "slug": "xin-long-espoo",
+    "name": "Xin Long",
+    "venueType": "restaurant",
+    "cuisineRaw": "chinese",
+    "address": "Tapiontori 3",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1768329,
+      "lng": 24.8035188
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:30-17:00; Sa,Su 12:00-18:00"
+  },
+  {
+    "id": "osm-1050936253",
+    "osmId": "node/1050936253",
+    "slug": "kaisan-cafe-espoo",
+    "name": "Kaisan Cafe",
+    "venueType": "cafe",
+    "cuisineRaw": "coffee_shop;cake",
+    "address": "Tapionaukio 4",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1758493,
+      "lng": 24.8044675
+    },
+    "website": "https://www.kaisancafe.com/",
+    "openingHoursRaw": "Mo-Fr 07:30-20:00; Sa 09:00-19:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-1604255867",
+    "osmId": "node/1604255867",
+    "slug": "trattoria-garden-espoo",
+    "name": "Trattoria Garden",
+    "venueType": "restaurant",
+    "cuisineRaw": "italian",
+    "address": "Tapionaukio 3",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1771755,
+      "lng": 24.8066672
+    },
+    "website": "https://www.raflaamo.fi/fi/ravintola/espoo/trattoria-garden",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-2777319135",
+    "osmId": "node/2777319135",
+    "slug": "cafe-tarina-espoo",
+    "name": "Cafe Tarina",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Länsituuli 12",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1759654,
+      "lng": 24.8043076
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 08:00-21:00; Sa 10:00-19:00; Su 10:00-18:00"
+  },
+  {
+    "id": "osm-2777319138",
+    "osmId": "node/2777319138",
+    "slug": "sand-espoo",
+    "name": "Sand",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1750185,
+      "lng": 24.8044376
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-3365636940",
+    "osmId": "node/3365636940",
+    "slug": "k-supermarket-espoo",
+    "name": "K-Supermarket",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Tapionaukio 4",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1759514,
+      "lng": 24.8050123
+    },
+    "website": "https://www.k-ruoka.fi/kauppa/k-supermarket-tapiola",
+    "openingHoursRaw": "Mo-Sa 07:00-22:00; Su 09:00-22:00"
+  },
+  {
+    "id": "osm-3719749063",
+    "osmId": "node/3719749063",
+    "slug": "mesikahvi-espoo",
+    "name": "Mesikahvi",
+    "venueType": "restaurant",
+    "cuisineRaw": "regional",
+    "address": "Kauppamiehentie 6",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1770913,
+      "lng": 24.802394
+    },
+    "website": "http://www.mesikahvi.fi",
+    "openingHoursRaw": "Mo-Fr 09:00-15:00"
+  },
+  {
+    "id": "osm-3975876029",
+    "osmId": "node/3975876029",
+    "slug": "marimekko-espoo",
+    "name": "Marimekko",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1749654,
+      "lng": 24.8044674
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-3979531053",
+    "osmId": "node/3979531053",
+    "slug": "musti-ja-mirri-espoo",
+    "name": "Musti ja Mirri",
+    "venueType": "pets",
+    "cuisineRaw": "",
+    "address": "Tapionaukio 4",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1759973,
+      "lng": 24.8044372
+    },
+    "website": "https://www.mustijamirri.fi/espoo-tapiola",
+    "openingHoursRaw": "Mo-Fr 10:00-21:00, Sa 10:00-19:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-4692561614",
+    "osmId": "node/4692561614",
+    "slug": "peura-espoo",
+    "name": "Peura",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1752453,
+      "lng": 24.8042139
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-4876402293",
+    "osmId": "node/4876402293",
+    "slug": "clas-ohlson-espoo",
+    "name": "Clas Ohlson",
+    "venueType": "home",
+    "cuisineRaw": "",
+    "address": "Länsituuli 7",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1758524,
+      "lng": 24.8058789
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-19:00; Su 11:00-18:00"
+  },
+  {
+    "id": "osm-5001100340",
+    "osmId": "node/5001100340",
+    "slug": "pizza-hut-espoo",
+    "name": "Pizza Hut",
+    "venueType": "restaurant",
+    "cuisineRaw": "pizza",
+    "address": "Länsituuli 7",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1757167,
+      "lng": 24.8049897
+    },
+    "website": "https://www.pizzahut.fi/fi/store-locator/pizza_hut_tapiola",
+    "openingHoursRaw": "Mo-Fr 10:30-21:00; Sa 11:00-21:00; Su 12:00-20:00"
+  },
+  {
+    "id": "osm-5001100345",
+    "osmId": "node/5001100345",
+    "slug": "fazer-cafe-espoo",
+    "name": "Fazer Café",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Länsituuli 7",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.175556,
+      "lng": 24.8047767
+    },
+    "website": "https://www.fazer.fi/fazer-cafe/kahvilat/fazer-cafe-ainoa-espoo/",
+    "openingHoursRaw": "Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 09:00-19:00"
+  },
+  {
+    "id": "osm-5001100346",
+    "osmId": "node/5001100346",
+    "slug": "lindex-espoo",
+    "name": "Lindex",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Länsituuli 7",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1750144,
+      "lng": 24.8048021
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-5001100347",
+    "osmId": "node/5001100347",
+    "slug": "xs-lelut-espoo",
+    "name": "XS Lelut",
+    "venueType": "toys",
+    "cuisineRaw": "",
+    "address": "Tapionaukio 4",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1750756,
+      "lng": 24.8038332
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-5001100348",
+    "osmId": "node/5001100348",
+    "slug": "robert-s-coffee-espoo",
+    "name": "Robert's Coffee",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Länsituuli 7",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1754826,
+      "lng": 24.8048411
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-5001100356",
+    "osmId": "node/5001100356",
+    "slug": "dif-doner-dizza-espoo",
+    "name": "Dif Döner & Dizza",
+    "venueType": "fast_food",
+    "cuisineRaw": "kebab;pizza",
+    "address": "Tapionaukio 4",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1753116,
+      "lng": 24.8048101
+    },
+    "website": "https://difdoner.fi/",
+    "openingHoursRaw": "Mo-Fr 10:00-21:00; Sa 11:00-21:00; Su 12:00-20:00"
+  },
+  {
+    "id": "osm-5001100357",
+    "osmId": "node/5001100357",
+    "slug": "subway-espoo",
+    "name": "Subway",
+    "venueType": "fast_food",
+    "cuisineRaw": "sandwich",
+    "address": "Länsituuli 7",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1755913,
+      "lng": 24.8046935
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:00-21:00; Sa 10:30-19:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-5001100365",
+    "osmId": "node/5001100365",
+    "slug": "jungle-juice-bar-espoo",
+    "name": "Jungle Juice Bar",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Tapionaukio 4",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.175812,
+      "lng": 24.8049684
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-5001100377",
+    "osmId": "node/5001100377",
+    "slug": "rituals-espoo",
+    "name": "Rituals",
+    "venueType": "beauty",
+    "cuisineRaw": "",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1748678,
+      "lng": 24.8042803
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-5649849379",
+    "osmId": "node/5649849379",
+    "slug": "anne-s-vege-espoo",
+    "name": "Anne's Vege",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Tapionaukio 4",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.175677,
+      "lng": 24.804689
+    },
+    "website": "https://www.annesvege.fi/",
+    "openingHoursRaw": "Mo-Sa 11:00-19:00"
+  },
+  {
+    "id": "osm-6548809276",
+    "osmId": "node/6548809276",
+    "slug": "torikahvio-espoo",
+    "name": "Torikahvio",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1771595,
+      "lng": 24.8049852
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 07:00-14:00; Sa 08:00-13:00; Su off"
+  },
+  {
+    "id": "osm-6548887442",
+    "osmId": "node/6548887442",
+    "slug": "mount-nepal-espoo",
+    "name": "Mount Nepal",
+    "venueType": "restaurant",
+    "cuisineRaw": "nepalese",
+    "address": "Kaupinkalliontie 7",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1779128,
+      "lng": 24.8023043
+    },
+    "website": "https://mountnepal.fi/",
+    "openingHoursRaw": "Mo-Fr 10:30-22:00; Sa,Su 12:00-22:00"
+  },
+  {
+    "id": "osm-6639805373",
+    "osmId": "node/6639805373",
+    "slug": "kahvila-hile-espoo",
+    "name": "Kahvila Hile",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Kirkkopolku 1",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1773921,
+      "lng": 24.8056209
+    },
+    "website": "http://kahvilahile.com/",
+    "openingHoursRaw": "Mo-Fr 14:30-20:30; Sa,Su 10:00-18:30"
+  },
+  {
+    "id": "osm-6896301402",
+    "osmId": "node/6896301402",
+    "slug": "burger-king-espoo",
+    "name": "Burger King",
+    "venueType": "fast_food",
+    "cuisineRaw": "burger",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1753899,
+      "lng": 24.8043413
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-6896301405",
+    "osmId": "node/6896301405",
+    "slug": "k-market-espoo",
+    "name": "K-Market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1751851,
+      "lng": 24.8042917
+    },
+    "website": "https://www.k-ruoka.fi/kauppa/k-market-ainoa",
+    "openingHoursRaw": "Mo-Fr 06:30-22:00; Sa 08:00-20:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6896301407",
+    "osmId": "node/6896301407",
+    "slug": "polarn-o-pyret-espoo",
+    "name": "Polarn O. Pyret",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1751441,
+      "lng": 24.8042985
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-6896301409",
+    "osmId": "node/6896301409",
+    "slug": "kidia-second-hand-ainoa-espoo",
+    "name": "Kidia second hand Ainoa",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Länsituuli 5",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.174846,
+      "lng": 24.8036627
+    },
+    "website": "https://www.kidia.fi/ainoa/",
+    "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6896301410",
+    "osmId": "node/6896301410",
+    "slug": "fiilinki-espoo",
+    "name": "Fiilinki",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1749397,
+      "lng": 24.8029627
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-6896301411",
+    "osmId": "node/6896301411",
+    "slug": "espresso-house-espoo",
+    "name": "Espresso House",
+    "venueType": "cafe",
+    "cuisineRaw": "coffee_shop",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1746835,
+      "lng": 24.8038143
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-6896301412",
+    "osmId": "node/6896301412",
+    "slug": "classic-pizza-restaurant-espoo",
+    "name": "Classic Pizza Restaurant",
+    "venueType": "restaurant",
+    "cuisineRaw": "pizza",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.175558,
+      "lng": 24.8040503
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-6896301415",
+    "osmId": "node/6896301415",
+    "slug": "emotion-ainoa-espoo",
+    "name": "Emotion Ainoa",
+    "venueType": "beauty",
+    "cuisineRaw": "",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1753839,
+      "lng": 24.8042676
+    },
+    "website": "https://hok-elanto.fi/toimipaikat/emotion-ainoa/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-6896301416",
+    "osmId": "node/6896301416",
+    "slug": "annabella-espoo",
+    "name": "Annabella",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1753045,
+      "lng": 24.8042501
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-6896301417",
+    "osmId": "node/6896301417",
+    "slug": "kicks-espoo",
+    "name": "KICKS",
+    "venueType": "beauty",
+    "cuisineRaw": "",
+    "address": "Länsituuli 5",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1750484,
+      "lng": 24.8046337
+    },
+    "website": "https://www.kicks.fi/myymalat/espoo-ainoa",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-6896301419",
+    "osmId": "node/6896301419",
+    "slug": "wukong-espoo",
+    "name": "Wukong",
+    "venueType": "restaurant",
+    "cuisineRaw": "japanese",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1746749,
+      "lng": 24.8036131
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-6896301420",
+    "osmId": "node/6896301420",
+    "slug": "friends-brgrs-espoo",
+    "name": "Friends & Brgrs",
+    "venueType": "fast_food",
+    "cuisineRaw": "burger",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1754366,
+      "lng": 24.8044057
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-6896301421",
+    "osmId": "node/6896301421",
+    "slug": "deliberi-tapiola-espoo",
+    "name": "Deliberi Tapiola",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.175604,
+      "lng": 24.8042944
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-6896301422",
+    "osmId": "node/6896301422",
+    "slug": "momotoko-espoo",
+    "name": "Momotoko",
+    "venueType": "restaurant",
+    "cuisineRaw": "japanese;noodle",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1753612,
+      "lng": 24.804163
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-6896301423",
+    "osmId": "node/6896301423",
+    "slug": "street-canteen-ainoa-espoo",
+    "name": "Street Canteen Ainoa",
+    "venueType": "restaurant",
+    "cuisineRaw": "malaysian",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1753459,
+      "lng": 24.8040181
+    },
+    "website": "https://www.streetcanteen.fi/",
+    "openingHoursRaw": "Mo-Fr 11:00-21:00; Sa 11:30-21:00; Su 12:00-19:00"
+  },
+  {
+    "id": "osm-6896301424",
+    "osmId": "node/6896301424",
+    "slug": "biang-espoo",
+    "name": "Biang!",
+    "venueType": "restaurant",
+    "cuisineRaw": "chinese",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1753912,
+      "lng": 24.8038062
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-6896301425",
+    "osmId": "node/6896301425",
+    "slug": "guido-s-trattoria-espoo",
+    "name": "Guido's Trattoria",
+    "venueType": "restaurant",
+    "cuisineRaw": "pizza;pasta;italian",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1754606,
+      "lng": 24.8037834
+    },
+    "website": "https://guidos.fi/tapiola/",
+    "openingHoursRaw": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6896301426",
+    "osmId": "node/6896301426",
+    "slug": "bistro-o-mat-espoo",
+    "name": "Bistro O Mat",
+    "venueType": "restaurant",
+    "cuisineRaw": "nordic;french",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1754893,
+      "lng": 24.8036225
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-6897698766",
+    "osmId": "node/6897698766",
+    "slug": "h-m-espoo",
+    "name": "H&M",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Tapionaukio 4",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1754354,
+      "lng": 24.8041494
+    },
+    "website": "https://www.hm.com/",
+    "openingHoursRaw": "Mo-Fr 10:00-21:00; Sa 10:00-19:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6897698767",
+    "osmId": "node/6897698767",
+    "slug": "makaronitehdas-espoo",
+    "name": "Makaronitehdas",
+    "venueType": "restaurant",
+    "cuisineRaw": "pasta",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1755512,
+      "lng": 24.804363
+    },
+    "website": "https://makaronitehdas.fi",
+    "openingHoursRaw": "Mo-Th 11:00-20:00; Fr 11:00-20:30; Sa 11:00-20:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6897698770",
+    "osmId": "node/6897698770",
+    "slug": "little-bouquet-factory-espoo",
+    "name": "Little Bouquet Factory",
+    "venueType": "flowers",
+    "cuisineRaw": "",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1756276,
+      "lng": 24.8048377
+    },
+    "website": "https://www.littlebouquetfactory.fi/",
+    "openingHoursRaw": "Mo-Fr 09:00-20:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6897698778",
+    "osmId": "node/6897698778",
+    "slug": "voglia-r-collection-espoo",
+    "name": "Voglia & R-Collection",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1749666,
+      "lng": 24.804259
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-8655999397",
+    "osmId": "node/8655999397",
+    "slug": "hesburger-espoo",
+    "name": "Hesburger",
+    "venueType": "fast_food",
+    "cuisineRaw": "burger",
+    "address": "Länsituuli 10",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1757793,
+      "lng": 24.8036107
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Sa 10:00-23:00; Su 11:00-23:00"
+  },
+  {
+    "id": "osm-8655999399",
+    "osmId": "node/8655999399",
+    "slug": "mount-nepal-espoo-2",
+    "name": "Mount Nepal",
+    "venueType": "restaurant",
+    "cuisineRaw": "nepalese",
+    "address": "Länsituuli 10",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.176044,
+      "lng": 24.8033492
+    },
+    "website": "https://www.mountnepal.fi/",
+    "openingHoursRaw": "Mo-Fr 10:30-21:00; Sa,Su 12:00-21:00"
+  },
+  {
+    "id": "osm-8655999400",
+    "osmId": "node/8655999400",
+    "slug": "beef-grill-espoo",
+    "name": "Beef & Grill",
+    "venueType": "restaurant",
+    "cuisineRaw": "steak_house",
+    "address": "Länsituuli 10",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1759327,
+      "lng": 24.8033975
+    },
+    "website": "https://beefandgrill.fi/",
+    "openingHoursRaw": "Mo-Su 10:00-20:00; Sa 11:00-19:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-8655999401",
+    "osmId": "node/8655999401",
+    "slug": "kimchi-bbq-tapiola-espoo",
+    "name": "Kimchi BBQ Tapiola",
+    "venueType": "restaurant",
+    "cuisineRaw": "korean;sushi",
+    "address": "Länsituuli 10",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1758373,
+      "lng": 24.8034994
+    },
+    "website": "https://www.kimchibbq.fi",
+    "openingHoursRaw": "Mo-Th 10:30-15:00,16:00-21:00; Fr 10:30-15:00,16:00-22:00; Sa 11:00-22:00; Su 12:00-22:00"
+  },
+  {
+    "id": "osm-9287504035",
+    "osmId": "node/9287504035",
+    "slug": "more-tea-espoo",
+    "name": "More Tea",
+    "venueType": "cafe",
+    "cuisineRaw": "bubble_tea;jianbing",
+    "address": "Länsituuli 10",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1760412,
+      "lng": 24.8036193
+    },
+    "website": "https://www.moretea.fi",
+    "openingHoursRaw": "Mo-Fr 12:00-20:00; Sa 12:00-19:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-9630928946",
+    "osmId": "node/9630928946",
+    "slug": "korea-bowl-espoo",
+    "name": "Korea Bowl",
+    "venueType": "fast_food",
+    "cuisineRaw": "asian",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1755011,
+      "lng": 24.8045833
+    },
+    "website": "https://bunit.fi",
+    "openingHoursRaw": "Mo-Sa 11:00-20:30"
+  },
+  {
+    "id": "osm-9685594739",
+    "osmId": "node/9685594739",
+    "slug": "sushi-art-espoo",
+    "name": "Sushi Art",
+    "venueType": "restaurant",
+    "cuisineRaw": "sushi",
+    "address": "Mäntyviita 6",
+    "postalCode": "02110",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1792229,
+      "lng": 24.8126703
+    },
+    "website": "https://www.sushiart.fi",
+    "openingHoursRaw": "Mo-Fr 11:00-21:00; Sa 12:00-21:00; Su 12:00-19:30"
+  },
+  {
+    "id": "osm-9985918916",
+    "osmId": "node/9985918916",
+    "slug": "super-bowl-espoo",
+    "name": "Super Bowl",
+    "venueType": "fast_food",
+    "cuisineRaw": "bowl",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1754476,
+      "lng": 24.8046076
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:30-21:00; Sa 11:00-19:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-10216495322",
+    "osmId": "node/10216495322",
+    "slug": "joe-the-juice-espoo",
+    "name": "Joe & The Juice",
+    "venueType": "cafe",
+    "cuisineRaw": "coffee_shop",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1751102,
+      "lng": 24.8044121
+    },
+    "website": "https://orders.joejuice.com/store/cc676940-85ad-4136-ad31-7f38b5b98d69",
+    "openingHoursRaw": "Mo-Fr 07:30-20:00; Sa 09:00-19:00; Su 10:00-18:00"
+  },
+  {
+    "id": "osm-10304534820",
+    "osmId": "node/10304534820",
+    "slug": "ravintola-goat-espoo",
+    "name": "Ravintola GOAT",
+    "venueType": "fast_food",
+    "cuisineRaw": "pizza;tacos;burger",
+    "address": "Länsituuli 12",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1758924,
+      "lng": 24.8049324
+    },
+    "website": "http://www.restaurantgoat.com",
+    "openingHoursRaw": "Mo-We 11:00-20:00; Th-Sa 11:00-23:00; Su 12:00-20:00"
+  },
+  {
+    "id": "osm-10918195937",
+    "osmId": "node/10918195937",
+    "slug": "bypias-espoo-ainoa-espoo",
+    "name": "Bypias Espoo Ainoa",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1755597,
+      "lng": 24.8046977
+    },
+    "website": "https://www.bypias.com/pages/bypias-espoo-ainoa",
+    "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-10923352640",
+    "osmId": "node/10923352640",
+    "slug": "aino-apteekki-espoo",
+    "name": "Aino Apteekki",
+    "venueType": "pharmacy",
+    "cuisineRaw": "",
+    "address": "Länsituuli 5",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1761227,
+      "lng": 24.8049555
+    },
+    "website": "https://www.ainoapteekki.fi",
+    "openingHoursRaw": "Mo-Fr 08:30-20:00; Sa 10:00-19:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-11081411036",
+    "osmId": "node/11081411036",
+    "slug": "s-market-espoo",
+    "name": "S-market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Länsituuli 7",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1756005,
+      "lng": 24.8053926
+    },
+    "website": "https://www.s-kaupat.fi/myymala/s-market-tapiola/726499904",
+    "openingHoursRaw": "Mo-Sa 07:00-22:00; Su 09:00-22:00"
+  },
+  {
+    "id": "osm-11957836233",
+    "osmId": "node/11957836233",
+    "slug": "yeppo-soonsoo-espoo",
+    "name": "Yeppo & Soonsoo",
+    "venueType": "beauty",
+    "cuisineRaw": "",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1752024,
+      "lng": 24.8042005
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-12000127170",
+    "osmId": "node/12000127170",
+    "slug": "bloom-espoo",
+    "name": "Bloom",
+    "venueType": "flowers",
+    "cuisineRaw": "",
+    "address": "Espoo keskusta",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1757983,
+      "lng": 24.8037332
+    },
+    "website": "https://ekukka.fi/wp2/kukkakaupat/espoo/flowerhouse/",
+    "openingHoursRaw": "Mo-Fr 11:00-19:00; Sa 11:00-16:00"
+  },
+  {
+    "id": "osm-12052510445",
+    "osmId": "node/12052510445",
+    "slug": "tapiolan-klubi-espoo",
+    "name": "Tapiolan Klubi",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Sammonsilta 8",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.174486,
+      "lng": 24.8016873
+    },
+    "website": "https://www.tapiolanklubi.fi",
+    "openingHoursRaw": "Mo 11:00-15:00; Tu-Th 11:00-22:00; Fr 11:00-01:00; Sa 12:00-01:00"
+  },
+  {
+    "id": "osm-12710224533",
+    "osmId": "node/12710224533",
+    "slug": "chang-khao-espoo",
+    "name": "Chang Khao",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Mäntyviita 6",
+    "postalCode": "02100",
+    "city": "Espoo",
+    "coordinates": {
+      "lat": 60.1792723,
+      "lng": 24.8128421
+    },
+    "website": "http://changkhao-thai.fi",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-139583177",
+    "osmId": "node/139583177",
+    "slug": "sticky-wingers-tampere",
+    "name": "Sticky Wingers",
+    "venueType": "restaurant",
+    "cuisineRaw": "american",
+    "address": "Tuomiokirkonkatu 17",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4979765,
+      "lng": 23.7704559
+    },
+    "website": "https://www.stickywingers.fi/",
+    "openingHoursRaw": "Mo-Th 16:00-22:00; Fr 16:00-00:00; Sa 14:00-00:00; Su 14:00-22:00"
+  },
+  {
+    "id": "osm-139588058",
+    "osmId": "node/139588058",
+    "slug": "ristorante-roma-tampere",
+    "name": "Ristorante Roma",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Otavalankatu 3",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4963927,
+      "lng": 23.7685057
+    },
+    "website": "https://ristoranteroma.fi/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-139594283",
+    "osmId": "node/139594283",
+    "slug": "mcdonald-s-tampere",
+    "name": "McDonald's",
+    "venueType": "fast_food",
+    "cuisineRaw": "burger",
+    "address": "Hämeenkatu 5",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4982277,
+      "lng": 23.7698485
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Su 00:00-24:00"
+  },
+  {
+    "id": "osm-149186166",
+    "osmId": "node/149186166",
+    "slug": "panimoravintola-plevna-tampere",
+    "name": "Panimoravintola Plevna",
+    "venueType": "restaurant",
+    "cuisineRaw": "german;burger",
+    "address": "Itäinenkatu 8",
+    "postalCode": "33210",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.5008409,
+      "lng": 23.7585109
+    },
+    "website": "https://plevna.fi/",
+    "openingHoursRaw": "Mo 11:00 - 24:00; Tu-Th 11:00 - 01:00; Fr - Sa 11:00 - 02:00; Su 12:00 - 24:00"
+  },
+  {
+    "id": "osm-244139492",
+    "osmId": "node/244139492",
+    "slug": "harald-tampere",
+    "name": "Harald",
+    "venueType": "restaurant",
+    "cuisineRaw": "seafood",
+    "address": "Tampere keskusta",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4972726,
+      "lng": 23.7570094
+    },
+    "website": "https://ravintolaharald.fi/tampere",
+    "openingHoursRaw": "Mo-Fr 11:00-23:00; Sa 12:00-23:00; Su 14:00-22:00"
+  },
+  {
+    "id": "osm-246771586",
+    "osmId": "node/246771586",
+    "slug": "punjab-kebab-tampere",
+    "name": "Punjab Kebab",
+    "venueType": "fast_food",
+    "cuisineRaw": "kebab",
+    "address": "Kirkkokatu 10",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4962687,
+      "lng": 23.7611415
+    },
+    "website": "https://www.punjabkebab.fi/",
+    "openingHoursRaw": "Mo-Sa 10:00-24:00; Mo,Th 00:00-01:00; Fr-Su 00:00-04:00; Su 11:00-24:00"
+  },
+  {
+    "id": "osm-293393367",
+    "osmId": "node/293393367",
+    "slug": "hesburger-tampere",
+    "name": "Hesburger",
+    "venueType": "fast_food",
+    "cuisineRaw": "burger",
+    "address": "Keskustori 5",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4971726,
+      "lng": 23.7613208
+    },
+    "website": "https://www.hesburger.fi/ravintolat?tid=289",
+    "openingHoursRaw": "Mo-Th 10:00-04:00, Fr 10:00-24:00, Sa,Su 00:00-24:00"
+  },
+  {
+    "id": "osm-480572942",
+    "osmId": "node/480572942",
+    "slug": "subway-tampere",
+    "name": "Subway",
+    "venueType": "fast_food",
+    "cuisineRaw": "sandwich",
+    "address": "Näsilinnankatu 29",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4967747,
+      "lng": 23.7552227
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-533711728",
+    "osmId": "node/533711728",
+    "slug": "kahvila-runo-tampere",
+    "name": "Kahvila Runo",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Ojakatu 3",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.5010818,
+      "lng": 23.7673319
+    },
+    "website": "https://kahvilaruno.fi/",
+    "openingHoursRaw": "Mo-Fr 09:00-20:00; Su 10:00-20:00; Sa 09:00-19:00"
+  },
+  {
+    "id": "osm-534070277",
+    "osmId": "node/534070277",
+    "slug": "bistro-venla-tampere",
+    "name": "Bistro Venla",
+    "venueType": "restaurant",
+    "cuisineRaw": "salad",
+    "address": "Kauppakatu 6",
+    "postalCode": "33210",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4982904,
+      "lng": 23.7577389
+    },
+    "website": "https://bistro-venla.com/",
+    "openingHoursRaw": "Mo 09:30-19:00, Tu-Fr 09:30-20:00; Sa 10:30-19:00; Sa 12:00-16:00"
+  },
+  {
+    "id": "osm-534071094",
+    "osmId": "node/534071094",
+    "slug": "kekale-tampere",
+    "name": "Kekäle",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Hatanpään valtatie 1",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.495259,
+      "lng": 23.7678371
+    },
+    "website": "https://www.kekale.fi/",
+    "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-18:00, Su 12:00-18:00"
+  },
+  {
+    "id": "osm-570087989",
+    "osmId": "node/570087989",
+    "slug": "go-go-pizza-tampere",
+    "name": "Go Go Pizza",
+    "venueType": "restaurant",
+    "cuisineRaw": "pizza",
+    "address": "Satamakatu 5",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4948357,
+      "lng": 23.7561182
+    },
+    "website": "https://gogo-pizza.fi/",
+    "openingHoursRaw": "Tu-Th 11:00-20:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 11:00-21:00"
+  },
+  {
+    "id": "osm-570088003",
+    "osmId": "node/570088003",
+    "slug": "ravinteli-huber-tampere",
+    "name": "Ravinteli Huber",
+    "venueType": "restaurant",
+    "cuisineRaw": "beef",
+    "address": "Aleksis Kiven katu 13",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4964317,
+      "lng": 23.7604592
+    },
+    "website": "https://www.ravintelihuber.fi/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-572025330",
+    "osmId": "node/572025330",
+    "slug": "galata-kebab-house-tampere",
+    "name": "Galata Kebab House",
+    "venueType": "restaurant",
+    "cuisineRaw": "kebab",
+    "address": "Tampere keskusta",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4961199,
+      "lng": 23.7556681
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-572025335",
+    "osmId": "node/572025335",
+    "slug": "tiiliholvi-tampere",
+    "name": "Tiiliholvi",
+    "venueType": "restaurant",
+    "cuisineRaw": "international",
+    "address": "Kauppakatu 10",
+    "postalCode": "33210",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4981671,
+      "lng": 23.7555725
+    },
+    "website": "https://tiiliholvi.fi/",
+    "openingHoursRaw": "Mo-Fr 11:00-15:00,17:00-24:00; Sa 17:00-24:00"
+  },
+  {
+    "id": "osm-611053255",
+    "osmId": "node/611053255",
+    "slug": "finlaysonin-palatsi-tampere",
+    "name": "Finlaysonin Palatsi",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Kuninkaankatu 1",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.5028589,
+      "lng": 23.756479
+    },
+    "website": "https://finlaysoninpalatsi.com/",
+    "openingHoursRaw": "\"on request; in summer, the terrace is open each day\""
+  },
+  {
+    "id": "osm-627933213",
+    "osmId": "node/627933213",
+    "slug": "nanda-devi-tampere",
+    "name": "Nanda Devi",
+    "venueType": "restaurant",
+    "cuisineRaw": "indian",
+    "address": "Näsilinnankatu 17",
+    "postalCode": "33210",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4996466,
+      "lng": 23.7542768
+    },
+    "website": "https://nandadevi.fi/",
+    "openingHoursRaw": "Mo-Th 11:00-22:00, Fr 11:00-23:00, Sa 12:00-23:00, Su 12:00-22:00"
+  },
+  {
+    "id": "osm-679204834",
+    "osmId": "node/679204834",
+    "slug": "kiinan-tahti-tampere",
+    "name": "Kiinan Tähti",
+    "venueType": "fast_food",
+    "cuisineRaw": "chinese",
+    "address": "Hallituskatu 15",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4961062,
+      "lng": 23.7548413
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Th 11:00-20:00; Fr 11:00-21:00; Sa 12:00-21:00; Su 12:00-20:00"
+  },
+  {
+    "id": "osm-693268340",
+    "osmId": "node/693268340",
+    "slug": "broor-tampere",
+    "name": "Broor",
+    "venueType": "restaurant",
+    "cuisineRaw": "regional;international",
+    "address": "Hatanpään valtatie 12",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.494304,
+      "lng": 23.7703922
+    },
+    "website": "https://www.broor.fi/",
+    "openingHoursRaw": "Tu-Th 16:00-23:00; Fr 15:00-24:00; Sa 14:00-24:00; Su-Mo off"
+  },
+  {
+    "id": "osm-774502323",
+    "osmId": "node/774502323",
+    "slug": "selvi-tampere",
+    "name": "Selvi",
+    "venueType": "fast_food",
+    "cuisineRaw": "pizza;kebab;chicken",
+    "address": "Hämeenkatu 14",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4983277,
+      "lng": 23.7666216
+    },
+    "website": "https://selvipizzeria.fi/",
+    "openingHoursRaw": "Mo-Su 17:00-05:00"
+  },
+  {
+    "id": "osm-826055771",
+    "osmId": "node/826055771",
+    "slug": "k-supermarket-tampere",
+    "name": "K-Supermarket",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Kuninkaankatu 14-16",
+    "postalCode": "33210",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4993861,
+      "lng": 23.75606
+    },
+    "website": "https://www.k-ruoka.fi/kauppa/k-supermarket-kuninkaankulma",
+    "openingHoursRaw": "Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 10:00-22:00"
+  },
+  {
+    "id": "osm-846469862",
+    "osmId": "node/846469862",
+    "slug": "karalis-tampere",
+    "name": "Karalis",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Kuninkaankatu 15",
+    "postalCode": "33210",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4995823,
+      "lng": 23.7566905
+    },
+    "website": "https://karalis.fi/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-846469937",
+    "osmId": "node/846469937",
+    "slug": "yliopiston-apteekki-tampere",
+    "name": "Yliopiston Apteekki",
+    "venueType": "pharmacy",
+    "cuisineRaw": "",
+    "address": "Hämeenkatu 16",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4977432,
+      "lng": 23.7587994
+    },
+    "website": "https://www.yliopistonapteekki.fi/",
+    "openingHoursRaw": "Mo-Su 08:00-23:00"
+  },
+  {
+    "id": "osm-849123010",
+    "osmId": "node/849123010",
+    "slug": "k-market-tampere",
+    "name": "K-Market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Satamakatu 8",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.495047,
+      "lng": 23.7553548
+    },
+    "website": "https://www.k-ruoka.fi/kauppa/k-market-satamakatu",
+    "openingHoursRaw": "Mo-Fr 06:30-22:00; Sa 07:00-21:00; Su 09:00-21:00"
+  },
+  {
+    "id": "osm-850325753",
+    "osmId": "node/850325753",
+    "slug": "ruohonjuuri-tampere",
+    "name": "Ruohonjuuri",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Hämeenkatu 15",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4977051,
+      "lng": 23.7626017
+    },
+    "website": "https://www.ruohonjuuri.fi/pages/ruohonjuuri-tampere",
+    "openingHoursRaw": "Mo-Fr 09:00-19:00; Sa 10:00-18:00; Su 12:00-16:00"
+  },
+  {
+    "id": "osm-850325856",
+    "osmId": "node/850325856",
+    "slug": "kaffila-tampere",
+    "name": "Kaffila",
+    "venueType": "cafe",
+    "cuisineRaw": "coffee_shop",
+    "address": "Aleksis Kiven katu 11",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4967154,
+      "lng": 23.7603381
+    },
+    "website": null,
+    "openingHoursRaw": "Tu-Fr 10:00-18:00; Sa 12:00-18:00"
+  },
+  {
+    "id": "osm-867611848",
+    "osmId": "node/867611848",
+    "slug": "aloha-ramen-tampere",
+    "name": "Aloha Ramen",
+    "venueType": "restaurant",
+    "cuisineRaw": "ramen",
+    "address": "Tuomiokirkonkatu 40",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4959395,
+      "lng": 23.7706282
+    },
+    "website": "https://aloharamentampere.com/",
+    "openingHoursRaw": "Mo-Th 10:30-20:00; Fr 10:30-21:00; Sa 13:00-21:00; Su 13:00-20:00"
+  },
+  {
+    "id": "osm-872093166",
+    "osmId": "node/872093166",
+    "slug": "cake-house-cafe-tampere",
+    "name": "Cake House Café",
+    "venueType": "cafe",
+    "cuisineRaw": "coffee_shop",
+    "address": "Keskustori 1",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4973813,
+      "lng": 23.7619783
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:00-19:00; Sa,Su 11:00-19:00"
+  },
+  {
+    "id": "osm-896600378",
+    "osmId": "node/896600378",
+    "slug": "pancho-villa-tampere",
+    "name": "Pancho Villa",
+    "venueType": "restaurant",
+    "cuisineRaw": "mexican",
+    "address": "Hämeenkatu 7",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4981547,
+      "lng": 23.7693143
+    },
+    "website": "https://panchovilla.fi/ravintolat/tampere-hameenkatu-7",
+    "openingHoursRaw": "Mo-Th 11:00-22:00, Fr 11:00-23:00, Sa 12:00-23:00, Su 12:00-21:00"
+  },
+  {
+    "id": "osm-896600381",
+    "osmId": "node/896600381",
+    "slug": "kotipizza-tampere",
+    "name": "Kotipizza",
+    "venueType": "fast_food",
+    "cuisineRaw": "pizza",
+    "address": "Aleksanterinkatu 29B",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4973601,
+      "lng": 23.7692313
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 11:00-21:00; Sa 12:00-21:00"
+  },
+  {
+    "id": "osm-896600382",
+    "osmId": "node/896600382",
+    "slug": "pizzeria-napoli-tampere",
+    "name": "Pizzeria Napoli",
+    "venueType": "restaurant",
+    "cuisineRaw": "pizza",
+    "address": "Aleksanterinkatu 31",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.497119,
+      "lng": 23.7693093
+    },
+    "website": "https://www.pizzerianapoli.fi/",
+    "openingHoursRaw": "Mo-Th 10:45-24:00; Fr 10:30-24:00; Sa 12:00-24:00; Su 12:00-24:00"
+  },
+  {
+    "id": "osm-896600871",
+    "osmId": "node/896600871",
+    "slug": "maailmankauppa-tasajako-tampere",
+    "name": "Maailmankauppa Tasajako",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Tampere keskusta",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4956343,
+      "lng": 23.7641134
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-896600877",
+    "osmId": "node/896600877",
+    "slug": "coffee-house-tampere",
+    "name": "Coffee House",
+    "venueType": "cafe",
+    "cuisineRaw": "coffee_shop",
+    "address": "Hämeenkatu 9",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4980809,
+      "lng": 23.7680475
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-964630657",
+    "osmId": "node/964630657",
+    "slug": "ravintola-etrusco-tampere",
+    "name": "Ravintola Etrusco",
+    "venueType": "restaurant",
+    "cuisineRaw": "greek",
+    "address": "Tampere keskusta",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4964741,
+      "lng": 23.7712197
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-999103908",
+    "osmId": "node/999103908",
+    "slug": "henriks-tampere",
+    "name": "Henriks",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Satamakatu 7",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4947757,
+      "lng": 23.7549376
+    },
+    "website": "https://henriks.fi/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-1003373279",
+    "osmId": "node/1003373279",
+    "slug": "ravintola-liv-tampere",
+    "name": "Ravintola LiV",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Laukontori 6b",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4956039,
+      "lng": 23.7595282
+    },
+    "website": "https://www.ravintolaliv.fi",
+    "openingHoursRaw": "We-Th 16:00-23:00; Fr-Sa 16:00-24:00"
+  },
+  {
+    "id": "osm-1014234444",
+    "osmId": "node/1014234444",
+    "slug": "taj-indian-restaurant-tampere",
+    "name": "Taj Indian Restaurant",
+    "venueType": "restaurant",
+    "cuisineRaw": "indian",
+    "address": "Itäinenkatu 11",
+    "postalCode": "33210",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.5010058,
+      "lng": 23.7595083
+    },
+    "website": "https://www.tajindianrestaurant.fi/",
+    "openingHoursRaw": "Tu-Fr 11:00-20:00; Sa, Su 12:00-20:00; Mo 11:00-15:00"
+  },
+  {
+    "id": "osm-1157603577",
+    "osmId": "node/1157603577",
+    "slug": "sitko-pizza-bar-tampere",
+    "name": "Sitko Pizza & Bar",
+    "venueType": "restaurant",
+    "cuisineRaw": "pizza",
+    "address": "Näsilinnankatu 22",
+    "postalCode": "33210",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4985828,
+      "lng": 23.7542641
+    },
+    "website": "https://sitko.pizza/",
+    "openingHoursRaw": "Mo off; Tu-Th 11:00-22:00; Fr 11:00-24:00; Sa 12:00-24:00; Su 14:00-21:00"
+  },
+  {
+    "id": "osm-1224551916",
+    "osmId": "node/1224551916",
+    "slug": "lidl-tampere",
+    "name": "Lidl",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Rautatienkatu 21",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.5000725,
+      "lng": 23.7716145
+    },
+    "website": "https://www.lidl.fi/s/fi-FI/myymaelaet/tampere/rautatienkatu-21/",
+    "openingHoursRaw": "Mo-Sa 08:00-21:00; Su 10:00-21:00"
+  },
+  {
+    "id": "osm-1411258681",
+    "osmId": "node/1411258681",
+    "slug": "gringos-locos-tampere",
+    "name": "Gringos Locos",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Tampere keskusta",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4956658,
+      "lng": 23.7635258
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-1411258684",
+    "osmId": "node/1411258684",
+    "slug": "hook-tampere-tampere",
+    "name": "Hook Tampere",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Kehräsaari 101",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4955763,
+      "lng": 23.7633944
+    },
+    "website": "https://www.ravintolahook.fi/hook-tampere/",
+    "openingHoursRaw": "Mo-Th 15:00-23:00; Fr 14:00-01:00; Sa 12:00-01:00; Su 13:00-23:00"
+  },
+  {
+    "id": "osm-1411258687",
+    "osmId": "node/1411258687",
+    "slug": "stefan-s-steakhouse-tampere",
+    "name": "Stefan's Steakhouse",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Tampere keskusta",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4956928,
+      "lng": 23.7640327
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-1416629197",
+    "osmId": "node/1416629197",
+    "slug": "vero-moda-tampere",
+    "name": "Vero Moda",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Hämeenkatu 9",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4981071,
+      "lng": 23.7683615
+    },
+    "website": "https://veromodatampere.com/",
+    "openingHoursRaw": "Mo-Fr 10:00-20:00, Sa 10:00-18:00"
+  },
+  {
+    "id": "osm-1542107412",
+    "osmId": "node/1542107412",
+    "slug": "zarillo-tampere",
+    "name": "Zarillo",
+    "venueType": "restaurant",
+    "cuisineRaw": "burger",
+    "address": "Otavalankatu 9",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4966738,
+      "lng": 23.7715198
+    },
+    "website": "https://www.zarillo.fi/ravintolat/zarillo-otavalankatu",
+    "openingHoursRaw": "Mo 11:00-21:00; Tu 10:30-23:00; We,Th 11:00-22:00; Fr 11:00-23:00; Sa 12:00-23:00; Su 12:00-20:30"
+  },
+  {
+    "id": "osm-1542113400",
+    "osmId": "node/1542113400",
+    "slug": "siipiweikot-tampere",
+    "name": "Siipiweikot",
+    "venueType": "restaurant",
+    "cuisineRaw": "regional",
+    "address": "Aleksanterinkatu 26",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4975365,
+      "lng": 23.7686552
+    },
+    "website": "https://siipiweikot.fi/ravintolat/tampere/",
+    "openingHoursRaw": "Mo-Th 14:00-22:30; Sa 12:00-23:30; Su 12:00-22:30; Fr 11:00-23:30"
+  },
+  {
+    "id": "osm-1643071554",
+    "osmId": "node/1643071554",
+    "slug": "2h-k-keittio-tampere",
+    "name": "2h+k keittiö",
+    "venueType": "restaurant",
+    "cuisineRaw": "international",
+    "address": "Aleksanterinkatu 33",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4967329,
+      "lng": 23.7692845
+    },
+    "website": "https://www.2hk.fi/",
+    "openingHoursRaw": "Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 12:00-23:00; Su 14:00-21:00"
+  },
+  {
+    "id": "osm-1835267026",
+    "osmId": "node/1835267026",
+    "slug": "ruby-fellas-tampere",
+    "name": "Ruby & Fellas",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Hämeenkatu 15",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4976246,
+      "lng": 23.7629668
+    },
+    "website": "https://rubyandfellas.fi/",
+    "openingHoursRaw": "We-Th 16:00-02:00, Fr-Sa 16:00-04:00"
+  },
+  {
+    "id": "osm-1835267060",
+    "osmId": "node/1835267060",
+    "slug": "faasai-tampere",
+    "name": "Faasai",
+    "venueType": "restaurant",
+    "cuisineRaw": "thai",
+    "address": "Koskikatu 7",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4986552,
+      "lng": 23.7658261
+    },
+    "website": "https://www.faasairavintola.fi/",
+    "openingHoursRaw": "Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 12:00-23:00; Su 12:00-22:00"
+  },
+  {
+    "id": "osm-2123207147",
+    "osmId": "node/2123207147",
+    "slug": "inez-tapas-bar-sidreria-tampere",
+    "name": "Inez Tapas Bar Sidreria",
+    "venueType": "restaurant",
+    "cuisineRaw": "spanish",
+    "address": "Pellavatehtaankatu 19",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4991629,
+      "lng": 23.7669146
+    },
+    "website": "https://www.gastropub.net/inez/",
+    "openingHoursRaw": "Tu-Th 16:00-22:00; Fr, Sa 15:00-24:00"
+  },
+  {
+    "id": "osm-2138481074",
+    "osmId": "node/2138481074",
+    "slug": "hullu-poro-tampere",
+    "name": "Hullu Poro",
+    "venueType": "restaurant",
+    "cuisineRaw": "steak_house",
+    "address": "Hatanpään valtatie 1",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4955247,
+      "lng": 23.7660562
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-2294600877",
+    "osmId": "node/2294600877",
+    "slug": "non-la-tampere",
+    "name": "Nón Lá",
+    "venueType": "restaurant",
+    "cuisineRaw": "vietnamese",
+    "address": "Lapintie 4",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.5022442,
+      "lng": 23.7648653
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Sa 10:30-20:00; Su 11:30-19:00"
+  },
+  {
+    "id": "osm-2575654905",
+    "osmId": "node/2575654905",
+    "slug": "subway-tampere-2",
+    "name": "Subway",
+    "venueType": "fast_food",
+    "cuisineRaw": "sandwich",
+    "address": "Keskustori 1",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4974886,
+      "lng": 23.7619447
+    },
+    "website": "https://www.subway.fi/fi/ravintolat/tampere/tampere-keskustori",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-2584127649",
+    "osmId": "node/2584127649",
+    "slug": "subway-tampere-3",
+    "name": "Subway",
+    "venueType": "fast_food",
+    "cuisineRaw": "sandwich",
+    "address": "Rautatienkatu 10",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.500233,
+      "lng": 23.7709515
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:00-22:00; Sa,Su 11:00-22:00"
+  },
+  {
+    "id": "osm-2935696773",
+    "osmId": "node/2935696773",
+    "slug": "social-burgerjoint-tampere",
+    "name": "Social Burgerjoint",
+    "venueType": "fast_food",
+    "cuisineRaw": "burger;american",
+    "address": "Hämeenkatu 14",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4982963,
+      "lng": 23.7665182
+    },
+    "website": "https://burgerjoint.fi",
+    "openingHoursRaw": "Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa 11:00-22:00; Su 12:00-21:30"
+  },
+  {
+    "id": "osm-2935815549",
+    "osmId": "node/2935815549",
+    "slug": "thai-laos-restaurant-tampere",
+    "name": "Thai & Laos Restaurant",
+    "venueType": "restaurant",
+    "cuisineRaw": "thai",
+    "address": "Näsilinnankatu 23",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4983798,
+      "lng": 23.7548632
+    },
+    "website": "https://www.thai-laos.fi/",
+    "openingHoursRaw": "Mo-Th 11:00-20:00; Fr 11:00-22:00; Sa 12:00-22:00"
+  },
+  {
+    "id": "osm-2935875698",
+    "osmId": "node/2935875698",
+    "slug": "panttitalon-vohvelikahvila-tampere",
+    "name": "Panttitalon vohvelikahvila",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Puutarhakatu 11",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4991834,
+      "lng": 23.7578835
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:00-20:00;Sa 11:00-19:00;Su 12:00-18:00"
+  },
+  {
+    "id": "osm-2968902704",
+    "osmId": "node/2968902704",
+    "slug": "the-everest-cuisine-tampere",
+    "name": "The Everest Cuisine",
+    "venueType": "restaurant",
+    "cuisineRaw": "nepalese",
+    "address": "Satamakatu 5",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4948558,
+      "lng": 23.7563948
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Th 10:30-21:30, Fr 10:30-22:00, Sa 12:00-22:00, Su 12:00-21:30"
+  },
+  {
+    "id": "osm-3088435679",
+    "osmId": "node/3088435679",
+    "slug": "subham-tampere",
+    "name": "Subham",
+    "venueType": "restaurant",
+    "cuisineRaw": "nepalese",
+    "address": "Rongankatu 6",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.5000821,
+      "lng": 23.768614
+    },
+    "website": "https://subham.fi",
+    "openingHoursRaw": "Tu-Fr 10:45-21:00; Sa 12:00-21:00; Su 12:00-19:00; Mo 10:45-20:30"
+  },
+  {
+    "id": "osm-3149657622",
+    "osmId": "node/3149657622",
+    "slug": "burger-king-tampere",
+    "name": "Burger King",
+    "venueType": "fast_food",
+    "cuisineRaw": "burger",
+    "address": "Hämeenkatu 6",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.498584,
+      "lng": 23.7698677
+    },
+    "website": "https://burgerking.fi/toimipiste/burger-king-hameenkatu6-tampere/",
+    "openingHoursRaw": "Mo-Th 10:00-23:00; Fr 10:00-24:00; Sa 00:00-24:00; Su 00:00-23:00"
+  },
+  {
+    "id": "osm-3295628523",
+    "osmId": "node/3295628523",
+    "slug": "lidl-tampere-2",
+    "name": "Lidl",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Hallituskatu 14",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4964715,
+      "lng": 23.7562707
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 07:00-21:00; Sa 08:00-21:00; Su 10:00-21:00"
+  },
+  {
+    "id": "osm-3385972767",
+    "osmId": "node/3385972767",
+    "slug": "thai-golden-chang-tampere",
+    "name": "Thai Golden Chang",
+    "venueType": "restaurant",
+    "cuisineRaw": "thai",
+    "address": "Hämeenkatu 29",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4970699,
+      "lng": 23.7539089
+    },
+    "website": "https://www.thaigoldenchang.fi",
+    "openingHoursRaw": "Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 13:00-20:00"
+  },
+  {
+    "id": "osm-3385994940",
+    "osmId": "node/3385994940",
+    "slug": "talon-pizza-tampere",
+    "name": "Talon Pizza",
+    "venueType": "restaurant",
+    "cuisineRaw": "pizza",
+    "address": "Hatanpään valtatie",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4968943,
+      "lng": 23.7673233
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-3385995400",
+    "osmId": "node/3385995400",
+    "slug": "amarillo-tampere",
+    "name": "Amarillo",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Hatanpään valtatie",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4963175,
+      "lng": 23.7670326
+    },
+    "website": "https://www.raflaamo.fi/fi/ravintola/tampere/amarillo-ilves-tampere/",
+    "openingHoursRaw": "Mo-Th 11:00-24:00; Fr 11:00-02:00; Sa 12:00-02:00; Su 12:00-24:00"
+  },
+  {
+    "id": "osm-3386168712",
+    "osmId": "node/3386168712",
+    "slug": "bistro-c-tampere",
+    "name": "Bistro C",
+    "venueType": "restaurant",
+    "cuisineRaw": "finedining",
+    "address": "Rautatienkatu 20",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4973572,
+      "lng": 23.7718943
+    },
+    "website": "https://www.ravintola-c.fi/",
+    "openingHoursRaw": "Mo-Th 16:00-22:00; Fr 16:00-23:00; Sa 14:00-23:00; Su off"
+  },
+  {
+    "id": "osm-3825159496",
+    "osmId": "node/3825159496",
+    "slug": "fazer-cafe-tampere-tampere",
+    "name": "Fazer Café Tampere",
+    "venueType": "cafe",
+    "cuisineRaw": "coffee_shop",
+    "address": "Hämeenkatu 15",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4977112,
+      "lng": 23.7628292
+    },
+    "website": "https://www.fazer.fi/kahvilat-ja-leipomot/fazer-cafe/kahvilat/fazer-cafe-tampere1/",
+    "openingHoursRaw": "Mo-Fr 07:30-20:00; Sa 09:00-20:00; Su 10:00-18:00"
+  },
+  {
+    "id": "osm-3829302077",
+    "osmId": "node/3829302077",
+    "slug": "turkisliike-nappari-tampere",
+    "name": "Turkisliike Nappari",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Tampere keskusta",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.498807,
+      "lng": 23.7685631
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 11:00-17:00; Sa 11:00-14:00"
+  },
+  {
+    "id": "osm-3830467631",
+    "osmId": "node/3830467631",
+    "slug": "koskikeskuksen-apteekki-tampere",
+    "name": "Koskikeskuksen apteekki",
+    "venueType": "pharmacy",
+    "cuisineRaw": "",
+    "address": "Hatanpään valtatie 1",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.495701,
+      "lng": 23.7665686
+    },
+    "website": "https://www.koskikeskuksenapteekki.fi/",
+    "openingHoursRaw": "Mo-Fr 09:00-20:00; Sa 10:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-3830467634",
+    "osmId": "node/3830467634",
+    "slug": "ensimmainen-apteekki-tampere",
+    "name": "Ensimmäinen apteekki",
+    "venueType": "pharmacy",
+    "cuisineRaw": "",
+    "address": "Kuninkaankatu 27",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4966601,
+      "lng": 23.7578286
+    },
+    "website": "https://www.ensimmainenapteekki.fi/",
+    "openingHoursRaw": "Mo-Fr 08:00-20:00; Sa 09:00-19:00; Su 11:00-18:00"
+  },
+  {
+    "id": "osm-3896296278",
+    "osmId": "node/3896296278",
+    "slug": "pala-cafe-tampere",
+    "name": "Pala Café",
+    "venueType": "cafe",
+    "cuisineRaw": "lunch;coffee_shop",
+    "address": "Itäinenkatu 9",
+    "postalCode": "33210",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.5010951,
+      "lng": 23.759322
+    },
+    "website": "https://www.palacafe.fi/",
+    "openingHoursRaw": "Mo-Fr 07:30-21:00; Sa 10:00-21:00; Su 11:00-21:00"
+  },
+  {
+    "id": "osm-3921671083",
+    "osmId": "node/3921671083",
+    "slug": "pyymaen-oma-tampere",
+    "name": "Pyymäen Oma",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Tuomiokirkonkatu 32",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4975545,
+      "lng": 23.7699986
+    },
+    "website": "https://www.pyymaen.fi/kahvilat/toimipisteet/pyymaen-oma/",
+    "openingHoursRaw": "Mo-Fr 07:00-20:00; Sa 09:00-19:00; Su 10:00-16:00"
+  },
+  {
+    "id": "osm-3921673075",
+    "osmId": "node/3921673075",
+    "slug": "ravinteli-bertha-tampere",
+    "name": "Ravinteli Bertha",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Rautatienkatu 14",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.498968,
+      "lng": 23.7713661
+    },
+    "website": "https://www.bertha.fi/",
+    "openingHoursRaw": "Tu-Th 12:00-22:00; Fr 12:00-23:00; Sa 16:00-23:00"
+  },
+  {
+    "id": "osm-3975626364",
+    "osmId": "node/3975626364",
+    "slug": "a-paristopiste-tampere",
+    "name": "A-Paristopiste",
+    "venueType": "electronics",
+    "cuisineRaw": "",
+    "address": "Rautatienkatu 12",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4994343,
+      "lng": 23.7712321
+    },
+    "website": "https://www.a-paristopiste.fi/",
+    "openingHoursRaw": "Mo-Fr 10:00-17:00; Sa 10:00-13:00"
+  },
+  {
+    "id": "osm-4031520242",
+    "osmId": "node/4031520242",
+    "slug": "punanaamio-tampere",
+    "name": "Punanaamio",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Satakunnankatu 22",
+    "postalCode": "33210",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.5006631,
+      "lng": 23.7565163
+    },
+    "website": "https://www.punanaamio.fi",
+    "openingHoursRaw": "Mo-Fr 10:00-18:00; Sa 10:00-16:00"
+  },
+  {
+    "id": "osm-4031578589",
+    "osmId": "node/4031578589",
+    "slug": "friends-brgrs-tampere",
+    "name": "Friends & Brgrs",
+    "venueType": "fast_food",
+    "cuisineRaw": "burger",
+    "address": "Hämeenkatu 17",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.497441,
+      "lng": 23.7597418
+    },
+    "website": "https://friendsandbrgrs.fi/",
+    "openingHoursRaw": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 12:00-21:00"
+  },
+  {
+    "id": "osm-4070138817",
+    "osmId": "node/4070138817",
+    "slug": "robert-s-coffee-tampere",
+    "name": "Robert's Coffee",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Tampere keskusta",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4988638,
+      "lng": 23.7697266
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 08:00-20:00; Sa 08:00-19:00; Su 11:00-18:00"
+  },
+  {
+    "id": "osm-4207050018",
+    "osmId": "node/4207050018",
+    "slug": "4-vuodenaikaa-tampere",
+    "name": "4 vuodenaikaa",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Hämeenkatu 19",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4966001,
+      "lng": 23.7587312
+    },
+    "website": "https://4vuodenaikaa.fi/",
+    "openingHoursRaw": "Mo-Sa 11:00-16:00"
+  },
+  {
+    "id": "osm-4383587393",
+    "osmId": "node/4383587393",
+    "slug": "ravintola-lilia-tampere",
+    "name": "Ravintola Lilia",
+    "venueType": "restaurant",
+    "cuisineRaw": "local",
+    "address": "Puutarhakatu 13",
+    "postalCode": "33210",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4990859,
+      "lng": 23.7569895
+    },
+    "website": "https://ravintolalilia.fi/",
+    "openingHoursRaw": "We 11:00-21:00; Mo, Tu, Th, Fr 11:00-14:00"
+  },
+  {
+    "id": "osm-4383608091",
+    "osmId": "node/4383608091",
+    "slug": "naughty-brgr-tampere",
+    "name": "Naughty BRGR",
+    "venueType": "restaurant",
+    "cuisineRaw": "burger",
+    "address": "Aleksanterinkatu 29",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4974566,
+      "lng": 23.769166
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Sa 11:00-22:00; Su 12:00-19:00"
+  },
+  {
+    "id": "osm-4383611796",
+    "osmId": "node/4383611796",
+    "slug": "lautapelikahvila-taverna-tampere",
+    "name": "Lautapelikahvila Taverna",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Rautatienkatu 10",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.5001082,
+      "lng": 23.7709958
+    },
+    "website": "https://lautapelikahvila.fi/",
+    "openingHoursRaw": "Mo 16:00-22:00; Tu-Th 15:00-23:00; Fr 15:00-01:00; Sa 13:00-01:00; Su off"
+  },
+  {
+    "id": "osm-4383621990",
+    "osmId": "node/4383621990",
+    "slug": "dining-26-tampere",
+    "name": "Dining 26",
+    "venueType": "restaurant",
+    "cuisineRaw": "mediterranean",
+    "address": "Aleksanterinkatu 26",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4973903,
+      "lng": 23.7686862
+    },
+    "website": "https://www.dining26.fi/",
+    "openingHoursRaw": "Th 16:00-23:00; Fr, Sa 15:00-23:00"
+  },
+  {
+    "id": "osm-4412682189",
+    "osmId": "node/4412682189",
+    "slug": "lie-mi-tampere",
+    "name": "Lie Mi",
+    "venueType": "restaurant",
+    "cuisineRaw": "vietnamese",
+    "address": "Hämeenkatu 14",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4982886,
+      "lng": 23.7662832
+    },
+    "website": "https://www.liemi.fi/",
+    "openingHoursRaw": "Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00"
+  },
+  {
+    "id": "osm-4513492641",
+    "osmId": "node/4513492641",
+    "slug": "viron-herkkukauppa-tampere",
+    "name": "Viron Herkkukauppa",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Hämeenpuisto 14",
+    "postalCode": "33210",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4995596,
+      "lng": 23.7520205
+    },
+    "website": "http://www.vironherkkukauppa.fi/",
+    "openingHoursRaw": "Mo-Fr 11:00-18:00; Sa 11:00-15:00"
+  },
+  {
+    "id": "osm-4563019086",
+    "osmId": "node/4563019086",
+    "slug": "uuno-tampere",
+    "name": "Uuno",
+    "venueType": "restaurant",
+    "cuisineRaw": "italian",
+    "address": "Tuomiokirkonkatu 26",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4993047,
+      "lng": 23.7695512
+    },
+    "website": "https://uunopinza.fi",
+    "openingHoursRaw": "Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-20:00"
+  },
+  {
+    "id": "osm-4590675791",
+    "osmId": "node/4590675791",
+    "slug": "ohana-grille-tampere",
+    "name": "Ohana Grille",
+    "venueType": "fast_food",
+    "cuisineRaw": "burger;breakfast",
+    "address": "Tampere keskusta",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4971905,
+      "lng": 23.7587167
+    },
+    "website": "https://www.ohanarestaurants.com/ohana-grille.html",
+    "openingHoursRaw": "Mo-Fr 10:00-18:00; Sa 10:00-16:00"
+  },
+  {
+    "id": "osm-4690188743",
+    "osmId": "node/4690188743",
+    "slug": "power-pizzeria-tampere",
+    "name": "Power Pizzeria",
+    "venueType": "restaurant",
+    "cuisineRaw": "pizza",
+    "address": "Satakunnankatu 24",
+    "postalCode": "33210",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.5005216,
+      "lng": 23.7552555
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-4736136221",
+    "osmId": "node/4736136221",
+    "slug": "masu-asian-bistro-tampere",
+    "name": "Masu Asian Bistro",
+    "venueType": "restaurant",
+    "cuisineRaw": "asian",
+    "address": "Kirkkokatu 10",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4961712,
+      "lng": 23.7611274
+    },
+    "website": "https://www.masuasianbistro.fi",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-4799181042",
+    "osmId": "node/4799181042",
+    "slug": "museoravintola-valssi-tampere",
+    "name": "Museoravintola Valssi",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Alaverstaanraitti 5",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.5028076,
+      "lng": 23.7604225
+    },
+    "website": "https://www.vapriikki.fi/ravintola/",
+    "openingHoursRaw": "Mo 11:00-14:00; Tu-Su 10:00-18:00"
+  },
+  {
+    "id": "osm-4803550121",
+    "osmId": "node/4803550121",
+    "slug": "majlen-tampere",
+    "name": "Majlen",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Rautatienkatu 24C",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4962504,
+      "lng": 23.7722728
+    },
+    "website": "https://www.majlen.fi/",
+    "openingHoursRaw": "Tu-Fr 14:00-17:00"
+  },
+  {
+    "id": "osm-4803558421",
+    "osmId": "node/4803558421",
+    "slug": "mattokulma-tampere",
+    "name": "Mattokulma",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Rautatienkatu 20",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4972395,
+      "lng": 23.7719321
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:00-17:00; Sa 10:00-14:00"
+  },
+  {
+    "id": "osm-4803620122",
+    "osmId": "node/4803620122",
+    "slug": "by-emka-clothing-store-tampere",
+    "name": "By EmKa Clothing Store",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Tuomiokirkonkatu 15",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4980397,
+      "lng": 23.7704363
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:00-18:00; Sa 10:00-16:00"
+  },
+  {
+    "id": "osm-4803788622",
+    "osmId": "node/4803788622",
+    "slug": "pure-bite-tampere",
+    "name": "Pure Bite",
+    "venueType": "restaurant",
+    "cuisineRaw": "thai;noodle",
+    "address": "Hatanpään valtatie 4",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4967108,
+      "lng": 23.7676208
+    },
+    "website": "https://purebite.fi/",
+    "openingHoursRaw": "Mo-Th 10:30-20:00; Sa 12:00-21:00; Su 12:00-18:00; Fr 10:30-21:00"
+  },
+  {
+    "id": "osm-4803788624",
+    "osmId": "node/4803788624",
+    "slug": "the-hidden-tampere",
+    "name": "Thé Hidden",
+    "venueType": "cafe",
+    "cuisineRaw": "tea",
+    "address": "Hatanpään valtatie 6",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.496337,
+      "lng": 23.7681707
+    },
+    "website": "https://thehidden.fi",
+    "openingHoursRaw": "Mo-Fr 11:00-19:00; Sa 12:00-18:00; Su 12:00-17:00"
+  },
+  {
+    "id": "osm-4803790621",
+    "osmId": "node/4803790621",
+    "slug": "koskilinnan-kahvikauppa-tampere",
+    "name": "Koskilinnan kahvikauppa",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Hatanpään valtatie 2B",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4975457,
+      "lng": 23.7661901
+    },
+    "website": "https://herkkupuoti.mycashflow.fi/",
+    "openingHoursRaw": "Mo-Fr 09:00-17:00; Sa 10:00-15:00"
+  },
+  {
+    "id": "osm-4803810321",
+    "osmId": "node/4803810321",
+    "slug": "uniikit-tampere",
+    "name": "Uniikit",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Suvantokatu 7",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4956578,
+      "lng": 23.7698665
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:30-18:00; Sa 10:00-15:00"
+  },
+  {
+    "id": "osm-4803810421",
+    "osmId": "node/4803810421",
+    "slug": "piemonte-tampere",
+    "name": "Piemonte",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Suvantokatu 9",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4956724,
+      "lng": 23.770006
+    },
+    "website": null,
+    "openingHoursRaw": "Tu-Th 11:00-15:00, 16:00-22:00; Fr 11:00-15:00, 16:00-00:00; Sa 12:00-15:00, 16:00-00:00"
+  },
+  {
+    "id": "osm-4803810521",
+    "osmId": "node/4803810521",
+    "slug": "nittaya-thai-laos-restaurant-tampere",
+    "name": "Nittaya Thai & Laos Restaurant",
+    "venueType": "restaurant",
+    "cuisineRaw": "lao;thai",
+    "address": "Aleksanterinkatu 37",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4956698,
+      "lng": 23.7697381
+    },
+    "website": null,
+    "openingHoursRaw": "Tu-Th 11:00-19:00; Fr 11:00-21:00; Sa 12:00-21:00; Su 12:00-20:00; Mo 11:00-17:00"
+  },
+  {
+    "id": "osm-4805611923",
+    "osmId": "node/4805611923",
+    "slug": "housukauppa-tampere",
+    "name": "Housukauppa",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Aleksanterinkatu 28",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4971298,
+      "lng": 23.7687551
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 09:00-19:00; Sa 09:00-16:00"
+  },
+  {
+    "id": "osm-4805625521",
+    "osmId": "node/4805625521",
+    "slug": "boneless-tampere",
+    "name": "Boneless",
+    "venueType": "fast_food",
+    "cuisineRaw": "burger",
+    "address": "Aleksanterinkatu 26",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4976259,
+      "lng": 23.7686319
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa 11:00-22:00; Su 12:00-20:00"
+  },
+  {
+    "id": "osm-4805625721",
+    "osmId": "node/4805625721",
+    "slug": "bronx-store-tampere",
+    "name": "Bronx Store",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Aleksanterinkatu 26",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.4977113,
+      "lng": 23.7686056
+    },
+    "website": "https://bronx-store-se7w.squarespace.com/etusivu?p",
+    "openingHoursRaw": "Mo-Fr 11:00-19:00; Sa 11:00-18:00; Su 12:00-16:00"
+  },
+  {
+    "id": "osm-4805634722",
+    "osmId": "node/4805634722",
+    "slug": "bar-bar-tampere",
+    "name": "Bär Bar",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Aleksanterinkatu 29B",
+    "postalCode": "33100",
+    "city": "Tampere",
+    "coordinates": {
+      "lat": 61.497392,
+      "lng": 23.7691781
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 08:00-17:00; Sa 08:00-15:00; Su 09:00-15:00"
   }
 ]

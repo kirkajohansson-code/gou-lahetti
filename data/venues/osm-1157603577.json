@@ -1,0 +1,201 @@
+{
+  "id": "osm-1157603577",
+  "slug": "sitko-pizza-bar-tampere",
+  "osmId": "node/1157603577",
+  "name": "Sitko Pizza & Bar",
+  "venueType": "restaurant",
+  "descriptionFi": "Sitko Pizza & Bar tarjoaa herkullisia italialaisia pizzoja ja rennon tunnelman Tampereen sydämessä.",
+  "descriptionEn": "Sitko Pizza & Bar offers delicious Italian pizzas and a relaxed atmosphere in the heart of Tampere.",
+  "cuisines": [
+    "pizza"
+  ],
+  "address": "Näsilinnankatu 22",
+  "postalCode": "33210",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4985828,
+    "lng": 23.7542641
+  },
+  "website": "https://sitko.pizza/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "italian restaurant interior cozy",
+  "rating": 4.4,
+  "reviewCount": 461,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo off; Tu-Th 11:00-22:00; Fr 11:00-24:00; Sa 12:00-24:00; Su 14:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "piz_001",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen tomaattikastike, mozzarella ja basilika.",
+          "descriptionEn": "Classic tomato sauce, mozzarella, and basil.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "margherita pizza basil",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_002",
+          "nameFi": "Pepperoni",
+          "nameEn": "Pepperoni",
+          "descriptionFi": "Runsas pepperoni, mozzarella ja tomaattikastike.",
+          "descriptionEn": "Generous pepperoni, mozzarella, and tomato sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emF8ZW58MHwwfHx8MTc5NjA4MzMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_003",
+          "nameFi": "Sitko Special",
+          "nameEn": "Sitko Special",
+          "descriptionFi": "Kinkku, ananas, herkkusieni ja mozzarella.",
+          "descriptionEn": "Ham, pineapple, mushroom, and mozzarella.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hawaiian pizza ham pineapple",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sal_001",
+          "nameFi": "Caesar Salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "caesar salad parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sal_002",
+          "nameFi": "Kreikkalainen Salaatti",
+          "nameEn": "Greek Salad",
+          "descriptionFi": "Fetaa, oliiveja, kurkkua, tomaattia ja punasipulia.",
+          "descriptionEn": "Feta, olives, cucumber, tomato, and red onion.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek salad feta olives",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "drk_001",
+          "nameFi": "Virvoitusjuoma",
+          "nameEn": "Soft Drink",
+          "descriptionFi": "Valitse suosikki.",
+          "descriptionEn": "Choose your favorite.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "soda can",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:39:13.464526+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,233 @@
+{
+  "id": "osm-1835267026",
+  "slug": "ruby-fellas-tampere",
+  "osmId": "node/1835267026",
+  "name": "Ruby & Fellas",
+  "venueType": "restaurant",
+  "descriptionFi": "Ruby & Fellas tarjoaa modernia ja maukasta katuruokaa Tampereen sydämessä.",
+  "descriptionEn": "Ruby & Fellas offers modern and delicious street food in the heart of Tampere.",
+  "cuisines": [
+    "Burgers",
+    "Street Food"
+  ],
+  "address": "Hämeenkatu 15",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4976246,
+    "lng": 23.7629668
+  },
+  "website": "https://rubyandfellas.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern burger restaurant interior",
+  "rating": 4.2,
+  "reviewCount": 213,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "We-Th 16:00-02:00, Fr-Sa 16:00-04:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers_category",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Ruby Classic Burger",
+          "nameEn": "Ruby Classic Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddarjuusto, salaatti, tomaatti ja erikoiskastike.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, lettuce, tomato, and special sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger with lettuce and tomato",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Fellas Spicy Chicken",
+          "nameEn": "Fellas Spicy Chicken",
+          "descriptionFi": "Rapea kanankoipi, chilimajoneesi, pikkelöity punasipuli ja coleslaw.",
+          "descriptionEn": "Crispy chicken thigh, chili mayo, pickled red onion, and coleslaw.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy spicy chicken burger",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Veggie Fellas",
+          "nameEn": "Veggie Fellas",
+          "descriptionFi": "Kasvispihvi, avokado, fetajuusto ja rucola.",
+          "descriptionEn": "Veggie patty, avocado, feta cheese, and arugula.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "veggie burger with avocado and feta",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_category",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Kultaisen rapeat ranskalaiset.",
+          "descriptionEn": "Golden crispy french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Bataattiranskalaiset",
+          "nameEn": "Sweet Potato Fries",
+          "descriptionFi": "Makeat ja herkulliset bataattiranskalaiset.",
+          "descriptionEn": "Sweet and delicious sweet potato fries.",
+          "priceCents": 590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sweet potato fries",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks_category",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Virvoitusjuoma",
+          "nameEn": "Soft Drink",
+          "descriptionFi": "Valitse suosikkisi.",
+          "descriptionEn": "Choose your favorite.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "soda can",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "drink_selection",
+              "nameFi": "Valitse maku",
+              "nameEn": "Choose flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "cola",
+                  "nameFi": "Kola",
+                  "nameEn": "Cola",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "lemon_lime",
+                  "nameFi": "Sitruuna-limonadi",
+                  "nameEn": "Lemon-lime soda",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "orange",
+                  "nameFi": "Appelsiini",
+                  "nameEn": "Orange soda",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:42:00.496307+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

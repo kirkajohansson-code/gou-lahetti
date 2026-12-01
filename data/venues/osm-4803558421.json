@@ -1,0 +1,202 @@
+{
+  "id": "osm-4803558421",
+  "slug": "mattokulma-tampere",
+  "osmId": "node/4803558421",
+  "name": "Mattokulma",
+  "venueType": "restaurant",
+  "descriptionFi": "Mattokulma tarjoaa herkullisia, kotitekoisia suomalaisia klassikoita ja täyteläisiä lounasannoksia Tampereen sydämessä.",
+  "descriptionEn": "Mattokulma offers delicious, homemade Finnish classics and hearty lunch portions in the heart of Tampere.",
+  "cuisines": [
+    "Finnish",
+    "Comfort Food"
+  ],
+  "address": "Rautatienkatu 20",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4972395,
+    "lng": 23.7719321
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy finnish restaurant interior",
+  "rating": 4.6,
+  "reviewCount": 264,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-17:00; Sa 10:00-14:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Lihapullat ja perunamuusi",
+          "nameEn": "Meatballs and Mashed Potatoes",
+          "descriptionFi": "Perinteiset suomalaiset lihapullat, pehmeä perunamuusi ja kermakastike.",
+          "descriptionEn": "Traditional Finnish meatballs served with creamy mashed potatoes and gravy.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "swedish meatballs with mashed potatoes and gravy",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Paistettu lohi ja uuniperuna",
+          "nameEn": "Pan-seared Salmon and Baked Potato",
+          "descriptionFi": "Mehevä lohifilee, uuniperuna, kermaviilikastike ja tillisalaatti.",
+          "descriptionEn": "Juicy salmon fillet, baked potato, cream sauce, and dill salad.",
+          "priceCents": 1850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared salmon with baked potato and dill sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Mattokulman burgereita",
+          "nameEn": "Mattokulma Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juusto, maustekurkut ja erikoiskastike.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, pickles, and special sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger with pickles and special sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "soups_salads",
+      "nameFi": "Keitot ja salaatit",
+      "nameEn": "Soups & Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kermainen herkkusienikeitto",
+          "nameEn": "Creamy Mushroom Soup",
+          "descriptionFi": "Tuoreista herkkusienistä valmistettu täyteläinen keitto.",
+          "descriptionEn": "Rich and creamy soup made from fresh button mushrooms.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy mushroom soup with herbs",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Sesongin salaatti",
+          "nameEn": "Seasonal Salad",
+          "descriptionFi": "Tuoreita kauden vihanneksia ja kevyttä vinaigrette-kastiketta.",
+          "descriptionEn": "Fresh seasonal vegetables with a light vinaigrette dressing.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh seasonal garden salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Leipäjuusto ja laklakastike",
+          "nameEn": "Leipäjuusto with Cloudberry Jam",
+          "descriptionFi": "Lämmin leipäjuusto ja aito pohjoismainen lakka.",
+          "descriptionEn": "Warm squeaky cheese served with authentic arctic cloudberry jam.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish leipäjuusto with cloudberry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:54:53.696263+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

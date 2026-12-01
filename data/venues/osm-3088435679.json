@@ -1,0 +1,264 @@
+{
+  "id": "osm-3088435679",
+  "slug": "subham-tampere",
+  "osmId": "node/3088435679",
+  "name": "Subham",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja nepalilaisia makuja Tampereen sydämessä.",
+  "descriptionEn": "Authentic Nepalese flavors in the heart of Tampere.",
+  "cuisines": [
+    "nepalese"
+  ],
+  "address": "Rongankatu 6",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5000821,
+    "lng": 23.768614
+  },
+  "website": "https://subham.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "nepalese momo dumpling plate",
+  "rating": 4.7,
+  "reviewCount": 192,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 10:45-21:00; Sa 12:00-21:00; Su 12:00-19:00; Mo 10:45-20:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "momo_category",
+      "nameFi": "Momo-nyytit",
+      "nameEn": "Momo Dumplings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "veg_momo",
+          "nameFi": "Kasvis-momo",
+          "nameEn": "Vegetable Momo",
+          "descriptionFi": "Höyrytettyjä tai paistettuja kasvisnyyttejä, tarjoillaan mausteisen tomaattikastikkeen kera.",
+          "descriptionEn": "Steamed or fried vegetable dumplings served with spicy tomato chutney.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nepalese vegetable momo",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_momo",
+          "nameFi": "Kana-momo",
+          "nameEn": "Chicken Momo",
+          "descriptionFi": "Mausteinen kanatäyte höyrytetyssä taikinassa. Klassikko!",
+          "descriptionEn": "Spicy chicken filling in steamed dough. A classic!",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nepalese chicken momo",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_course_category",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "chicken_curry",
+          "nameFi": "Kana-curry ja riisi",
+          "nameEn": "Chicken Curry with Rice",
+          "descriptionFi": "Mieto ja aromaattinen kana-curry, tarjoillaan basmatiriisin ja tuoreiden kasvisten kera.",
+          "descriptionEn": "Mild and aromatic chicken curry served with basmati rice and fresh vegetables.",
+          "priceCents": 1550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nepalese chicken curry rice",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lamb_curry",
+          "nameFi": "Lampaankarri ja riisi",
+          "nameEn": "Lamb Curry with Rice",
+          "descriptionFi": "Hitaasti haudutettua lammasta mausteisessa kastikkeessa.",
+          "descriptionEn": "Slow-cooked lamb in a rich, spiced sauce.",
+          "priceCents": 1790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nepalese lamb curry",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_category",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "naan_bread",
+          "nameFi": "Naan-leipä",
+          "nameEn": "Naan Bread",
+          "descriptionFi": "Tuoretta, pehmeää naan-leipää.",
+          "descriptionEn": "Fresh, soft naan bread.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh naan bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier_momo_cooking",
+      "nameFi": "Valitse valmistustapa",
+      "nameEn": "Choose cooking style",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "steamed",
+          "nameFi": "Höyrytetty",
+          "nameEn": "Steamed",
+          "descriptionFi": "Klassinen höyrytetty versio.",
+          "descriptionEn": "The classic steamed version.",
+          "priceCents": 100,
+          "vatRate": 14.0,
+          "imageSearchQuery": "steamed dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "fried",
+          "nameFi": "Paistettu",
+          "nameEn": "Fried",
+          "descriptionFi": "Rapeaksi paistettu versio.",
+          "descriptionEn": "Crispy fried version.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fried dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier_size",
+      "nameFi": "Annoskoko",
+      "nameEn": "Portion Size",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "regular",
+          "nameFi": "Normaali",
+          "nameEn": "Regular",
+          "descriptionFi": "Standard annoskoko.",
+          "descriptionEn": "Standard portion size.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nepalese food plate",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "large",
+          "nameFi": "Suuri",
+          "nameEn": "Large",
+          "descriptionFi": "Nälkäisille! Suurempi annos.",
+          "descriptionEn": "For the hungry! Larger portion.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "large nepalese food plate",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:45:27.818418+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

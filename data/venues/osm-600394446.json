@@ -1,0 +1,249 @@
+{
+  "id": "osm-600394446",
+  "slug": "picnic-2",
+  "osmId": "node/600394446",
+  "name": "Picnic",
+  "venueType": "cafe",
+  "descriptionFi": "Picnic Cafe - tuoreet aamupalat, lounaan ja herkulliset välipalat.",
+  "descriptionEn": "Picnic Cafe - fresh breakfasts, lunches, and delicious snacks.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Kasarmikatu 42",
+  "postalCode": "00130",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1660145,
+    "lng": 24.9475498
+  },
+  "website": "https://www.picnic.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior with coffee and pastries",
+  "rating": 4.4,
+  "reviewCount": 341,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-18:00; Sa 09:30-16:00; PH off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_brunch",
+      "nameFi": "Aamupala & Brunch",
+      "nameEn": "Breakfast & Brunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast_001",
+          "nameFi": "Avokadoleipä ja kananmuna",
+          "nameEn": "Avocado Toast with Egg",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadomössöä, kananmunaa ja chilihiutaleita.",
+          "descriptionEn": "Toasted sourdough bread, smashed avocado, egg, and chili flakes.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast with poached egg",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "porridge_bowl_002",
+          "nameFi": "Marjakiinto Puuro",
+          "nameEn": "Berry Bliss Porridge",
+          "descriptionFi": "Kaurapuuroa, tuoreita marjoja, hunajaa ja pähkinärouhetta.",
+          "descriptionEn": "Oatmeal topped with fresh berries, honey, and crushed nuts.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "berry oatmeal bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_salads_003",
+      "nameFi": "Lounas & Salaatit",
+      "nameEn": "Lunch & Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "caesar_salad_004",
+          "nameFi": "Picnic Caesar -salaatti",
+          "nameEn": "Picnic Caesar Salad",
+          "descriptionFi": "Romainesalaattia, rapeaa krutonkia, parmesaania ja kylmäsavukukkoa.",
+          "descriptionEn": "Romaine lettuce, crispy croutons, parmesan, and smoked chicken.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "club_sandwich_005",
+          "nameFi": "Klassinen Club Sandwich",
+          "nameEn": "Classic Club Sandwich",
+          "descriptionFi": "Kolmikerroksinen voileipä kanalla, pekonilla ja tuoreella salaatilla.",
+          "descriptionEn": "Triple-decker sandwich with chicken, bacon, and fresh lettuce.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic club sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "side_choice_001",
+              "nameFi": "Valitse lisuke",
+              "nameEn": "Choose a side",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "fries_001",
+                  "nameFi": "Ranskalaiset",
+                  "nameEn": "French Fries",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "salad_side_001",
+                  "nameFi": "Vihreä salaatti",
+                  "nameEn": "Green Salad",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks_006",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_007",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milky coffee.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte art",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_type_001",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "oat_milk_001",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat Milk",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                },
+                {
+                  "id": "soy_milk_001",
+                  "nameFi": "Soijamaito",
+                  "nameEn": "Soy Milk",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "orange_juice_008",
+          "nameFi": "Tuoremehu",
+          "nameEn": "Fresh Orange Juice",
+          "descriptionFi": "Puristettu appelsiinimehu.",
+          "descriptionEn": "Freshly squeezed orange juice.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh orange juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:49:52.999609+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

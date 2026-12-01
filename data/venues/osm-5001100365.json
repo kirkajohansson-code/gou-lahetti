@@ -1,0 +1,201 @@
+{
+  "id": "osm-5001100365",
+  "slug": "jungle-juice-bar-espoo",
+  "osmId": "node/5001100365",
+  "name": "Jungle Juice Bar",
+  "venueType": "cafe",
+  "descriptionFi": "Jungle Juice Bar on raikas ja värikäs kahvila, joka tarjoaa luonnonmukaisia smoothiet, erikoiskahvit ja terveelliset välipalat.",
+  "descriptionEn": "Jungle Juice Bar is a fresh and vibrant cafe offering natural smoothies, specialty coffees, and healthy snacks.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Tapionaukio 4",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.175812,
+    "lng": 24.8049684
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "colorful tropical cafe interior",
+  "rating": 4.5,
+  "reviewCount": 632,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "smoothies",
+      "nameFi": "Smoothiet",
+      "nameEn": "Smoothies",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "smoothie_tropical_dream",
+          "nameFi": "Trooppinen unelma",
+          "nameEn": "Tropical Dream",
+          "descriptionFi": "Mangoa, ananasta, kookosmaitoa ja tuoretta pinaattia.",
+          "descriptionEn": "Mango, pineapple, coconut milk, and fresh spinach.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "tropical mango pineapple smoothie",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "smoothie_berry_blast",
+          "nameFi": "Marjapaikka",
+          "nameEn": "Berry Blast",
+          "descriptionFi": "Mustikkaa, vadelmaa, banaania ja omenamehua.",
+          "descriptionEn": "Blueberry, raspberry, banana, and apple juice.",
+          "priceCents": 690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mixed berry smoothie",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "coffee_drinks",
+      "nameFi": "Kahvit ja juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "coffee_oat_latte",
+          "nameFi": "Kauramaito-latte",
+          "nameEn": "Oat Milk Latte",
+          "descriptionFi": "Erikoiskahvia ja täyteläistä kauramaitoa.",
+          "descriptionEn": "Specialty coffee with creamy oat milk.",
+          "priceCents": 540,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk latte art",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "drink_iced_matcha",
+          "nameFi": "Iced Matcha Latte",
+          "nameEn": "Iced Matcha Latte",
+          "descriptionFi": "Kylmä matcha-tee ja kaurajuoma.",
+          "descriptionEn": "Chilled matcha tea with oat milk.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "iced matcha latte",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "snacks",
+      "nameFi": "Välipalat",
+      "nameEn": "Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "snack_acai_bowl",
+          "nameFi": "Acai-kulho",
+          "nameEn": "Acai Bowl",
+          "descriptionFi": "Acai-marjaa, granolaa, banaania ja chia-siemeniä.",
+          "descriptionEn": "Acai berry, granola, banana, and chia seeds.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "acai bowl with granola and fruit",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "snack_avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa ja chilihiutaleita.",
+          "descriptionEn": "Toasted sourdough bread, avocado, and chili flakes.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast with chili flakes",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:58:18.976412+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

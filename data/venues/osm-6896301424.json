@@ -1,0 +1,201 @@
+{
+  "id": "osm-6896301424",
+  "slug": "biang-espoo",
+  "osmId": "node/6896301424",
+  "name": "Biang!",
+  "venueType": "restaurant",
+  "descriptionFi": "Biang! tarjoaa aitoja ja maukkaita kiinalaisia makuja Espoon sydämestä.",
+  "descriptionEn": "Biang! offers authentic and delicious Chinese flavors from the heart of Espoo.",
+  "cuisines": [
+    "chinese"
+  ],
+  "address": "Espoo keskusta",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1753912,
+    "lng": 24.8038062
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "authentic chinese noodles bowl",
+  "rating": 4.3,
+  "reviewCount": 391,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_noodles",
+      "nameFi": "Nuudelit",
+      "nameEn": "Noodles",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_biangbiang",
+          "nameFi": "Biang Biang -nuudelit",
+          "nameEn": "Biang Biang Noodles",
+          "descriptionFi": "Leveät, käsintehdyt nuudelit chiliöljyssä, valkosipulissa ja mustassa etikassa.",
+          "descriptionEn": "Wide, hand-pulled noodles in chili oil, garlic, and black vinegar.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "biang biang noodles chili oil",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_dan_dan",
+          "nameFi": "Dan Dan -nuudelit",
+          "nameEn": "Dan Dan Noodles",
+          "descriptionFi": "Mausteinen nuudeliannos jauhetulla porsaanlihalla ja seesamivoilla.",
+          "descriptionEn": "Spicy noodle dish with minced pork and sesame paste.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "dan dan noodles spicy pork",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_main_rice",
+      "nameFi": "Riisiannokset",
+      "nameEn": "Rice Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_kungpao",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Paistettua kanaa, maapähkinöitä ja kuivattua chiliä.",
+          "descriptionEn": "Stir-fried chicken with peanuts and dried chili.",
+          "priceCents": 1550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kung pao chicken rice",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_mapo",
+          "nameFi": "Mapo Tofu",
+          "nameEn": "Mapo Tofu",
+          "descriptionFi": "Tofua ja jauhettua lihaa mausteisessa Sichuanin chili kastikkeessa.",
+          "descriptionEn": "Tofu and minced meat in spicy Sichuan chili sauce.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mapo tofu spicy",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_spring_rolls",
+          "nameFi": "Kevätrullat (3 kpl)",
+          "nameEn": "Spring Rolls (3 pcs)",
+          "descriptionFi": "Rapeita kasvisrullia makean chilikastikkeen kera.",
+          "descriptionEn": "Crispy vegetable rolls served with sweet chili sauce.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_bao",
+          "nameFi": "Bao-bun",
+          "nameEn": "Bao Bun",
+          "descriptionFi": "Pehmeä höyrytetty sämpylä täytetyllä porsaanlihalla.",
+          "descriptionEn": "Soft steamed bun filled with braised pork.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pork bao bun",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:04:22.319346+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

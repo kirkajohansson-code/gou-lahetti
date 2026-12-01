@@ -1,0 +1,225 @@
+{
+  "id": "osm-896600871",
+  "slug": "maailmankauppa-tasajako-tampere",
+  "osmId": "node/896600871",
+  "name": "Maailmankauppa Tasajako",
+  "venueType": "restaurant",
+  "descriptionFi": "Maailmankauppa Tasajako tarjoaa herkullisia kotimaisia makuja ja kansainvälisiä klassikoita Tampereen sydämessä.",
+  "descriptionEn": "Maailmankauppa Tasajako offers delicious local flavors and international classics in the heart of Tampere.",
+  "cuisines": [
+    "Restaurant"
+  ],
+  "address": "Tampere keskusta",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4956343,
+    "lng": 23.7641134
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy restaurant interior Tampere",
+  "rating": 4.7,
+  "reviewCount": 475,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Tasajako-Lihapullapannu",
+          "nameEn": "Tasajako Meatball Plate",
+          "descriptionFi": "Perinteiset suomalaiset lihapullat, perunamuusi ja paistetut sipulit.",
+          "descriptionEn": "Traditional Finnish meatballs with mashed potatoes and fried onions.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "swedish meatballs with mashed potatoes and fried onions",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Jauheliha-peruna-klassikko",
+          "nameEn": "Classic Minced Meat & Potatoes",
+          "descriptionFi": "Maustettua jauhelihaa, uuniperunaa ja raikasta coleslaw-salaattia.",
+          "descriptionEn": "Seasoned minced meat, baked potato, and fresh coleslaw.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minced meat and baked potato with coleslaw",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvispannu",
+          "nameEn": "Vegetable Pan",
+          "descriptionFi": "Paistettuja sesongin kasviksia ja kermainen kastike.",
+          "descriptionEn": "Sautéed seasonal vegetables with a creamy sauce.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sautéed seasonal vegetables creamy sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads_soups",
+      "nameFi": "Salaatit ja keitot",
+      "nameEn": "Salads & Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kermainen hernekeitto",
+          "nameEn": "Creamy Pea Soup",
+          "descriptionFi": "Klassinen suomalainen hernekeitto ja rapeaa ruisleipää.",
+          "descriptionEn": "Classic Finnish pea soup served with crispy rye bread.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy pea soup rye bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Cæsar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "caesar salad parmesan croutons",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Leipäjuusto ja hillot",
+          "nameEn": "Leipäjuusto with Berries",
+          "descriptionFi": "Paistettu leipäjuusto ja erilaisia marjahilloja.",
+          "descriptionEn": "Baked squeaky cheese (leipäjuusto) with various berry jams.",
+          "priceCents": 850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish leipäjuusto berry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse hillo",
+              "nameEn": "Choose jam",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Mansikkahillo",
+                  "nameEn": "Strawberry jam",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Lakka",
+                  "nameEn": "Cloudberry jam",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:37:25.167211+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

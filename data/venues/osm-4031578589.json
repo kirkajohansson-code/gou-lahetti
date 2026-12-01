@@ -1,0 +1,202 @@
+{
+  "id": "osm-4031578589",
+  "slug": "friends-brgrs-tampere",
+  "osmId": "node/4031578589",
+  "name": "Friends & Brgrs",
+  "venueType": "fast_food",
+  "descriptionFi": "Friends & Brgrs - laadukkaat artesaanihampurilaiset ja rennon rento tunnelma Tampereen sydämessä.",
+  "descriptionEn": "Friends & Brgrs - high-quality artisan burgers and a relaxed atmosphere in the heart of Tampere.",
+  "cuisines": [
+    "burger",
+    "fast_food"
+  ],
+  "address": "Hämeenkatu 17",
+  "postalCode": "33200",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.497441,
+    "lng": 23.7597418
+  },
+  "website": "https://friendsandbrgrs.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "gourmet beef burger with melting cheese and fries on wooden table",
+  "rating": 4.5,
+  "reviewCount": 133,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Hampurilaiset",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_beef_burger",
+          "nameFi": "Classic Beef Burger",
+          "nameEn": "Classic Beef Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juustoa, salaattia, tomaattia ja erikoiskastiketta.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, lettuce, tomato and our special sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger with lettuce and tomato",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bacon_bbq_burger",
+          "nameFi": "Bacon & BBQ Burger",
+          "nameEn": "Bacon & BBQ Burger",
+          "descriptionFi": "Naudanlihapihvi, rapeaa pekonia, BBQ-kastiketta ja sipuliconfit.",
+          "descriptionEn": "Beef patty, crispy bacon, BBQ sauce and onion confit.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "bacon bbq burger with melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "veggie_burger",
+          "nameFi": "Veggie Burger",
+          "nameEn": "Veggie Burger",
+          "descriptionFi": "Kasvispihvi, avokadoa, rucolaa ja vegaanista majoneesia.",
+          "descriptionEn": "Veggie patty, avocado, arugula and vegan mayo.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "veggie burger with avocado and arugula",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "truffle_fries",
+          "nameFi": "Tryffeliperunat",
+          "nameEn": "Truffle Fries",
+          "descriptionFi": "Rapeita ranskalaisia, tryffeliöljyä ja parmesaania.",
+          "descriptionEn": "Crispy fries with truffle oil and parmesan.",
+          "priceCents": 690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "truffle parmesan fries",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "onion_rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Leivitettyjä rapeita sipulirenkaita.",
+          "descriptionEn": "Crispy battered onion rings.",
+          "priceCents": 590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1612487439058-0564e17f761b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwb25pb24lMjByaW5nc3xlbnwwfDB8fHwxNzk2MDc5OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cola",
+          "nameFi": "Cola",
+          "nameEn": "Cola",
+          "descriptionFi": "Kylmä Coca-Cola.",
+          "descriptionEn": "Chilled Coca-Cola.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of coca cola with ice",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:50:19.901037+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

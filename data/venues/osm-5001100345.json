@@ -1,0 +1,249 @@
+{
+  "id": "osm-5001100345",
+  "slug": "fazer-cafe-espoo",
+  "osmId": "node/5001100345",
+  "name": "Fazer Café",
+  "venueType": "cafe",
+  "descriptionFi": "Fazer Café tarjoaa laadukkaita leivonnaisia, herkullisia lounasannoksia ja nautinnollisia kahvihetkiä.",
+  "descriptionEn": "Fazer Café offers high-quality pastries, delicious lunch options, and delightful coffee moments.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Länsituuli 7",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.175556,
+    "lng": 24.8047767
+  },
+  "website": "https://www.fazer.fi/fazer-cafe/kahvilat/fazer-cafe-ainoa-espoo/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fazer cafe interior aesthetic",
+  "rating": 4.8,
+  "reviewCount": 224,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 09:00-19:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pastries_and_sweets",
+      "nameFi": "Leivonnaiset ja herkut",
+      "nameEn": "Pastries & Sweets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "fazer_chocolate_cake",
+          "nameFi": "Fazerin suklaakakku",
+          "nameEn": "Fazer Chocolate Cake",
+          "descriptionFi": "Kuohkea ja täyteläinen klassikkosuklaakakku.",
+          "descriptionEn": "Fluffy and rich classic chocolate cake.",
+          "priceCents": 750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fazer chocolate cake slice",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "raspberry_tart",
+          "nameFi": "Vadelmatorttu",
+          "nameEn": "Raspberry Tart",
+          "descriptionFi": "Rapea murea pohja ja raikas vadelmatäyte.",
+          "descriptionEn": "Crispy shortcrust pastry with fresh raspberry filling.",
+          "priceCents": 620,
+          "vatRate": 14.0,
+          "imageSearchQuery": "raspberry tart pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_and_savory",
+      "nameFi": "Lounas ja suolaiset",
+      "nameEn": "Lunch & Savory",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon_soup",
+          "nameFi": "Lohikeitto",
+          "nameEn": "Salmon Soup",
+          "descriptionFi": "Kermainen lohikeitto tuoreilla yrteillä.",
+          "descriptionEn": "Creamy salmon soup with fresh herbs.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy salmon soup bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "club_sandwich",
+          "nameFi": "Club-sandwich",
+          "nameEn": "Club Sandwich",
+          "descriptionFi": "Kolmikerroksinen täyteläinen sandwich kanaa ja pekonia.",
+          "descriptionEn": "Three-layered hearty sandwich with chicken and bacon.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "club sandwich gourmet",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "side_choice",
+              "nameFi": "Valitse lisuke",
+              "nameEn": "Choose a side",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "side_salad",
+                  "nameFi": "Vihreä salaatti",
+                  "nameEn": "Green salad",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "side_fries",
+                  "nameFi": "Ranskalaiset",
+                  "nameEn": "French fries",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cappuccino",
+          "nameFi": "Cappuccino",
+          "nameEn": "Cappuccino",
+          "descriptionFi": "Samettinen maitovaahto ja laadukas espresso.",
+          "descriptionEn": "Velvety milk foam and high-quality espresso.",
+          "priceCents": 480,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino coffee art",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_type",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "oat_milk",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                },
+                {
+                  "id": "soy_milk",
+                  "nameFi": "Soijamaito",
+                  "nameEn": "Soy milk",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "orange_juice",
+          "nameFi": "Appelsiinimehu",
+          "nameEn": "Orange Juice",
+          "descriptionFi": "Tuorepuristettu appelsiinimehu.",
+          "descriptionEn": "Freshly squeezed orange juice.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh orange juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:56:37.233350+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

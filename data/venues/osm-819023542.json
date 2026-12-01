@@ -1,0 +1,225 @@
+{
+  "id": "osm-819023542",
+  "slug": "etola-tapiola-espoo",
+  "osmId": "node/819023542",
+  "name": "Etola Tapiola",
+  "venueType": "home",
+  "descriptionFi": "Etola Tapiola - Kotiateriaa parhaimmillaan.",
+  "descriptionEn": "Etola Tapiola - Best home-style meals.",
+  "cuisines": [
+    "Home Cooking"
+  ],
+  "address": "Merituulentie",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1750938,
+    "lng": 24.8019979
+  },
+  "website": "https://www.etola.net",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy home kitchen food photography",
+  "rating": 4.6,
+  "reviewCount": 112,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-19:00; Sa 10:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Lihapullat ja perunamuusi",
+          "nameEn": "Meatballs with Mashed Potatoes",
+          "descriptionFi": "Perinteiset kotimaiset lihapullat, kermainen perunamuusi ja paistetut kasvikset.",
+          "descriptionEn": "Traditional homemade meatballs, creamy mashed potatoes, and sautéed vegetables.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "swedish meatballs with mashed potatoes and gravy",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Uunilohi ja kermaperuna",
+          "nameEn": "Oven-baked Salmon and Creamy Potatoes",
+          "descriptionFi": "Mehevä lohifilee uunissa, kermaperunat ja tilli.",
+          "descriptionEn": "Juicy oven-baked salmon fillet, creamy potatoes, and dill.",
+          "priceCents": 1690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "baked salmon with creamy potatoes and dill",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvispannu",
+          "nameEn": "Vegetable Pan",
+          "descriptionFi": "Paistettuja sesongin kasviksia ja kaurapohjainen kermaviilikastike.",
+          "descriptionEn": "Sautéed seasonal vegetables with an oat-based creamy sauce.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "roasted seasonal vegetables with creamy sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads_soups",
+      "nameFi": "Salaatit ja keitot",
+      "nameEn": "Salads & Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Klassinen kanasalaatti",
+          "nameEn": "Classic Chicken Salad",
+          "descriptionFi": "Tuoretta salaattia, grillattua kanaa, tomaattia ja rapeaa krutonkia.",
+          "descriptionEn": "Fresh salad greens, grilled chicken, tomato, and crunchy croutons.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled chicken salad with croutons",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Puurokeitto",
+          "nameEn": "Creamy Potato Soup",
+          "descriptionFi": "Samettinen perunakeitto ja paistettu sipuli.",
+          "descriptionEn": "Velvety potato soup with fried onions.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy potato soup with onions",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Leipäjuusto ja lakkahillo",
+          "nameEn": "Leipäjuusto with Cloudberry Jam",
+          "descriptionFi": "Paistettu leipäjuusto ja aito pohjoinen lakkahillo.",
+          "descriptionEn": "Baked squeaky cheese served with authentic northern cloudberry jam.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish leipäjuusto with cloudberry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_small",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_large",
+                  "nameFi": "Isompi annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:52:54.942997+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

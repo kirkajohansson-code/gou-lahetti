@@ -1,0 +1,256 @@
+{
+  "id": "osm-448156809",
+  "slug": "dressmann",
+  "osmId": "node/448156809",
+  "name": "Dressmann",
+  "venueType": "fashion",
+  "descriptionFi": "Dressmann Aleksanterinkatu - Tyylikkäitä vaatteita ja asusteita jokapäiväiseen käyttöön.",
+  "descriptionEn": "Dressmann Aleksanterinkatu - Stylish clothing and accessories for everyday use.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Aleksanterinkatu 13",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1690305,
+    "lng": 24.946727
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "clothing store interior fashion",
+  "rating": 4.3,
+  "reviewCount": 542,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-18:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "menswear",
+      "nameFi": "Miesten vaatteet",
+      "nameEn": "Menswear",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Basic Cotton T-Shirt",
+          "nameEn": "Basic Cotton T-Shirt",
+          "descriptionFi": "Klassinen ja mukava puuvillapaita eri väreissä.",
+          "descriptionEn": "Classic and comfortable cotton t-shirt in various colors.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "plain cotton t-shirt male",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Slim Fit Chinos",
+          "nameEn": "Slim Fit Chinos",
+          "descriptionFi": "Tyylikkäät ja istuvat chinot arkikäyttöön.",
+          "descriptionEn": "Stylish and well-fitting chinos for everyday wear.",
+          "priceCents": 3990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "men slim fit chino trousers",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Denim Jacket",
+          "nameEn": "Denim Jacket",
+          "descriptionFi": "Ajaton farkkutakki, joka sopii kaiken kanssa.",
+          "descriptionEn": "Timeless denim jacket that goes with everything.",
+          "priceCents": 4990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blue denim jacket men",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Leather Belt",
+          "nameEn": "Leather Belt",
+          "descriptionFi": "Laadukas nahkavyö mustana tai ruskeana.",
+          "descriptionEn": "High-quality leather belt in black or brown.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "men leather belt black",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_color",
+              "nameFi": "Väri",
+              "nameEn": "Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_black",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_brown",
+                  "nameFi": "Ruskea",
+                  "nameEn": "Brown",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Woolen Scarf",
+          "nameEn": "Woolen Scarf",
+          "descriptionFi": "Lämmin villahuivi kylmiä päiviä varten.",
+          "descriptionEn": "Warm woolen scarf for cold days.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "men wool scarf grey",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sale_items",
+      "nameFi": "Alennus",
+      "nameEn": "Sale",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Casual Polo Shirt",
+          "nameEn": "Casual Polo Shirt",
+          "descriptionFi": "Rentoon tyyliin sopiva pikeepaita.",
+          "descriptionEn": "Polo shirt perfect for a casual look.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "men polo shirt navy blue",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_m",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_l",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_xl",
+                  "nameFi": "XL",
+                  "nameEn": "XL",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:45:07.494749+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,241 @@
+{
+  "id": "osm-464729826",
+  "slug": "grillikioski",
+  "osmId": "node/464729826",
+  "name": "Grillikioski",
+  "venueType": "fast_food",
+  "descriptionFi": "Klassinen suomalainen grillikioski Mannerheimintien sydämessä. Nopeaa ja herkullista katuruokaa.",
+  "descriptionEn": "A classic Finnish grill kiosk in the heart of Mannerheimintie. Fast and delicious street food.",
+  "cuisines": [
+    "fast_food",
+    "burger"
+  ],
+  "address": "Mannerheimintie/Kalevankatu",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1681332,
+    "lng": 24.9407253
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "finnish street food kiosk night city",
+  "rating": 4.4,
+  "reviewCount": 158,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "burger_classic",
+          "nameFi": "Klassikkoburgeri",
+          "nameEn": "Classic Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juusto, suolakurkkua ja kastiketta.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, pickles, and sauce.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger with pickles",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "burger_special",
+          "nameFi": "Grillin erikoisburgeri",
+          "nameEn": "Grill Special Burger",
+          "descriptionFi": "Baconia, karamellisoitu sipuli, cheddar ja erikoiskastike.",
+          "descriptionEn": "Bacon, caramelized onion, cheddar, and special sauce.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "bacon cheeseburger with caramelized onions",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "fries_sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "fries_large",
+          "nameFi": "Ranskalaiset suurkina",
+          "nameEn": "Large Fries",
+          "descriptionFi": "Rapeat ranskalaiset perunat.",
+          "descriptionEn": "Crispy french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "large portion of french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "onion_rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Leivitettyjä ja rapeita sipulirenkaita.",
+          "descriptionEn": "Breaded and crispy onion rings.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1612487439058-0564e17f761b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwb25pb24lMjByaW5nc3xlbnwwfDB8fHwxNzk2MDc5OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cola_can",
+          "nameFi": "Pepsi",
+          "nameEn": "Pepsi",
+          "descriptionFi": "33cl tölkki.",
+          "descriptionEn": "33cl can.",
+          "priceCents": 290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepsi can",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "water_bottle",
+          "nameFi": "Vesi",
+          "nameEn": "Water",
+          "descriptionFi": "0.5l kivennäisvesi.",
+          "descriptionEn": "0.5l mineral water.",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "plastic water bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier_burger_toppings",
+      "nameFi": "Valitse täytteet",
+      "nameEn": "Choose toppings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_cheese",
+          "nameFi": "Lisää juustoa",
+          "nameEn": "Extra cheese",
+          "descriptionFi": "Lisää mehevyyttä.",
+          "descriptionEn": "Add more juiciness.",
+          "priceCents": 120,
+          "vatRate": 14.0,
+          "imageSearchQuery": "slice of cheddar cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "extra_bacon",
+          "nameFi": "Lisää pekonia",
+          "nameEn": "Extra bacon",
+          "descriptionFi": "Lisää rapeaa pekonia.",
+          "descriptionEn": "Add crispy bacon.",
+          "priceCents": 180,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy bacon strips",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:46:14.395575+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-3975626364",
+  "slug": "a-paristopiste-tampere",
+  "osmId": "node/3975626364",
+  "name": "A-Paristopiste",
+  "venueType": "electronics",
+  "descriptionFi": "A-Paristopiste tarjoaa laadukkaita elektroniikkatuotteita ja tarvikkeita suoraan Tampereen keskustaan.",
+  "descriptionEn": "A-Paristopiste offers high-quality electronics and accessories delivered straight to the center of Tampere.",
+  "cuisines": [
+    "Electronics"
+  ],
+  "address": "Rautatienkatu 12",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4994343,
+    "lng": 23.7712321
+  },
+  "website": "https://www.a-paristopiste.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern electronics store interior",
+  "rating": 4.7,
+  "reviewCount": 358,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-17:00; Sa 10:00-13:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Kuulokkeet ja Äänentoisto",
+      "nameEn": "Headphones & Audio",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_1",
+          "nameFi": "Langattomat vastamelukuulokkeet",
+          "nameEn": "Wireless Noise Cancelling Headphones",
+          "descriptionFi": "Korkealaatuiset langattomat kuulokkeet, joissa on tehokas vastamelutoiminto.",
+          "descriptionEn": "High-quality wireless headphones with effective active noise cancellation.",
+          "priceCents": 12999,
+          "vatRate": 14.0,
+          "imageSearchQuery": "premium wireless noise cancelling headphones",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_2",
+          "nameFi": "Bluetooth-kaiutin",
+          "nameEn": "Bluetooth Speaker",
+          "descriptionFi": "Kestävä ja kompakti kannettava kaiutin ulkokäyttöön.",
+          "descriptionEn": "Durable and compact portable speaker for outdoor use.",
+          "priceCents": 5990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "portable bluetooth speaker waterproof",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Lataus ja Kaapelit",
+      "nameEn": "Charging & Cables",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_3",
+          "nameFi": "USB-C Fast Charge -laturi",
+          "nameEn": "USB-C Fast Charger",
+          "descriptionFi": "Nopeasti lataava seinäadapteri ja kaapeli.",
+          "descriptionEn": "Fast charging wall adapter and cable set.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "usb c fast charger wall plug",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_4",
+          "nameFi": "Varavirtalähde 10000mAh",
+          "nameEn": "Power Bank 10000mAh",
+          "descriptionFi": "Kompakti varavirtalähde matkakäyttöön.",
+          "descriptionEn": "Compact power bank for travel use.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "slim portable power bank 10000mah",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Tietokoneen lisävarusteet",
+      "nameEn": "Computer Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_5",
+          "nameFi": "Optinen hiiri",
+          "nameEn": "Optical Mouse",
+          "descriptionFi": "Ergonominen langaton hiiri.",
+          "descriptionEn": "Ergonomic wireless optical mouse.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "wireless ergonomic optical mouse",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Väri",
+              "nameEn": "Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Valkoinen",
+                  "nameEn": "White",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prod_6",
+          "nameFi": "USB-keskittimet (Hub)",
+          "nameEn": "USB Hub",
+          "descriptionFi": "Monipuolinen USB-keskittime 4 portilla.",
+          "descriptionEn": "Versatile USB hub with 4 ports.",
+          "priceCents": 3990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "usb c hub multiport adapter",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:49:44.404893+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

@@ -1,0 +1,217 @@
+{
+  "id": "osm-2584127649",
+  "slug": "subway-tampere-3",
+  "osmId": "node/2584127649",
+  "name": "Subway",
+  "venueType": "fast_food",
+  "descriptionFi": "Tuoreita ja täyteläisiä voileipiä ja salaatteja.",
+  "descriptionEn": "Fresh and flavorful sandwiches and salads.",
+  "cuisines": [
+    "fast_food",
+    "sandwich"
+  ],
+  "address": "Rautatienkatu 10",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.500233,
+    "lng": 23.7709515
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "subway sandwich shop storefront",
+  "rating": 4.8,
+  "reviewCount": 383,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-22:00; Sa,Su 11:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sub_sandwich_cat",
+      "nameFi": "Sub Sandwichit",
+      "nameEn": "Sub Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_sub_tuna",
+          "nameFi": "Tuna Melt Sub",
+          "nameEn": "Tuna Melt Sub",
+          "descriptionFi": "Klassinen tonnikaläme, sulatettu juusto ja tuoreet kasvikset.",
+          "descriptionEn": "Classic tuna melt with melted cheese and fresh vegetables.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "tuna melt sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_sub_chicken",
+          "nameFi": "Chicken Teriyaki Sub",
+          "nameEn": "Chicken Teriyaki Sub",
+          "descriptionFi": "Makea teriyakikana, rapea salaatti ja erikoiskastike.",
+          "descriptionEn": "Sweet chicken teriyaki with fresh lettuce and special sauce.",
+          "priceCents": 940,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken teriyaki sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_sub_meatball",
+          "nameFi": "Meatball Marinara Sub",
+          "nameEn": "Meatball Marinara Sub",
+          "descriptionFi": "Meheviä lihapullia ja täyteläistä tomaattikastiketta.",
+          "descriptionEn": "Juicy meatballs in rich marinara sauce.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "meatball sub sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sub_salad_cat",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_salad_chicken",
+          "nameFi": "Chicken Caesar Salad",
+          "nameEn": "Chicken Caesar Salad",
+          "descriptionFi": "Tuoretta salaattia, kanaa ja Caesar-kastiketta.",
+          "descriptionEn": "Fresh lettuce, chicken, and Caesar dressing.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken caesar salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_salad_greek",
+          "nameFi": "Greek Salad",
+          "nameEn": "Greek Salad",
+          "descriptionFi": "Välimerellinen salaatti fetajuustolla ja oliiveilla.",
+          "descriptionEn": "Mediterranean salad with feta cheese and olives.",
+          "priceCents": 980,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sub_add_on_cat",
+      "nameFi": "Lisävalinnat",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_size_large",
+          "nameFi": "Suuri annoskoko",
+          "nameEn": "Large Size",
+          "descriptionFi": "Tee sandwichistasi isompi ja täyttävämpi.",
+          "descriptionEn": "Make your sandwich bigger and more filling.",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "large sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "opt_extra_cheese",
+          "nameFi": "Lisää juustoa",
+          "nameEn": "Extra Cheese",
+          "descriptionFi": "Lisää reilusti sulatettua juustoa.",
+          "descriptionEn": "Add extra melted cheese.",
+          "priceCents": 120,
+          "vatRate": 14.0,
+          "imageSearchQuery": "melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:43:50.814692+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

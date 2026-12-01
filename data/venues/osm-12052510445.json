@@ -1,0 +1,265 @@
+{
+  "id": "osm-12052510445",
+  "slug": "tapiolan-klubi-espoo",
+  "osmId": "node/12052510445",
+  "name": "Tapiolan Klubi",
+  "venueType": "restaurant",
+  "descriptionFi": "Tapiolan Klubi tarjoaa klassisia suomalaisia makuja ja rentoa tunnelmaa.",
+  "descriptionEn": "Tapiolan Klubi offers classic Finnish flavors and a relaxed atmosphere.",
+  "cuisines": [
+    "Finnish",
+    "Pub Food"
+  ],
+  "address": "Sammonsilta 8",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.174486,
+    "lng": 24.8016873
+  },
+  "website": "https://www.tapiolanklubi.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy finnish pub interior",
+  "rating": 4.3,
+  "reviewCount": 295,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 11:00-15:00; Tu-Th 11:00-22:00; Fr 11:00-01:00; Sa 12:00-01:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "leipakahvit_classic",
+          "nameFi": "Perinteinen lihapullapastetti",
+          "nameEn": "Traditional Meatball Plate",
+          "descriptionFi": "Meheviä lihapullia, perunamuusia, paistettua sipulia ja puolukkaa.",
+          "descriptionEn": "Juicy meatballs, mashed potatoes, fried onions, and lingonberries.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "swedish meatballs with mashed potatoes and lingonberry",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "leipakahvit_salmon",
+          "nameFi": "Lohipastelli",
+          "nameEn": "Salmon Pastry",
+          "descriptionFi": "Rapea lehtitaikina täytettynä lohilla ja kermaviilillä.",
+          "descriptionEn": "Crispy puff pastry filled with salmon and sour cream.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon puff pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "leipakahvit_burger",
+          "nameFi": "Klubin Burger",
+          "nameEn": "Club Burger",
+          "descriptionFi": "Naudanlihapihvi, cheddar-juusto, maustekurkut ja salaatti.",
+          "descriptionEn": "Beef patty, cheddar cheese, pickles, and lettuce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "leipakahvit_caesar",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "caesar salad with parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1746211108786-ca20c8f80ecd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2Flc2FyJTIwc2FsYWQlMjB3aXRoJTIwcGFybWVzYW58ZW58MHwwfHx8MTc5NjA4MzMwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "leipakahvit_greek",
+          "nameFi": "Kreikkalainen salaatti",
+          "nameEn": "Greek Salad",
+          "descriptionFi": "Fetaa, oliiveja, kurkkua, tomaattia ja punasipulia.",
+          "descriptionEn": "Feta cheese, olives, cucumber, tomato, and red onion.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek salad with feta",
+          "imageUrl": "https://images.unsplash.com/photo-1606735584785-1848fdcaea57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JlZWslMjBzYWxhZCUyMHdpdGglMjBmZXRhfGVufDB8MHx8fDE3OTYwODMzMDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "leipakahvit_pancakes",
+          "nameFi": "Lappalainen lettu",
+          "nameEn": "Finnish Pancake",
+          "descriptionFi": "Perinteinen lettu hilloilla ja kermavaahdolla.",
+          "descriptionEn": "Traditional Finnish pancake with berry jam and whipped cream.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish pancake with jam and cream",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "topping_choice",
+              "nameFi": "Valitse hillo",
+              "nameEn": "Choose jam",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "strawberry",
+                  "nameFi": "Mansikka",
+                  "nameEn": "Strawberry",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "blueberry",
+                  "nameFi": "Mustikka",
+                  "nameEn": "Blueberry",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leipakahvit_chocolate",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate lava cake and vanilla ice cream.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate lava cake with ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_choice",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "regular",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra",
+                  "nameFi": "Tuplaan",
+                  "nameEn": "Double portion",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:10:30.943056+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

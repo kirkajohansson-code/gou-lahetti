@@ -1,0 +1,226 @@
+{
+  "id": "osm-460406068",
+  "slug": "ravintola-megobaro-espoo",
+  "osmId": "node/460406068",
+  "name": "Ravintola Megobaro",
+  "venueType": "restaurant",
+  "descriptionFi": "Megobaro tarjoaa parhaat maut Ukrainasta ja Georgiasta. Maista aitoja kaukasialaisia makuja!",
+  "descriptionEn": "Megobaro offers the best flavors from Ukraine and Georgia. Taste authentic Caucasian flavors!",
+  "cuisines": [
+    "ukrainian",
+    "georgian"
+  ],
+  "address": "Tapiontori 1",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1765948,
+    "lng": 24.8046387
+  },
+  "website": "https://www.megobaro.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "georgian and ukrainian food spread table",
+  "rating": 4.5,
+  "reviewCount": 230,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 15:00-22:00; Fr 15:00-23:00; Sa 13:00-23:00; Su 13:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starters_georgian",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "khachapuri_adjaruli",
+          "nameFi": "Adjaruli Khachapuri",
+          "nameEn": "Adjaruli Khachapuri",
+          "descriptionFi": "Perinteinen georgialainen juustolätty, jonka keskellä on kananmuna ja voita.",
+          "descriptionEn": "Traditional Georgian cheese-filled bread topped with a runny egg and butter.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "adjaruli khachapuri cheese bread egg",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "khinkali_meat",
+          "nameFi": "Khinkali",
+          "nameEn": "Khinkali",
+          "descriptionFi": "Perinteisiä georgialaisia höyrytettyjä nyyttejä lihatäytteellä.",
+          "descriptionEn": "Traditional Georgian steamed dumplings filled with spiced meat.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "georgian khinkali dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains_ukrainian",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "borscht_classic",
+          "nameFi": "Borschti",
+          "nameEn": "Borscht",
+          "descriptionFi": "Perinteinen ukrainalainen punajuurikeitto, tarjoillaan smetanan kera.",
+          "descriptionEn": "Classic Ukrainian beet soup, served with sour cream.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ukrainian borscht soup sour cream",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "varenyky_potato",
+          "nameFi": "Varenyky",
+          "nameEn": "Varenyky",
+          "descriptionFi": "Perinteisiä täytettyjä nyyttejä perunalla ja sipulilla.",
+          "descriptionEn": "Traditional Ukrainian dumplings filled with potato and onion.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ukrainian varenyky potato dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "topping_choice",
+              "nameFi": "Valitse lisäke",
+              "nameEn": "Choose topping",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "topping_sourcream",
+                  "nameFi": "Smetana",
+                  "nameEn": "Sour cream",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "topping_friedonions",
+                  "nameFi": "Paistettu sipuli",
+                  "nameEn": "Fried onions",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides_and_extras",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "georgian_salad",
+          "nameFi": "Georgialainen salaatti",
+          "nameEn": "Georgian Salad",
+          "descriptionFi": "Tuoretta tomaattia, kurkkua ja punasipulia valmiilla kastikkeella.",
+          "descriptionEn": "Fresh tomato, cucumber, and red onion with traditional dressing.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "georgian tomato cucumber salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "garlic_sauce",
+          "nameFi": "Valkosipulikastike",
+          "nameEn": "Garlic Sauce",
+          "descriptionFi": "Mausteinen valkosipulikastike.",
+          "descriptionEn": "Spicy garlic sauce.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "garlic sauce dip",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:52:04.623737+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

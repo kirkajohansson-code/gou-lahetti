@@ -1,0 +1,225 @@
+{
+  "id": "osm-3975876029",
+  "slug": "marimekko-espoo",
+  "osmId": "node/3975876029",
+  "name": "Marimekko",
+  "venueType": "fashion",
+  "descriptionFi": "Marimekko Fashion & Lifestyle -valikoima. Tyylikkäitä asusteita ja klassisia design-tuotteita.",
+  "descriptionEn": "Marimekko Fashion & Lifestyle collection. Stylish accessories and classic design products.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Espoo keskusta",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1749654,
+    "lng": 24.8044674
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "marimekko pattern fabric design",
+  "rating": 4.4,
+  "reviewCount": 498,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "clothing_accessories",
+      "nameFi": "Asusteet ja vaatteet",
+      "nameEn": "Accessories & Clothing",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "unikko_tote_bag",
+          "nameFi": "Unikko Canvas Tote Bag",
+          "nameEn": "Unikko Canvas Tote Bag",
+          "descriptionFi": "Klassinen kankaistasku ikonisella Unikko-kuviolla.",
+          "descriptionEn": "Classic canvas tote bag with the iconic Unikko pattern.",
+          "priceCents": 3500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "marimekko unmistakable unikko floral tote bag",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "marimekko_scarf_silk",
+          "nameFi": "Silkkihuivi Unikko",
+          "nameEn": "Unikko Silk Scarf",
+          "descriptionFi": "Ylellinen silkkihuivi, joka tuo väriä asuusi.",
+          "descriptionEn": "Luxurious silk scarf that adds color to your outfit.",
+          "priceCents": 5900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "marimekko silk scarf floral pattern",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "basic_tee_white",
+          "nameFi": "Marimekko Basic T-paita",
+          "nameEn": "Marimekko Basic T-shirt",
+          "descriptionFi": "Laadukas puuvillainen t-paita minimalistisella logolla.",
+          "descriptionEn": "High-quality cotton t-shirt with a minimalist logo.",
+          "priceCents": 3900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white minimalist cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "home_decor",
+      "nameFi": "Koti ja sisustus",
+      "nameEn": "Home & Decor",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "unikko_mug_ceramic",
+          "nameFi": "Unikko Keramikkimuki",
+          "nameEn": "Unikko Ceramic Mug",
+          "descriptionFi": "Kestävä ja kaunis keraaminen muki jokapäiväiseen käyttöön.",
+          "descriptionEn": "Durable and beautiful ceramic mug for everyday use.",
+          "priceCents": 2400,
+          "vatRate": 14.0,
+          "imageSearchQuery": "marimekko unikko ceramic mug",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "patterned_coaster_set",
+          "nameFi": "Kuviolliset aluset (4 kpl)",
+          "nameEn": "Patterned Coasters (Set of 4)",
+          "descriptionFi": "Tyylikkäät aluset pöydän koristamiseen.",
+          "descriptionEn": "Stylish coasters for decorating your table.",
+          "priceCents": 1800,
+          "vatRate": 14.0,
+          "imageSearchQuery": "marimekko patterned coasters set",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "gift_ideas",
+      "nameFi": "Lahjaideat",
+      "nameEn": "Gift Ideas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "marimekko_pouch_small",
+          "nameFi": "Pieni kosmetiikkapussi",
+          "nameEn": "Small Cosmetic Pouch",
+          "descriptionFi": "Käytännöllinen ja kaunis pussi pienille tavaroille.",
+          "descriptionEn": "Practical and beautiful pouch for small items.",
+          "priceCents": 2200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "marimekko small patterned cosmetic pouch",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "pattern_selection",
+              "nameFi": "Valitse kuvio",
+              "nameEn": "Select Pattern",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "pattern_unikko",
+                  "nameFi": "Unikko",
+                  "nameEn": "Unikko",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "pattern_siirtolapu",
+                  "nameFi": "Siirtolapu",
+                  "nameEn": "Siirtolapu",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:55:06.543219+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,202 @@
+{
+  "id": "osm-4799181042",
+  "slug": "museoravintola-valssi-tampere",
+  "osmId": "node/4799181042",
+  "name": "Museoravintola Valssi",
+  "venueType": "restaurant",
+  "descriptionFi": "Museoravintola Valssi tarjoaa klassisia suomalaisia makuja ja viihtyisän tunnelman keskellä Tampereen museokorttelia.",
+  "descriptionEn": "Museoravintola Valssi offers classic Finnish flavors and a cozy atmosphere in the heart of Tampere's museum district.",
+  "cuisines": [
+    "Finnish",
+    "European"
+  ],
+  "address": "Alaverstaanraitti 5",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5028076,
+    "lng": 23.7604225
+  },
+  "website": "https://www.vapriikki.fi/ravintola/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy restaurant interior Tampere",
+  "rating": 4.4,
+  "reviewCount": 606,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 11:00-14:00; Tu-Su 10:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starter_main_category",
+      "nameFi": "Alkuruuat ja Keitot",
+      "nameEn": "Starters & Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistettu sienikeitto",
+          "nameEn": "Roasted Mushroom Soup",
+          "descriptionFi": "Samettinen sienikeitto, tarjoillaan paahdetun leivän ja voin kera.",
+          "descriptionEn": "Creamy mushroom soup served with toasted bread and butter.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy mushroom soup with bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Graavilohi ja tillikastike",
+          "nameEn": "Cured Salmon with Dill Sauce",
+          "descriptionFi": "Suomalainen graavilohi, rucolella ja hienolla tillikastikkeella.",
+          "descriptionEn": "Finnish cured salmon with arugula and a delicate dill sauce.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cured salmon dill sauce salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_course_category",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Valssin Jäniksenpihvi",
+          "nameEn": "Valssi's Hare Steak",
+          "descriptionFi": "Mureaa jänneksiä, paistettuna punaviinikastikkeessa ja juureksilla.",
+          "descriptionEn": "Tender hare steak served with red wine sauce and seasonal vegetables.",
+          "priceCents": 2890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hare steak with red wine sauce and vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Perinteinen Lohikeitto",
+          "nameEn": "Traditional Salmon Soup",
+          "descriptionFi": "Kermainen lohikeitto, jossa on tuoretta tilliä ja perunaa.",
+          "descriptionEn": "Creamy salmon soup with fresh dill and potatoes.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy salmon soup dill",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kasvispiiras",
+          "nameEn": "Vegetable Pie",
+          "descriptionFi": "Kauden tuoreista kasviksista valmistettu piiras, tarjoillaan salaatin kera.",
+          "descriptionEn": "Vegetable pie made with seasonal vegetables, served with a side salad.",
+          "priceCents": 1550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable savory pie salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dessert_category",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Leipäjuusto ja lakritsisiirappi",
+          "nameEn": "Leipäjuusto with Licorice Syrup",
+          "descriptionFi": "Lämmin leipäjuusto ja artesaanilakritsisiirappi.",
+          "descriptionEn": "Warm leipäjuusto cheese with artisanal licorice syrup.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "leipäjuusto licorice syrup",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:54:16.977859+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

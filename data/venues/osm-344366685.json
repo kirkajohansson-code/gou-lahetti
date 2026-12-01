@@ -1,0 +1,201 @@
+{
+  "id": "osm-344366685",
+  "slug": "zen-sushi",
+  "osmId": "node/344366685",
+  "name": "Zen Sushi",
+  "venueType": "restaurant",
+  "descriptionFi": "Tuoretta ja laadukasta japanilaista sushia Helsingin sydämessä.",
+  "descriptionEn": "Fresh and high-quality Japanese sushi in the heart of Helsinki.",
+  "cuisines": [
+    "japanese"
+  ],
+  "address": "Snellmaninkatu 16",
+  "postalCode": "00170",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1742447,
+    "lng": 24.9528392
+  },
+  "website": "https://zensushi.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "japanese sushi platter aesthetic",
+  "rating": 4.2,
+  "reviewCount": 484,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 11:00-15:00; Tu-Th 11:00-19:00; Fr 11:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sushi-rolls",
+      "nameFi": "Sushi-rullat",
+      "nameEn": "Sushi Rolls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon-avocado-roll",
+          "nameFi": "Lohi-avokadorulla",
+          "nameEn": "Salmon Avocado Roll",
+          "descriptionFi": "Pehmeää lohta ja täyteläistä avokadoa norirullassa.",
+          "descriptionEn": "Fresh salmon and creamy avocado in a nori roll.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon avocado sushi roll",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spicy-tuna-roll",
+          "nameFi": "Spicy Tuna -rulla",
+          "nameEn": "Spicy Tuna Roll",
+          "descriptionFi": "Mausteista tonnikalaa ja kevätsipulia.",
+          "descriptionEn": "Spicy tuna and spring onion.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "spicy tuna sushi roll",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "tempura-shrimp-roll",
+          "nameFi": "Tempura-katkarapurulla",
+          "nameEn": "Tempura Shrimp Roll",
+          "descriptionFi": "Rapeaa tempura-katkarapua ja kurkkua.",
+          "descriptionEn": "Crispy tempura shrimp and cucumber.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "tempura shrimp sushi roll",
+          "imageUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "nigiri-sets",
+      "nameFi": "Nigiri-setit",
+      "nameEn": "Nigiri Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic-nigiri-set",
+          "nameFi": "Klassinen Nigiri-setti",
+          "nameEn": "Classic Nigiri Set",
+          "descriptionFi": "5 kpl laadukasta nigiriä: lohi, tonnikala ja kuoriainen.",
+          "descriptionEn": "5 pcs premium nigiri: salmon, tuna, and sea bream.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon and tuna nigiri sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salmon-nigiri-solo",
+          "nameFi": "Lohi-nigiri (2 kpl)",
+          "nameEn": "Salmon Nigiri (2 pcs)",
+          "descriptionFi": "Kaksi kappaletta tuoretta lohi-nigiriä.",
+          "descriptionEn": "Two pieces of fresh salmon nigiri.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon nigiri sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "edamame-beans",
+          "nameFi": "Edamame-pavluut",
+          "nameEn": "Edamame Beans",
+          "descriptionFi": "Höyrytettyjä edamame-papuja merisuolalla.",
+          "descriptionEn": "Steamed edamame beans with sea salt.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "edamame beans with salt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:42:12.459559+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/fi/fin/helsinki/restaurant/zen-sushi-hki",
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,240 @@
+{
+  "id": "osm-6897698766",
+  "slug": "h-m-espoo",
+  "osmId": "node/6897698766",
+  "name": "H&M",
+  "venueType": "fashion",
+  "descriptionFi": "H&M Espoo - Tapionaukio. Tyylikästä muotia ja asusteita.",
+  "descriptionEn": "H&M Espoo - Tapionaukio. Stylish fashion and accessories.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Tapionaukio 4",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1754354,
+    "lng": 24.8041494
+  },
+  "website": "https://www.hm.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "hm store interior fashion",
+  "rating": 4.2,
+  "reviewCount": 581,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-21:00; Sa 10:00-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "clothing_essentials",
+      "nameFi": "Vaatteet",
+      "nameEn": "Clothing",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "basic_tshirt_001",
+          "nameFi": "Perus T-paita",
+          "nameEn": "Basic T-shirt",
+          "descriptionFi": "Pehmeä ja laadukas puuvillainen t-paita.",
+          "descriptionEn": "Soft and high-quality cotton t-shirt.",
+          "priceCents": 1299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white basic cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "denim_jeans_002",
+          "nameFi": "Slim Fit Farkut",
+          "nameEn": "Slim Fit Jeans",
+          "descriptionFi": "Tyylikkäät ja mukavat farkut päivittäiseen käyttöön.",
+          "descriptionEn": "Stylish and comfortable jeans for everyday use.",
+          "priceCents": 3499,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blue slim fit denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "oversized_hoodie_003",
+          "nameFi": "Oversize Huppari",
+          "nameEn": "Oversized Hoodie",
+          "descriptionFi": "Trendikäs ja lämmin huppari.",
+          "descriptionEn": "Trendy and warm hoodie.",
+          "priceCents": 2999,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beige oversized hoodie",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "canvas_bag_004",
+          "nameFi": "Kangaslaukku",
+          "nameEn": "Canvas Bag",
+          "descriptionFi": "Kestävä ja käytännöllinen kangaskassi.",
+          "descriptionEn": "Durable and practical canvas bag.",
+          "priceCents": 999,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist canvas tote bag",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "beanie_hat_005",
+          "nameFi": "Pipo",
+          "nameEn": "Beanie",
+          "descriptionFi": "Neulottu pipo kylmiin päiviin.",
+          "descriptionEn": "Knitted beanie for cold days.",
+          "priceCents": 1499,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grey knitted beanie hat",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "color_selection",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "color_black",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "color_grey",
+                  "nameFi": "Harmaa",
+                  "nameEn": "Grey",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leather_belt_006",
+          "nameFi": "Nahkavyö",
+          "nameEn": "Leather Belt",
+          "descriptionFi": "Klassinen nahkavyö eri kokoina.",
+          "descriptionEn": "Classic leather belt in various sizes.",
+          "priceCents": 1999,
+          "vatRate": 14.0,
+          "imageSearchQuery": "black leather belt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_m",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_l",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:05:11.060991+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

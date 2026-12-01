@@ -1,0 +1,227 @@
+{
+  "id": "osm-411307530",
+  "slug": "ravintola-savoy",
+  "osmId": "node/411307530",
+  "name": "Ravintola Savoy",
+  "venueType": "restaurant",
+  "descriptionFi": "Ravintola Savoy tarjoaa klassista suomalaista ja eurooppalaista korkealuokkaista keittiötä Helsingin sydämessä.",
+  "descriptionEn": "Restaurant Savoy offers classic Finnish and European fine dining in the heart of Helsinki.",
+  "cuisines": [
+    "Fine Dining",
+    "Finnish",
+    "European"
+  ],
+  "address": "Eteläesplanadi 14",
+  "postalCode": "00130",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1669578,
+    "lng": 24.9472796
+  },
+  "website": "https://savoyhelsinki.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fine dining restaurant interior elegant",
+  "rating": 4.8,
+  "reviewCount": 180,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 11:30-24:00; Sa 13:30-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starter_category",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Savon lohi",
+          "nameEn": "Savon Salmon",
+          "descriptionFi": "Graavilohi, tillikastike ja uunipetteri.",
+          "descriptionEn": "Cured salmon, dill sauce, and oven-baked potatoes.",
+          "priceCents": 2450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cured salmon dill sauce fine dining",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Sienikeitto",
+          "nameEn": "Wild Mushroom Soup",
+          "descriptionFi": "Paistettuja metsäsieniä ja tryffeliöljyä.",
+          "descriptionEn": "Sautéed wild mushrooms with truffle oil.",
+          "priceCents": 1850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "wild mushroom soup truffle oil",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_course_category",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Savoy-filee",
+          "nameEn": "Savoy Beef Fillet",
+          "descriptionFi": "Häränfileetä, punaviinikastiketta ja juureksia.",
+          "descriptionEn": "Beef fillet, red wine reduction, and seasonal root vegetables.",
+          "priceCents": 4800,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef fillet red wine sauce fine dining",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_group_001",
+              "nameFi": "Paistojärjestys",
+              "nameEn": "Doneness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_001_1",
+                  "nameFi": "Medium",
+                  "nameEn": "Medium",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_001_2",
+                  "nameFi": "Well done",
+                  "nameEn": "Well done",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Ahven",
+          "nameEn": "Perch",
+          "descriptionFi": "Paistettua ahventa, voikastiketta ja fenkolia.",
+          "descriptionEn": "Pan-seared perch, butter sauce, and fennel.",
+          "priceCents": 3600,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared perch butter sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dessert_category",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate fondant with vanilla ice cream.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate fondant vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Marjajäätelö",
+          "nameEn": "Berry Sorbet",
+          "descriptionFi": "Paikallisia metsämarjoja ja minttua.",
+          "descriptionEn": "Local wild berries and fresh mint.",
+          "priceCents": 1200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "berry sorbet mint",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:43:39.723977+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

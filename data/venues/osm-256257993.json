@@ -1,0 +1,256 @@
+{
+  "id": "osm-256257993",
+  "slug": "vero-moda",
+  "osmId": "node/256257993",
+  "name": "Vero Moda",
+  "venueType": "fashion",
+  "descriptionFi": "Vero Moda -tyylikäs vaatevalikoima suoraan kotiisi.",
+  "descriptionEn": "Stylish fashion selection from Vero Moda delivered to your door.",
+  "cuisines": [
+    "fashion"
+  ],
+  "address": "Mannerheimintie 20",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1691342,
+    "lng": 24.9379041
+  },
+  "website": "https://www.veromoda.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fashion clothing store aesthetic",
+  "rating": 4.4,
+  "reviewCount": 348,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-21:00; Sa 10:00-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "tops_001",
+      "nameFi": "Yläosat",
+      "nameEn": "Tops",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Basic Linen Blend Blouse",
+          "nameEn": "Basic Linen Blend Blouse",
+          "descriptionFi": "Kevyt ja hengittävä pellavasekoitepusero, joka sopii täydellisesti jokapäiväiseen käyttöön.",
+          "descriptionEn": "Lightweight and breathable linen blend blouse, perfect for everyday wear.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white linen blend blouse women",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Ribbed Knit Top",
+          "nameEn": "Ribbed Knit Top",
+          "descriptionFi": "Tyylikäs ja joustava neuletoppi, joka istuu kauniisti.",
+          "descriptionEn": "Stylish and stretchy knit top that fits beautifully.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beige ribbed knit top women",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Oversized Cotton Shirt",
+          "nameEn": "Oversized Cotton Shirt",
+          "descriptionFi": "Moderni ja väljä puuvillapaita, joka tuo rentoa tyyliä asuusi.",
+          "descriptionEn": "Modern and loose cotton shirt that adds a relaxed vibe to your outfit.",
+          "priceCents": 3990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blue oversized cotton shirt women",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bottoms_002",
+      "nameFi": "Alaosat",
+      "nameEn": "Bottoms",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "High Waist Denim Jeans",
+          "nameEn": "High Waist Denim Jeans",
+          "descriptionFi": "Klassiset korkeavyötäröiset farkut, joissa on täydellinen istuvuus.",
+          "descriptionEn": "Classic high-waisted denim jeans with a perfect fit.",
+          "priceCents": 4990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "high waist blue denim jeans women",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_001",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_s",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_m",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_l",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Satin Midi Skirt",
+          "nameEn": "Satin Midi Skirt",
+          "descriptionFi": "Elegantti satiininen hame, joka sopii niin juhlaan kuin arkikäyttöön.",
+          "descriptionEn": "Elegant satin midi skirt, suitable for both celebrations and casual wear.",
+          "priceCents": 3990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "black satin midi skirt women",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories_003",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Gold Chain Necklace",
+          "nameEn": "Gold Chain Necklace",
+          "descriptionFi": "Hieno kultainen ketju, joka viimeistelee asusi.",
+          "descriptionEn": "Fine gold chain necklace to complete your look.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gold chain necklace women",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "length_001",
+              "nameFi": "Pituus",
+              "nameEn": "Length",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "len_40",
+                  "nameFi": "40 cm",
+                  "nameEn": "40 cm",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "len_50",
+                  "nameFi": "50 cm",
+                  "nameEn": "50 cm",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:36:47.026582+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

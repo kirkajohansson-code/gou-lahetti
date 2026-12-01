@@ -1,0 +1,280 @@
+{
+  "id": "osm-9630928946",
+  "slug": "korea-bowl-espoo",
+  "osmId": "node/9630928946",
+  "name": "Korea Bowl",
+  "venueType": "fast_food",
+  "descriptionFi": "Korea Bowl tarjoaa herkullisia ja täyteläisiä aasialaisia makuja Espoon keskustassa. Valikoimamme koostuu tuoreista kulhoista ja maukkaista nuudeleista.",
+  "descriptionEn": "Korea Bowl offers delicious and hearty Asian flavors in the heart of Espoo. Our menu features fresh bowls and tasty noodles.",
+  "cuisines": [
+    "asian",
+    "fast_food"
+  ],
+  "address": "Espoo keskusta",
+  "postalCode": "02100",
+  "city": "Espoo",
+  "coordinates": {
+    "lat": 60.1755011,
+    "lng": 24.8045833
+  },
+  "website": "https://bunit.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "korean bibimbap bowl asian food",
+  "rating": 4.2,
+  "reviewCount": 102,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 11:00-20:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bowls",
+      "nameFi": "Kulhot",
+      "nameEn": "Bowls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Bibimbap-kulho",
+          "nameEn": "Bibimbap Bowl",
+          "descriptionFi": "Klassinen korealainen kulho, jossa on riisiä, paistettua naudanlihaa, vihanneksia, kananmuna ja Gochujang-kastike.",
+          "descriptionEn": "Classic Korean bowl with rice, beef, assorted vegetables, egg, and Gochujang sauce.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "korean bibimbap beef bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Bulgogi-kulho",
+          "nameEn": "Bulgogi Bowl",
+          "descriptionFi": "Makealla marinoitua naudanlihaa, tuoreita kasviksia ja riisiä.",
+          "descriptionEn": "Sweet and savory marinated beef with fresh vegetables and rice.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef bulgogi rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Tofu-kulho (Vegaaninen)",
+          "nameEn": "Tofu Bowl (Vegan)",
+          "descriptionFi": "Paistettua tofua, edamame-papuja, porkkanaa ja riisiä sesamöljylla.",
+          "descriptionEn": "Fried tofu, edamame beans, carrots, and rice with sesame oil.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegan tofu asian bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "noodles",
+      "nameFi": "Nuudelit",
+      "nameEn": "Noodles",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Japchae-nuudelit",
+          "nameEn": "Japchae Noodles",
+          "descriptionFi": "Lasagne-nuudeleita (sweet potato starch noodles) paistettujen kasvisten ja seesamien kanssa.",
+          "descriptionEn": "Glass noodles stir-fried with vegetables and sesame seeds.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "korean japchae noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Spicy Ramen",
+          "nameEn": "Spicy Ramen",
+          "descriptionFi": "Tulinen nuudelikeitto, jossa on kananmuna, kevätsipuli ja mausteinen liemi.",
+          "descriptionEn": "Spicy noodle soup with egg, spring onion, and spicy broth.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "spicy korean ramen soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Kimchi",
+          "nameEn": "Kimchi",
+          "descriptionFi": "Perinteinen fermentoitu korealainen kaalilisuke.",
+          "descriptionEn": "Traditional fermented Korean cabbage side dish.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "korean kimchi",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier_size",
+      "nameFi": "Valitse annoskoko",
+      "nameEn": "Select size",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mod_1",
+          "nameFi": "Normaali",
+          "nameEn": "Regular",
+          "descriptionFi": "",
+          "descriptionEn": "",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mod_2",
+          "nameFi": "Iso annos (+3€)",
+          "nameEn": "Large portion (+3€)",
+          "descriptionFi": "",
+          "descriptionEn": "",
+          "priceCents": 1750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier_toppings",
+      "nameFi": "Lisää täytteitä",
+      "nameEn": "Extra toppings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "top_1",
+          "nameFi": "Kananmuna",
+          "nameEn": "Egg",
+          "descriptionFi": "",
+          "descriptionEn": "",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fried egg",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "top_2",
+          "nameFi": "Extra naudanliha",
+          "nameEn": "Extra beef",
+          "descriptionFi": "",
+          "descriptionEn": "",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sliced beef",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T00:07:36.806520+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

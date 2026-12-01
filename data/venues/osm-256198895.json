@@ -1,0 +1,271 @@
+{
+  "id": "osm-256198895",
+  "slug": "zara",
+  "osmId": "node/256198895",
+  "name": "Zara",
+  "venueType": "fashion",
+  "descriptionFi": "Zara - Muotia ja asusteita",
+  "descriptionEn": "Zara - Fashion and accessories",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1689173,
+    "lng": 24.9420771
+  },
+  "website": "https://www.zara.com/fi/en/stores-locator/zara-helsinki-aleksant-s3179",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "zara fashion store interior",
+  "rating": 4.2,
+  "reviewCount": 361,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "women_clothing",
+      "nameFi": "Naisten vaatteet",
+      "nameEn": "Women's Clothing",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Klassinen bleiseri",
+          "nameEn": "Classic Blazer",
+          "descriptionFi": "Tyylikäs ja ajaton bleiseri eri tilaisuuksiin.",
+          "descriptionEn": "Stylish and timeless blazer for any occasion.",
+          "priceCents": 7999,
+          "vatRate": 14.0,
+          "imageSearchQuery": "women's classic beige blazer",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Vapaa-ajan t-paita",
+          "nameEn": "Casual T-shirt",
+          "descriptionFi": "Pehmeä puuvillainen t-paita arkikäyttöön.",
+          "descriptionEn": "Soft cotton t-shirt for everyday wear.",
+          "priceCents": 1999,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Denim-farkut",
+          "nameEn": "Denim Jeans",
+          "descriptionFi": "Korkeavyötäröiset ja tyylikkäät farkut.",
+          "descriptionEn": "High-waisted and stylish denim jeans.",
+          "priceCents": 4999,
+          "vatRate": 14.0,
+          "imageSearchQuery": "high waisted blue denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Kesämekko",
+          "nameEn": "Summer Dress",
+          "descriptionFi": "Kepeä ja ilmava mekko kesäpäiviin.",
+          "descriptionEn": "Light and airy dress for summer days.",
+          "priceCents": 5999,
+          "vatRate": 14.0,
+          "imageSearchQuery": "floral summer midi dress",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_s",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_m",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_l",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Nahkainen käsilaukku",
+          "nameEn": "Leather Handbag",
+          "descriptionFi": "Laadukas nahkainen laukku tyylikkääseen lookiin.",
+          "descriptionEn": "High-quality leather handbag for a stylish look.",
+          "priceCents": 8990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "black leather handbag",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Aurinkolasit",
+          "nameEn": "Sunglasses",
+          "descriptionFi": "Modernit aurinkolasit aurinkoisille päiville.",
+          "descriptionEn": "Modern sunglasses for sunny days.",
+          "priceCents": 2590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fashionable black sunglasses",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "color_selection",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "color_black",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "color_tortoise",
+                  "nameFi": "Kilpikonna",
+                  "nameEn": "Tortoise",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shoes",
+      "nameFi": "Kengät",
+      "nameEn": "Shoes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_007",
+          "nameFi": "Valkoiset tennarit",
+          "nameEn": "White Sneakers",
+          "descriptionFi": "Minimalistiset ja mukavat tennarit.",
+          "descriptionEn": "Minimalist and comfortable sneakers.",
+          "priceCents": 4599,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist white sneakers",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-11-30T23:36:30.320059+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}
