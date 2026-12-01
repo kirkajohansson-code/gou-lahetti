@@ -370,8 +370,8 @@ export function CartDrawer() {
 
                 <div className="pt-2 text-xs text-gray-400">
                   {vatBreakdown.map((v) => (
-                    <div key={v.rate} className="flex justify-between">
-                      <span>Sis. ALV {String(v.rate).replace(".", ",")} %</span>
+                    <div key={v.label} className="flex justify-between">
+                      <span>{v.label}</span>
                       <span>{formatEur(v.vatCents)}</span>
                     </div>
                   ))}

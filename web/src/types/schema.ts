@@ -13,7 +13,16 @@ export type VenueType =
   | "flowers"
   | "fashion";
 
-export type VatRate = 14.0 | 25.5 | 10.0;
+export type VatRate = 13.5 | 25.5 | 14.0 | 10.0;
+
+export interface CourierProfile {
+  id: string;
+  fullName: string;
+  businessId: string; // Y-tunnus, e.g. 3124567-8
+  vatRegistered: boolean; // true = ALV 25.5%, false = ALV 0% (alle 20 000 € pienyrittäjä)
+  vehicle: "bike" | "scooter" | "car";
+  city: string;
+}
 
 export type DietaryTag = "G" | "L" | "M" | "V" | "VEG" | "PÄHKINÄTÖN";
 

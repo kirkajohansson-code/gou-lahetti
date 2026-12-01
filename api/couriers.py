@@ -23,6 +23,8 @@ def apply_courier() -> Any:
         "fullName": str(body["fullName"]).strip(),
         "email": str(body["email"]).strip().lower(),
         "phone": str(body.get("phone", "")).strip(),
+        "businessId": str(body.get("businessId", "")).strip(),  # Y-tunnus
+        "vatRegistered": bool(body.get("vatRegistered", False)),  # True=25.5%, False=0%
         "city": str(body.get("city", "Helsinki")).strip(),
         "vehicle": body.get("vehicle", "bike"),
         "status": "pending",

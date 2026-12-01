@@ -28,6 +28,8 @@ export default function CouriersPage() {
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
+  const [businessId, setBusinessId] = useState("");
+  const [vatRegistered, setVatRegistered] = useState(false);
   const [city, setCity] = useState("Helsinki");
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -42,7 +44,15 @@ export default function CouriersPage() {
       if (isApiConfigured) {
         await apiFetch("/api/couriers/apply", {
           method: "POST",
-          body: JSON.stringify({ fullName, email, phone, city, vehicle }),
+          body: JSON.stringify({
+            fullName,
+            email,
+            phone,
+            businessId,
+            vatRegistered,
+            city,
+            vehicle,
+          }),
         });
       }
       setSubmitted(true);
@@ -265,22 +275,49 @@ export default function CouriersPage() {
                     />
                   </div>
                 </div>
-                <div>
-                  <label className="mb-1 block text-xs font-semibold text-gray-700">
-                    Kaupunki
-                  </label>
-                  <select
-                    value={city}
-                    onChange={(e) => setCity(e.target.value)}
-                    className="w-full rounded-xl border border-gray-200 bg-white px-3.5 py-2.5 text-sm focus:border-[#003da5] focus:outline-none"
-                  >
-                    <option value="Helsinki">Helsinki</option>
-                    <option value="Espoo">Espoo</option>
-                    <option value="Vantaa">Vantaa</option>
-                    <option value="Turku">Turku</option>
-                    <option value="Tampere">Tampere</option>
-                  </select>
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-gray-700">
+                      Y-tunnus
+                    </label>
+                    <input
+                      type="text"
+                      required
+                      value={businessId}
+                      onChange={(e) => setBusinessId(e.target.value)}
+                      placeholder="1234567-8"
+                      className="w-full rounded-xl border border-gray-200 px-3.5 py-2.5 text-sm focus:border-[#003da5] focus:outline-none"
+                    />
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-gray-700">
+                      Kaupunki
+                    </label>
+                    <select
+                      value={city}
+                      onChange={(e) => setCity(e.target.value)}
+                      className="w-full rounded-xl border border-gray-200 bg-white px-3.5 py-2.5 text-sm focus:border-[#003da5] focus:outline-none"
+                    >
+                      <option value="Helsinki">Helsinki</option>
+                      <option value="Espoo">Espoo</option>
+                      <option value="Vantaa">Vantaa</option>
+                      <option value="Turku">Turku</option>
+                      <option value="Tampere">Tampere</option>
+                    </select>
+                  </div>
                 </div>
+
+                <label className="flex cursor-pointer items-start gap-2.5 rounded-xl border border-gray-200 bg-gray-50 p-3 text-xs text-gray-700">
+                  <input
+                    type="checkbox"
+                    checked={vatRegistered}
+                    onChange={(e) => setVatRegistered(e.target.checked)}
+                    className="mt-0.5 accent-[#003da5]"
+                  />
+                  <span>
+                    <strong>Kuulun ALV-rekisteriin</strong> (liikevaihto yli 20 000 € / v). Jos et kuulu, kuitille tulostuu automaattisesti <em>ALV 0 % (pienyrittäjä)</em>.
+                  </span>
+                </label>
 
                 <button
                   type="submit"

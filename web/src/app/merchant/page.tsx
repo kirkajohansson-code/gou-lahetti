@@ -797,8 +797,8 @@ export default function MerchantPortalPage() {
 
               <div className="mt-5 space-y-2 border-t border-gray-100 pt-4 text-sm">
                 <div className="flex justify-between text-gray-600">
-                  <span>ALV 14 % (elintarvikkeet & ravintolaruoka)</span>
-                  <span className="font-bold text-gray-900">525,61 €</span>
+                  <span>ALV 13,5 % (elintarvikkeet & ravintolaruoka)</span>
+                  <span className="font-bold text-gray-900">509,07 €</span>
                 </div>
                 <div className="flex justify-between text-gray-600">
                   <span>ALV 25,5 % (komissio & kuljetustuki)</span>

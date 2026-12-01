@@ -26,8 +26,22 @@ VenueType = Literal[
     "flowers",
     "fashion",
 ]
-VatRate = Literal[14.0, 25.5, 10.0]
+VatRate = Literal[13.5, 25.5]
 DietaryTag = Literal["G", "L", "M", "V", "VEG", "PÄHKINÄTÖN"]
+
+
+class CourierProfile(BaseModel):
+    """Y-tunnuskuriiri profile with Finnish VAT registration flag (20 000 € threshold)."""
+
+    id: str
+    fullName: str
+    businessId: str = Field(..., description="Finnish Y-tunnus, e.g. '3124567-8'")
+    vatRegistered: bool = Field(
+        False,
+        description="True = ALV 25.5% on delivery fee; False = ALV 0% (alle 20 000 € pienyrittäjä)",
+    )
+    vehicle: Literal["bike", "scooter", "car"] = "bike"
+    city: str = "Helsinki"
 
 
 class Coordinates(BaseModel):
@@ -66,7 +80,7 @@ class MenuItem(BaseModel):
     descriptionFi: str = Field(..., description="Short appetizing description in Finnish")
     descriptionEn: str = Field(..., description="Short appetizing description in English")
     priceCents: int = Field(..., ge=50, description="Base price in EUR cents, e.g. 1490 = 14.90 €")
-    vatRate: VatRate = Field(14.0, description="Finnish VAT rate: 14.0 food, 25.5 general, 10.0 pharmacy")
+    vatRate: VatRate = Field(13.5, description="Finnish VAT rate: 13.5 food/medicines, 25.5 general/alcohol")
     imageSearchQuery: str = Field(
         ...,
         description="Precise English photo search query for Unsplash/Pexels, e.g. 'neapolitan pepperoni pizza'",
