@@ -105,7 +105,7 @@
           "priceCents": 1350,
           "vatRate": 14.0,
           "imageSearchQuery": "bacon cheeseburger with bbq sauce",
-          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "imageUrl": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmFjb24lMjBjaGVlc2VidXJnZXIlMjB3aXRoJTIwYmJxJTIwc2F1Y2V8ZW58MHwwfHx8MTc5NjEwMTU2NHww&ixlib=rb-4.1.0&q=80&w=1080",
           "dietaryTags": [],
           "isPopular": true,
           "isAvailable": true,
