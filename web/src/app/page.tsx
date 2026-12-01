@@ -149,72 +149,81 @@ export default function HomePage() {
       <Navbar searchQuery={searchQuery} onSearchChange={setSearchQuery} />
 
       <main className="mx-auto max-w-7xl px-4 py-6 sm:px-6">
-        {/* Chiquita Blue & Yellow Hero on crisp white layout */}
-        <section className="mb-8 rounded-3xl border-b-4 border-[#ffd100] bg-gradient-to-r from-[#003da5] to-[#0052cc] p-6 text-white shadow-sm sm:p-8">
+        {/* Foodora-style clean sub-nav bar: Kotiinkuljetus | Nouto | Gou Market + City pills */}
+        <div className="mb-6 border-b border-gray-200 pb-3">
           <div className="flex flex-wrap items-center justify-between gap-4">
-            <div>
-              <div className="inline-flex rounded-full bg-black/20 p-1">
+            <div className="flex items-center gap-6">
+              <button
+                type="button"
+                onClick={() => {
+                  setDeliveryMode("delivery");
+                  setSelectedType("all");
+                }}
+                className={`border-b-2 pb-2.5 text-sm font-extrabold transition ${
+                  deliveryMode === "delivery" && selectedType !== "grocery"
+                    ? "border-[#003da5] text-[#003da5]"
+                    : "border-transparent text-gray-600 hover:text-gray-900"
+                }`}
+              >
+                🚲 Kotiinkuljetus
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setDeliveryMode("pickup");
+                  setSelectedType("all");
+                }}
+                className={`border-b-2 pb-2.5 text-sm font-extrabold transition ${
+                  deliveryMode === "pickup" && selectedType !== "grocery"
+                    ? "border-[#003da5] text-[#003da5]"
+                    : "border-transparent text-gray-600 hover:text-gray-900"
+                }`}
+              >
+                🛍️ Nouto
+              </button>
+              <button
+                type="button"
+                onClick={() => setSelectedType("grocery")}
+                className={`border-b-2 pb-2.5 text-sm font-extrabold transition ${
+                  selectedType === "grocery"
+                    ? "border-[#003da5] text-[#003da5]"
+                    : "border-transparent text-gray-600 hover:text-gray-900"
+                }`}
+              >
+                🛒 Gou Market
+              </button>
+            </div>
+
+            <div className="flex flex-wrap gap-1.5">
+              {CITIES.map((city) => (
                 <button
+                  key={city}
                   type="button"
-                  onClick={() => setDeliveryMode("delivery")}
-                  className={`rounded-full px-4 py-1.5 text-xs font-extrabold transition ${deliveryMode === "delivery"
-                    ? "bg-[#ffd100] text-[#002b75] shadow-xs"
-                    : "text-white hover:bg-white/10"
-                    }`}
+                  onClick={() => {
+                    setSelectedCity(city);
+                    setSelectedDistrict("Kaikki");
+                  }}
+                  className={`rounded-full px-3 py-1 text-xs font-extrabold transition ${
+                    selectedCity === city
+                      ? "bg-[#ffd100] text-[#002b75] shadow-xs"
+                      : "bg-gray-100 text-gray-700 hover:bg-gray-200"
+                  }`}
                 >
-                  Kotiinkuljetus
+                  {city}
                 </button>
-                <button
-                  type="button"
-                  onClick={() => setDeliveryMode("pickup")}
-                  className={`rounded-full px-4 py-1.5 text-xs font-extrabold transition ${deliveryMode === "pickup"
-                    ? "bg-[#ffd100] text-[#002b75] shadow-xs"
-                    : "text-white hover:bg-white/10"
-                    }`}
-                >
-                  Nouto
-                </button>
-              </div>
-              <h1 className="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">
-                {deliveryMode === "delivery"
-                  ? "Ruokaa ja päivittäistavaroita kotiovellesi"
-                  : "Tilaa ennakkoon ja nouda jonottamatta"}
-              </h1>
-              <p className="mt-1.5 max-w-xl text-sm text-white/90 sm:text-base">
-                {venues.length} toimipaikkaa Helsingissä, Espoossa, Vantaalla,
-                Turussa ja Tampereella.
-              </p>
+              ))}
             </div>
           </div>
 
-          <div className="mt-5 flex flex-wrap gap-2">
-            {CITIES.map((city) => (
-              <button
-                key={city}
-                type="button"
-                onClick={() => {
-                  setSelectedCity(city);
-                  setSelectedDistrict("Kaikki");
-                }}
-                className={`rounded-full px-3.5 py-1.5 text-xs font-extrabold transition ${selectedCity === city
-                  ? "bg-[#ffd100] text-[#002b75] shadow-xs"
-                  : "bg-white/15 text-white hover:bg-white/25"
-                  }`}
-              >
-                {city}
-              </button>
-            ))}
-          </div>
-
           {selectedCity === "Helsinki" && (
-            <div className="mt-3 flex flex-wrap gap-1.5 border-t border-white/15 pt-3">
+            <div className="mt-3 flex flex-wrap gap-1.5">
               <button
                 type="button"
                 onClick={() => setSelectedDistrict("Kaikki")}
-                className={`rounded-full px-3 py-1 text-[11px] font-bold transition ${
+                className={`rounded-full border px-3 py-1 text-[11px] font-bold transition ${
                   selectedDistrict === "Kaikki"
-                    ? "bg-white text-[#002b75]"
-                    : "bg-black/20 text-white/90 hover:bg-black/30"
+                    ? "border-[#003da5] bg-[#e8f0fe] text-[#003da5]"
+                    : "border-gray-200 bg-white text-gray-600 hover:bg-gray-50"
                 }`}
               >
                 Kaikki kaupunginosat
@@ -224,10 +233,10 @@ export default function HomePage() {
                   key={d}
                   type="button"
                   onClick={() => setSelectedDistrict(d)}
-                  className={`rounded-full px-3 py-1 text-[11px] font-bold transition ${
+                  className={`rounded-full border px-3 py-1 text-[11px] font-bold transition ${
                     selectedDistrict === d
-                      ? "bg-white text-[#002b75]"
-                      : "bg-black/20 text-white/90 hover:bg-black/30"
+                      ? "border-[#003da5] bg-[#e8f0fe] text-[#003da5]"
+                      : "border-gray-200 bg-white text-gray-600 hover:bg-gray-50"
                   }`}
                 >
                   {d}
@@ -235,6 +244,25 @@ export default function HomePage() {
               ))}
             </div>
           )}
+        </div>
+
+        {/* Foodora-style Banana Yellow Promo Banner */}
+        <section className="mb-8 flex flex-wrap items-center justify-between gap-4 overflow-hidden rounded-3xl border-2 border-[#ffd100] bg-gradient-to-r from-[#fff9db] via-[#fff3b0] to-[#ffd100] p-6 shadow-xs sm:p-7">
+          <div>
+            <h1 className="text-2xl font-black tracking-tight text-[#002b75] sm:text-3xl">
+              Ilmainen kuljetus ensimmäiseen tilaukseen — kokeile Gou!
+            </h1>
+            <p className="mt-1 text-sm font-semibold text-[#002b75]/80">
+              {venues.length} toimipaikkaa Helsingissä, Espoossa, Vantaalla, Turussa ja Tampereella.
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() => setOnlyFreeDelivery((v) => !v)}
+            className="rounded-xl bg-[#003da5] px-5 py-2.5 text-sm font-extrabold text-white shadow-sm transition hover:bg-[#002b75]"
+          >
+            {onlyFreeDelivery ? "Näytä kaikki" : "Katso 0 € kuljetukset"}
+          </button>
         </section>
 
         {/* Suositut ravintolat - Wolt-style brand logo strip */}
