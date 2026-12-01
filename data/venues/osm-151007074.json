@@ -198,7 +198,7 @@
           "priceCents": 650,
           "vatRate": 14.0,
           "imageSearchQuery": "edamame beans",
-          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "imageUrl": "https://images.unsplash.com/photo-1611810174991-5cdd99a2c6b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZWRhbWFtZSUyMGJlYW5zfGVufDB8MHx8fDE3OTYwODcxNzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
           "dietaryTags": [],
           "isPopular": false,
           "isAvailable": true,

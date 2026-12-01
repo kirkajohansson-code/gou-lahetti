@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { CartProvider } from "@/context/CartContext";
+import { LiveOrdersProvider } from "@/context/LiveOrdersContext";
 import { CartDrawer } from "@/components/CartDrawer";
 
 export const metadata: Metadata = {
@@ -17,10 +18,12 @@ export default function RootLayout({
   return (
     <html lang="fi">
       <body className="min-h-screen bg-white text-[#202125]">
-        <CartProvider>
-          {children}
-          <CartDrawer />
-        </CartProvider>
+        <LiveOrdersProvider>
+          <CartProvider>
+            {children}
+            <CartDrawer />
+          </CartProvider>
+        </LiveOrdersProvider>
       </body>
     </html>
   );

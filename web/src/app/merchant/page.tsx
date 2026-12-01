@@ -1,48 +1,26 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import {
+  BellRing,
   Camera,
   Check,
   CheckCircle2,
   ChefHat,
   Flame,
+  PauseCircle,
   Plus,
+  Printer,
+  Receipt,
   Sparkles,
   Tag,
   UtensilsCrossed,
+  Volume2,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { useLiveOrders } from "@/context/LiveOrdersContext";
 import { formatEur, getLocalVenues } from "@/lib/venues";
 import type { MenuItem, Venue } from "@/types/schema";
-
-interface KitchenOrder {
-  id: string;
-  customer: string;
-  itemsSummary: string;
-  totalCents: number;
-  status: "new" | "preparing" | "ready";
-  timeAgo: string;
-}
-
-const INITIAL_ORDERS: KitchenOrder[] = [
-  {
-    id: "GOU-4821",
-    customer: "Mikko K. • Kamppi",
-    itemsSummary: "2× Classic Burger, 1× Ranskalaiset, 1× Pepsi",
-    totalCents: 2490,
-    status: "new",
-    timeAgo: "2 min sitten",
-  },
-  {
-    id: "GOU-4819",
-    customer: "Laura M. • Punavuori",
-    itemsSummary: "1× Juustohampurilainen, 1× Kananugetit",
-    totalCents: 1580,
-    status: "preparing",
-    timeAgo: "8 min sitten",
-  },
-];
 
 interface AiDraftChange {
   id: string;
@@ -61,8 +39,65 @@ export default function MerchantPortalPage() {
     Object.fromEntries(allVenues.map((v) => [v.id, v]))
   );
 
-  const [tab, setTab] = useState<"kitchen" | "campaigns" | "ai">("kitchen");
-  const [orders, setOrders] = useState<KitchenOrder[]>(INITIAL_ORDERS);
+  const {
+    orders,
+    acceptInKitchen,
+    rejectInKitchen,
+    markReadyForPickup,
+  } = useLiveOrders();
+
+  const [tab, setTab] = useState<"kitchen" | "campaigns" | "ai" | "payouts">("kitchen");
+  const [paused30Min, setPaused30Min] = useState(false);
+  const [soundEnabled, setSoundEnabled] = useState(true);
+  const [wakeLockActive, setWakeLockActive] = useState(false);
+
+  // Request Screen Wake Lock API so kitchen tablet stays awake
+  useEffect(() => {
+    let sentinel: { release?: () => Promise<void> } | null = null;
+    const nav = navigator as unknown as {
+      wakeLock?: { request: (type: "screen") => Promise<{ release?: () => Promise<void> }> };
+    };
+    if (nav.wakeLock) {
+      nav.wakeLock
+        .request("screen")
+        .then((s) => {
+          sentinel = s;
+          setWakeLockActive(true);
+        })
+        .catch(() => setWakeLockActive(false));
+    }
+    return () => {
+      sentinel?.release?.();
+    };
+  }, []);
+
+  const hasNewOrders = orders.some((o) => o.status === "new");
+
+  // Audible Web Audio alert beep when new orders are waiting
+  useEffect(() => {
+    if (!hasNewOrders || !soundEnabled) return;
+    const playBeep = () => {
+      try {
+        const ctx = new AudioContext();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = "sine";
+        osc.frequency.value = 880;
+        gain.gain.value = 0.08;
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        setTimeout(() => {
+          osc.stop();
+          ctx.close();
+        }, 250);
+      } catch {
+        // AudioContext requires user gesture on some browsers
+      }
+    };
+    const interval = setInterval(playBeep, 5000);
+    return () => clearInterval(interval);
+  }, [hasNewOrders, soundEnabled]);
 
   // Quick-add dish form
   const [newDishName, setNewDishName] = useState("");
@@ -168,17 +203,6 @@ export default function MerchantPortalPage() {
   const toggleCampaign = (id: string) => {
     setActiveCampaigns((prev) =>
       prev.includes(id) ? prev.filter((c) => c !== id) : [...prev, id]
-    );
-  };
-
-  const advanceOrder = (id: string) => {
-    setOrders((prev) =>
-      prev.map((o) => {
-        if (o.id !== id) return o;
-        if (o.status === "new") return { ...o, status: "preparing" };
-        if (o.status === "preparing") return { ...o, status: "ready" };
-        return o;
-      })
     );
   };
 
@@ -308,59 +332,157 @@ export default function MerchantPortalPage() {
                 }`}
               >
                 <Sparkles className="h-3.5 w-3.5" />
-                <span>AI-menupäivitys</span>
+                <span>AI-menu</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setTab("payouts")}
+                className={`flex items-center gap-1 rounded-lg px-3.5 py-1.5 text-xs font-bold transition ${
+                  tab === "payouts"
+                    ? "bg-[#003da5] text-white"
+                    : "text-gray-600 hover:bg-gray-100"
+                }`}
+              >
+                <Receipt className="h-3.5 w-3.5" />
+                <span>Tilitykset</span>
               </button>
             </div>
           </div>
         </div>
 
+        {/* High-contrast Kitchen Quick Controls Bar */}
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-gray-200 bg-white px-4 py-3 shadow-xs">
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setPaused30Min((p) => !p)}
+              className={`inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-xs font-extrabold transition ${
+                paused30Min
+                  ? "bg-rose-600 text-white"
+                  : "border border-gray-200 bg-gray-50 text-gray-800 hover:bg-rose-50 hover:text-rose-700"
+              }`}
+            >
+              <PauseCircle className="h-4 w-4" />
+              <span>
+                {paused30Min
+                  ? "Tilaukset tauotettu (30 min) — Jatka"
+                  : "Tauota tilaukset 30 minuutiksi"}
+              </span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setSoundEnabled((s) => !s)}
+              className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-bold ${
+                soundEnabled
+                  ? "border-emerald-200 bg-emerald-50 text-emerald-700"
+                  : "border-gray-200 bg-gray-50 text-gray-500"
+              }`}
+            >
+              <Volume2 className="h-4 w-4" />
+              <span>Hälytysääni: {soundEnabled ? "Päällä" : "Pois"}</span>
+            </button>
+          </div>
+          <span className="text-xs font-semibold text-gray-500">
+            Näyttö hereillä (Wake Lock):{" "}
+            <strong className="text-emerald-700">
+              {wakeLockActive ? "Aktiivinen" : "Valmis"}
+            </strong>
+          </span>
+        </div>
+
         {/* Kitchen & 1-click Sold Out + Quick Price */}
         {tab === "kitchen" && (
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
-            {/* Live Orders */}
+            {/* Live Orders with 90s SMS fallback, 1-tap prep times & Bluetooth print */}
             <div className="space-y-4 lg:col-span-1">
-              <h2 className="text-lg font-extrabold text-gray-900">
-                Saapuvat tilaukset ({orders.length})
+              <h2 className="flex items-center gap-2 text-lg font-extrabold text-gray-900">
+                <BellRing className={`h-5 w-5 ${hasNewOrders ? "animate-bounce text-rose-600" : "text-[#003da5]"}`} />
+                <span>Tilausjono ({orders.filter((o) => o.status !== "delivered" && o.status !== "rejected").length})</span>
               </h2>
-              {orders.map((o) => (
-                <div
-                  key={o.id}
-                  className="rounded-2xl border border-gray-200 bg-white p-4 shadow-xs"
-                >
-                  <div className="flex items-center justify-between">
-                    <span className="font-mono text-sm font-extrabold text-gray-900">
-                      #{o.id}
-                    </span>
-                    <span className="text-xs text-gray-400">{o.timeAgo}</span>
-                  </div>
-                  <p className="mt-1 text-xs font-semibold text-gray-600">
-                    {o.customer}
-                  </p>
-                  <p className="mt-2 text-sm text-gray-800">{o.itemsSummary}</p>
-                  <div className="mt-3 flex items-center justify-between border-t border-gray-100 pt-3">
-                    <span className="text-sm font-bold text-[#003da5]">
+              {orders
+                .filter((o) => o.status !== "delivered" && o.status !== "rejected")
+                .map((o) => (
+                  <div
+                    key={o.id}
+                    className={`rounded-2xl border-2 bg-white p-4 shadow-sm ${
+                      o.status === "new"
+                        ? "border-rose-500 ring-2 ring-rose-200"
+                        : "border-gray-200"
+                    }`}
+                  >
+                    <div className="flex items-center justify-between">
+                      <span className="rounded-lg bg-[#ffd100] px-2.5 py-0.5 font-mono text-base font-black text-[#002b75]">
+                        {o.code}
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => window.print()}
+                        className="inline-flex items-center gap-1 rounded-lg border border-gray-200 px-2 py-1 text-[11px] font-bold text-gray-600 hover:bg-gray-50"
+                        title="Tulosta lämpökuitti"
+                      >
+                        <Printer className="h-3.5 w-3.5" />
+                        <span>Kuitti</span>
+                      </button>
+                    </div>
+                    <p className="mt-1.5 text-xs font-bold text-gray-500">
+                      {o.venueName} • {o.customerName}
+                    </p>
+                    <p className="mt-2 text-base font-bold text-gray-900">
+                      {o.itemsSummary}
+                    </p>
+                    <p className="mt-1 text-sm font-extrabold text-[#003da5]">
                       {formatEur(o.totalCents)}
-                    </span>
-                    <button
-                      type="button"
-                      onClick={() => advanceOrder(o.id)}
-                      className={`rounded-xl px-3.5 py-1.5 text-xs font-bold text-white transition ${
-                        o.status === "new"
-                          ? "bg-[#003da5] hover:bg-[#002b75]"
-                          : o.status === "preparing"
-                            ? "bg-amber-500 hover:bg-amber-600"
-                            : "bg-emerald-600"
-                      }`}
-                    >
-                      {o.status === "new"
-                        ? "Hyväksy tilaus"
-                        : o.status === "preparing"
-                          ? "Merkitse valmiiksi"
-                          : "Valmis lähetille ✓"}
-                    </button>
+                    </p>
+
+                    {o.status === "new" ? (
+                      <div className="mt-3 space-y-2 border-t border-gray-100 pt-3">
+                        <p className="text-[11px] font-bold text-rose-600">
+                          SMS-varmistus 90 s kuluttua, jos ei kuitata — valitse valmistusaika:
+                        </p>
+                        <div className="grid grid-cols-4 gap-1.5">
+                          {[15, 20, 30, 45].map((mins) => (
+                            <button
+                              key={mins}
+                              type="button"
+                              onClick={() => acceptInKitchen(o.id, mins)}
+                              className="rounded-xl bg-[#003da5] py-2.5 text-xs font-extrabold text-white hover:bg-[#002b75]"
+                            >
+                              {mins} min
+                            </button>
+                          ))}
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() =>
+                            rejectInKitchen(o.id, "Keittiössä ruuhkaa")
+                          }
+                          className="w-full rounded-lg border border-gray-200 py-1.5 text-xs font-semibold text-gray-500 hover:bg-rose-50 hover:text-rose-700"
+                        >
+                          Hylkää tilaus (ruuhka / loppunut)
+                        </button>
+                      </div>
+                    ) : o.status === "preparing" ? (
+                      <div className="mt-3 border-t border-gray-100 pt-3">
+                        <p className="mb-2 text-xs font-semibold text-amber-700">
+                          Valmistusaika: {o.prepMinutes} min • Lähetti kutsuttu
+                        </p>
+                        <button
+                          type="button"
+                          onClick={() => markReadyForPickup(o.id)}
+                          className="w-full rounded-xl bg-emerald-600 py-3 text-sm font-extrabold text-white hover:bg-emerald-700"
+                        >
+                          Valmis noudettavaksi ({o.code}) ✓
+                        </button>
+                      </div>
+                    ) : (
+                      <div className="mt-3 rounded-xl bg-emerald-50 p-2.5 text-center text-xs font-bold text-emerald-700">
+                        {o.status === "picked_up"
+                          ? "Lähetti noutanut tilauksen ✓"
+                          : "Odottaa lähettiä tiskillä"}
+                      </div>
+                    )}
                   </div>
-                </div>
-              ))}
+                ))}
             </div>
 
             {/* 1-click "Loppu tänään" & Quick Price Editor */}
@@ -643,6 +765,63 @@ export default function MerchantPortalPage() {
                   </div>
                 )
               )}
+            </div>
+          </div>
+        )}
+
+        {/* Stripe Connect Express Payouts & VAT Accounting Tab */}
+        {tab === "payouts" && (
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+            <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-xs lg:col-span-2">
+              <h2 className="text-lg font-extrabold text-gray-900">
+                Tilitykset & kirjanpito (Stripe Connect Express)
+              </h2>
+              <p className="mt-1 text-xs text-gray-500">
+                Kuukausittainen koontiraportti tilitoimistolle: myynnit, 5 % Gou-komissio ja Suomen ALV-kannat.
+              </p>
+
+              <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-3">
+                <div className="rounded-xl bg-gray-50 p-4">
+                  <p className="text-xs font-semibold text-gray-500">Bruttomyynti (kk)</p>
+                  <p className="mt-1 text-2xl font-black text-gray-900">4 280,00 €</p>
+                </div>
+                <div className="rounded-xl bg-[#e8f0fe] p-4">
+                  <p className="text-xs font-semibold text-[#003da5]">Gou-komissio (5 %)</p>
+                  <p className="mt-1 text-2xl font-black text-[#003da5]">214,00 €</p>
+                </div>
+                <div className="rounded-xl bg-emerald-50 p-4">
+                  <p className="text-xs font-semibold text-emerald-700">Tilitettävä saldo</p>
+                  <p className="mt-1 text-2xl font-black text-emerald-700">4 066,00 €</p>
+                </div>
+              </div>
+
+              <div className="mt-5 space-y-2 border-t border-gray-100 pt-4 text-sm">
+                <div className="flex justify-between text-gray-600">
+                  <span>ALV 14 % (elintarvikkeet & ravintolaruoka)</span>
+                  <span className="font-bold text-gray-900">525,61 €</span>
+                </div>
+                <div className="flex justify-between text-gray-600">
+                  <span>ALV 25,5 % (komissio & kuljetustuki)</span>
+                  <span className="font-bold text-gray-900">43,48 €</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-xs">
+              <h3 className="text-base font-extrabold text-gray-900">
+                Stripe Connect Express
+              </h3>
+              <p className="mt-1 text-xs text-gray-500">
+                Tilitykset maksetaan automaattisesti ravintolan pankkitilille joka maanantai.
+              </p>
+              <a
+                href="https://dashboard.stripe.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-5 block w-full rounded-xl bg-[#003da5] py-3 text-center text-sm font-bold text-white hover:bg-[#002b75]"
+              >
+                Avaa Stripe Express -paneeli →
+              </a>
             </div>
           </div>
         )}

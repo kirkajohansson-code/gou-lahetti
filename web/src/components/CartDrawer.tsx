@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { addDoc, collection } from "firebase/firestore";
 import { CheckCircle2, Minus, Plus, ShoppingBag, X } from "lucide-react";
 import { useCart } from "@/context/CartContext";
+import { useLiveOrders } from "@/context/LiveOrdersContext";
 import { calculateVatBreakdown, formatEur } from "@/lib/venues";
 import { db, isFirebaseConfigured } from "@/lib/firebase";
 import type { Order } from "@/types/schema";
@@ -22,6 +23,7 @@ export function CartDrawer() {
     updateQuantity,
     clearCart,
   } = useCart();
+  const { createLiveOrder } = useLiveOrders();
 
   const [address, setAddress] = useState("Mannerheimintie 10, 00100 Helsinki");
   const [notes, setNotes] = useState("");
@@ -71,16 +73,27 @@ export function CartDrawer() {
     };
 
     try {
-      let orderId = `GOU-${Math.floor(100000 + Math.random() * 900000)}`;
+      const liveOrder = createLiveOrder({
+        venueId,
+        venueName,
+        venueAddress: "Helsinki",
+        customerName: "Asiakas",
+        deliveryAddress: address,
+        deliveryNotes: notes || "Ei lisäohjeita",
+        itemsSummary: items
+          .map((ci) => `${ci.quantity}× ${ci.item.nameFi}`)
+          .join(", "),
+        totalCents,
+      });
+      let orderId = liveOrder.code;
       if (isFirebaseConfigured && db) {
-        const ref = await addDoc(collection(db, "orders"), order);
-        orderId = ref.id.slice(0, 8).toUpperCase();
+        await addDoc(collection(db, "orders"), order);
       }
       setConfirmedOrderId(orderId);
       clearCart();
     } catch (err) {
       console.error("Order submission error:", err);
-      setConfirmedOrderId(`GOU-${Math.floor(100000 + Math.random() * 900000)}`);
+      setConfirmedOrderId(`#G${Math.floor(10 + Math.random() * 89)}`);
       clearCart();
     } finally {
       setSubmitting(false);

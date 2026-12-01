@@ -56,6 +56,13 @@ export function Navbar({ searchQuery = "", onSearchChange }: NavbarProps) {
           </Link>
 
           <Link
+            href="/courier-app"
+            className="hidden rounded-full px-3 py-1.5 text-sm font-semibold text-gray-700 transition hover:bg-gray-100 hover:text-[#003da5] xl:inline-block"
+          >
+            Lähettisovellus
+          </Link>
+
+          <Link
             href="/merchant"
             className="hidden rounded-full px-3 py-1.5 text-sm font-semibold text-gray-700 transition hover:bg-gray-100 hover:text-[#003da5] lg:inline-block"
           >
