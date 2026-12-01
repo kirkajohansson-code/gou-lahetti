@@ -63,7 +63,7 @@ function getBrandStyle(venue: Venue): BrandLogoStyle {
     .join("");
   return {
     match: "",
-    bg: "bg-[#009de0]",
+    bg: "bg-[#ff6b00]",
     text: "text-white",
     shortLabel: initials || "G",
   };
@@ -79,7 +79,8 @@ export default function HomePage() {
   const [selectedCuisine, setSelectedCuisine] = useState<string | null>(null);
   const [onlyOpen, setOnlyOpen] = useState(false);
   const [onlyFreeDelivery, setOnlyFreeDelivery] = useState(false);
-  const [viewMode, setViewMode] = useState<"grid" | "carousel">("carousel");
+  const [deliveryMode, setDeliveryMode] = useState<"delivery" | "pickup">("delivery");
+  const [viewMode, setViewMode] = useState<"grid" | "carousel">("grid");
   const [sortBy, setSortBy] = useState<SortOption>("popular");
 
   useEffect(() => {
@@ -134,19 +135,47 @@ export default function HomePage() {
       <Navbar searchQuery={searchQuery} onSearchChange={setSearchQuery} />
 
       <main className="mx-auto max-w-7xl px-4 py-6 sm:px-6">
-        {/* Hero banner */}
-        <section className="mb-6 rounded-3xl bg-gradient-to-r from-[#009de0] to-[#007eb8] p-6 text-white shadow-sm sm:p-8">
-          <p className="text-xs font-bold uppercase tracking-widest text-white/80">
-            Helsinki • Espoo • Vantaa • Turku • Tampere
-          </p>
-          <h1 className="mt-1 text-3xl font-extrabold tracking-tight sm:text-4xl">
-            Ravintolat ja kaupat lähelläsi
-          </h1>
-          <p className="mt-2 max-w-xl text-sm text-white/90 sm:text-base">
-            Tilaa suosikkiannoksia Suomen suurimpien kaupunkien oikeista
-            toimipaikoista suoraan kotiovellesi.
-          </p>
-          <div className="mt-4 flex flex-wrap gap-2">
+        {/* Foodora-inspired Fresh Orange Hero with Delivery / Pickup toggle */}
+        <section className="mb-8 rounded-3xl bg-gradient-to-r from-[#ff6b00] to-[#ff8c24] p-6 text-white shadow-sm sm:p-8">
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <div className="inline-flex rounded-full bg-black/15 p-1">
+                <button
+                  type="button"
+                  onClick={() => setDeliveryMode("delivery")}
+                  className={`rounded-full px-4 py-1.5 text-xs font-bold transition ${
+                    deliveryMode === "delivery"
+                      ? "bg-white text-[#e55a00] shadow-xs"
+                      : "text-white hover:bg-white/10"
+                  }`}
+                >
+                  Kotiinkuljetus
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setDeliveryMode("pickup")}
+                  className={`rounded-full px-4 py-1.5 text-xs font-bold transition ${
+                    deliveryMode === "pickup"
+                      ? "bg-white text-[#e55a00] shadow-xs"
+                      : "text-white hover:bg-white/10"
+                  }`}
+                >
+                  Nouto
+                </button>
+              </div>
+              <h1 className="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">
+                {deliveryMode === "delivery"
+                  ? "Ruokaa ja päivittäistavaroita kotiovellesi"
+                  : "Tilaa ennakkoon ja nouda jonottamatta"}
+              </h1>
+              <p className="mt-1.5 max-w-xl text-sm text-white/90 sm:text-base">
+                {venues.length} toimipaikkaa Helsingissä, Espoossa, Vantaalla,
+                Turussa ja Tampereella.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-5 flex flex-wrap gap-2">
             {CITIES.map((city) => (
               <button
                 key={city}
@@ -154,7 +183,7 @@ export default function HomePage() {
                 onClick={() => setSelectedCity(city)}
                 className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition ${
                   selectedCity === city
-                    ? "bg-white text-[#007eb8] shadow-xs"
+                    ? "bg-white text-[#e55a00] shadow-xs"
                     : "bg-white/15 text-white hover:bg-white/25"
                 }`}
               >
@@ -235,7 +264,7 @@ export default function HomePage() {
                 <div
                   className={`flex h-16 w-16 items-center justify-center rounded-2xl text-2xl transition ${tab.bg} ${
                     active
-                      ? "ring-2 ring-[#009de0] ring-offset-2"
+                      ? "ring-2 ring-[#ff6b00] ring-offset-2"
                       : "group-hover:scale-105"
                   }`}
                 >
@@ -244,7 +273,7 @@ export default function HomePage() {
                 <span
                   className={`line-clamp-2 text-[11px] leading-tight ${
                     active
-                      ? "font-bold text-[#007eb8]"
+                      ? "font-bold text-[#e55a00]"
                       : "font-medium text-gray-700"
                   }`}
                 >
@@ -255,6 +284,120 @@ export default function HomePage() {
           })}
         </div>
 
+        {/* Foodora-style two-column discovery layout */}
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[240px_1fr]">
+          {/* Sticky Left Filter Sidebar */}
+          <aside className="hidden lg:block">
+            <div className="sticky top-24 space-y-6 rounded-2xl border border-gray-200/80 bg-white p-5 shadow-xs">
+              <div className="flex items-center justify-between">
+                <h3 className="text-base font-extrabold text-gray-900">
+                  Suodattimet
+                </h3>
+                {(selectedType !== "all" ||
+                  selectedCity !== "Kaikki" ||
+                  selectedCuisine ||
+                  onlyOpen ||
+                  onlyFreeDelivery ||
+                  searchQuery) && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setSelectedType("all");
+                      setSelectedCity("Kaikki");
+                      setSelectedCuisine(null);
+                      setOnlyOpen(false);
+                      setOnlyFreeDelivery(false);
+                      setSearchQuery("");
+                    }}
+                    className="text-xs font-bold text-[#ff6b00] hover:underline"
+                  >
+                    Tyhjennä
+                  </button>
+                )}
+              </div>
+
+              <div className="space-y-2">
+                <p className="text-xs font-bold uppercase tracking-wider text-gray-400">
+                  Lajittele
+                </p>
+                {(
+                  [
+                    { id: "popular", label: "Suosituimmat" },
+                    { id: "fastest", label: "Nopein toimitus" },
+                    { id: "cheapest", label: "Edullisin kuljetus" },
+                    { id: "rating", label: "Paras arvosana" },
+                  ] as const
+                ).map((opt) => (
+                  <label
+                    key={opt.id}
+                    className="flex cursor-pointer items-center gap-2 text-sm text-gray-700"
+                  >
+                    <input
+                      type="radio"
+                      name="sidebar-sort"
+                      checked={sortBy === opt.id}
+                      onChange={() => setSortBy(opt.id)}
+                      className="accent-[#ff6b00]"
+                    />
+                    <span>{opt.label}</span>
+                  </label>
+                ))}
+              </div>
+
+              <div className="space-y-2 border-t border-gray-100 pt-4">
+                <p className="text-xs font-bold uppercase tracking-wider text-gray-400">
+                  Pikavalinnat
+                </p>
+                <label className="flex cursor-pointer items-center gap-2 text-sm text-gray-700">
+                  <input
+                    type="checkbox"
+                    checked={onlyOpen}
+                    onChange={(e) => setOnlyOpen(e.target.checked)}
+                    className="accent-[#ff6b00]"
+                  />
+                  <span>Avoinna nyt</span>
+                </label>
+                <label className="flex cursor-pointer items-center gap-2 text-sm text-gray-700">
+                  <input
+                    type="checkbox"
+                    checked={onlyFreeDelivery}
+                    onChange={(e) => setOnlyFreeDelivery(e.target.checked)}
+                    className="accent-[#ff6b00]"
+                  />
+                  <span>0 € kuljetus</span>
+                </label>
+              </div>
+
+              <div className="space-y-1.5 border-t border-gray-100 pt-4">
+                <p className="text-xs font-bold uppercase tracking-wider text-gray-400">
+                  Keittiöt
+                </p>
+                <div className="flex flex-wrap gap-1.5 pt-1">
+                  {allCuisines.slice(0, 14).map((cuisine) => (
+                    <button
+                      key={cuisine}
+                      type="button"
+                      onClick={() =>
+                        setSelectedCuisine((prev) =>
+                          prev === cuisine ? null : cuisine
+                        )
+                      }
+                      className={`rounded-full border px-2.5 py-1 text-[11px] font-semibold transition ${
+                        selectedCuisine === cuisine
+                          ? "border-[#ff6b00] bg-[#fff3e8] text-[#e55a00]"
+                          : "border-gray-200 text-gray-600 hover:bg-gray-50"
+                      }`}
+                    >
+                      {cuisine}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          {/* Right Main Feed */}
+          <div className="min-w-0">
         {/* Wolt-style quick filter bar & view toggle */}
         <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-2">
@@ -263,7 +406,7 @@ export default function HomePage() {
               onClick={() => setOnlyOpen((v) => !v)}
               className={`rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
                 onlyOpen
-                  ? "border-[#009de0] bg-[#e6f6fd] text-[#007eb8]"
+                  ? "border-[#ff6b00] bg-[#fff3e8] text-[#e55a00]"
                   : "border-gray-200 bg-white text-gray-700 hover:bg-gray-50"
               }`}
             >
@@ -274,7 +417,7 @@ export default function HomePage() {
               onClick={() => setOnlyFreeDelivery((v) => !v)}
               className={`rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
                 onlyFreeDelivery
-                  ? "border-[#009de0] bg-[#e6f6fd] text-[#007eb8]"
+                  ? "border-[#ff6b00] bg-[#fff3e8] text-[#e55a00]"
                   : "border-gray-200 bg-white text-gray-700 hover:bg-gray-50"
               }`}
             >
@@ -286,7 +429,7 @@ export default function HomePage() {
               <select
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value as SortOption)}
-                className="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-semibold text-gray-700 focus:border-[#009de0] focus:outline-none"
+                className="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-semibold text-gray-700 focus:border-[#ff6b00] focus:outline-none"
               >
                 <option value="popular">Lajittele: Suosituimmat</option>
                 <option value="fastest">Nopein toimitus</option>
@@ -311,7 +454,7 @@ export default function HomePage() {
                   setOnlyFreeDelivery(false);
                   setSearchQuery("");
                 }}
-                className="px-2 py-1 text-xs font-semibold text-[#009de0] hover:underline"
+                className="px-2 py-1 text-xs font-semibold text-[#ff6b00] hover:underline"
               >
                 Tyhjennä kaikki
               </button>
@@ -328,7 +471,7 @@ export default function HomePage() {
                 onClick={() => setViewMode("carousel")}
                 className={`rounded-md p-1.5 transition ${
                   viewMode === "carousel"
-                    ? "bg-[#e6f6fd] text-[#007eb8]"
+                    ? "bg-[#fff3e8] text-[#e55a00]"
                     : "text-gray-400 hover:text-gray-700"
                 }`}
                 title="Annoskaruselli"
@@ -340,7 +483,7 @@ export default function HomePage() {
                 onClick={() => setViewMode("grid")}
                 className={`rounded-md p-1.5 transition ${
                   viewMode === "grid"
-                    ? "bg-[#e6f6fd] text-[#007eb8]"
+                    ? "bg-[#fff3e8] text-[#e55a00]"
                     : "text-gray-400 hover:text-gray-700"
                 }`}
                 title="Korttinäkymä"
@@ -364,7 +507,7 @@ export default function HomePage() {
               }
               className={`rounded-full border px-3 py-1 text-xs font-medium transition ${
                 selectedCuisine === cuisine
-                  ? "border-[#009de0] bg-[#e6f6fd] text-[#007eb8]"
+                  ? "border-[#ff6b00] bg-[#fff3e8] text-[#e55a00]"
                   : "border-gray-200 bg-white text-gray-600 hover:bg-gray-50"
               }`}
             >
@@ -411,10 +554,10 @@ export default function HomePage() {
                     </div>
                     <div className="min-w-0 flex-1">
                       <div className="flex items-center gap-1">
-                        <h2 className="truncate text-base font-bold text-gray-900 group-hover:text-[#009de0]">
+                        <h2 className="truncate text-base font-bold text-gray-900 group-hover:text-[#ff6b00]">
                           {venue.name}
                         </h2>
-                        <ChevronRight className="h-4 w-4 text-gray-400 transition group-hover:translate-x-0.5 group-hover:text-[#009de0]" />
+                        <ChevronRight className="h-4 w-4 text-gray-400 transition group-hover:translate-x-0.5 group-hover:text-[#ff6b00]" />
                       </div>
                       <div className="flex flex-wrap items-center gap-2 text-xs text-gray-500">
                         <span>
@@ -442,12 +585,12 @@ export default function HomePage() {
                       <Link
                         key={item.id}
                         href={`/venue/${venue.slug}`}
-                        className="group flex w-56 shrink-0 flex-col overflow-hidden rounded-2xl border border-gray-200/70 bg-white shadow-xs transition hover:border-[#009de0]/40 hover:shadow-md"
+                        className="group flex w-56 shrink-0 flex-col overflow-hidden rounded-2xl border border-gray-200/70 bg-white shadow-xs transition hover:border-[#ff6b00]/40 hover:shadow-md"
                       >
                         <div className="px-3 pt-2.5 text-xs font-semibold text-gray-900">
                           <span className="line-clamp-1">
                             {item.nameFi} ·{" "}
-                            <span className="text-[#009de0]">
+                            <span className="text-[#ff6b00]">
                               {formatEur(item.priceCents)}
                             </span>
                           </span>
@@ -492,7 +635,7 @@ export default function HomePage() {
                 <div className="p-4">
                   <div className="flex items-start justify-between gap-2">
                     <div className="min-w-0">
-                      <h2 className="truncate text-base font-bold text-gray-900 group-hover:text-[#009de0]">
+                      <h2 className="truncate text-base font-bold text-gray-900 group-hover:text-[#ff6b00]">
                         {venue.name}
                       </h2>
                       <p className="mt-0.5 truncate text-xs text-gray-500">
@@ -507,7 +650,7 @@ export default function HomePage() {
 
                   <div className="mt-3 flex items-center justify-between border-t border-gray-100 pt-2.5 text-xs text-gray-500">
                     <span className="flex items-center gap-1 font-medium text-gray-700">
-                      <Truck className="h-3.5 w-3.5 text-[#009de0]" />
+                      <Truck className="h-3.5 w-3.5 text-[#ff6b00]" />
                       {venue.deliveryFeeCents === 0
                         ? "Ilmainen kuljetus"
                         : formatEur(venue.deliveryFeeCents)}
@@ -522,6 +665,8 @@ export default function HomePage() {
             ))}
           </div>
         )}
+          </div>
+        </div>
       </main>
     </div>
   );

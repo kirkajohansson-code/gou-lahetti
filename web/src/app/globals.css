@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --wolt-blue: #009de0;
-  --wolt-blue-dark: #007eb8;
-  --wolt-blue-soft: #e6f6fd;
+  --gou-orange: #ff6b00;
+  --gou-orange-dark: #e55a00;
+  --gou-orange-soft: #fff3e8;
   --surface: #ffffff;
   --surface-muted: #f6f7f8;
   --ink: #202125;

@@ -109,7 +109,7 @@ export function ItemModal({ venue, item, onClose }: ItemModalProps) {
               <h3 className="text-xl font-bold text-gray-900">{item.nameFi}</h3>
               <p className="text-xs text-gray-400">{item.nameEn}</p>
             </div>
-            <span className="shrink-0 text-lg font-bold text-[#009de0]">
+            <span className="shrink-0 text-lg font-bold text-[#ff6b00]">
               {formatEur(item.priceCents)}
             </span>
           </div>
@@ -150,7 +150,7 @@ export function ItemModal({ venue, item, onClose }: ItemModalProps) {
                         </p>
                       </div>
                       {group.minSelect > 0 && (
-                        <span className="rounded-full bg-[#e6f6fd] px-2 py-0.5 text-[11px] font-bold text-[#007eb8]">
+                        <span className="rounded-full bg-[#fff3e8] px-2 py-0.5 text-[11px] font-bold text-[#e55a00]">
                           Pakollinen
                         </span>
                       )}
@@ -167,7 +167,7 @@ export function ItemModal({ venue, item, onClose }: ItemModalProps) {
                             }
                             className={`flex w-full items-center justify-between rounded-lg border px-3 py-2 text-left text-sm transition ${
                               isChecked
-                                ? "border-[#009de0] bg-[#e6f6fd]/60 font-semibold text-gray-900"
+                                ? "border-[#ff6b00] bg-[#fff3e8]/60 font-semibold text-gray-900"
                                 : "border-gray-100 hover:bg-gray-50"
                             }`}
                           >
@@ -213,7 +213,7 @@ export function ItemModal({ venue, item, onClose }: ItemModalProps) {
             type="button"
             disabled={missingRequired}
             onClick={handleAdd}
-            className="flex-1 rounded-xl bg-[#009de0] py-3 text-sm font-bold text-white shadow-sm transition hover:bg-[#007eb8] disabled:cursor-not-allowed disabled:opacity-50"
+            className="flex-1 rounded-xl bg-[#ff6b00] py-3 text-sm font-bold text-white shadow-sm transition hover:bg-[#e55a00] disabled:cursor-not-allowed disabled:opacity-50"
           >
             Lisää ostoskoriin • {formatEur(totalPrice)}
           </button>

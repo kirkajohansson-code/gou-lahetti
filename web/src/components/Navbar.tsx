@@ -20,16 +20,16 @@ export function Navbar({ searchQuery = "", onSearchChange }: NavbarProps) {
         <div className="flex items-center gap-4">
           <Link
             href="/"
-            className="flex items-center gap-1.5 text-2xl font-extrabold tracking-tight text-[#009de0]"
+            className="flex items-center gap-1.5 text-2xl font-extrabold tracking-tight text-[#ff6b00]"
           >
             <span>Gou</span>
-            <span className="rounded-md bg-[#e6f6fd] px-1.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#007eb8]">
+            <span className="rounded-md bg-[#fff3e8] px-1.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#e55a00]">
               Helsinki
             </span>
           </Link>
 
           <div className="hidden items-center gap-1.5 rounded-full bg-gray-100 px-3 py-1.5 text-sm font-medium text-gray-700 md:flex">
-            <MapPin className="h-4 w-4 text-[#009de0]" />
+            <MapPin className="h-4 w-4 text-[#ff6b00]" />
             <span>Helsinki, Keskusta</span>
           </div>
         </div>
@@ -42,7 +42,7 @@ export function Navbar({ searchQuery = "", onSearchChange }: NavbarProps) {
               value={searchQuery}
               onChange={(e) => onSearchChange(e.target.value)}
               placeholder="Hae ravintoloita, annoksia tai kauppoja..."
-              className="w-full rounded-full border border-gray-200 bg-gray-50 py-2 pl-10 pr-4 text-sm text-gray-900 placeholder:text-gray-400 focus:border-[#009de0] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#009de0]/20"
+              className="w-full rounded-full border border-gray-200 bg-gray-50 py-2 pl-10 pr-4 text-sm text-gray-900 placeholder:text-gray-400 focus:border-[#ff6b00] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#ff6b00]/20"
             />
           </div>
         )}
@@ -50,14 +50,14 @@ export function Navbar({ searchQuery = "", onSearchChange }: NavbarProps) {
         <div className="flex items-center gap-3">
           <Link
             href="/couriers"
-            className="hidden rounded-full px-3 py-1.5 text-sm font-semibold text-gray-700 transition hover:bg-gray-100 hover:text-[#009de0] sm:inline-block"
+            className="hidden rounded-full px-3 py-1.5 text-sm font-semibold text-gray-700 transition hover:bg-gray-100 hover:text-[#ff6b00] sm:inline-block"
           >
             Ryhdy lähetiksi
           </Link>
 
           <Link
             href="/merchant"
-            className="hidden rounded-full px-3 py-1.5 text-sm font-semibold text-gray-700 transition hover:bg-gray-100 hover:text-[#009de0] lg:inline-block"
+            className="hidden rounded-full px-3 py-1.5 text-sm font-semibold text-gray-700 transition hover:bg-gray-100 hover:text-[#ff6b00] lg:inline-block"
           >
             Kauppiaalle
           </Link>
@@ -72,7 +72,7 @@ export function Navbar({ searchQuery = "", onSearchChange }: NavbarProps) {
           <button
             type="button"
             onClick={() => setIsCartOpen(true)}
-            className="flex items-center gap-2 rounded-full bg-[#009de0] px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-[#007eb8]"
+            className="flex items-center gap-2 rounded-full bg-[#ff6b00] px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-[#e55a00]"
           >
             <ShoppingBag className="h-4 w-4" />
             <span className="hidden sm:inline">Ostoskori</span>

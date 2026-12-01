@@ -236,7 +236,7 @@ export default function AdminDashboardPage() {
       <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
         <div className="mb-8 flex flex-wrap items-center justify-between gap-4">
           <div>
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#009de0]">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#ff6b00]">
               <Shield className="h-4 w-4" />
               <span>Gou Hallintapaneeli</span>
             </div>
@@ -251,7 +251,7 @@ export default function AdminDashboardPage() {
               onClick={() => setTab("venues")}
               className={`flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition ${
                 tab === "venues"
-                  ? "bg-[#009de0] text-white"
+                  ? "bg-[#ff6b00] text-white"
                   : "text-gray-600 hover:bg-gray-100"
               }`}
             >
@@ -263,7 +263,7 @@ export default function AdminDashboardPage() {
               onClick={() => setTab("couriers")}
               className={`flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition ${
                 tab === "couriers"
-                  ? "bg-[#009de0] text-white"
+                  ? "bg-[#ff6b00] text-white"
                   : "text-gray-600 hover:bg-gray-100"
               }`}
             >
@@ -275,7 +275,7 @@ export default function AdminDashboardPage() {
               onClick={() => setTab("marketing")}
               className={`flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition ${
                 tab === "marketing"
-                  ? "bg-[#009de0] text-white"
+                  ? "bg-[#ff6b00] text-white"
                   : "text-gray-600 hover:bg-gray-100"
               }`}
             >
@@ -290,7 +290,7 @@ export default function AdminDashboardPage() {
           <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-xs">
             <div className="flex items-center justify-between text-gray-500">
               <span className="text-xs font-semibold uppercase">Toimipaikat</span>
-              <Store className="h-5 w-5 text-[#009de0]" />
+              <Store className="h-5 w-5 text-[#ff6b00]" />
             </div>
             <p className="mt-2 text-3xl font-extrabold text-gray-900">
               {venues.length}
@@ -303,7 +303,7 @@ export default function AdminDashboardPage() {
           <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-xs">
             <div className="flex items-center justify-between text-gray-500">
               <span className="text-xs font-semibold uppercase">Tuotteita</span>
-              <Utensils className="h-5 w-5 text-[#009de0]" />
+              <Utensils className="h-5 w-5 text-[#ff6b00]" />
             </div>
             <p className="mt-2 text-3xl font-extrabold text-gray-900">
               {totalItems}
@@ -318,7 +318,7 @@ export default function AdminDashboardPage() {
               <span className="text-xs font-semibold uppercase">
                 Aktiiviset lähetit
               </span>
-              <Bike className="h-5 w-5 text-[#009de0]" />
+              <Bike className="h-5 w-5 text-[#ff6b00]" />
             </div>
             <p className="mt-2 text-3xl font-extrabold text-gray-900">
               {activeCouriersCount}
@@ -333,7 +333,7 @@ export default function AdminDashboardPage() {
               <span className="text-xs font-semibold uppercase">
                 Keskitoimitusaika
               </span>
-              <Clock className="h-5 w-5 text-[#009de0]" />
+              <Clock className="h-5 w-5 text-[#ff6b00]" />
             </div>
             <p className="mt-2 text-3xl font-extrabold text-gray-900">24 min</p>
             <p className="mt-1 text-xs text-gray-500">Helsinki keskusta</p>
@@ -354,7 +354,7 @@ export default function AdminDashboardPage() {
                   value={venueQuery}
                   onChange={(e) => setVenueQuery(e.target.value)}
                   placeholder="Suodata nimellä tai osoitteella..."
-                  className="w-full rounded-lg border border-gray-200 py-1.5 pl-9 pr-3 text-sm focus:border-[#009de0] focus:outline-none"
+                  className="w-full rounded-lg border border-gray-200 py-1.5 pl-9 pr-3 text-sm focus:border-[#ff6b00] focus:outline-none"
                 />
               </div>
             </div>
@@ -415,7 +415,7 @@ export default function AdminDashboardPage() {
                             </button>
                             <Link
                               href={`/venue/${v.slug}`}
-                              className="inline-flex items-center gap-1 rounded-lg bg-[#e6f6fd] px-2.5 py-1 text-xs font-semibold text-[#007eb8] hover:bg-[#d1effb]"
+                              className="inline-flex items-center gap-1 rounded-lg bg-[#fff3e8] px-2.5 py-1 text-xs font-semibold text-[#e55a00] hover:bg-[#ffe4cc]"
                             >
                               <span>Näytä</span>
                               <ExternalLink className="h-3 w-3" />
@@ -442,7 +442,7 @@ export default function AdminDashboardPage() {
                 <button
                   type="button"
                   onClick={() => setShowAddCourier((s) => !s)}
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-[#009de0] px-4 py-2 text-xs font-bold text-white hover:bg-[#007eb8]"
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-[#ff6b00] px-4 py-2 text-xs font-bold text-white hover:bg-[#e55a00]"
                 >
                   <Plus className="h-4 w-4" />
                   <span>Lisää lähetti</span>
@@ -622,15 +622,15 @@ export default function AdminDashboardPage() {
                 onClick={() => setGapFilter("wolt_and_own_site")}
                 className={`rounded-2xl border p-5 text-left transition ${
                   gapFilter === "wolt_and_own_site"
-                    ? "border-[#009de0] bg-[#e6f6fd]/70 ring-2 ring-[#009de0]/20"
+                    ? "border-[#ff6b00] bg-[#fff3e8]/70 ring-2 ring-[#ff6b00]/20"
                     : "border-gray-200 bg-white hover:bg-gray-50"
                 }`}
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold uppercase text-[#007eb8]">
+                  <span className="text-xs font-bold uppercase text-[#e55a00]">
                     Woltissa + oma tilaus
                   </span>
-                  <Target className="h-5 w-5 text-[#009de0]" />
+                  <Target className="h-5 w-5 text-[#ff6b00]" />
                 </div>
                 <p className="mt-2 text-3xl font-extrabold text-gray-900">
                   {gapCounts.wolt_and_own_site}
@@ -689,7 +689,7 @@ export default function AdminDashboardPage() {
                     value={venueQuery}
                     onChange={(e) => setVenueQuery(e.target.value)}
                     placeholder="Hae liidiä..."
-                    className="rounded-lg border border-gray-200 px-3 py-1.5 text-sm focus:border-[#009de0] focus:outline-none"
+                    className="rounded-lg border border-gray-200 px-3 py-1.5 text-sm focus:border-[#ff6b00] focus:outline-none"
                   />
                   <button
                     type="button"
@@ -735,7 +735,7 @@ export default function AdminDashboardPage() {
                                 href={v.website}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="inline-flex items-center gap-1 text-xs font-semibold text-[#009de0] hover:underline"
+                                className="inline-flex items-center gap-1 text-xs font-semibold text-[#ff6b00] hover:underline"
                               >
                                 Avaa sivu <ExternalLink className="h-3 w-3" />
                               </a>
@@ -751,7 +751,7 @@ export default function AdminDashboardPage() {
                                 status === "not_on_wolt"
                                   ? "bg-orange-50 text-orange-700"
                                   : status === "wolt_and_own_site"
-                                    ? "bg-[#e6f6fd] text-[#007eb8]"
+                                    ? "bg-[#fff3e8] text-[#e55a00]"
                                     : "bg-gray-100 text-gray-600"
                               }`}
                             >
