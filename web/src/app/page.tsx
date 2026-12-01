@@ -244,8 +244,8 @@ export default function HomePage() {
           );
         })()}
 
-        {/* Wolt-style vertical category icon tiles */}
-        <div className="no-scrollbar mb-6 flex gap-3 overflow-x-auto pb-2">
+        {/* Vertical category icon tiles — all 14 visible without clipping */}
+        <div className="mb-6 grid grid-cols-4 gap-2.5 pt-2 sm:grid-cols-7 lg:grid-cols-14">
           {VENUE_TYPE_TABS.map((tab) => {
             const active = selectedType === tab.id;
             return (
@@ -256,10 +256,10 @@ export default function HomePage() {
                   setSelectedType(tab.id);
                   setSelectedCuisine(null);
                 }}
-                className="group flex w-20 shrink-0 flex-col items-center gap-1.5 text-center"
+                className="group flex flex-col items-center gap-1.5 text-center"
               >
                 <div
-                  className={`flex h-16 w-16 items-center justify-center rounded-2xl text-2xl transition ${tab.bg} ${active
+                  className={`flex h-14 w-14 items-center justify-center rounded-2xl text-2xl transition ${tab.bg} ${active
                     ? "ring-2 ring-[#003da5] ring-offset-2"
                     : "group-hover:scale-105"
                     }`}
@@ -267,7 +267,7 @@ export default function HomePage() {
                   {tab.emoji}
                 </div>
                 <span
-                  className={`line-clamp-2 text-[11px] leading-tight ${active
+                  className={`text-[11px] leading-tight ${active
                     ? "font-bold text-[#002b75]"
                     : "font-medium text-gray-700"
                     }`}
