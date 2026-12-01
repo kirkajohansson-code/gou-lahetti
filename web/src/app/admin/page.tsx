@@ -777,7 +777,19 @@ export default function AdminDashboardPage() {
                   </button>
                 </div>
 
-                <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center gap-2">
+                  <select
+                    value={selectedCity}
+                    onChange={(e) => setSelectedCity(e.target.value)}
+                    className="rounded-lg border border-gray-200 bg-white px-3 py-1.5 text-sm font-semibold text-gray-700 focus:border-[#003da5] focus:outline-none"
+                  >
+                    <option value="all">Kaikki kaupungit</option>
+                    <option value="Helsinki">Helsinki</option>
+                    <option value="Espoo">Espoo</option>
+                    <option value="Vantaa">Vantaa</option>
+                    <option value="Turku">Turku</option>
+                    <option value="Tampere">Tampere</option>
+                  </select>
                   <input
                     type="search"
                     value={venueQuery}
