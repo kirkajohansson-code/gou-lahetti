@@ -396,7 +396,7 @@ export default function HomePage() {
 
         {!isFilteredView ? (
           <>
-            {/* 2 Big Visual Hero Cards */}
+            {/* 2 Big Visual Studio Food Hero Cards */}
             <section className="mb-10 grid grid-cols-1 gap-5 md:grid-cols-2">
               <button
                 type="button"
@@ -404,32 +404,38 @@ export default function HomePage() {
                   setOnlyFreeDelivery(true);
                   setShowAllMode(true);
                 }}
-                className="group relative flex h-64 flex-col justify-end overflow-hidden rounded-3xl bg-gradient-to-br from-[#003da5] via-[#002b75] to-[#0a1931] p-7 text-left text-white shadow-sm transition hover:shadow-lg"
+                className="group relative flex h-72 flex-col justify-end overflow-hidden rounded-3xl bg-gray-100 p-7 text-left text-white shadow-sm transition hover:shadow-xl sm:h-80"
               >
-                <span className="mb-2 inline-block w-fit rounded-full bg-[#ffd100] px-3 py-1 text-xs font-black text-[#002b75]">
-                  0 € KULJETUS
-                </span>
-                <h1 className="text-3xl font-black tracking-tight">
-                  Kaupungin parhaat annokset
-                </h1>
-                <p className="mt-1 text-sm text-white/85">
-                  Reilu 5 % komissio ravintoloille — samat hinnat kuin paikan päältä.
-                </p>
+                <img
+                  src="/images/hero-burger.jpg"
+                  alt="Kaupungin parhaat burgerit ja annokset"
+                  className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent" />
+                <div className="relative">
+                  <span className="mb-2 inline-block w-fit rounded-full bg-[#ffd100] px-3 py-1 text-xs font-black text-[#002b75] shadow-xs">
+                    0 € KULJETUS
+                  </span>
+                  <h1 className="text-2xl font-black tracking-tight sm:text-3xl">
+                    Kaupungin parhaat annokset
+                  </h1>
+                  <p className="mt-1 text-sm text-white/90">
+                    Reilu 5 % komissio ravintoloille — samat hinnat kuin paikan päältä.
+                  </p>
+                </div>
               </button>
 
               {topRatedRow[0] && (
                 <Link
                   href={`/venue/${topRatedRow[0].slug}`}
-                  className="group relative flex h-64 flex-col justify-end overflow-hidden rounded-3xl bg-gray-900 p-7 text-white shadow-sm transition hover:shadow-lg"
+                  className="group relative flex h-72 flex-col justify-end overflow-hidden rounded-3xl bg-gray-100 p-7 text-white shadow-sm transition hover:shadow-xl sm:h-80"
                 >
-                  {topRatedRow[0].coverImageUrl && (
-                    <img
-                      src={topRatedRow[0].coverImageUrl}
-                      alt={topRatedRow[0].name}
-                      className="absolute inset-0 h-full w-full object-cover opacity-75 transition duration-500 group-hover:scale-105"
-                    />
-                  )}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
+                  <img
+                    src="/images/hero-feast.jpg"
+                    alt={topRatedRow[0].name}
+                    className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent" />
                   <div className="relative">
                     <span className="text-[11px] font-extrabold uppercase tracking-widest text-[#ffd100]">
                       SUOSITTELEMME
