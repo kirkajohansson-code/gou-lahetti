@@ -803,6 +803,7 @@ export default function AdminDashboardPage() {
                       <th className="px-4 py-3">Toimipaikka</th>
                       <th className="px-4 py-3">Osoite</th>
                       <th className="px-4 py-3">Kotisivu</th>
+                      <th className="px-4 py-3">Tarkistustapa</th>
                       <th className="px-4 py-3">Wolt-status</th>
                       <th className="px-4 py-3 text-right">Päivitä tila</th>
                     </tr>
@@ -838,6 +839,27 @@ export default function AdminDashboardPage() {
                                 Ei kotisivua
                               </span>
                             )}
+                          </td>
+                          <td className="px-4 py-3">
+                            <span
+                              className={`inline-flex rounded-md px-2 py-0.5 text-[11px] font-semibold ${
+                                v.woltCheckMethod === "search_api"
+                                  ? "bg-emerald-50 text-emerald-700"
+                                  : v.woltCheckMethod === "website_check"
+                                    ? "bg-[#e8f0fe] text-[#003da5]"
+                                    : v.woltCheckMethod === "chain_registry"
+                                      ? "bg-purple-50 text-purple-700"
+                                      : "bg-gray-100 text-gray-500"
+                              }`}
+                            >
+                              {v.woltCheckMethod === "search_api"
+                                ? "Hakukoneindeksi"
+                                : v.woltCheckMethod === "website_check"
+                                  ? "Kotisivu tarkistettu"
+                                  : v.woltCheckMethod === "chain_registry"
+                                    ? "Ketjurekisteri"
+                                    : "Ei kotisivua"}
+                            </span>
                           </td>
                           <td className="px-4 py-3">
                             <span
