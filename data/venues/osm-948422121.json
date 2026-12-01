@@ -1,0 +1,201 @@
+{
+  "id": "osm-948422121",
+  "slug": "twenty-four-social-club",
+  "osmId": "node/948422121",
+  "name": "Twenty Four Social Club",
+  "venueType": "restaurant",
+  "descriptionFi": "Twenty Four Social Club tarjoaa modernia fuusiofuusiokeittiötä, jossa yhdistyvät aasialaiset maut ja pohjoismainen raaka-ainetuntemus.",
+  "descriptionEn": "Twenty Four Social Club offers modern fusion cuisine, blending Asian flavors with Nordic ingredient expertise.",
+  "cuisines": [
+    "fusion"
+  ],
+  "address": "Kolmas linja 6",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1815628,
+    "lng": 24.9510901
+  },
+  "website": "https://twentyfoursocialclub.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern fusion restaurant interior aesthetic",
+  "rating": 4.3,
+  "reviewCount": 444,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "We-Th 16:00-22:00; Fr-Sa 16:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "small_plates",
+      "nameFi": "Pienet ja jaettavat",
+      "nameEn": "Small Plates & Sharing",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Aasialainen korealainen BBQ-naudanliha",
+          "nameEn": "Korean BBQ Beef",
+          "descriptionFi": "Hitaasti haudutettua naudanlihaa, lime-korianterisalsa ja paahdettu seesaminsiemen.",
+          "descriptionEn": "Slow-cooked beef with lime-coriander salsa and toasted sesame seeds.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "korean bbq beef bowl with lime and coriander",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Truffelattu edamame-papu",
+          "nameEn": "Truffle Edamame",
+          "descriptionFi": "Höyrytettyjä edamame-papuja, viimeisteltyä tryffeliöljyllä ja merisuolalla.",
+          "descriptionEn": "Steamed edamame beans finished with truffle oil and sea salt.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "edamame beans with truffle oil",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Mains",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Miso-glaseerattu lohi",
+          "nameEn": "Miso-Glazed Salmon",
+          "descriptionFi": "Paistettua lohta, seesamikasvislisuketta ja inkivääri-limekastiketta.",
+          "descriptionEn": "Pan-seared salmon, sesame vegetable medley, and ginger-lime sauce.",
+          "priceCents": 2250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "miso glazed salmon with vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Aasialainen curry-kana",
+          "nameEn": "Thai Green Curry Chicken",
+          "descriptionFi": "Mausteista vihreää currya, kookosmaitoa, bambunversoja ja jasmiiniriisiä.",
+          "descriptionEn": "Spicy green curry with coconut milk, bamboo shoots, and jasmine rice.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai green curry chicken with jasmine rice",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Matcha-valkosuklaamousse",
+          "nameEn": "Matcha White Chocolate Mousse",
+          "descriptionFi": "Samettista matcha-moussea ja marjakuorrutetta.",
+          "descriptionEn": "Velvety matcha mousse with a berry glaze.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "matcha white chocolate mousse dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Paahdettu banaani",
+          "nameEn": "Roasted Banana",
+          "descriptionFi": "Karamellisoitu banaani, vaniljajäätelö ja seesamimurina.",
+          "descriptionEn": "Caramelized banana, vanilla ice cream, and toasted sesame crumble.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "caramelized banana with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:09:55.397099+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

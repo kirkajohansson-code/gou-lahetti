@@ -1,0 +1,232 @@
+{
+  "id": "osm-471323089",
+  "slug": "pikku-vallila",
+  "osmId": "node/471323089",
+  "name": "Pikku-Vallila",
+  "venueType": "cafe",
+  "descriptionFi": "Kodikas ja rento kahvila Pikku-Vallilassa. Tarjoamme tuoreita leivonnaisia, artesaanileipiä ja laadukkaita kahveja.",
+  "descriptionEn": "A cozy and relaxed cafe in Pikku-Vallila. We offer fresh pastries, artisanal sandwiches, and high-quality coffees.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.192085,
+    "lng": 24.9589922
+  },
+  "website": "https://pikku-vallila.business.site/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior scandinavian style",
+  "rating": 4.5,
+  "reviewCount": 174,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 15:00-23:00, Fr 15:00-01:00, Sa 14:00-01:00, Su 14:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sandwich_cat",
+      "nameFi": "Leivät & Salaatit",
+      "nameEn": "Sandwiches & Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Klassinen Kreikkalainen Halloumi-leipä",
+          "nameEn": "Classic Greek Halloumi Sandwich",
+          "descriptionFi": "Paistettua halloumia, fetajuustoa, oliiveja, kurkkua ja fetaa hapanjuurileivässä.",
+          "descriptionEn": "Grilled halloumi, feta cheese, olives, cucumber, and feta in sourdough bread.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "halloumi sandwich sourdough",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Savulohi-Benedict",
+          "nameEn": "Smoked Salmon Benedict",
+          "descriptionFi": "Paistettu kananmuna, savulohi ja tillikastike paahtoleivällä.",
+          "descriptionEn": "Fried egg, smoked salmon, and dill sauce on toasted bread.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "smoked salmon egg toast",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvisbowl",
+          "nameEn": "Vegetable Bowl",
+          "descriptionFi": "Paahdettuja juureksia, kvinoaa, avokadoa ja sesamkastiketta.",
+          "descriptionEn": "Roasted root vegetables, quinoa, avocado, and sesame dressing.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "healthy vegetable quinoa bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_cat",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla.",
+          "descriptionEn": "Traditional Finnish cinnamon bun.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1633785587635-a5c1df91fa90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMGNpbm5hbW9uJTIwYnVufGVufDB8MHx8fDE3OTYwODMyMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Gluteeniton Suklaaleivos",
+          "nameEn": "Gluten-free Chocolate Pastry",
+          "descriptionFi": "Mehevä suklaaleivonnainen (luonnostaan gluteeniton).",
+          "descriptionEn": "Moist chocolate pastry (naturally gluten-free).",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate brownie pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drink_cat",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milky coffee.",
+          "priceCents": 480,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte art",
+          "imageUrl": "https://images.unsplash.com/photo-1503240778100-fd245e17a273?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcHVjY2lubyUyMGxhdHRlJTIwYXJ0fGVufDB8MHx8fDE3OTYxMjMxOTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_option",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_1",
+                  "nameFi": "Täysmaito",
+                  "nameEn": "Whole milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_2",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_3",
+                  "nameFi": "Mantelimaito",
+                  "nameEn": "Almond milk",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:05:24.964069+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

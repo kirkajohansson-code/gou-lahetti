@@ -1,0 +1,202 @@
+{
+  "id": "osm-294976831",
+  "slug": "hesburger-2",
+  "osmId": "node/294976831",
+  "name": "Hesburger",
+  "venueType": "fast_food",
+  "descriptionFi": "Herkullisia burgereita ja klassisia lisukkeita.",
+  "descriptionEn": "Delicious burgers and classic sides.",
+  "cuisines": [
+    "fast_food",
+    "burger"
+  ],
+  "address": "Hämeentie 2",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1801406,
+    "lng": 24.9500072
+  },
+  "website": "https://www.hesburger.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "hesburger restaurant storefront",
+  "rating": 4.5,
+  "reviewCount": 392,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 1,
+  "openingHoursRaw": "Mo-Th 10:00-23:00; Fr,Sa 10:00-23:30; Su 10:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_burger",
+          "nameFi": "Classic Burger",
+          "nameEn": "Classic Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, salaatti, tomaatti ja kastike.",
+          "descriptionEn": "Juicy beef patty, lettuce, tomato, and sauce.",
+          "priceCents": 649,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic beef cheeseburger",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGJlZWYlMjBjaGVlc2VidXJnZXJ8ZW58MHwwfHx8MTc5NjA3OTk0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cheese_burger",
+          "nameFi": "Juustoburgeri",
+          "nameEn": "Cheeseburger",
+          "descriptionFi": "Klassinen burgeri sulatetulla juustolla.",
+          "descriptionEn": "Classic burger with melted cheese.",
+          "priceCents": 749,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cheeseburger with melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1547584370-2cc98b8b8dc8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hlZXNlYnVyZ2VyJTIwd2l0aCUyMG1lbHRlZCUyMGNoZWVzZXxlbnwwfDB8fHwxNzk2MDc5OTQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_burger",
+          "nameFi": "Kana-burgeri",
+          "nameEn": "Chicken Burger",
+          "descriptionFi": "Rapea kanarilli ja salaatti.",
+          "descriptionEn": "Crispy grilled chicken and lettuce.",
+          "priceCents": 799,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy chicken burger",
+          "imageUrl": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwY2hpY2tlbiUyMGJ1cmdlcnxlbnwwfDB8fHwxNzk2MDc5OTQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salty french fries.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "onion_rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Leivitettyjä sipulirenkaita.",
+          "descriptionEn": "Battered onion rings.",
+          "priceCents": 429,
+          "vatRate": 14.0,
+          "imageSearchQuery": "onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1612487439058-0564e17f761b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b25pb24lMjByaW5nc3xlbnwwfDB8fHwxNzk2MDc5OTUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cola",
+          "nameFi": "Cola",
+          "nameEn": "Cola",
+          "descriptionFi": "0.5l kylmä virvoitusjuoma.",
+          "descriptionEn": "0.5l cold soft drink.",
+          "priceCents": 299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of cola with ice",
+          "imageUrl": "https://images.unsplash.com/photo-1517959105821-eaf2591984ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjBvZiUyMGNvbGElMjB3aXRoJTIwaWNlfGVufDB8MHx8fDE3OTYwNzk5NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:00:30.731789+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

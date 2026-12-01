@@ -1,0 +1,142 @@
+{
+  "id": "osm-828456015",
+  "slug": "saigon-bistro",
+  "osmId": "node/828456015",
+  "name": "Saigon Bistro",
+  "venueType": "restaurant",
+  "descriptionFi": "Saigon Bistro on moderni vietnamilainen ravintola Helsingin sydämessä, jossa tarjoillaan autenttisia makuja ja tuoreita raaka-aineita.",
+  "descriptionEn": "Saigon Bistro is a modern Vietnamese restaurant in the heart of Helsinki, offering authentic flavors and fresh ingredients.",
+  "cuisines": [
+    "Vietnam",
+    "Aasian keittiö"
+  ],
+  "address": "Kaarlenkatu 13",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1864292,
+    "lng": 24.951661
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "Vietnamese restaurant interior",
+  "rating": 4.4,
+  "reviewCount": 357,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:30-20:00; Fr 10:30-21:00; Sa 11:00-21:00; Su 11:30-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "appetizers",
+      "nameFi": "Aloitteet",
+      "nameEn": "Appetizers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pho-bo",
+          "nameFi": "Pho Bò",
+          "nameEn": "Beef Pho",
+          "descriptionFi": "Maitoinen naudanliha-keitto nuudilla ja yrteillä.",
+          "descriptionEn": "Savory beef noodle soup with herbs.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef pho bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [
+            "V"
+          ],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "spice",
+              "nameFi": "Tärkeys",
+              "nameEn": "Spice Level",
+              "minSelect": 1,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "mild",
+                  "nameFi": "Mild",
+                  "nameEn": "Mild",
+                  "priceDeltaCents": 0,
+                  "isDefault": true
+                },
+                {
+                  "id": "medium",
+                  "nameFi": "Medium",
+                  "nameEn": "Medium",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                },
+                {
+                  "id": "spicy",
+                  "nameFi": "Spicy",
+                  "nameEn": "Spicy",
+                  "priceDeltaCents": 100,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:09:16.563598+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

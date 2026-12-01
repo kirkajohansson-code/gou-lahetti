@@ -1,0 +1,249 @@
+{
+  "id": "osm-535085527",
+  "slug": "sis-deli-cafe",
+  "osmId": "node/535085527",
+  "name": "SIS Deli + Café",
+  "venueType": "cafe",
+  "descriptionFi": "SIS Deli + Café tarjoaa laadukkaita kahvihetkiä ja herkullisia lounasannoksia Helsingin sydämessä.",
+  "descriptionEn": "SIS Deli + Café offers high-quality coffee moments and delicious lunch options in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Pursimiehenkatu 7",
+  "postalCode": "00150",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1604131,
+    "lng": 24.9404385
+  },
+  "website": "https://sisdeli.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern cafe interior aesthetic",
+  "rating": 4.7,
+  "reviewCount": 423,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-18:00; Sa-Su 09:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_brunch",
+      "nameFi": "Aamupala & Brunch",
+      "nameEn": "Breakfast & Brunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast_001",
+          "nameFi": "Avokadoleipä ja kananmuna",
+          "nameEn": "Avocado Toast with Egg",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa, chiliä ja paistettu kananmuna.",
+          "descriptionEn": "Toasted sourdough bread, avocado, chili, and a fried egg.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast with fried egg",
+          "imageUrl": "https://images.unsplash.com/photo-1613769049987-b31b641f25b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXZvY2FkbyUyMHRvYXN0JTIwd2l0aCUyMGZyaWVkJTIwZWdnfGVufDB8MHx8fDE3OTYxMzIyNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "porridge_bowl_002",
+          "nameFi": "Marja-kauraan",
+          "nameEn": "Berry Oatmeal Bowl",
+          "descriptionFi": "Kaurapuuroa, tuoreita marjoja, pähkinöitä ja hunajaa.",
+          "descriptionEn": "Oatmeal topped with fresh berries, nuts, and honey.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "berry oatmeal bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_mains",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon_salad_003",
+          "nameFi": "Lohi-salaatti",
+          "nameEn": "Salmon Salad",
+          "descriptionFi": "Paistettua lohta, uunijuureksia, fetajuustoa ja pinaattia.",
+          "descriptionEn": "Pan-seared salmon, roasted root vegetables, feta cheese, and spinach.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon salad with roasted vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "club_sandwich_004",
+          "nameFi": "Kana-kerrosleipä",
+          "nameEn": "Chicken Club Sandwich",
+          "descriptionFi": "Kanaa, pekonia, tomaattia, salaattia ja majoneesia.",
+          "descriptionEn": "Chicken, bacon, tomato, lettuce, and mayonnaise.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken club sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "side_choice",
+              "nameFi": "Valitse lisuke",
+              "nameEn": "Choose a side",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_fries",
+                  "nameFi": "Ranskalaiset",
+                  "nameEn": "French Fries",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_salad",
+                  "nameFi": "Vihreä salaatti",
+                  "nameEn": "Green Salad",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks_coffee",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "oat_latte_005",
+          "nameFi": "Kauramaito Latte",
+          "nameEn": "Oat Milk Latte",
+          "descriptionFi": "Pehmeä kauramaito ja laadukas espresso.",
+          "descriptionEn": "Smooth oat milk and high-quality espresso.",
+          "priceCents": 540,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk latte art",
+          "imageUrl": "https://images.unsplash.com/photo-1534234757579-8ad69d218ad4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGxhdHRlJTIwYXJ0fGVufDB8MHx8fDE3OTYwOTc2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "syrup_choice",
+              "nameFi": "Siirappi",
+              "nameEn": "Syrup",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_vanilla",
+                  "nameFi": "Vanilja",
+                  "nameEn": "Vanilla",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_none",
+                  "nameFi": "Ei siirappia",
+                  "nameEn": "No syrup",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "filter_coffee_006",
+          "nameFi": "Suodatinkahvi",
+          "nameEn": "Filter Coffee",
+          "descriptionFi": "Päivän tuore suodatinkahvi.",
+          "descriptionEn": "Freshly brewed filter coffee of the day.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "freshly brewed filter coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T13:41:14.435420+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

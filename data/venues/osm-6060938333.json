@@ -1,0 +1,249 @@
+{
+  "id": "osm-6060938333",
+  "slug": "lidl-3",
+  "osmId": "node/6060938333",
+  "name": "Lidl",
+  "venueType": "grocery",
+  "descriptionFi": "Lidl - Elintarvikkeet ja päivittäistavarat",
+  "descriptionEn": "Lidl - Groceries and daily essentials",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Hermannin rantatie 5",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1873149,
+    "lng": 24.980244
+  },
+  "website": "https://www.lidl.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "lidl supermarket storefront",
+  "rating": 4.8,
+  "reviewCount": 385,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-22:00; Su 10:00-21:00; Sa 08:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Mejeriat ja aamiainen",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_001",
+          "nameFi": "Sallila kaurajuoma 1L",
+          "nameEn": "Oat drink 1L",
+          "descriptionFi": "Terveellinen ja kuitupitoinen kaurajuoma.",
+          "descriptionEn": "Healthy and high-fiber oat drink.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1553301803-768cd4a59b9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGNhcnRvbnxlbnwwfDB8fHwxNzk2MDk0MTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_002",
+          "nameFi": "Valio Sininen Leipäjuusto 200g",
+          "nameEn": "Valio Blue Fried Cheese 200g",
+          "descriptionFi": "Herkullista paistettavaa leipäjuustoa.",
+          "descriptionEn": "Delicious fried cheese.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fried cheese slices",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_fresh",
+      "nameFi": "Leipomotuotteet",
+      "nameEn": "Bakery Products",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_003",
+          "nameFi": "Ruisleipä - Klassikko",
+          "nameEn": "Rye Bread - Classic",
+          "descriptionFi": "Perinteistä suomalaista täysjyväruisleipää.",
+          "descriptionEn": "Traditional Finnish whole grain rye bread.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish rye bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMHJ5ZSUyMGJyZWFkJTIwbG9hZnxlbnwwfDB8fHwxNzk2MTMzNjczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_004",
+          "nameFi": "Croissant-leivonnainen",
+          "nameEn": "Croissant pastry",
+          "descriptionFi": "Voita sisältävä rapea croissant.",
+          "descriptionEn": "Flaky croissant containing butter.",
+          "priceCents": 129,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size_001",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_size_single",
+                  "nameFi": "Yksittäinen",
+                  "nameEn": "Single",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_size_pack",
+                  "nameFi": "3 kpl pakkaus",
+                  "nameEn": "Pack of 3",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frozen_food",
+      "nameFi": "Pakasteet",
+      "nameEn": "Frozen Food",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_005",
+          "nameFi": "Herne-maissi-paprika sekoitus 400g",
+          "nameEn": "Peas, corn and bell pepper mix 400g",
+          "descriptionFi": "Nopea ja terveellinen lisuke.",
+          "descriptionEn": "Quick and healthy side dish.",
+          "priceCents": 299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "frozen vegetables mix",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_006",
+          "nameFi": "Pakasteherneet 450g",
+          "nameEn": "Frozen peas 450g",
+          "descriptionFi": "Makeat ja mehukkaat pakasteherneet.",
+          "descriptionEn": "Sweet and juicy frozen peas.",
+          "priceCents": 199,
+          "vatRate": 14.0,
+          "imageSearchQuery": "frozen green peas",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_prep_001",
+              "nameFi": "Valmis valmistus",
+              "nameEn": "Preparation",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_prep_standard",
+                  "nameFi": "Standardi",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_prep_extra",
+                  "nameFi": "Lisää voita",
+                  "nameEn": "Add butter",
+                  "priceDeltaCents": 45,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:32:12.996716+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -91,8 +91,17 @@ CITY_FALLBACK_SEEDS: dict[str, list[dict]] = {
 }
 
 
-def fetch_city_venues(city: str, limit: int = 20) -> list[dict]:
-    bbox, default_postal = CITY_BBOXES[city]
+HELSINKI_DISTRICTS: list[tuple[str, str, str]] = [
+    ("Kamppi-Punavuori", "60.158,24.922,60.172,24.948", "00100"),
+    ("Kallio-Sörnäinen", "60.178,24.945,60.193,24.972", "00500"),
+    ("Töölö-Pasila", "60.175,24.910,60.205,24.942", "00250"),
+    ("Kalasatama-Herttoniemi", "60.182,24.972,60.202,25.045", "00580"),
+    ("Lauttasaari", "60.150,24.865,60.168,24.895", "00200"),
+]
+
+
+def fetch_city_venues(city: str, limit: int = 20, custom_bbox: tuple[str, str] | None = None) -> list[dict]:
+    bbox, default_postal = custom_bbox if custom_bbox else CITY_BBOXES[city]
     query = f"""
     [out:json][timeout:30];
     (
@@ -182,6 +191,7 @@ def main() -> None:
         help="Cities to fetch",
     )
     parser.add_argument("--limit", type=int, default=5, help="Max venues per city")
+    parser.add_argument("--helsinki-districts", action="store_true", help="Fetch Helsinki split into fast neighborhood tiles")
     args = parser.parse_args()
 
     existing: list[dict] = []
@@ -190,13 +200,23 @@ def main() -> None:
     existing_ids = {v["id"] for v in existing}
 
     added = 0
-    for city in args.cities:
-        fetched = fetch_city_venues(city=city, limit=args.limit)
-        for v in fetched:
-            if v["id"] not in existing_ids:
-                existing.append(v)
-                existing_ids.add(v["id"])
-                added += 1
+    if args.helsinki_districts:
+        for name, bbox, postal in HELSINKI_DISTRICTS:
+            print(f"Fetching Helsinki district: {name}")
+            fetched = fetch_city_venues(city="Helsinki", limit=args.limit, custom_bbox=(bbox, postal))
+            for v in fetched:
+                if v["id"] not in existing_ids:
+                    existing.append(v)
+                    existing_ids.add(v["id"])
+                    added += 1
+    else:
+        for city in args.cities:
+            fetched = fetch_city_venues(city=city, limit=args.limit)
+            for v in fetched:
+                if v["id"] not in existing_ids:
+                    existing.append(v)
+                    existing_ids.add(v["id"])
+                    added += 1
 
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text(json.dumps(existing, ensure_ascii=False, indent=2), encoding="utf-8")

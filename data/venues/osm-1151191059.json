@@ -1,0 +1,251 @@
+{
+  "id": "osm-1151191059",
+  "slug": "gastro-cafe-kallio",
+  "osmId": "node/1151191059",
+  "name": "Gastro Cafe Kallio",
+  "venueType": "cafe",
+  "descriptionFi": "Gastro Cafe Kallio tarjoaa rennon ja laadukkaan valikoiman kaupunginosamme sydämessä. Nauti tuoreista aamupalatuotteista, täyteläisistä lounasannoksista ja laadukkaista kahveista.",
+  "descriptionEn": "Gastro Cafe Kallio offers a relaxed and high-quality selection in the heart of our neighborhood. Enjoy fresh breakfast items, hearty lunch portions, and premium coffees.",
+  "cuisines": [
+    "Cafe",
+    "Brunch",
+    "Bakery"
+  ],
+  "address": "Fleminginkatu 7",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1847596,
+    "lng": 24.9532812
+  },
+  "website": "https://www.gastrocafe.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy modern cafe interior helsinki",
+  "rating": 4.9,
+  "reviewCount": 223,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 08:00-18:00; Sa-Su 10:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_brunch",
+      "nameFi": "Aamupala & Brunch",
+      "nameEn": "Breakfast & Brunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast_001",
+          "nameFi": "Avokadoleipä ja kananmuna",
+          "nameEn": "Avocado Toast with Egg",
+          "descriptionFi": "Paahdettua hapanjuurileipää, kypsää avokadoa, chilihiutaleita ja paistettu kananmuna.",
+          "descriptionEn": "Toasted sourdough bread, ripe avocado, chili flakes, and a fried egg.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast with fried egg",
+          "imageUrl": "https://images.unsplash.com/photo-1613769049987-b31b641f25b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXZvY2FkbyUyMHRvYXN0JTIwd2l0aCUyMGZyaWVkJTIwZWdnfGVufDB8MHx8fDE3OTYxMzIyNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pancake_stack_002",
+          "nameFi": "Marjapannukakku",
+          "nameEn": "Berry Pancakes",
+          "descriptionFi": "Pehmeitä pannukakkuja, tuoreita metsämarjoja ja vaahterasiirappia.",
+          "descriptionEn": "Fluffy pancakes served with fresh forest berries and maple syrup.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fluffy pancakes with berries and syrup",
+          "imageUrl": "https://images.unsplash.com/photo-1541288097308-7b8e3f58c4c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Zmx1ZmZ5JTIwcGFuY2FrZXMlMjB3aXRoJTIwYmVycmllcyUyMGFuZCUyMHN5cnVwfGVufDB8MHx8fDE3OTYxMzIyNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_mains",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon_salad_003",
+          "nameFi": "Lohi-salaatti",
+          "nameEn": "Salmon Salad",
+          "descriptionFi": "Paistettua lohta, kvinoaa, kurkkua, fetaa ja tilliä.",
+          "descriptionEn": "Pan-seared salmon, quinoa, cucumber, feta cheese, and dill.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled salmon quinoa salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "club_sandwich_004",
+          "nameFi": "Klassinen Club Sandwich",
+          "nameEn": "Classic Club Sandwich",
+          "descriptionFi": "Kanaa, pekonia, salaattia, tomaattia ja majoneesia paahtoleivässä.",
+          "descriptionEn": "Chicken, bacon, lettuce, tomato, and mayo in toasted sandwich.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic club sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1553909489-cd47e0907980?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNsdWIlMjBzYW5kd2ljaHxlbnwwfDB8fHwxNzk2MTIzMTk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "side_choice",
+              "nameFi": "Valitse lisuke",
+              "nameEn": "Choose a side",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_fries",
+                  "nameFi": "Ranskalaiset",
+                  "nameEn": "French Fries",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_salad",
+                  "nameFi": "Vihreä salaatti",
+                  "nameEn": "Green Salad",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks_coffee",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "oat_latte_005",
+          "nameFi": "Kauramaito Latte",
+          "nameEn": "Oat Milk Latte",
+          "descriptionFi": "Erikoiskahvia ja täyteläistä kauramaitoa.",
+          "descriptionEn": "Specialty coffee with creamy oat milk.",
+          "priceCents": 540,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk latte art",
+          "imageUrl": "https://images.unsplash.com/photo-1534234757579-8ad69d218ad4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGxhdHRlJTIwYXJ0fGVufDB8MHx8fDE3OTYwOTc2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "fresh_juice_006",
+          "nameFi": "Tuoremehu",
+          "nameEn": "Fresh Juice",
+          "descriptionFi": "Päivän tuorepuristettu appelsiinimezu.",
+          "descriptionEn": "Freshly squeezed orange juice of the day.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh orange juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1613478223719-2ab802602423?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBvcmFuZ2UlMjBqdWljZSUyMGdsYXNzfGVufDB8MHx8fDE3OTYwOTc2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_choice",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:11:37.269598+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,263 @@
+{
+  "id": "osm-6060938373",
+  "slug": "reima",
+  "osmId": "node/6060938373",
+  "name": "Reima",
+  "venueType": "fashion",
+  "descriptionFi": "Reima - Tyylikästä ja laadukasta muotia lapsille ja nuorille.",
+  "descriptionEn": "Reima - Stylish and high-quality fashion for kids and youth.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Hermannin rantatie 5",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1868885,
+    "lng": 24.980094
+  },
+  "website": "https://www.reima.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kids fashion clothing store interior",
+  "rating": 4.5,
+  "reviewCount": 293,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Lasten vaatteet",
+      "nameEn": "Kids Clothing",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Vesitiivis ulkoilutakki",
+          "nameEn": "Waterproof Outdoor Jacket",
+          "descriptionFi": "Kestävä ja tyylikäs takki ulkoiluun.",
+          "descriptionEn": "Durable and stylish jacket for outdoor activities.",
+          "priceCents": 8990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kids waterproof outdoor jacket",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Lämpimät talvihousut",
+          "nameEn": "Warm Winter Pants",
+          "descriptionFi": "Pehmeä vuori ja tuulenpitävä kangas.",
+          "descriptionEn": "Soft lining and windproof fabric.",
+          "priceCents": 5490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kids winter snow pants",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Puuvillainen t-paita",
+          "nameEn": "Cotton T-shirt",
+          "descriptionFi": "Pehmeä ja hengittävä peruspaita.",
+          "descriptionEn": "Soft and breathable basic t-shirt.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kids cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Pipo",
+          "nameEn": "Beanie",
+          "descriptionFi": "Lämmin pipo kylmiin päiviin.",
+          "descriptionEn": "Warm beanie for cold days.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kids colorful beanie",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Lapaset",
+          "nameEn": "Gloves",
+          "descriptionFi": "Vettä hylkivät lapaset.",
+          "descriptionEn": "Water-repellent gloves.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kids winter gloves",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Sininen",
+                  "nameEn": "Blue",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Punainen",
+                  "nameEn": "Red",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_3",
+                  "nameFi": "Keltainen",
+                  "nameEn": "Yellow",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Kengät",
+      "nameEn": "Shoes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Lenkkarit",
+          "nameEn": "Sneakers",
+          "descriptionFi": "Mukavat lenkkarit päivittäiseen käyttöön.",
+          "descriptionEn": "Comfortable sneakers for everyday use.",
+          "priceCents": 4990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kids colorful sneakers",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "32",
+                  "nameEn": "32",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "34",
+                  "nameEn": "34",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_3",
+                  "nameFi": "36",
+                  "nameEn": "36",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:33:55.866373+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

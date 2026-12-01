@@ -1,0 +1,249 @@
+{
+  "id": "osm-319887647",
+  "slug": "kampin-kukka",
+  "osmId": "node/319887647",
+  "name": "Kampin Kukka",
+  "venueType": "flowers",
+  "descriptionFi": "Kampin Kukka tarjoaa kauniita ja huolella aseteltuja kukkakimppuja suoraan kotiovellesi.",
+  "descriptionEn": "Kampin Kukka offers beautiful and carefully arranged flower bouquets delivered straight to your door.",
+  "cuisines": [
+    "flowers"
+  ],
+  "address": "Lapinlahdenkatu 31",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1675385,
+    "lng": 24.9237368
+  },
+  "website": "https://www.kampinkukka.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1589244159943-460088ed5c92?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmVhdXRpZnVsJTIwZmxvd2VyJTIwc2hvcCUyMGludGVyaW9yJTIwYWVzdGhldGljfGVufDB8MHx8fDE3OTYxMzIzNjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "beautiful flower shop interior aesthetic",
+  "rating": 4.4,
+  "reviewCount": 433,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Su 09:00-19:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquet_seasonal",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Flower Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "seasonal_mix_01",
+          "nameFi": "Vuodenajan kukkakimppu",
+          "nameEn": "Seasonal Flower Bouquet",
+          "descriptionFi": "Kaunis ja runsas valikoima sesongin parhaita kukkia.",
+          "descriptionEn": "A beautiful and lush selection of the season's best flowers.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "colorful seasonal flower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1531120364508-a6b656c3e78d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29sb3JmdWwlMjBzZWFzb25hbCUyMGZsb3dlciUyMGJvdXF1ZXR8ZW58MHwwfHx8MTc5NjEzMjM2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "white_elegance_01",
+          "nameFi": "Valkoinen eleganssi",
+          "nameEn": "White Elegance",
+          "descriptionFi": "Tyylikäs kokonaisuus valkoisia ruusuja ja eukalyptusta.",
+          "descriptionEn": "A stylish arrangement of white roses and eucalyptus.",
+          "priceCents": 3990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white roses and eucalyptus bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1573849420595-c72f78fd9661?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8d2hpdGUlMjByb3NlcyUyMGFuZCUyMGV1Y2FseXB0dXMlMjBib3VxdWV0fGVufDB8MHx8fDE3OTYxMzIzNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "minimalist_tulips_01",
+          "nameFi": "Minimalistinen tulppaanit",
+          "nameEn": "Minimalist Tulips",
+          "descriptionFi": "Yksinkertainen ja raikas tulppaanikimppu.",
+          "descriptionEn": "A simple and fresh tulip bouquet.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist tulip bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1615669527168-8766827a7159?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMHR1bGlwJTIwYm91cXVldHxlbnwwfDB8fHwxNzk2MTMyMzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "gift_sets",
+      "nameFi": "Lahjasetit",
+      "nameEn": "Gift Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "rose_box_01",
+          "nameFi": "Ruusulaatikko",
+          "nameEn": "Rose Box",
+          "descriptionFi": "Ylellinen lahja: 12 laadukasta ruusua tyylikkäässä laatikossa.",
+          "descriptionEn": "A luxurious gift: 12 premium roses in a stylish box.",
+          "priceCents": 5490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "luxury rose box gift",
+          "imageUrl": "https://images.unsplash.com/photo-1768224661768-7ba694d1422b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bHV4dXJ5JTIwcm9zZSUyMGJveCUyMGdpZnR8ZW58MHwwfHx8MTc5NjEzMjM2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "rose_color",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "red",
+                  "nameFi": "Punainen",
+                  "nameEn": "Red",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "pink",
+                  "nameFi": "Vaaleanpunainen",
+                  "nameEn": "Pink",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "flower_candle_set",
+          "nameFi": "Kukka & Kynttilä -setti",
+          "nameEn": "Flower & Candle Set",
+          "descriptionFi": "Pieni kukkakimppu ja tuoksuva kynttilä.",
+          "descriptionEn": "A small flower bouquet and a scented candle.",
+          "priceCents": 4290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "flower bouquet and scented candle gift set",
+          "imageUrl": "https://images.unsplash.com/photo-1634053767276-31ed5ffcbfc8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Zmxvd2VyJTIwYm91cXVldCUyMGFuZCUyMHNjZW50ZWQlMjBjYW5kbGUlMjBnaWZ0JTIwc2V0fGVufDB8MHx8fDE3OTYxMzIzNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "single_stems",
+      "nameFi": "Yksittäiset kukat",
+      "nameEn": "Single Stems",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "single_rose_01",
+          "nameFi": "Yksittäinen ruusu",
+          "nameEn": "Single Rose",
+          "descriptionFi": "Yksi kaunis ruusu kauniissa kääreessä.",
+          "descriptionEn": "One beautiful rose in elegant wrapping.",
+          "priceCents": 590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "single rose in wrapping",
+          "imageUrl": "https://images.unsplash.com/photo-1611784464761-a6a866b2d877?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2luZ2xlJTIwcm9zZSUyMGluJTIwd3JhcHBpbmd8ZW58MHwwfHx8MTc5NjEzMjM2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "rose_color_single",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "red_single",
+                  "nameFi": "Punainen",
+                  "nameEn": "Red",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "white_single",
+                  "nameFi": "Valkoinen",
+                  "nameEn": "White",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T13:39:27.089935+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

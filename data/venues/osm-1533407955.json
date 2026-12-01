@@ -1,0 +1,194 @@
+{
+  "id": "osm-1533407955",
+  "slug": "sea-ball-cafe",
+  "osmId": "node/1533407955",
+  "name": "Sea ball cafe",
+  "venueType": "cafe",
+  "descriptionFi": "Sea ball cafe tarjoaa herkullisia kahvila- ja merikalusteita Helsingin keskustassa.",
+  "descriptionEn": "Sea ball cafe offers delicious café treats and seaside vibes in central Helsinki.",
+  "cuisines": [
+    "Kahvila",
+    "Suomalainen"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1796427,
+    "lng": 24.9630749
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "seaside cafe interior Helsinki",
+  "rating": 4.4,
+  "reviewCount": 408,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "coffee",
+      "nameFi": "Kahvit",
+      "nameEn": "Coffee",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "espresso",
+          "nameFi": "Espresso",
+          "nameEn": "Espresso",
+          "descriptionFi": "Klassinen vahva kahvi",
+          "descriptionEn": "Classic strong coffee",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "espresso shot",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "latte",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Kahvi kaakaon ja maidon sekoituksella",
+          "descriptionEn": "Coffee with milk and foam",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "latte cup",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pastries",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pannukakut",
+          "nameFi": "Pannukakut",
+          "nameEn": "Pancakes",
+          "descriptionFi": "Kylpyhuonepannukakut",
+          "descriptionEn": "Fluffy pancakes",
+          "priceCents": 400,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pancakes stack",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "toppings",
+              "nameFi": "Täytteet",
+              "nameEn": "Toppings",
+              "minSelect": 0,
+              "maxSelect": 3,
+              "options": [
+                {
+                  "id": "berries",
+                  "nameFi": "Marjat",
+                  "nameEn": "Berries",
+                  "priceDeltaCents": 100,
+                  "isDefault": false
+                },
+                {
+                  "id": "chocchips",
+                  "nameFi": "Suklaapalat",
+                  "nameEn": "Chocolate chips",
+                  "priceDeltaCents": 80,
+                  "isDefault": false
+                },
+                {
+                  "id": "whippedcream",
+                  "nameFi": "Kermakastike",
+                  "nameEn": "Whipped cream",
+                  "priceDeltaCents": 70,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kaneli",
+          "nameFi": "Kaneli",
+          "nameEn": "Cinnamon roll",
+          "descriptionFi": "Kanelin makuinen pulla",
+          "descriptionEn": "Cinnamon flavored roll",
+          "priceCents": 300,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cinnamon roll",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:15:27.583832+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

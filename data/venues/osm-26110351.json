@@ -218,8 +218,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T01:19:27.839176+00:00",
-  "woltStatus": "wolt_and_own_site",
+  "woltStatus": "not_on_wolt",
   "woltCheckMethod": "website_check",
-  "woltUrl": "https://wolt.com/en/fin/turku/venue/kasken-apteekki",
-  "hasOwnOrdering": true
+  "woltUrl": null,
+  "hasOwnOrdering": false
 }

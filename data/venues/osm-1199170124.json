@@ -1,0 +1,233 @@
+{
+  "id": "osm-1199170124",
+  "slug": "birdie-numnum",
+  "osmId": "node/1199170124",
+  "name": "Birdie Numnum",
+  "venueType": "restaurant",
+  "descriptionFi": "Birdie Numnum tarjoaa herkullisia, laadukkaita ja nopeasti valmistettavia annoksia Helsingin sydämessä.",
+  "descriptionEn": "Birdie Numnum offers delicious, high-quality, and quick-service meals in the heart of Helsinki.",
+  "cuisines": [
+    "Street Food",
+    "Asian Fusion"
+  ],
+  "address": "Hämeentie 2",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1804144,
+    "lng": 24.9509034
+  },
+  "website": "https://birdienumnum.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern street food restaurant interior",
+  "rating": 4.7,
+  "reviewCount": 253,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Th 16:00-23:00; Fr-Sa 16:00-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Nuudeli-wokki kanalla",
+          "nameEn": "Chicken Noodle Wok",
+          "descriptionFi": "Paistettua kanaa, tuoreita kasviksia ja mausteista nuudelia.",
+          "descriptionEn": "Stir-fried chicken, fresh vegetables, and spicy noodles.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken vegetable noodle stir fry",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Baja-tyylinen tacokuvio",
+          "nameEn": "Baja Style Tacos",
+          "descriptionFi": "Kolme pehmeää tacopitaa, marinoitua porsaanlihaa ja lime-kreemiä.",
+          "descriptionEn": "Three soft taco shells, marinated pork, and lime cream.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mexican pork tacos lime",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvisburger",
+          "nameEn": "Veggie Burger",
+          "descriptionFi": "Kasvispihvi, avokadoa, punasipulia ja briossisämpylä.",
+          "descriptionEn": "Veggie patty, avocado, red onion, and brioche bun.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "veggie burger avocado brioche",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Edamame-papu",
+          "nameEn": "Edamame Beans",
+          "descriptionFi": "Höyrytettyjä edamame-papuja merisuolalla.",
+          "descriptionEn": "Steamed edamame beans with sea salt.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "edamame beans sea salt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Virvoitusjuoma",
+          "nameEn": "Soft Drink",
+          "descriptionFi": "Valitse suosikkisi.",
+          "descriptionEn": "Choose your favorite.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "assorted soda cans",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "drink_selection",
+              "nameFi": "Valitse maku",
+              "nameEn": "Choose flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "cola",
+                  "nameFi": "Kola",
+                  "nameEn": "Cola",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "orange",
+                  "nameFi": "Appelsiini",
+                  "nameEn": "Orange",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "lemon",
+                  "nameFi": "Sitruuna",
+                  "nameEn": "Lemon",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:11:59.094703+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

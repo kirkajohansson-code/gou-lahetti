@@ -1,0 +1,233 @@
+{
+  "id": "osm-119230655",
+  "slug": "alepa",
+  "osmId": "node/119230655",
+  "name": "Alepa",
+  "venueType": "grocery",
+  "descriptionFi": "Alepa on suomalaisten päivittäistavaroiden ja raaka-aineiden ostamiseen tarkoitettu kauppakuljetuspalvelu.",
+  "descriptionEn": "Alepa is a Finnish grocery delivery service offering a wide range of everyday goods and fresh produce.",
+  "cuisines": [
+    "Ruoka",
+    "Päivittäistavarat"
+  ],
+  "address": "Mäkelänkatu 11",
+  "postalCode": "00550",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1917726,
+    "lng": 24.9620781
+  },
+  "website": "https://www.s-kaupat.fi/myymala/alepa-vallila/500323670",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern Finnish grocery store interior",
+  "rating": 4.5,
+  "reviewCount": 467,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 06:30-23:00; Sa 08:00-23:00; Su 09:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "maito-ja-juomat",
+      "nameFi": "Maito & juomat",
+      "nameEn": "Milk & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "vesimaito-250",
+          "nameFi": "Vesimaito 250 ml",
+          "nameEn": "Water Milk 250 ml",
+          "descriptionFi": "Raikas ja kevyt vesimaito.",
+          "descriptionEn": "Fresh and light water milk.",
+          "priceCents": 199,
+          "vatRate": 14.0,
+          "imageSearchQuery": "water milk 250 ml bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vesimaito-1l",
+          "nameFi": "Vesimaito 1 l",
+          "nameEn": "Water Milk 1 l",
+          "descriptionFi": "Suuri ja ravitseva vesimaito.",
+          "descriptionEn": "Large and nourishing water milk.",
+          "priceCents": 699,
+          "vatRate": 14.0,
+          "imageSearchQuery": "water milk 1 liter bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "leipa-ja-leivonnaiset",
+      "nameFi": "Leipä & leivonnaiset",
+      "nameEn": "Bread & pastries",
+      "descriptionFi": null,
+      "sortOrder": 1,
+      "items": [
+        {
+          "id": "ruusukakku",
+          "nameFi": "Ruusukakku",
+          "nameEn": "Rose Cake",
+          "descriptionFi": "Kylmä ja makea ruusukakku.",
+          "descriptionEn": "Cold and sweet rose cake.",
+          "priceCents": 399,
+          "vatRate": 14.0,
+          "imageSearchQuery": "rose cake",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "leipa-rye",
+          "nameFi": "Ruisleipä",
+          "nameEn": "Rye Bread",
+          "descriptionFi": "Perinteinen suomalainen ruisleipä.",
+          "descriptionEn": "Traditional Finnish rye bread.",
+          "priceCents": 199,
+          "vatRate": 14.0,
+          "imageSearchQuery": "rye bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pakka-vas-velipalat",
+      "nameFi": "Pakkaukset & välipalat",
+      "nameEn": "Packaged & snacks",
+      "descriptionFi": null,
+      "sortOrder": 2,
+      "items": [
+        {
+          "id": "keksit",
+          "nameFi": "Keksit",
+          "nameEn": "Cookies",
+          "descriptionFi": "Kukkuloita ja mausteisia kekssejä.",
+          "descriptionEn": "Flaky and spiced cookies.",
+          "priceCents": 299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cookies",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "valitse-taytteet",
+              "nameFi": "Valitse täytteet",
+              "nameEn": "Choose toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "moikka",
+                  "nameFi": "Mökkä",
+                  "nameEn": "Chocolate",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                },
+                {
+                  "id": "pahkina",
+                  "nameFi": "Pähkinä",
+                  "nameEn": "Nut",
+                  "priceDeltaCents": 70,
+                  "isDefault": false
+                },
+                {
+                  "id": "kaneli",
+                  "nameFi": "Kaneli",
+                  "nameEn": "Cinnamon",
+                  "priceDeltaCents": 30,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pahkinarasia",
+          "nameFi": "Pähkinärasia",
+          "nameEn": "Nut Pack",
+          "descriptionFi": "Sekalaisia pähkinöitä.",
+          "descriptionEn": "Mixed nuts.",
+          "priceCents": 499,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mixed nuts",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T13:55:48.807048+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

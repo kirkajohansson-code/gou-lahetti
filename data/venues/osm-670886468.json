@@ -1,0 +1,249 @@
+{
+  "id": "osm-670886468",
+  "slug": "herttoniemen-kukka-ja-hautauspalvelu",
+  "osmId": "node/670886468",
+  "name": "Herttoniemen kukka- ja hautauspalvelu",
+  "venueType": "flowers",
+  "descriptionFi": "Kauniita ja huolella aseteltuja kukkia sekä muistolahjoja jokaiseen tilanteeseen.",
+  "descriptionEn": "Beautiful and carefully arranged flowers and memorial gifts for every occasion.",
+  "cuisines": [
+    "flowers"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.193905,
+    "lng": 25.0339823
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "flower shop aesthetic bouquet",
+  "rating": 4.4,
+  "reviewCount": 160,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 08:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquets",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Flower Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Klassinen Ruusuakimppu",
+          "nameEn": "Classic Rose Bouquet",
+          "descriptionFi": "Tyylikäs punainen ruusuakimppu, joka sopii täydellisesti juhlaan.",
+          "descriptionEn": "An elegant red rose bouquet, perfect for any celebration.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "red rose bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kesän värikäs kukkakimppu",
+          "nameEn": "Colorful Summer Bouquet",
+          "descriptionFi": "Raikas ja värikäs sesongin kukista koostuva kimppu.",
+          "descriptionEn": "A fresh and colorful bouquet made from seasonal flowers.",
+          "priceCents": 2890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "colorful seasonal flower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1531120364508-a6b656c3e78d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29sb3JmdWwlMjBzZWFzb25hbCUyMGZsb3dlciUyMGJvdXF1ZXR8ZW58MHwwfHx8MTc5NjEzMjM2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Minimalistinen tulppaanikimppu",
+          "nameEn": "Minimalist Tulip Bouquet",
+          "descriptionFi": "Puhdaslinjainen ja tyylikäs tulppaanikimppu.",
+          "descriptionEn": "A clean and stylish tulip bouquet.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white tulip bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "memorial",
+      "nameFi": "Muistolahjat",
+      "nameEn": "Memorial Gifts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Muistokukka-asetelma",
+          "nameEn": "Memorial Flower Arrangement",
+          "descriptionFi": "Arvokas ja hillitty asetelma hautajaisiin tai muistopäivään.",
+          "descriptionEn": "A dignified and subtle arrangement for funerals or memorial days.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "funeral flower arrangement white lilies",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 1500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Valkoinen liljaasetelma",
+          "nameEn": "White Lily Arrangement",
+          "descriptionFi": "Rauhallinen ja kaunis valkoinen lilja-asetelma.",
+          "descriptionEn": "A peaceful and beautiful white lily arrangement.",
+          "priceCents": 3990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white lily flower arrangement",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "plants",
+      "nameFi": "Huonekasvit",
+      "nameEn": "Indoor Plants",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Viherkasvi (Monstera)",
+          "nameEn": "Indoor Plant (Monstera)",
+          "descriptionFi": "Tyylikäs ja helppohoitoinen Monstera-kasvi.",
+          "descriptionEn": "A stylish and easy-to-care-for Monstera plant.",
+          "priceCents": 2900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "monstera deliciosa plant in pot",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_pot",
+              "nameFi": "Valitse ruukku",
+              "nameEn": "Select Pot",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_no_pot",
+                  "nameFi": "Vain kasvi",
+                  "nameEn": "Plant only",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_ceramic",
+                  "nameFi": "Keraaminen ruukku",
+                  "nameEn": "Ceramic pot",
+                  "priceDeltaCents": 1200,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:23:22.796036+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

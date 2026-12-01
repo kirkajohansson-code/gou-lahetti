@@ -1,0 +1,250 @@
+{
+  "id": "osm-50820888",
+  "slug": "wanha-mylly",
+  "osmId": "node/50820888",
+  "name": "Wanha Mylly",
+  "venueType": "restaurant",
+  "descriptionFi": "Wanha Mylly tarjoaa perinteisiä suomalaisia makuja modernilla otteella.",
+  "descriptionEn": "Wanha Mylly offers traditional Finnish flavors with a modern twist.",
+  "cuisines": [
+    "Finnish",
+    "Restaurant"
+  ],
+  "address": "Linnanrakentajantie 12",
+  "postalCode": "00810",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1903848,
+    "lng": 25.0421622
+  },
+  "website": "https://www.vanhamylly.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1561033318-86d027e3e814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMHJ1c3RpYyUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvciUyMGZpbmxhbmR8ZW58MHwwfHx8MTc5NjA5NDA4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy rustic restaurant interior finland",
+  "rating": 4.6,
+  "reviewCount": 486,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-20:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-20:00; PH 12:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Lounaat & Annokset",
+      "nameEn": "Mains & Platters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Perinteinen Karjalanpaisti",
+          "nameEn": "Traditional Karjalanpaisti",
+          "descriptionFi": "Hitaasti haudutettua naudanlihaa, perunamuusia ja suolakurkkua.",
+          "descriptionEn": "Slow-cooked beef, mashed potatoes, and pickled cucumber.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish karjalanpaisti beef stew with mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Paistettu Lohi ja Uusi Peruna",
+          "nameEn": "Pan-seared Salmon and New Potatoes",
+          "descriptionFi": "Rapeakuorinen lohi, voikastike ja tilliperunat.",
+          "descriptionEn": "Crispy skin salmon, butter sauce, and dill potatoes.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared salmon with dill potatoes and butter sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Wanha Mylly Burger",
+          "nameEn": "Wanha Mylly Burger",
+          "descriptionFi": "Naudanlihapihvi, karjalanpiirakan murua, sipulia ja kastiketta.",
+          "descriptionEn": "Beef patty, crushed Karelian pie crumbles, onion, and sauce.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet beef burger with caramelized onions",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Nälkäinen (Lisää ranskalaiset)",
+                  "nameEn": "Hungry (Add fries)",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Metsän antimia -salaatti",
+          "nameEn": "Forest Bounty Salad",
+          "descriptionFi": "Paahdettuja sieniä, tuoretta rucolaa, parmesaania ja pähkinöitä.",
+          "descriptionEn": "Roasted mushrooms, fresh arugula, parmesan, and nuts.",
+          "priceCents": 1320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mushroom arugula salad with parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Cæsar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNhZXNhciUyMHNhbGFkfGVufDB8MHx8fDE3OTYwOTc3NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Lisää proteiinia",
+              "nameEn": "Add protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Kana",
+                  "nameEn": "Chicken",
+                  "priceDeltaCents": 400,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Katkarapu",
+                  "nameEn": "Shrimp",
+                  "priceDeltaCents": 550,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Leipäjuusto ja lakkitahna",
+          "nameEn": "Leipäjuusto with Cloudberry Jam",
+          "descriptionFi": "Lämmin leipäjuusto ja aito suomalainen kuusenkerros tai lakka.",
+          "descriptionEn": "Warm squeaky cheese with authentic Finnish cloudberry jam.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish leipäjuusto cheese with cloudberry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:16:31.848944+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

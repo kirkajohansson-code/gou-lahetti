@@ -225,8 +225,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T04:23:11.239448+00:00",
-  "woltStatus": "wolt_and_own_site",
+  "woltStatus": "not_on_wolt",
   "woltCheckMethod": "website_check",
-  "woltUrl": "https://wolt.com/fi/fin/tampere/restaurant/cafe-linkosuo-ratina",
-  "hasOwnOrdering": true
+  "woltUrl": null,
+  "hasOwnOrdering": false
 }

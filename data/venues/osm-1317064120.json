@@ -1,0 +1,242 @@
+{
+  "id": "osm-1317064120",
+  "slug": "huili",
+  "osmId": "node/1317064120",
+  "name": "Huili",
+  "venueType": "cafe",
+  "descriptionFi": "Lämminhenkinen kahvila Hermannin rannassa. Tarjoilemme tuoreita leivonnaisia, artesaanileipiä ja laadukkaita kahveja.",
+  "descriptionEn": "A cozy cafe by the sea in Helsinki. We serve fresh pastries, artisanal sandwiches, and high-quality coffee.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Hermannin rantatie 18",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1924251,
+    "lng": 24.9773093
+  },
+  "website": "https://huilipiste.fi/ravintola/huili-hermanni-helsinki/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGNhZmUlMjBpbnRlcmlvciUyMGFlc3RoZXRpY3xlbnwwfDB8fHwxNzk2MTIzMTk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.6,
+  "reviewCount": 278,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 1,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Leivonnaiset & Aamiainen",
+      "nameEn": "Pastries & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_1",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen, pehmeä ja runsas korvapuusti.",
+          "descriptionEn": "A traditional, soft and generous Finnish cinnamon bun.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun cardamom",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_2",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa, chilihiutaleita ja siemeniä.",
+          "descriptionEn": "Toasted sourdough bread, avocado, chili flakes, and seeds.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast sourdough seeds",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_3",
+          "nameFi": "Päivän keitto",
+          "nameEn": "Soup of the Day",
+          "descriptionFi": "Tuoretta ja sesongin mukaista keittoa. Tarjoillaan leivän kanssa.",
+          "descriptionEn": "Fresh seasonal soup. Served with bread.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy vegetable soup bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Lisätä täysjyväleipä",
+              "nameEn": "Add sourdough bread",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Kyllä",
+                  "nameEn": "Yes",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prod_4",
+          "nameFi": "Halloumi-salaatti",
+          "nameEn": "Halloumi Salad",
+          "descriptionFi": "Paistettua halloumia, kvinoaa, fettyä, kurkkua ja yrttikastiketta.",
+          "descriptionEn": "Grilled halloumi, quinoa, feta, cucumber, and herb dressing.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "halloumi salad quinoa vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_5",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milk coffee.",
+          "priceCents": 520,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte art coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1760175445000-0e01e193d1cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcHVjY2lubyUyMGxhdHRlJTIwYXJ0JTIwY29mZmVlfGVufDB8MHx8fDE3OTYwODcxNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Koon valinta",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Small",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Large",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 90,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prod_6",
+          "nameFi": "Tuoremehu",
+          "nameEn": "Fresh Juice",
+          "descriptionFi": "Päivän tuorepuristettu appelsiinitäyteinen mehu.",
+          "descriptionEn": "Freshly squeezed orange juice.",
+          "priceCents": 590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh orange juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1613478223719-2ab802602423?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBvcmFuZ2UlMjBqdWljZSUyMGdsYXNzfGVufDB8MHx8fDE3OTYwOTc2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:24:11.234393+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

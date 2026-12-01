@@ -225,7 +225,7 @@
   "dataSource": "osm+generated",
   "updatedAt": "2026-11-30T22:17:43.947406+00:00",
   "woltStatus": "wolt_only",
-  "woltCheckMethod": "website_check",
-  "woltUrl": "https://wolt.com/fi/fin/helsinki/restaurant/bastard-burgers-kamppi",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
   "hasOwnOrdering": false
 }

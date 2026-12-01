@@ -203,8 +203,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T01:52:37.769188+00:00",
-  "woltStatus": "wolt_and_own_site",
+  "woltStatus": "not_on_wolt",
   "woltCheckMethod": "website_check",
-  "woltUrl": "https://wolt.com/fi/fin/turku/restaurant/pancho-villa-turku?srsltid=afmbooojny1hlkdppkc-nxarqtyilvrd4cmy89weumaihzm-f9j5eo4t",
-  "hasOwnOrdering": true
+  "woltUrl": null,
+  "hasOwnOrdering": false
 }

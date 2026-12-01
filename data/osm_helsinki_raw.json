@@ -13332,5 +13332,2980 @@
     },
     "website": "https://cubus.com/",
     "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-60062502",
+    "osmId": "node/60062502",
+    "slug": "kabuki",
+    "name": "Kabuki",
+    "venueType": "restaurant",
+    "cuisineRaw": "japanese",
+    "address": "Lapinlahdenkatu 12",
+    "postalCode": "00180",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1672194,
+      "lng": 24.9242282
+    },
+    "website": "https://ravintolakabuki.fi/",
+    "openingHoursRaw": "Mo 17:00-23:00; Tu-Fr 11:00-14:00, 17:00-23:00; Sa 15:00-23:00; Su 15:00-22:00"
+  },
+  {
+    "id": "osm-60072511",
+    "osmId": "node/60072511",
+    "slug": "cafe-succes",
+    "name": "Café Succès",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Korkeavuorenkatu 2",
+    "postalCode": "00140",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1599267,
+      "lng": 24.9464208
+    },
+    "website": "https://www.succes.fi/",
+    "openingHoursRaw": "Mo-Fr 08:00-18:00; Sa 10:00-17:00; Su 12:00-17:00; Jul 01-31 Sa-Su off; PH off"
+  },
+  {
+    "id": "osm-304728110",
+    "osmId": "node/304728110",
+    "slug": "alepa",
+    "name": "Alepa",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Perämiehenkatu 10",
+    "postalCode": "00150",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.158769,
+      "lng": 24.9344426
+    },
+    "website": null,
+    "openingHoursRaw": "24/7"
+  },
+  {
+    "id": "osm-310051798",
+    "osmId": "node/310051798",
+    "slug": "alepa-2",
+    "name": "Alepa",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Vuorimiehenkatu 29",
+    "postalCode": "00140",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1593999,
+      "lng": 24.9455415
+    },
+    "website": "https://www.s-kanava.fi/web/hok-elanto/toimipaikka/alepa-ullanlinna/519913800",
+    "openingHoursRaw": "Mo-Sa 06:30-23:00; Su 09:00-23:00"
+  },
+  {
+    "id": "osm-310089674",
+    "osmId": "node/310089674",
+    "slug": "k-market-2",
+    "name": "K-Market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Albertinkatu 15",
+    "postalCode": "00120",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1615746,
+      "lng": 24.9374052
+    },
+    "website": "https://www.k-ruoka.fi/kauppa/k-market-albertin-herkku",
+    "openingHoursRaw": "Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 09:00-21:00"
+  },
+  {
+    "id": "osm-319887586",
+    "osmId": "node/319887586",
+    "slug": "singapore",
+    "name": "Singapore",
+    "venueType": "restaurant",
+    "cuisineRaw": "chinese",
+    "address": "Lapinlahdenkatu 29",
+    "postalCode": "00180",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1674113,
+      "lng": 24.9244119
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-319887647",
+    "osmId": "node/319887647",
+    "slug": "kampin-kukka",
+    "name": "Kampin Kukka",
+    "venueType": "flowers",
+    "cuisineRaw": "",
+    "address": "Lapinlahdenkatu 31",
+    "postalCode": "00180",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1675385,
+      "lng": 24.9237368
+    },
+    "website": "https://www.kampinkukka.fi/",
+    "openingHoursRaw": "Mo-Su 09:00-19:00"
+  },
+  {
+    "id": "osm-324162327",
+    "osmId": "node/324162327",
+    "slug": "kanniston-leipomo",
+    "name": "Kanniston leipomo",
+    "venueType": "bakery",
+    "cuisineRaw": "",
+    "address": "Kankurinkatu 6",
+    "postalCode": "00150",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1592681,
+      "lng": 24.9368855
+    },
+    "website": "http://kannistonleipomo.fi",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-324162328",
+    "osmId": "node/324162328",
+    "slug": "nerone",
+    "name": "Nerone",
+    "venueType": "restaurant",
+    "cuisineRaw": "italian",
+    "address": "Helsinki keskusta",
+    "postalCode": "00100",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1587015,
+      "lng": 24.934894
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:30-22:00; Sa,Su 11:30-22:00"
+  },
+  {
+    "id": "osm-408106266",
+    "osmId": "node/408106266",
+    "slug": "fredan-murkina",
+    "name": "Fredan murkina",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Fredrikinkatu 16",
+    "postalCode": "00120",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1614688,
+      "lng": 24.9408081
+    },
+    "website": "https://www.facebook.com/fredanmurkina",
+    "openingHoursRaw": "Mo-Fr 08:00-16:00"
+  },
+  {
+    "id": "osm-408115934",
+    "osmId": "node/408115934",
+    "slug": "the-old-skiffer",
+    "name": "The Old Skiffer",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Laivurinkatu 10",
+    "postalCode": "00150",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1606229,
+      "lng": 24.9416739
+    },
+    "website": "https://www.skiffer.fi/ravintolat/the-old-skiffer.html",
+    "openingHoursRaw": "Mo-Th 20:00-01:00, Fr 16:00-02:00, Sa 12:00-02:00, Su 12:00-24:00"
+  },
+  {
+    "id": "osm-438718722",
+    "osmId": "node/438718722",
+    "slug": "laivurin-valinta",
+    "name": "Laivurin Valinta",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Tehtaankatu 21",
+    "postalCode": "00150",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1581535,
+      "lng": 24.9414424
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 07:00-21:00; Sa-Su 09:00-21:00"
+  },
+  {
+    "id": "osm-535085527",
+    "osmId": "node/535085527",
+    "slug": "sis-deli-cafe",
+    "name": "SIS Deli + Café",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Pursimiehenkatu 7",
+    "postalCode": "00150",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1604131,
+      "lng": 24.9404385
+    },
+    "website": "https://sisdeli.fi/",
+    "openingHoursRaw": "Mo-Fr 07:00-18:00; Sa-Su 09:00-16:00"
+  },
+  {
+    "id": "osm-600096227",
+    "osmId": "node/600096227",
+    "slug": "s-market-2",
+    "name": "S-market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Hietalahdenranta 7",
+    "postalCode": "00120",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1612198,
+      "lng": 24.930618
+    },
+    "website": "https://www.s-kaupat.fi/myymala/s-market-bulevardi/542872940",
+    "openingHoursRaw": "Mo-Sa 07:00-22:00; Su 09:00-22:00"
+  },
+  {
+    "id": "osm-600428205",
+    "osmId": "node/600428205",
+    "slug": "grotesk-restaurant-bar",
+    "name": "Grotesk Restaurant & Bar",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Ludviginkatu 10",
+    "postalCode": "00130",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1656635,
+      "lng": 24.9443157
+    },
+    "website": "https://www.grotesk.fi/",
+    "openingHoursRaw": "We-Th 19:00-01:00; Fr-Sa 18:00-02:00"
+  },
+  {
+    "id": "osm-76474077",
+    "osmId": "node/76474077",
+    "slug": "graniittiklubi",
+    "name": "Graniittiklubi",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Säästöpankinranta 6",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1790197,
+      "lng": 24.9476688
+    },
+    "website": "https://www.graniittiklubi.fi/",
+    "openingHoursRaw": "Tu-Th 16:00-24:00; Fr-Sa 15:00-01:00"
+  },
+  {
+    "id": "osm-76474078",
+    "osmId": "node/76474078",
+    "slug": "juttutuvan-ruokasali",
+    "name": "Juttutuvan ruokasali",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1789718,
+      "lng": 24.9474542
+    },
+    "website": "https://www.juttutupa.fi/",
+    "openingHoursRaw": "Mo 10:00-24:00; Tu-Th 10:00-01:00; Fr-Sa 10:00-03:00; Su 12:00-23:00"
+  },
+  {
+    "id": "osm-76474225",
+    "osmId": "node/76474225",
+    "slug": "paasiravintola",
+    "name": "Paasiravintola",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Paasivuorenkatu 5",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1785669,
+      "lng": 24.9475741
+    },
+    "website": "https://www.paasitorni.fi/tilat/paasiravintola/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-92758232",
+    "osmId": "node/92758232",
+    "slug": "memphis",
+    "name": "Memphis",
+    "venueType": "restaurant",
+    "cuisineRaw": "italian",
+    "address": "Siltasaarenkatu 18-20",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1800389,
+      "lng": 24.948693
+    },
+    "website": "https://www.raflaamo.fi/fi/helsinki/memphis-hakaniemi",
+    "openingHoursRaw": "Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 12:00-23:00; Su 12:00-20:00"
+  },
+  {
+    "id": "osm-92758639",
+    "osmId": "node/92758639",
+    "slug": "s-market",
+    "name": "S-market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Siltasaarenkatu 18-20",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1802596,
+      "lng": 24.9491087
+    },
+    "website": "https://www.s-kaupat.fi/myymala/s-market-ympyratalo/625910286",
+    "openingHoursRaw": "24/7"
+  },
+  {
+    "id": "osm-92760444",
+    "osmId": "node/92760444",
+    "slug": "apteekki-360",
+    "name": "Apteekki 360",
+    "venueType": "pharmacy",
+    "cuisineRaw": "",
+    "address": "Siltasaarenkatu 18",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1801596,
+      "lng": 24.9494202
+    },
+    "website": "https://apteekki360.fi/",
+    "openingHoursRaw": "Mo-Fr 08:00-20:00; Sa 10:00-18:00"
+  },
+  {
+    "id": "osm-92762548",
+    "osmId": "node/92762548",
+    "slug": "doner-osman",
+    "name": "Döner Osman",
+    "venueType": "restaurant",
+    "cuisineRaw": "kebab",
+    "address": "Siltasaarenkatu 11",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1808222,
+      "lng": 24.949884
+    },
+    "website": "https://dönerosman.fi/",
+    "openingHoursRaw": "Mo-Th 10:30-22:30; Fr 10:30-03:00; Sa 11:00-03:00; Su 12:00-21:00"
+  },
+  {
+    "id": "osm-92766209",
+    "osmId": "node/92766209",
+    "slug": "subway",
+    "name": "Subway",
+    "venueType": "fast_food",
+    "cuisineRaw": "sandwich",
+    "address": "Siltasaarenkatu 14",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1792089,
+      "lng": 24.9495553
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-119230655",
+    "osmId": "node/119230655",
+    "slug": "alepa",
+    "name": "Alepa",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Mäkelänkatu 11",
+    "postalCode": "00550",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1917726,
+      "lng": 24.9620781
+    },
+    "website": "https://www.s-kaupat.fi/myymala/alepa-vallila/500323670",
+    "openingHoursRaw": "Mo-Fr 06:30-23:00; Sa 08:00-23:00; Su 09:00-23:00"
+  },
+  {
+    "id": "osm-123432045",
+    "osmId": "node/123432045",
+    "slug": "vihrea-keidas-ry",
+    "name": "Vihreä Keidas ry",
+    "venueType": "fast_food",
+    "cuisineRaw": "",
+    "address": "Vilhonvuorenkatu 20",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1869617,
+      "lng": 24.9655905
+    },
+    "website": "https://www.vihreakeidas.fi/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-207107581",
+    "osmId": "node/207107581",
+    "slug": "lounaskahvila-raiku",
+    "name": "Lounaskahvila Raiku",
+    "venueType": "restaurant",
+    "cuisineRaw": "regional",
+    "address": "Hämeentie 1",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1803856,
+      "lng": 24.9518554
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 11:00-15:00"
+  },
+  {
+    "id": "osm-207108089",
+    "osmId": "node/207108089",
+    "slug": "ravintola-lafal",
+    "name": "Ravintola Lafal",
+    "venueType": "restaurant",
+    "cuisineRaw": "lebanese",
+    "address": "Hämeentie 6",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1807234,
+      "lng": 24.9517872
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Th 10:30-22:00; Fr 11:00-23:30; Sa 11:00-24:00, Su 12:00-21:00"
+  },
+  {
+    "id": "osm-207115954",
+    "osmId": "node/207115954",
+    "slug": "k-market",
+    "name": "K-Market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Hämeentie 42",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1856417,
+      "lng": 24.9607687
+    },
+    "website": "https://www.k-ruoka.fi/kauppa/k-market-hameentie-42",
+    "openingHoursRaw": "Mo-Fr 07:00-23:00; Sa 09:00-23:00; Su 10:00-23:00"
+  },
+  {
+    "id": "osm-207117564",
+    "osmId": "node/207117564",
+    "slug": "alepa-2",
+    "name": "Alepa",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Hämeentie 25",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.187065,
+      "lng": 24.9617547
+    },
+    "website": "https://s-kanava.fi/toimipaikka/alepa-hameentie/512504267",
+    "openingHoursRaw": "24/7"
+  },
+  {
+    "id": "osm-207118881",
+    "osmId": "node/207118881",
+    "slug": "picnic-sornainen",
+    "name": "Picnic Sörnäinen",
+    "venueType": "fast_food",
+    "cuisineRaw": "",
+    "address": "Hämeentie 29",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1874674,
+      "lng": 24.9623511
+    },
+    "website": "https://www.picnic.fi/",
+    "openingHoursRaw": "Mo-Th 07:00-19:00; Fr 07:00-18:00; Sa 08:30-17:00; Su 08:30-16:30"
+  },
+  {
+    "id": "osm-207121332",
+    "osmId": "node/207121332",
+    "slug": "k-market-2",
+    "name": "K-Market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Hämeentie 31",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.187732,
+      "lng": 24.9634139
+    },
+    "website": "https://www.k-ruoka.fi/kauppa/k-market-sorkka",
+    "openingHoursRaw": "Mo-Fr 07:00-23:00; Sa 09:00-23:00; Su 10:00-23:00"
+  },
+  {
+    "id": "osm-207122952",
+    "osmId": "node/207122952",
+    "slug": "oopperan-grilli",
+    "name": "Oopperan grilli",
+    "venueType": "fast_food",
+    "cuisineRaw": "",
+    "address": "Hämeentie",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1878449,
+      "lng": 24.9636182
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-207126419",
+    "osmId": "node/207126419",
+    "slug": "pumpui",
+    "name": "Pumpui",
+    "venueType": "restaurant",
+    "cuisineRaw": "thai",
+    "address": "Vilhonvuorenkatu 5",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1873469,
+      "lng": 24.9647851
+    },
+    "website": "https://www.pumpui.fi/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-249344681",
+    "osmId": "node/249344681",
+    "slug": "s-market-2",
+    "name": "S-market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Helsinginkatu 1",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1878943,
+      "lng": 24.9601747
+    },
+    "website": "https://www.s-kaupat.fi/myymala/s-market-vaasanhalli/536750904",
+    "openingHoursRaw": "24/7"
+  },
+  {
+    "id": "osm-249344993",
+    "osmId": "node/249344993",
+    "slug": "hesarin-grilli",
+    "name": "Hesarin grilli",
+    "venueType": "fast_food",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1871911,
+      "lng": 24.9537629
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-249344998",
+    "osmId": "node/249344998",
+    "slug": "alepa-3",
+    "name": "Alepa",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Helsinginkatu 18",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1868222,
+      "lng": 24.9528341
+    },
+    "website": "https://www.s-kanava.fi/toimipaikka/alepa-helsinginkatu/512413709",
+    "openingHoursRaw": "Mo-Sa 07:00-23:00; Su 09:00-23:00"
+  },
+  {
+    "id": "osm-283300371",
+    "osmId": "node/283300371",
+    "slug": "bambu-sushi",
+    "name": "Bambu Sushi",
+    "venueType": "restaurant",
+    "cuisineRaw": "sushi",
+    "address": "Helsinginkatu 4b",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1873527,
+      "lng": 24.9591034
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Sa 11:00-02:00; Su 12:00-22:00"
+  },
+  {
+    "id": "osm-283300777",
+    "osmId": "node/283300777",
+    "slug": "tricella",
+    "name": "Tricella",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Helsinginkatu 4",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1874067,
+      "lng": 24.9596245
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 09:00-18:00"
+  },
+  {
+    "id": "osm-283309197",
+    "osmId": "node/283309197",
+    "slug": "saba",
+    "name": "Saba",
+    "venueType": "fast_food",
+    "cuisineRaw": "indian;pizza",
+    "address": "Hämeentie 7",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1816981,
+      "lng": 24.9555196
+    },
+    "website": "http://www.ravintolasaba.fi/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-294976827",
+    "osmId": "node/294976827",
+    "slug": "hesburger",
+    "name": "Hesburger",
+    "venueType": "fast_food",
+    "cuisineRaw": "burger",
+    "address": "Helsinginkatu 28",
+    "postalCode": "00510",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1863364,
+      "lng": 24.9479755
+    },
+    "website": "https://www.hesburger.fi/",
+    "openingHoursRaw": "Mo-Th 10:00-24:00; Fr-Sa 10:00-01:00; Su 10:00-23:00"
+  },
+  {
+    "id": "osm-294976831",
+    "osmId": "node/294976831",
+    "slug": "hesburger-2",
+    "name": "Hesburger",
+    "venueType": "fast_food",
+    "cuisineRaw": "burger",
+    "address": "Hämeentie 2",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1801406,
+      "lng": 24.9500072
+    },
+    "website": "https://www.hesburger.fi/",
+    "openingHoursRaw": "Mo-Th 10:00-23:00; Fr,Sa 10:00-23:30; Su 10:00-23:00"
+  },
+  {
+    "id": "osm-308052416",
+    "osmId": "node/308052416",
+    "slug": "st1-helsinki-alppila",
+    "name": "St1 Helsinki Alppila",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Itäinen Brahenkatu 2",
+    "postalCode": "00510",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1894367,
+      "lng": 24.9489384
+    },
+    "website": "http://www.st1.fi/index.php?id=309&station=11150",
+    "openingHoursRaw": "Mo-Fr 06:00-22:00; Su 08:00-22:00; Sa 07:00-22:00"
+  },
+  {
+    "id": "osm-315519186",
+    "osmId": "node/315519186",
+    "slug": "ravintola-salpimienta",
+    "name": "Ravintola Salpimienta",
+    "venueType": "restaurant",
+    "cuisineRaw": "pizza",
+    "address": "Agricolankatu 7",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.184836,
+      "lng": 24.9532716
+    },
+    "website": "https://www.salpimienta.fi/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-315727472",
+    "osmId": "node/315727472",
+    "slug": "alepa-4",
+    "name": "Alepa",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Castréninkatu 9",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1850968,
+      "lng": 24.9470977
+    },
+    "website": "https://www.s-kaupat.fi/myymala/alepa-kallio/514030865",
+    "openingHoursRaw": "Mo-Sa 06:30-23:00; Su 09:00-23:00"
+  },
+  {
+    "id": "osm-344399659",
+    "osmId": "node/344399659",
+    "slug": "dfh-asian-market",
+    "name": "DFH Asian Market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Miina Sillanpään katu 3",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1799549,
+      "lng": 24.9532409
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 09:30-20:00, Sa 09:30-18:00, Su 12:00-18:00"
+  },
+  {
+    "id": "osm-344401169",
+    "osmId": "node/344401169",
+    "slug": "euronics",
+    "name": "Euronics",
+    "venueType": "electronics",
+    "cuisineRaw": "",
+    "address": "Hämeentie 14",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1814744,
+      "lng": 24.9538296
+    },
+    "website": "https://www.euronics.fi/i/helsinki/172/",
+    "openingHoursRaw": "Mo-Fr 09:00-18:00"
+  },
+  {
+    "id": "osm-344401677",
+    "osmId": "node/344401677",
+    "slug": "mono-sushi",
+    "name": "Mono sushi",
+    "venueType": "restaurant",
+    "cuisineRaw": "sushi",
+    "address": "Hämeentie 58-60",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1882355,
+      "lng": 24.9631039
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Th 11:00-21:00; Fr 11:00-22:00; Su 12:00-20:00"
+  },
+  {
+    "id": "osm-354513857",
+    "osmId": "node/354513857",
+    "slug": "ristorante-da-vinci",
+    "name": "Ristorante Da Vinci",
+    "venueType": "restaurant",
+    "cuisineRaw": "italian",
+    "address": "Siltasaarenkatu 11",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1802614,
+      "lng": 24.9499593
+    },
+    "website": "https://www.davincibarristorante.fi/",
+    "openingHoursRaw": "Mo-Th 10:30-22:00; Fr 10:30-23:00; Sa 11:30-23:00; Su 12:00-21:00"
+  },
+  {
+    "id": "osm-354873588",
+    "osmId": "node/354873588",
+    "slug": "boneless",
+    "name": "Boneless",
+    "venueType": "fast_food",
+    "cuisineRaw": "burger;fried_chicken",
+    "address": "Fleminginkatu 21b",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1880949,
+      "lng": 24.9532893
+    },
+    "website": "https://www.boneless.fi/",
+    "openingHoursRaw": "Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa 11:00-22:00; Su 12:00-20:00"
+  },
+  {
+    "id": "osm-356283889",
+    "osmId": "node/356283889",
+    "slug": "yarsa",
+    "name": "Yarsa",
+    "venueType": "restaurant",
+    "cuisineRaw": "nepalese",
+    "address": "Kajaaninkatu 2",
+    "postalCode": "00510",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1913636,
+      "lng": 24.945149
+    },
+    "website": "https://ravintolayarsa.fi/",
+    "openingHoursRaw": "Mo-Th 10:30-22:00; Fr 10:30-23:00; Sa 12:00-23:00; Su 12:00-22:00"
+  },
+  {
+    "id": "osm-371554820",
+    "osmId": "node/371554820",
+    "slug": "weeruska",
+    "name": "Weeruska",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Porvoonkatu 19",
+    "postalCode": "00510",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1908082,
+      "lng": 24.9462775
+    },
+    "website": "https://www.weeruska.com",
+    "openingHoursRaw": "Mo-Th 10:45-22:00; Fr 10:45-23:00; Sa 12:00-23:00; Su off"
+  },
+  {
+    "id": "osm-392089003",
+    "osmId": "node/392089003",
+    "slug": "k-market-3",
+    "name": "K-Market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Porvoonkatu 19",
+    "postalCode": "00510",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1908661,
+      "lng": 24.9460869
+    },
+    "website": "https://www.k-ruoka.fi/kauppa/k-market-alppila",
+    "openingHoursRaw": "Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 10:00-22:00"
+  },
+  {
+    "id": "osm-445381416",
+    "osmId": "node/445381416",
+    "slug": "kotipizza",
+    "name": "Kotipizza",
+    "venueType": "fast_food",
+    "cuisineRaw": "pizza",
+    "address": "Porthaninkatu 11",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1829785,
+      "lng": 24.9529871
+    },
+    "website": "https://kotipizza.fi/ravintolat/kotipizza-helsinki-kallio-porthaninkatu",
+    "openingHoursRaw": "Mo-Fr 10:30-22:00; Sa-Su 11:00-22:00"
+  },
+  {
+    "id": "osm-445381428",
+    "osmId": "node/445381428",
+    "slug": "harlekiini",
+    "name": "Harlekiini",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Porthaninkatu 5",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1818784,
+      "lng": 24.951355
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 07:30-15:30; Sa 08:00-15:00; Su 09:00-15:00"
+  },
+  {
+    "id": "osm-446760379",
+    "osmId": "node/446760379",
+    "slug": "flat-no-14",
+    "name": "flät no 14",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Viides linja 14",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1836377,
+      "lng": 24.951961
+    },
+    "website": "https://www.flathelsinki.fi/",
+    "openingHoursRaw": "Mo-Tu 09:00-17:00; We-Sa 09:00-23:00; Su 09:00-17:00"
+  },
+  {
+    "id": "osm-446775129",
+    "osmId": "node/446775129",
+    "slug": "ravintola-onda",
+    "name": "Ravintola Onda",
+    "venueType": "restaurant",
+    "cuisineRaw": "buffet",
+    "address": "Porthaninkatu 4",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1819765,
+      "lng": 24.9508101
+    },
+    "website": "https://www.ravintolaonda.fi",
+    "openingHoursRaw": "Mo-Tu 11:00-15:00; We-Sa 11:00-21:00"
+  },
+  {
+    "id": "osm-471323089",
+    "osmId": "node/471323089",
+    "slug": "pikku-vallila",
+    "name": "Pikku-Vallila",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.192085,
+      "lng": 24.9589922
+    },
+    "website": "https://pikku-vallila.business.site/",
+    "openingHoursRaw": "Mo-Th 15:00-23:00, Fr 15:00-01:00, Sa 14:00-01:00, Su 14:00-20:00"
+  },
+  {
+    "id": "osm-475540673",
+    "osmId": "node/475540673",
+    "slug": "peking",
+    "name": "Peking",
+    "venueType": "restaurant",
+    "cuisineRaw": "chinese",
+    "address": "Helsinki keskusta",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1892212,
+      "lng": 24.9568013
+    },
+    "website": "https://www.ravintolapeking.fi/",
+    "openingHoursRaw": "Mo-Fr 11:00-22:00; Sa-Su 12:00-22:00"
+  },
+  {
+    "id": "osm-611033666",
+    "osmId": "node/611033666",
+    "slug": "toveri",
+    "name": "Toveri",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Castréninkatu 3",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1840577,
+      "lng": 24.9454935
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-643368380",
+    "osmId": "node/643368380",
+    "slug": "leipomoliike-k-e-avikainen",
+    "name": "Leipomoliike K.E. Avikainen",
+    "venueType": "bakery",
+    "cuisineRaw": "",
+    "address": "Franzéninkuja 10",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1860679,
+      "lng": 24.9558372
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 09:00-17:00"
+  },
+  {
+    "id": "osm-648218673",
+    "osmId": "node/648218673",
+    "slug": "re-wave-second-hand",
+    "name": "re-wave Second-Hand",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Porthaninkatu 1",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1813182,
+      "lng": 24.9503699
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-648218677",
+    "osmId": "node/648218677",
+    "slug": "kahvila-taikalamppu",
+    "name": "Kahvila Taikalamppu",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Torkkelinkatu 21",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.184469,
+      "lng": 24.9550781
+    },
+    "website": "https://www.facebook.com/taikalamppu",
+    "openingHoursRaw": "Mo-Fr 12:00-18:00"
+  },
+  {
+    "id": "osm-668244336",
+    "osmId": "node/668244336",
+    "slug": "brahen-apteekki",
+    "name": "Brahen Apteekki",
+    "venueType": "pharmacy",
+    "cuisineRaw": "",
+    "address": "Helsinginkatu 24",
+    "postalCode": "00510",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1863694,
+      "lng": 24.9500882
+    },
+    "website": "https://brahenapteekki.com/",
+    "openingHoursRaw": "Mo-Fr 08:30-19:00; Sa 09:00-16:00; Su off"
+  },
+  {
+    "id": "osm-674161692",
+    "osmId": "node/674161692",
+    "slug": "ruohonjuuri-hakaniemi",
+    "name": "Ruohonjuuri Hakaniemi",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Miina Sillanpään katu 5",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1799381,
+      "lng": 24.9536205
+    },
+    "website": "https://www.ruohonjuuri.fi/",
+    "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-17:00; Su 12:00-17:00"
+  },
+  {
+    "id": "osm-674161694",
+    "osmId": "node/674161694",
+    "slug": "k-market-4",
+    "name": "K-Market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Haapaniemenkatu 14",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1795178,
+      "lng": 24.9610033
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 10:00-22:00"
+  },
+  {
+    "id": "osm-674161695",
+    "osmId": "node/674161695",
+    "slug": "merihaan-sivuapteekki",
+    "name": "Merihaan sivuapteekki",
+    "venueType": "pharmacy",
+    "cuisineRaw": "",
+    "address": "Haapaniemenkatu 14",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1796531,
+      "lng": 24.9608314
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 09:00-17:00"
+  },
+  {
+    "id": "osm-828448381",
+    "osmId": "node/828448381",
+    "slug": "hot-chick",
+    "name": "Hot Chick",
+    "venueType": "fast_food",
+    "cuisineRaw": "chicken;sandwich",
+    "address": "Kustaankatu 7",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1886067,
+      "lng": 24.9560596
+    },
+    "website": "https://www.hotchick.fi/",
+    "openingHoursRaw": "Mo-Fr 11:00-01:00; Sa 12:00-01:00; Su 12:00-22:00"
+  },
+  {
+    "id": "osm-828455127",
+    "osmId": "node/828455127",
+    "slug": "happy-garden",
+    "name": "Happy Garden",
+    "venueType": "restaurant",
+    "cuisineRaw": "chinese",
+    "address": "Kinaporinkatu 2",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1885158,
+      "lng": 24.9607617
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-828456015",
+    "osmId": "node/828456015",
+    "slug": "saigon-bistro",
+    "name": "Saigon Bistro",
+    "venueType": "restaurant",
+    "cuisineRaw": "vietnamese",
+    "address": "Kaarlenkatu 13",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1864292,
+      "lng": 24.951661
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Th 10:30-20:00; Fr 10:30-21:00; Sa 11:00-21:00; Su 11:30-18:00"
+  },
+  {
+    "id": "osm-945672229",
+    "osmId": "node/945672229",
+    "slug": "lindex-hakaniemi",
+    "name": "Lindex Hakaniemi",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Siltasaarenkatu 14",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1789996,
+      "lng": 24.9495552
+    },
+    "website": "https://lindex.com/",
+    "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-17:00; Su 12:00-16:00"
+  },
+  {
+    "id": "osm-948422121",
+    "osmId": "node/948422121",
+    "slug": "twenty-four-social-club",
+    "name": "Twenty Four Social Club",
+    "venueType": "restaurant",
+    "cuisineRaw": "fusion",
+    "address": "Kolmas linja 6",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1815628,
+      "lng": 24.9510901
+    },
+    "website": "https://twentyfoursocialclub.fi",
+    "openingHoursRaw": "We-Th 16:00-22:00; Fr-Sa 16:00-23:00"
+  },
+  {
+    "id": "osm-957080720",
+    "osmId": "node/957080720",
+    "slug": "ravintola-kookos",
+    "name": "Ravintola Kookos",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Haapaniemenkatu 6",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1811545,
+      "lng": 24.9588963
+    },
+    "website": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/helsinki/kookos/",
+    "openingHoursRaw": "Mo-Th 08:30-17:00; Fr 08:30-16:00"
+  },
+  {
+    "id": "osm-1056656794",
+    "osmId": "node/1056656794",
+    "slug": "apollo",
+    "name": "Apollo",
+    "venueType": "fast_food",
+    "cuisineRaw": "pizza;kebab",
+    "address": "Helsinki keskusta",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1882423,
+      "lng": 24.9577686
+    },
+    "website": null,
+    "openingHoursRaw": "Su-Th 14:30-02:30; Fr-Sa 14:30-03:00"
+  },
+  {
+    "id": "osm-1056678094",
+    "osmId": "node/1056678094",
+    "slug": "cella",
+    "name": "Cella",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Fleminginkatu 15",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.186508,
+      "lng": 24.9534752
+    },
+    "website": "https://www.kantri.fi/cella/",
+    "openingHoursRaw": "Mo-Fr 15:00-02:00; Sa-Su 12:00-02:00"
+  },
+  {
+    "id": "osm-1056678097",
+    "osmId": "node/1056678097",
+    "slug": "kallion-express",
+    "name": "Kallion Express",
+    "venueType": "fast_food",
+    "cuisineRaw": "",
+    "address": "Fleminginkatu 13",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1862149,
+      "lng": 24.9534638
+    },
+    "website": "https://kallionexpress.fi/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-1110215966",
+    "osmId": "node/1110215966",
+    "slug": "lidl",
+    "name": "Lidl",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Hämeentie 33",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1881968,
+      "lng": 24.9638567
+    },
+    "website": "https://www.lidl.fi/",
+    "openingHoursRaw": "Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 10:00-21:00"
+  },
+  {
+    "id": "osm-1151191059",
+    "osmId": "node/1151191059",
+    "slug": "gastro-cafe-kallio",
+    "name": "Gastro Cafe Kallio",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Fleminginkatu 7",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1847596,
+      "lng": 24.9532812
+    },
+    "website": "https://www.gastrocafe.fi/",
+    "openingHoursRaw": "Tu-Fr 08:00-18:00; Sa-Su 10:00-15:00"
+  },
+  {
+    "id": "osm-1199170124",
+    "osmId": "node/1199170124",
+    "slug": "birdie-numnum",
+    "name": "Birdie Numnum",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Hämeentie 2",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1804144,
+      "lng": 24.9509034
+    },
+    "website": "https://birdienumnum.fi/",
+    "openingHoursRaw": "Tu-Th 16:00-23:00; Fr-Sa 16:00-24:00"
+  },
+  {
+    "id": "osm-1309640537",
+    "osmId": "node/1309640537",
+    "slug": "kirstin-keidas",
+    "name": "Kirstin keidas",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1855772,
+      "lng": 24.9471148
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 11:00-12:45"
+  },
+  {
+    "id": "osm-1380991231",
+    "osmId": "node/1380991231",
+    "slug": "nori-sushibar",
+    "name": "Nori Sushibar",
+    "venueType": "restaurant",
+    "cuisineRaw": "sushi",
+    "address": "Siltasaarenkatu 12",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1785367,
+      "lng": 24.9493398
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-1380991232",
+    "osmId": "node/1380991232",
+    "slug": "mcdonald-s",
+    "name": "McDonald's",
+    "venueType": "fast_food",
+    "cuisineRaw": "burger",
+    "address": "Siltasaarenkatu 12",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1784751,
+      "lng": 24.9496263
+    },
+    "website": "https://www.mcdonalds.fi/",
+    "openingHoursRaw": "24/7"
+  },
+  {
+    "id": "osm-1487036897",
+    "osmId": "node/1487036897",
+    "slug": "kahvila-savy",
+    "name": "Kahvila Sävy",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Aleksis Kiven katu 12",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.189209,
+      "lng": 24.9585236
+    },
+    "website": "https://savy.coffee/",
+    "openingHoursRaw": "Mo-Th 07:30-18:00; Fr 07:30-17:00; Sa 10:00-16:00; Su 11:00-15:00"
+  },
+  {
+    "id": "osm-1523077317",
+    "osmId": "node/1523077317",
+    "slug": "shabu-house",
+    "name": "Shabu House",
+    "venueType": "restaurant",
+    "cuisineRaw": "korean",
+    "address": "Hämeentie 31",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1876662,
+      "lng": 24.9631396
+    },
+    "website": "https://www.shabuhousegroup.com/",
+    "openingHoursRaw": "Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 16:00-23:00; Su 16:00-22:00"
+  },
+  {
+    "id": "osm-1525450275",
+    "osmId": "node/1525450275",
+    "slug": "s-market-3",
+    "name": "S-market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Aleksis Kiven katu 11",
+    "postalCode": "00510",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1898457,
+      "lng": 24.9524782
+    },
+    "website": "https://www.s-kaupat.fi/myymala/s-market-vallila/542867783",
+    "openingHoursRaw": "Mo-Fr 06:30-24:00; Sa 07:00-24:00; Su 09:00-24:00"
+  },
+  {
+    "id": "osm-1525453986",
+    "osmId": "node/1525453986",
+    "slug": "doner-harju",
+    "name": "Döner Harju",
+    "venueType": "restaurant",
+    "cuisineRaw": "kebab",
+    "address": "Fleminginkatu 23",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1886904,
+      "lng": 24.9532196
+    },
+    "website": "https://donerharju.fi/",
+    "openingHoursRaw": "Mo-Th 10:30-22:00; Fr 10:30-23:00; Sa 12:00-23:00; Su 13:00-21:00"
+  },
+  {
+    "id": "osm-1525997417",
+    "osmId": "node/1525997417",
+    "slug": "daddy-greens",
+    "name": "Daddy Greens",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Viides linja 16",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.183825,
+      "lng": 24.9514846
+    },
+    "website": "https://daddygreens.fi/kallio/",
+    "openingHoursRaw": "Mo-Th 16:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 14:00-20:00"
+  },
+  {
+    "id": "osm-1529213452",
+    "osmId": "node/1529213452",
+    "slug": "lumi",
+    "name": "Lumi",
+    "venueType": "restaurant",
+    "cuisineRaw": "japanese",
+    "address": "Miina Sillanpään katu 8",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1795487,
+      "lng": 24.9544737
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-1529213460",
+    "osmId": "node/1529213460",
+    "slug": "yamy-bar",
+    "name": "Yamy Bar",
+    "venueType": "restaurant",
+    "cuisineRaw": "pizza;burger;indian",
+    "address": "Helsinki keskusta",
+    "postalCode": "00500",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1795478,
+      "lng": 24.9550179
+    },
+    "website": null,
+    "openingHoursRaw": "Su-Tu 11:00-24:00, We-Sa 11:00-02:00"
+  },
+  {
+    "id": "osm-1529213470",
+    "osmId": "node/1529213470",
+    "slug": "mytajaisten-kotileipomo",
+    "name": "Mytäjäisten Kotileipomo",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Haapaniemenkatu 3",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1815183,
+      "lng": 24.9570566
+    },
+    "website": "https://www.mytajaistenkotileipomo.fi/",
+    "openingHoursRaw": "Mo-Fr 11:00-17:30; Sa 10:00-15:00"
+  },
+  {
+    "id": "osm-1529213478",
+    "osmId": "node/1529213478",
+    "slug": "madonna-restaurant",
+    "name": "Madonna Restaurant",
+    "venueType": "restaurant",
+    "cuisineRaw": "pizza;pasta",
+    "address": "Haapaniemenkatu 5",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1812224,
+      "lng": 24.9575767
+    },
+    "website": "https://www.madonnarestaurant.fi/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-1529213500",
+    "osmId": "node/1529213500",
+    "slug": "k-market-5",
+    "name": "K-Market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Hämeentie 16",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1818611,
+      "lng": 24.9548606
+    },
+    "website": "https://www.k-ruoka.fi/kauppa/k-market-kallio",
+    "openingHoursRaw": "Mo-Sa 07:00-23:00; Su 10:00-23:00"
+  },
+  {
+    "id": "osm-1530480602",
+    "osmId": "node/1530480602",
+    "slug": "boka",
+    "name": "Boka",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Hämeentie 20",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1820621,
+      "lng": 24.9553904
+    },
+    "website": "https://ravintolaboka.fi/boka-helsinki/",
+    "openingHoursRaw": "Mo-Th 11:00-14:00, 17:00-21:00; Fr 11:00-14:00, 17:00-22:00; Sa 14:00-22:00"
+  },
+  {
+    "id": "osm-1530480605",
+    "osmId": "node/1530480605",
+    "slug": "nesteen-kahvio",
+    "name": "Nesteen kahvio",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Sörnäisten rantatie 21",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1834425,
+      "lng": 24.962522
+    },
+    "website": "https://www.neste.fi/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-1533407955",
+    "osmId": "node/1533407955",
+    "slug": "sea-ball-cafe",
+    "name": "Sea ball cafe",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1796427,
+      "lng": 24.9630749
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-1533456538",
+    "osmId": "node/1533456538",
+    "slug": "belmont",
+    "name": "Belmont",
+    "venueType": "restaurant",
+    "cuisineRaw": "italian;pizza;new_york;american;pasta",
+    "address": "Hakaniemenkatu 7",
+    "postalCode": "00530",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1788939,
+      "lng": 24.9546317
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Tu 11:00-14:00; We-Th 11:00-14:00, 16:30-22:00; Fr 11:00-14:00, 16:30-23:00; Sa 16:00-23:00"
+  },
+  {
+    "id": "osm-50818866",
+    "osmId": "node/50818866",
+    "slug": "treffi-pub-bistro",
+    "name": "Treffi Pub & Bistro",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Hiihtomäentie 14",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1953248,
+      "lng": 25.0305688
+    },
+    "website": "https://treffipub.com/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-50820888",
+    "osmId": "node/50820888",
+    "slug": "wanha-mylly",
+    "name": "Wanha Mylly",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Linnanrakentajantie 12",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1903848,
+      "lng": 25.0421622
+    },
+    "website": "https://www.vanhamylly.fi/",
+    "openingHoursRaw": "Mo-Th 11:00-20:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-20:00; PH 12:00-20:00"
+  },
+  {
+    "id": "osm-51229861",
+    "osmId": "node/51229861",
+    "slug": "alepa",
+    "name": "Alepa",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Hiihtomäentie 14",
+    "postalCode": "00800",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1949788,
+      "lng": 25.0298686
+    },
+    "website": "https://www.s-kaupat.fi/myymala/alepa-herttoniemi/552106999",
+    "openingHoursRaw": "Mo-Fr 06:00-23:00; Sa 09:00-23:00; Su 10:00-23:00"
+  },
+  {
+    "id": "osm-51230651",
+    "osmId": "node/51230651",
+    "slug": "herttoniemen-apteekki",
+    "name": "Herttoniemen apteekki",
+    "venueType": "pharmacy",
+    "cuisineRaw": "",
+    "address": "Hiihtomäentie 14",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1952818,
+      "lng": 25.0304721
+    },
+    "website": "https://www.herttoniemenapteekki.fi/",
+    "openingHoursRaw": "Mo-Fr 08:00-20:00; Sa 09:00-17:00"
+  },
+  {
+    "id": "osm-52348969",
+    "osmId": "node/52348969",
+    "slug": "hertsin-apteekki",
+    "name": "Hertsin Apteekki",
+    "venueType": "pharmacy",
+    "cuisineRaw": "",
+    "address": "Insinöörinkatu 2",
+    "postalCode": "00880",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1942147,
+      "lng": 25.0336548
+    },
+    "website": "https://www.hertsinapteekki.fi",
+    "openingHoursRaw": "Mo-Fr 08:00-21:00; Sa 09:00-18:00; Su 11:00-18:00"
+  },
+  {
+    "id": "osm-52351056",
+    "osmId": "node/52351056",
+    "slug": "pizza-4u",
+    "name": "Pizza 4U",
+    "venueType": "fast_food",
+    "cuisineRaw": "kebab;pizza",
+    "address": "Helsinki keskusta",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.201814,
+      "lng": 25.0446231
+    },
+    "website": "https://pizza4u.fi/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-53121474",
+    "osmId": "node/53121474",
+    "slug": "trattorio-il-faro",
+    "name": "Trattorio il Faro",
+    "venueType": "restaurant",
+    "cuisineRaw": "mediterranean",
+    "address": "Suolakivenkatu 24",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1879777,
+      "lng": 25.0303723
+    },
+    "website": "https://www.ilfaro.fi/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-54637826",
+    "osmId": "node/54637826",
+    "slug": "venesataman-kahvila",
+    "name": "Venesataman kahvila",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1865123,
+      "lng": 24.9919404
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-60123842",
+    "osmId": "node/60123842",
+    "slug": "uuno",
+    "name": "Uuno",
+    "venueType": "restaurant",
+    "cuisineRaw": "pizza",
+    "address": "Benktankuja 1",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1858173,
+      "lng": 25.0320548
+    },
+    "website": "https://uunopinza.fi/",
+    "openingHoursRaw": "Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-20:00"
+  },
+  {
+    "id": "osm-60428096",
+    "osmId": "node/60428096",
+    "slug": "sushi-panda",
+    "name": "Sushi Panda",
+    "venueType": "restaurant",
+    "cuisineRaw": "sushi",
+    "address": "Kaivolahdenkatu 8",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.188055,
+      "lng": 25.0374021
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-60428328",
+    "osmId": "node/60428328",
+    "slug": "manaatti",
+    "name": "Manaatti",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1869533,
+      "lng": 25.0362518
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-60428461",
+    "osmId": "node/60428461",
+    "slug": "mantra",
+    "name": "Mantra",
+    "venueType": "restaurant",
+    "cuisineRaw": "nepalese",
+    "address": "Laivalahdenkaari 42",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1867618,
+      "lng": 25.0304858
+    },
+    "website": "https://www.ravintolamantra.fi/",
+    "openingHoursRaw": "Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 12:00-23:00; Su 12:00-22:00"
+  },
+  {
+    "id": "osm-68706325",
+    "osmId": "node/68706325",
+    "slug": "neste-express-helsinki-hermanni",
+    "name": "Neste Express Helsinki Hermanni",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1927327,
+      "lng": 24.9774996
+    },
+    "website": null,
+    "openingHoursRaw": "24/7"
+  },
+  {
+    "id": "osm-168585661",
+    "osmId": "node/168585661",
+    "slug": "halti-outlet",
+    "name": "Halti Outlet",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1930082,
+      "lng": 25.0303993
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:00-18:00, Sa 10:00-15:00"
+  },
+  {
+    "id": "osm-169267879",
+    "osmId": "node/169267879",
+    "slug": "kipparlahden-apteekki",
+    "name": "Kipparlahden apteekki",
+    "venueType": "pharmacy",
+    "cuisineRaw": "",
+    "address": "Hitsaajankatu 13",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1928099,
+      "lng": 25.0311014
+    },
+    "website": "https://www.kipparlahdenapteekki.fi/",
+    "openingHoursRaw": "Mo-Fr 07:30-20:00; Sa 10:00-18:00"
+  },
+  {
+    "id": "osm-174966777",
+    "osmId": "node/174966777",
+    "slug": "picnic",
+    "name": "Picnic",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Hitsaajankatu 15",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1929028,
+      "lng": 25.031618
+    },
+    "website": "https://www.picnic.fi",
+    "openingHoursRaw": "Mo-Fr 07:30-19:00; Sa 09:00-17:00"
+  },
+  {
+    "id": "osm-174972705",
+    "osmId": "node/174972705",
+    "slug": "herttoniemen-pizza-express",
+    "name": "Herttoniemen Pizza Express",
+    "venueType": "restaurant",
+    "cuisineRaw": "pizza;kebab",
+    "address": "Laivalahdenportti 6",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1911289,
+      "lng": 25.0344154
+    },
+    "website": "https://www.pizzaexpresshertsika.fi/",
+    "openingHoursRaw": "Mo-Th 10:00-22:00; Fr 10:00-23:00; Sa 11:00-23:00; Su 11:00-22:00"
+  },
+  {
+    "id": "osm-174975867",
+    "osmId": "node/174975867",
+    "slug": "subway",
+    "name": "Subway",
+    "venueType": "fast_food",
+    "cuisineRaw": "sandwich",
+    "address": "Helsinki keskusta",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1938362,
+      "lng": 25.035008
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Sa 09:00-22:00, Su 10:00-21:00"
+  },
+  {
+    "id": "osm-249718981",
+    "osmId": "node/249718981",
+    "slug": "alepa-2",
+    "name": "Alepa",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Kyösti Kallion tie 2",
+    "postalCode": "00570",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1863214,
+      "lng": 25.0081392
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Su 00:00-24:00"
+  },
+  {
+    "id": "osm-249719339",
+    "osmId": "node/249719339",
+    "slug": "chengdu-ravintola",
+    "name": "Chengdu Ravintola",
+    "venueType": "restaurant",
+    "cuisineRaw": "chinese",
+    "address": "Svinhufvudintie 1",
+    "postalCode": "00570",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.18638,
+      "lng": 25.0077905
+    },
+    "website": "https://www.chengduravintola.fi/",
+    "openingHoursRaw": "Mo,We-Fr 11:00-21:00; Sa,Su 12:00-21:00"
+  },
+  {
+    "id": "osm-363866154",
+    "osmId": "node/363866154",
+    "slug": "hertsikan-pizzataxih",
+    "name": "Hertsikan Pizzataxih",
+    "venueType": "restaurant",
+    "cuisineRaw": "pizza;kebab",
+    "address": "Helsinki keskusta",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1881074,
+      "lng": 25.040285
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-473857318",
+    "osmId": "node/473857318",
+    "slug": "rannikko",
+    "name": "Rannikko",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1905634,
+      "lng": 24.9782464
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-492890531",
+    "osmId": "node/492890531",
+    "slug": "lounaskahvila-sorvis",
+    "name": "Lounaskahvila SorviS",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1970763,
+      "lng": 25.043685
+    },
+    "website": "https://www.sport-catering.fi",
+    "openingHoursRaw": "Mo-Fr 08:30-14:30"
+  },
+  {
+    "id": "osm-664153670",
+    "osmId": "node/664153670",
+    "slug": "factory-kalasatama",
+    "name": "Factory Kalasatama",
+    "venueType": "restaurant",
+    "cuisineRaw": "lunch",
+    "address": "Työpajankatu 7",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1892482,
+      "lng": 24.9721287
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 07:30-14:00"
+  },
+  {
+    "id": "osm-670886468",
+    "osmId": "node/670886468",
+    "slug": "herttoniemen-kukka-ja-hautauspalvelu",
+    "name": "Herttoniemen kukka- ja hautauspalvelu",
+    "venueType": "flowers",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.193905,
+      "lng": 25.0339823
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Sa 08:00-18:00"
+  },
+  {
+    "id": "osm-804834514",
+    "osmId": "node/804834514",
+    "slug": "marc-o-polo",
+    "name": "Marc O'Polo",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1921567,
+      "lng": 25.0273365
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 11:00-18:00; Sa 10:00-14:00"
+  },
+  {
+    "id": "osm-875845806",
+    "osmId": "node/875845806",
+    "slug": "satama-bar-bistro",
+    "name": "Satama Bar & Bistro",
+    "venueType": "restaurant",
+    "cuisineRaw": "mediterranean",
+    "address": "Hitsaajankatu 22",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1928337,
+      "lng": 25.0341625
+    },
+    "website": "https://www.satamabar.com/herttoniemi",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-1317064120",
+    "osmId": "node/1317064120",
+    "slug": "huili",
+    "name": "Huili",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 18",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1924251,
+      "lng": 24.9773093
+    },
+    "website": "https://huilipiste.fi/ravintola/huili-hermanni-helsinki/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-1455269794",
+    "osmId": "node/1455269794",
+    "slug": "k-market",
+    "name": "K-Market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Laivalahdenkaari 29",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1869596,
+      "lng": 25.0308907
+    },
+    "website": "https://www.k-ruoka.fi/kauppa/k-market-ruokakippari",
+    "openingHoursRaw": "Mo-Su 06:30-23:00"
+  },
+  {
+    "id": "osm-1672065158",
+    "osmId": "node/1672065158",
+    "slug": "jufu",
+    "name": "Jufu",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1969238,
+      "lng": 25.0390569
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:30-21:00; Sa 11:00-21:00; Su 12:00-21:00"
+  },
+  {
+    "id": "osm-1681575922",
+    "osmId": "node/1681575922",
+    "slug": "marimekko-outlet",
+    "name": "Marimekko Outlet",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Kirvesmiehenkatu 7",
+    "postalCode": "00880",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1954128,
+      "lng": 25.0413688
+    },
+    "website": "https://www.marimekko.com/",
+    "openingHoursRaw": "Mo-Fr 10:00-18:00; Su 12:00-18:00; Sa 10:00-17:00"
+  },
+  {
+    "id": "osm-1787908266",
+    "osmId": "node/1787908266",
+    "slug": "peloton-cycling-eatery",
+    "name": "Peloton Cycling Eatery",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Kaasutehtaankatu 1",
+    "postalCode": "00540",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.186668,
+      "lng": 24.9733682
+    },
+    "website": "https://www.pelotonhelsinki.fi/",
+    "openingHoursRaw": "Tu-Fr 11:00-19:00; Sa 11:00-17:00"
+  },
+  {
+    "id": "osm-1901391956",
+    "osmId": "node/1901391956",
+    "slug": "lidl",
+    "name": "Lidl",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Linnanrakentajantie 4",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1938898,
+      "lng": 25.0348217
+    },
+    "website": "https://www.lidl.fi/",
+    "openingHoursRaw": "Mo-Sa 07:00-22:00; Su 09:00-22:00"
+  },
+  {
+    "id": "osm-2192266500",
+    "osmId": "node/2192266500",
+    "slug": "gurkha",
+    "name": "Gurkha",
+    "venueType": "restaurant",
+    "cuisineRaw": "nepalese",
+    "address": "Hiihtäjäntie 1",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1948398,
+      "lng": 25.0286919
+    },
+    "website": "https://www.gurkha.fi/",
+    "openingHoursRaw": "Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00"
+  },
+  {
+    "id": "osm-2212007020",
+    "osmId": "node/2212007020",
+    "slug": "dai-ga-log",
+    "name": "Dai Ga Log",
+    "venueType": "restaurant",
+    "cuisineRaw": "chinese",
+    "address": "Hiihtäjäntie 1",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1948351,
+      "lng": 25.0284707
+    },
+    "website": "http://daigalog.com/",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-2279773355",
+    "osmId": "node/2279773355",
+    "slug": "maritori",
+    "name": "Maritori",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Puusepänkatu 4",
+    "postalCode": "00880",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1952075,
+      "lng": 25.0418087
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-2296047175",
+    "osmId": "node/2296047175",
+    "slug": "k-market-2",
+    "name": "K-Market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Junonkatu 2",
+    "postalCode": "00540",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1850153,
+      "lng": 24.9810799
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 07:00-23:00; Sa 08:00-23:00; Su 09:00-23:00"
+  },
+  {
+    "id": "osm-2916226491",
+    "osmId": "node/2916226491",
+    "slug": "yemeni-restaurant",
+    "name": "Yemeni Restaurant",
+    "venueType": "restaurant",
+    "cuisineRaw": "regional",
+    "address": "Abraham Wetterin tie 6",
+    "postalCode": "00880",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.192753,
+      "lng": 25.0430923
+    },
+    "website": "https://linktr.ee/resturantyemeni",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-3345295966",
+    "osmId": "node/3345295966",
+    "slug": "delhi-lounasravintola",
+    "name": "Delhi Lounasravintola",
+    "venueType": "restaurant",
+    "cuisineRaw": "indian",
+    "address": "Vanha talvitie 2",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1892587,
+      "lng": 24.9736979
+    },
+    "website": "http://delhilounasravintola.com/",
+    "openingHoursRaw": "Mo-Fr 10:00-15:00"
+  },
+  {
+    "id": "osm-3484658201",
+    "osmId": "node/3484658201",
+    "slug": "else",
+    "name": "Else",
+    "venueType": "restaurant",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1918305,
+      "lng": 25.0254652
+    },
+    "website": null,
+    "openingHoursRaw": "Mo-Fr 10:00-19:00, Sa 10:00-17:00"
+  },
+  {
+    "id": "osm-3580039687",
+    "osmId": "node/3580039687",
+    "slug": "lidl-2",
+    "name": "Lidl",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Vanha talvitie 12",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.192047,
+      "lng": 24.9758948
+    },
+    "website": "https://www.lidl.fi/",
+    "openingHoursRaw": "Mo-Sa 07:00-22:00; Su 10:00-22:00"
+  },
+  {
+    "id": "osm-3827360135",
+    "osmId": "node/3827360135",
+    "slug": "la-bella-trattoria",
+    "name": "La Bella Trattoria",
+    "venueType": "restaurant",
+    "cuisineRaw": "italian",
+    "address": "Capellan puistotie 2a",
+    "postalCode": "00540",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1829224,
+      "lng": 24.9816023
+    },
+    "website": "https://www.labellatrattoria.fi/",
+    "openingHoursRaw": "Mo-Fr 10:30-22:00; Sa 11:00-22:00; Su 12:00-21:00"
+  },
+  {
+    "id": "osm-4456889965",
+    "osmId": "node/4456889965",
+    "slug": "ararat-bazaar",
+    "name": "Ararat Bazaar",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Helsinki keskusta",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1913708,
+      "lng": 24.9769378
+    },
+    "website": null,
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-4805630427",
+    "osmId": "node/4805630427",
+    "slug": "helmisimpukka",
+    "name": "HelmiSimpukka",
+    "venueType": "fast_food",
+    "cuisineRaw": "fast_food",
+    "address": "Laivalahdenkatu 1 A",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1934105,
+      "lng": 25.0371739
+    },
+    "website": "https://helmisimpukka.fi/asemat/helsinki-herttoniemi-laivalahdenkatu",
+    "openingHoursRaw": "24/7"
+  },
+  {
+    "id": "osm-6048288789",
+    "osmId": "node/6048288789",
+    "slug": "satama-bar-bistro-2",
+    "name": "Satama Bar & Bistro",
+    "venueType": "restaurant",
+    "cuisineRaw": "mediterranean",
+    "address": "Työpajankatu 13",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1878297,
+      "lng": 24.9765163
+    },
+    "website": "https://www.satamabar.com",
+    "openingHoursRaw": "Mo-Tu 10:30-15:00, We-Th 10:30-21:00, Fr 10:30-24:00"
+  },
+  {
+    "id": "osm-6060937277",
+    "osmId": "node/6060937277",
+    "slug": "jungle-juice-bar",
+    "name": "Jungle Juice Bar",
+    "venueType": "fast_food",
+    "cuisineRaw": "juice",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1868305,
+      "lng": 24.9784264
+    },
+    "website": "https://www.junglejuicebar.com/",
+    "openingHoursRaw": "Mo-Fr 07:30-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060937278",
+    "osmId": "node/6060937278",
+    "slug": "makaronitehdas",
+    "name": "Makaronitehdas",
+    "venueType": "restaurant",
+    "cuisineRaw": "pasta",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1864583,
+      "lng": 24.9793117
+    },
+    "website": "https://www.hangonmakaronitehdas.fi/",
+    "openingHoursRaw": "Mo-Fr 11:00-21:00; Sa 11:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938289",
+    "osmId": "node/6060938289",
+    "slug": "wefood",
+    "name": "WeFood",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1865501,
+      "lng": 24.979145
+    },
+    "website": "https://www.wefood.fi/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938290",
+    "osmId": "node/6060938290",
+    "slug": "kalasataman-apteekki",
+    "name": "Kalasataman apteekki",
+    "venueType": "pharmacy",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1866356,
+      "lng": 24.9785599
+    },
+    "website": "https://www.kalasatamanapteekki.fi",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 10:00-19:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938293",
+    "osmId": "node/6060938293",
+    "slug": "k-supermarket",
+    "name": "K-Supermarket",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1869325,
+      "lng": 24.9777955
+    },
+    "website": "https://www.k-ruoka.fi/kauppa/k-supermarket-redi",
+    "openingHoursRaw": "Mo-Sa 08:00-21:00; Su 10:00-21:00"
+  },
+  {
+    "id": "osm-6060938300",
+    "osmId": "node/6060938300",
+    "slug": "clas-ohlson",
+    "name": "Clas Ohlson",
+    "venueType": "home",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1873738,
+      "lng": 24.9784518
+    },
+    "website": "https://www.clasohlson.com/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-19:00; Su 11:00-18:00"
+  },
+  {
+    "id": "osm-6060938323",
+    "osmId": "node/6060938323",
+    "slug": "social-burgerjoint",
+    "name": "Social Burgerjoint",
+    "venueType": "restaurant",
+    "cuisineRaw": "burger",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1867053,
+      "lng": 24.9793984
+    },
+    "website": "https://www.burgerjoint.fi/",
+    "openingHoursRaw": "Mo-Fr 11:00-21:00; Sa 11:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938325",
+    "osmId": "node/6060938325",
+    "slug": "subway-2",
+    "name": "Subway",
+    "venueType": "fast_food",
+    "cuisineRaw": "sandwich",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1868052,
+      "lng": 24.9794686
+    },
+    "website": "http://www.subway.fi/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938333",
+    "osmId": "node/6060938333",
+    "slug": "lidl-3",
+    "name": "Lidl",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1873149,
+      "lng": 24.980244
+    },
+    "website": "https://www.lidl.fi/",
+    "openingHoursRaw": "Mo-Fr 08:00-22:00; Su 10:00-21:00; Sa 08:00-21:00"
+  },
+  {
+    "id": "osm-6060938341",
+    "osmId": "node/6060938341",
+    "slug": "espresso-house",
+    "name": "Espresso House",
+    "venueType": "cafe",
+    "cuisineRaw": "coffee_shop",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1872472,
+      "lng": 24.9794225
+    },
+    "website": "https://fi.espressohouse.com/",
+    "openingHoursRaw": "Mo-Fr 08:30-21:00; Sa 08:30-18:00; Su 11:30-18:00"
+  },
+  {
+    "id": "osm-6060938343",
+    "osmId": "node/6060938343",
+    "slug": "arnolds",
+    "name": "Arnolds",
+    "venueType": "cafe",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1873194,
+      "lng": 24.9786043
+    },
+    "website": "https://www.arnolds.fi/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 10:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938344",
+    "osmId": "node/6060938344",
+    "slug": "pupu",
+    "name": "Pupu",
+    "venueType": "restaurant",
+    "cuisineRaw": "salad",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1873707,
+      "lng": 24.9781663
+    },
+    "website": "https://www.pupu.fi/",
+    "openingHoursRaw": "Mo-Fr 11:00-19:00; Sa 11:00-18:00"
+  },
+  {
+    "id": "osm-6060938363",
+    "osmId": "node/6060938363",
+    "slug": "luckiefuns",
+    "name": "Luckiefun’s",
+    "venueType": "restaurant",
+    "cuisineRaw": "sushi",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1863338,
+      "lng": 24.9792694
+    },
+    "website": "https://www.luckiefun.com/",
+    "openingHoursRaw": "Mo-Fr 10:30-21:00; Sa 11:00-21:00; Su 12:00-21:00"
+  },
+  {
+    "id": "osm-6060938364",
+    "osmId": "node/6060938364",
+    "slug": "ristorante-il-siciliano",
+    "name": "Ristorante Il Siciliano",
+    "venueType": "restaurant",
+    "cuisineRaw": "italian",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1864772,
+      "lng": 24.9792025
+    },
+    "website": "https://www.ilsiciliano.fi/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938373",
+    "osmId": "node/6060938373",
+    "slug": "reima",
+    "name": "Reima",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1868885,
+      "lng": 24.980094
+    },
+    "website": "https://www.reima.com/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938886",
+    "osmId": "node/6060938886",
+    "slug": "weekday",
+    "name": "Weekday",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1865278,
+      "lng": 24.9785651
+    },
+    "website": "https://www.weekday.com/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938887",
+    "osmId": "node/6060938887",
+    "slug": "new-yorker",
+    "name": "New Yorker",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1865764,
+      "lng": 24.9780741
+    },
+    "website": "https://www.newyorker.de/fi/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938888",
+    "osmId": "node/6060938888",
+    "slug": "lindex",
+    "name": "Lindex",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1866689,
+      "lng": 24.977988
+    },
+    "website": "https://www.lindex.com/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938889",
+    "osmId": "node/6060938889",
+    "slug": "bik-bok",
+    "name": "Bik Bok",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1867991,
+      "lng": 24.9779145
+    },
+    "website": "https://www.bikbok.com/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938890",
+    "osmId": "node/6060938890",
+    "slug": "cubus",
+    "name": "Cubus",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1869939,
+      "lng": 24.9778319
+    },
+    "website": "https://www.cubus.com/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938892",
+    "osmId": "node/6060938892",
+    "slug": "vero-moda",
+    "name": "Vero Moda",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1871395,
+      "lng": 24.9778706
+    },
+    "website": "https://www.veromoda.com/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938893",
+    "osmId": "node/6060938893",
+    "slug": "carlings",
+    "name": "Carlings",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1867346,
+      "lng": 24.9786651
+    },
+    "website": "https://www.carlings.com/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938894",
+    "osmId": "node/6060938894",
+    "slug": "h-m",
+    "name": "H&M",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1870468,
+      "lng": 24.9785264
+    },
+    "website": "https://www.hm.com/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938895",
+    "osmId": "node/6060938895",
+    "slug": "urban-green",
+    "name": "Urban Green",
+    "venueType": "flowers",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1872492,
+      "lng": 24.9785121
+    },
+    "website": "https://www.urbangreen.fi/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938896",
+    "osmId": "node/6060938896",
+    "slug": "the-body-shop",
+    "name": "The Body Shop",
+    "venueType": "beauty",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1872586,
+      "lng": 24.9784447
+    },
+    "website": "https://www.thebodyshop.fi/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938899",
+    "osmId": "node/6060938899",
+    "slug": "volt",
+    "name": "Volt",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.187453,
+      "lng": 24.97789
+    },
+    "website": "https://www.voltfashion.com/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938902",
+    "osmId": "node/6060938902",
+    "slug": "kappahl",
+    "name": "KappAhl",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1874767,
+      "lng": 24.9782586
+    },
+    "website": "https://www.kappahl.com/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938903",
+    "osmId": "node/6060938903",
+    "slug": "dressmann",
+    "name": "Dressmann",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1874608,
+      "lng": 24.9785219
+    },
+    "website": "https://dressmann.com/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938907",
+    "osmId": "node/6060938907",
+    "slug": "il-mondo",
+    "name": "Il Mondo",
+    "venueType": "restaurant",
+    "cuisineRaw": "italian",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1872809,
+      "lng": 24.9786542
+    },
+    "website": "https://www.ilmondo.fi/",
+    "openingHoursRaw": "Mo-Sa 09:00-21:00; Su 10:00-18:00"
+  },
+  {
+    "id": "osm-6060938910",
+    "osmId": "node/6060938910",
+    "slug": "marc-o-polo-2",
+    "name": "Marc O'Polo",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1868944,
+      "lng": 24.9794192
+    },
+    "website": "https://www.marc-o-polo.com/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938913",
+    "osmId": "node/6060938913",
+    "slug": "hanko-aasia",
+    "name": "Hanko Aasia",
+    "venueType": "restaurant",
+    "cuisineRaw": "sushi",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1866767,
+      "lng": 24.9791265
+    },
+    "website": "https://www.hankosushi.fi/",
+    "openingHoursRaw": "Mo-Fr 11:00-21:00; Sa 11:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938933",
+    "osmId": "node/6060938933",
+    "slug": "change-lingerie",
+    "name": "Change Lingerie",
+    "venueType": "fashion",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1871958,
+      "lng": 24.9802725
+    },
+    "website": "https://www.change.com/",
+    "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00"
+  },
+  {
+    "id": "osm-6060938940",
+    "osmId": "node/6060938940",
+    "slug": "k-market-3",
+    "name": "K-Market",
+    "venueType": "grocery",
+    "cuisineRaw": "",
+    "address": "Hermannin rantatie 5",
+    "postalCode": "00580",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1876018,
+      "lng": 24.979682
+    },
+    "website": "https://www.k-market.fi/kaupat/redi/",
+    "openingHoursRaw": "Mo-Fr 06:00-23:00; Sa 08:00-23:00; Su 11:00-23:00"
+  },
+  {
+    "id": "osm-6287115761",
+    "osmId": "node/6287115761",
+    "slug": "musti-ja-mirri",
+    "name": "Musti ja Mirri",
+    "venueType": "pets",
+    "cuisineRaw": "",
+    "address": "Hitsaajankatu 3",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1920433,
+      "lng": 25.0266172
+    },
+    "website": "https://www.mustijamirri.fi/helsinki-herttoniemi",
+    "openingHoursRaw": null
+  },
+  {
+    "id": "osm-6325027128",
+    "osmId": "node/6325027128",
+    "slug": "paiste",
+    "name": "Paiste",
+    "venueType": "restaurant",
+    "cuisineRaw": "lunch",
+    "address": "Suolakivenkatu 1",
+    "postalCode": "00810",
+    "city": "Helsinki",
+    "coordinates": {
+      "lat": 60.1914785,
+      "lng": 25.0239581
+    },
+    "website": "http://www.paiste.fi/",
+    "openingHoursRaw": null
   }
 ]

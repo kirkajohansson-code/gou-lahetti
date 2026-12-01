@@ -1,0 +1,228 @@
+{
+  "id": "osm-1309640537",
+  "slug": "kirstin-keidas",
+  "osmId": "node/1309640537",
+  "name": "Kirstin keidas",
+  "venueType": "restaurant",
+  "descriptionFi": "Kirstin keidas tarjoaa herkullisia suomalaisia ja kansainvälisiä ruokia lähellä Helsingin keskustaa.",
+  "descriptionEn": "Kirstin keidas offers delicious Finnish and international dishes near central Helsinki.",
+  "cuisines": [
+    "Suomalainen",
+    "Italialainen",
+    "Meksikolaista"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1855772,
+    "lng": 24.9471148
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern Finnish restaurant interior",
+  "rating": 4.4,
+  "reviewCount": 194,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 3,
+  "openingHoursRaw": "Mo-Fr 11:00-12:45",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzat",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Perinteinen neapolilaista pizzaa, täytetty mozzarella-juustolla ja tuoreella basilikalla.",
+          "descriptionEn": "Classic Neapolitan pizza topped with mozzarella and fresh basil.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "neapolitan margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [
+            "VEG"
+          ],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 1,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": true
+                },
+                {
+                  "id": "medium",
+                  "nameFi": "Keskikokoinen",
+                  "nameEn": "Medium",
+                  "priceDeltaCents": 200,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 400,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pepperoni",
+          "nameFi": "Pepperoni",
+          "nameEn": "Pepperoni",
+          "descriptionFi": "Kruunattu pepperoni-täytteellä ja juustolla.",
+          "descriptionEn": "Topped with pepperoni and cheese.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emF8ZW58MHwwfHx8MTc5NjA4MzMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 1,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": true
+                },
+                {
+                  "id": "medium",
+                  "nameFi": "Keskikokoinen",
+                  "nameEn": "Medium",
+                  "priceDeltaCents": 200,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 400,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pasta",
+      "nameFi": "Pasta",
+      "nameEn": "Pasta",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "carbonara",
+          "nameFi": "Carbonara",
+          "nameEn": "Carbonara",
+          "descriptionFi": "Klassinen italialainen pasta, kananmunalla, pancetta ja parmesaanilla.",
+          "descriptionEn": "Classic Italian pasta with eggs, pancetta, and parmesan.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pasta carbonara",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bolognese",
+          "nameFi": "Bolognese",
+          "nameEn": "Bolognese",
+          "descriptionFi": "Matalan rasvaisen liha- ja tomaattikastikkeen pasta.",
+          "descriptionEn": "Meaty tomato sauce pasta.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pasta bolognese",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:12:03.943432+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

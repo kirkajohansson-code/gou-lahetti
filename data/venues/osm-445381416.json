@@ -1,0 +1,264 @@
+{
+  "id": "osm-445381416",
+  "slug": "kotipizza",
+  "osmId": "node/445381416",
+  "name": "Kotipizza",
+  "venueType": "fast_food",
+  "descriptionFi": "Kotipizza - Porthaninkatu 11",
+  "descriptionEn": "Kotipizza - Porthaninkatu 11",
+  "cuisines": [
+    "pizza"
+  ],
+  "address": "Porthaninkatu 11",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1829785,
+    "lng": 24.9529871
+  },
+  "website": "https://kotipizza.fi/ravintolat/kotipizza-helsinki-kallio-porthaninkatu",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kotipizza restaurant interior",
+  "rating": 4.9,
+  "reviewCount": 367,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:30-22:00; Sa-Su 11:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kotipizza Klassikko",
+          "nameEn": "Kotipizza Classic",
+          "descriptionFi": "Klassinen tomaattikastike, juusto ja kinkku.",
+          "descriptionEn": "Classic tomato sauce, cheese and ham.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic italian ham and cheese pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Pepperoni Pizza",
+          "nameEn": "Pepperoni Pizza",
+          "descriptionFi": "Runsas pepperoni ja mausteinen juusto.",
+          "descriptionEn": "Generous pepperoni and spicy cheese.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepperoni pizza with melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Vegetarian Pizza",
+          "nameEn": "Vegetarian Pizza",
+          "descriptionFi": "Tuoreita kasviksia ja oliivia.",
+          "descriptionEn": "Fresh vegetables and olives.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "veggie pizza with olives and peppers",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ranskalaiset perunat.",
+          "descriptionEn": "Crispy french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kanatikut",
+          "nameEn": "Chicken Strips",
+          "descriptionFi": "Neljä rapeaa kanatikkua.",
+          "descriptionEn": "Four crispy chicken strips.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy chicken strips",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Pepsi",
+          "nameEn": "Pepsi",
+          "descriptionFi": "0,5 l kylmä Pepsi.",
+          "descriptionEn": "0.5 l cold Pepsi.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepsi soda can",
+          "imageUrl": "https://images.unsplash.com/photo-1727846338501-3ffcf4d00f4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwc2klMjBzb2RhJTIwY2FufGVufDB8MHx8fDE3OTYwNzk5NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier_size",
+      "nameFi": "Valitse koko",
+      "nameEn": "Select size",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mod_1",
+          "nameFi": "Medium",
+          "nameEn": "Medium",
+          "descriptionFi": "Normaali koko",
+          "descriptionEn": "Standard size",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pizza size icon",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier_toppings",
+      "nameFi": "Lisätä täytteitä",
+      "nameEn": "Extra toppings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mod_2",
+          "nameFi": "Lisää kinkkua",
+          "nameEn": "Extra ham",
+          "descriptionFi": "Lisää reilusti kinkkua",
+          "descriptionEn": "Extra ham",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sliced ham",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mod_3",
+          "nameFi": "Lisää juustoa",
+          "nameEn": "Extra cheese",
+          "descriptionFi": "Lisää reilusti juustoa",
+          "descriptionEn": "Extra cheese",
+          "priceCents": 300,
+          "vatRate": 14.0,
+          "imageSearchQuery": "shredded mozzarella cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:04:11.092586+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

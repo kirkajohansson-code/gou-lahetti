@@ -1,0 +1,249 @@
+{
+  "id": "osm-207117564",
+  "slug": "alepa-2",
+  "osmId": "node/207117564",
+  "name": "Alepa",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja lähiruokaa.",
+  "descriptionEn": "Fresh groceries and local food products.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Hämeentie 25",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.187065,
+    "lng": 24.9617547
+  },
+  "website": "https://s-kanava.fi/toimipaikka/alepa-hameentie/512504267",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "aleka grocery store interior",
+  "rating": 4.2,
+  "reviewCount": 77,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "24/7",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_eggs",
+      "nameFi": "Mejeri tuotteet ja kananmunat",
+      "nameEn": "Dairy and Eggs",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_2l",
+          "nameFi": "Valio Täysmaito 2l",
+          "nameEn": "Valio Whole Milk 2l",
+          "descriptionFi": "Tuoretta ja täyteläistä täysmaitoa.",
+          "descriptionEn": "Fresh and creamy whole milk.",
+          "priceCents": 289,
+          "vatRate": 14.0,
+          "imageSearchQuery": "milk carton 2l",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "eggs_12pk",
+          "nameFi": "Luomukananmunat 12 kpl",
+          "nameEn": "Organic Eggs 12 pcs",
+          "descriptionFi": "Luomukananmunia pakkaus.",
+          "descriptionEn": "Pack of organic eggs.",
+          "priceCents": 449,
+          "vatRate": 14.0,
+          "imageSearchQuery": "organic eggs pack",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "nameFi": "Leipomo",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "rye_bread",
+          "nameFi": "Ruisleipä (viipale)",
+          "nameEn": "Rye Bread (slice)",
+          "descriptionFi": "Perinteistä suomalaista ruisleipää.",
+          "descriptionEn": "Traditional Finnish rye bread.",
+          "priceCents": 120,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish rye bread slice",
+          "imageUrl": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMHJ5ZSUyMGJyZWFkJTIwc2xpY2V8ZW58MHwwfHx8MTc5NjA4MzIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "slice_count",
+              "nameFi": "Määrä",
+              "nameEn": "Quantity",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "1_slice",
+                  "nameFi": "1 viipale",
+                  "nameEn": "1 slice",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "2_slices",
+                  "nameFi": "2 viipaletta",
+                  "nameEn": "2 slices",
+                  "priceDeltaCents": 110,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "croissant",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Savory Croissant",
+          "descriptionFi": "Herkullinen täytetty croissant.",
+          "descriptionEn": "Delicious filled croissant.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "savory croissant sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "filling_choice",
+              "nameFi": "Valitse täyte",
+              "nameEn": "Choose filling",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "ham_cheese",
+                  "nameFi": "Kinkku & Juusto",
+                  "nameEn": "Ham & Cheese",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "turkey_cheese",
+                  "nameFi": "Kalkkuna & Juusto",
+                  "nameEn": "Turkey & Cheese",
+                  "priceDeltaCents": 30,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "produce",
+      "nameFi": "Hedelmät ja vihannekset",
+      "nameEn": "Fruits and Vegetables",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bananas_kg",
+          "nameFi": "Banaani (kg)",
+          "nameEn": "Banana (kg)",
+          "descriptionFi": "Makeita ja kypsiä banaaneja.",
+          "descriptionEn": "Sweet and ripe bananas.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh bananas",
+          "imageUrl": "https://images.unsplash.com/photo-1640958900081-7b069dd23e9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBiYW5hbmFzfGVufDB8MHx8fDE3OTYxMTIzNjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cucumber_pc",
+          "nameFi": "Kurkku",
+          "nameEn": "Cucumber",
+          "descriptionFi": "Raikas kurkku.",
+          "descriptionEn": "Fresh cucumber.",
+          "priceCents": 159,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh cucumber",
+          "imageUrl": "https://images.unsplash.com/photo-1449300079323-02e209d9d3a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBjdWN1bWJlcnxlbnwwfDB8fHwxNzk2MTEyMzY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T13:57:35.280945+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

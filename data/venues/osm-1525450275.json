@@ -1,0 +1,249 @@
+{
+  "id": "osm-1525450275",
+  "slug": "s-market-3",
+  "osmId": "node/1525450275",
+  "name": "S-market",
+  "venueType": "grocery",
+  "descriptionFi": "S-market Aleksis Kiven katu - Valikoimamme päivittyy päivittäin!",
+  "descriptionEn": "S-market Aleksis Katu - Our selection updates daily!",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Aleksis Kiven katu 11",
+  "postalCode": "00510",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1898457,
+    "lng": 24.9524782
+  },
+  "website": "https://www.s-kaupat.fi/myymala/s-market-vallila/542867783",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "smarket grocery store interior",
+  "rating": 4.5,
+  "reviewCount": 467,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 06:30-24:00; Sa 07:00-24:00; Su 09:00-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Mejeriat ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_valio_1l",
+          "nameFi": "Valio Kulta Maito 1l",
+          "nameEn": "Valio Kulta Milk 1l",
+          "descriptionFi": "Täysmaito, laadukas ja kermainen.",
+          "descriptionEn": "Full cream milk, high quality and creamy.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "valio gold milk 1l bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "oatly_oat_milk_1l",
+          "nameFi": "Oatly Kaura-juoma 1l",
+          "nameEn": "Oatly Oat Drink 1l",
+          "descriptionFi": "Kasvipohjainen kaurajuoma kahviin ja puuroon.",
+          "descriptionEn": "Plant-based oat drink for coffee and porridge.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oatly oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_fresh",
+      "nameFi": "Leipomo",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "finnish_rye_bread",
+          "nameFi": "Ruisleipä (reikäleipä)",
+          "nameEn": "Finnish Rye Bread",
+          "descriptionFi": "Perinteistä suomalaista tummaa ruisleipää.",
+          "descriptionEn": "Traditional Finnish dark rye bread.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish rye bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMHJ5ZSUyMGJyZWFkJTIwbG9hZnxlbnwwfDB8fHwxNzk2MTMzNjczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_butter",
+          "nameFi": "Voi-croissant",
+          "nameEn": "Butter Croissant",
+          "descriptionFi": "Leivottu tuoreista raaka-aineista.",
+          "descriptionEn": "Baked with fresh ingredients.",
+          "priceCents": 129,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh butter croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1623334044303-241021148842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBidXR0ZXIlMjBjcm9pc3NhbnR8ZW58MHwwfHx8MTc5NjEzMjM4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 45,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "produce_fresh",
+      "nameFi": "Hedelmät ja vihannekset",
+      "nameEn": "Produce",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "banana_kg",
+          "nameFi": "Banaani (kg)",
+          "nameEn": "Banana (kg)",
+          "descriptionFi": "Makea ja energinen välipala.",
+          "descriptionEn": "Sweet and energetic snack.",
+          "priceCents": 219,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh yellow bananas",
+          "imageUrl": "https://images.unsplash.com/photo-1640958900081-7b069dd23e9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjB5ZWxsb3clMjBiYW5hbmFzfGVufDB8MHx8fDE3OTYxMzIyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "avocado_ripe",
+          "nameFi": "Kypsä Avokado",
+          "nameEn": "Ripe Avocado",
+          "descriptionFi": "Täydellisen pehmeä paahtoleivän päälle.",
+          "descriptionEn": "Perfectly soft for toast.",
+          "priceCents": 149,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ripe avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1519162808019-7de1683fa2ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cmlwZSUyMGF2b2NhZG98ZW58MHwwfHx8MTc5NjEzMjI5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "ripeness",
+              "nameFi": "Kypsyysaste",
+              "nameEn": "Ripeness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "ready_now",
+                  "nameFi": "Valmis heti",
+                  "nameEn": "Ready now",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "firm",
+                  "nameFi": "Kiinteä",
+                  "nameEn": "Firm",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:13:08.078326+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

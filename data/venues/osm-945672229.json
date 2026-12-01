@@ -1,0 +1,232 @@
+{
+  "id": "osm-945672229",
+  "slug": "lindex-hakaniemi",
+  "osmId": "node/945672229",
+  "name": "Lindex Hakaniemi",
+  "venueType": "fashion",
+  "descriptionFi": "Lindex Hakaniemi - Muoti ja asusteet",
+  "descriptionEn": "Lindex Hakaniemi - Fashion and accessories",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Siltasaarenkatu 14",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1789996,
+    "lng": 24.9495552
+  },
+  "website": "https://lindex.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "lindex clothing store interior",
+  "rating": 4.3,
+  "reviewCount": 539,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-17:00; Su 12:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Naisten vaatteet",
+      "nameEn": "Women's Clothing",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_1",
+          "nameFi": "Vapaa-ajan neule",
+          "nameEn": "Casual Knitwear",
+          "descriptionFi": "Pehmeä ja tyylikäs neule jokapäiväiseen käyttöön.",
+          "descriptionEn": "Soft and stylish knitwear for everyday use.",
+          "priceCents": 3990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "women's cozy knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_2",
+          "nameFi": "Klassinen t-paita",
+          "nameEn": "Classic T-shirt",
+          "descriptionFi": "Perusvaate, joka sopii kaiken kanssa.",
+          "descriptionEn": "A basic essential that goes with everything.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "basic white cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_3",
+          "nameFi": "Denim-farkut",
+          "nameEn": "Denim Jeans",
+          "descriptionFi": "Erinomainen istuvuus ja kestävä materiaali.",
+          "descriptionEn": "Excellent fit and durable material.",
+          "priceCents": 5990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blue denim slim fit jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_4",
+          "nameFi": "Puuvillainen huivi",
+          "nameEn": "Cotton Scarf",
+          "descriptionFi": "Kevyt ja hengittävä asuste.",
+          "descriptionEn": "Lightweight and breathable accessory.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pastel color cotton scarf",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_5",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Tyylikäs ja kompakti lompakko.",
+          "descriptionEn": "Stylish and compact wallet.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist leather wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Alusvaatteet",
+      "nameEn": "Lingerie & Underwear",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_6",
+          "nameFi": "Puuvillaiset alushousut",
+          "nameEn": "Cotton Underwear",
+          "descriptionFi": "Mukavat ja laadukkaat alushousut 3 kpl pakkaus.",
+          "descriptionEn": "Comfortable and high-quality underwear, 3-pack.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "women's cotton underwear pack",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_s",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_m",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_l",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:09:35.155196+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

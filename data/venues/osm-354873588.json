@@ -1,0 +1,250 @@
+{
+  "id": "osm-354873588",
+  "slug": "boneless",
+  "osmId": "node/354873588",
+  "name": "Boneless",
+  "venueType": "fast_food",
+  "descriptionFi": "Boneless tarjoaa mehukkaita burgereita ja rapeaa paistettua kanaa Helsingin sydämessä.",
+  "descriptionEn": "Boneless offers juicy burgers and crispy fried chicken in the heart of Helsinki.",
+  "cuisines": [
+    "burger",
+    "fried_chicken"
+  ],
+  "address": "Fleminginkatu 21b",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1880949,
+    "lng": 24.9532893
+  },
+  "website": "https://www.boneless.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1551782450-17144efb9c50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJpZWQlMjBjaGlja2VuJTIwYW5kJTIwYnVyZ2VyJTIwcGxhdHRlcnxlbnwwfDB8fHwxNzk2MTMzNzY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "crispy fried chicken and burger platter",
+  "rating": 4.5,
+  "reviewCount": 51,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa 11:00-22:00; Su 12:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_boneless_burger",
+          "nameFi": "Boneless Klassikko",
+          "nameEn": "Boneless Classic",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juusto, salaatti, tomaatti ja erikoiskastike.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, lettuce, tomato, and special sauce.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger with lettuce and tomato",
+          "imageUrl": "https://images.unsplash.com/photo-1776042251282-08e8da4491bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNoZWVzZWJ1cmdlciUyMHdpdGglMjBsZXR0dWNlJTIwYW5kJTIwdG9tYXRvfGVufDB8MHx8fDE3OTYxMzM3NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spicy_chicken_burger",
+          "nameFi": "Spicy Chicken Burger",
+          "nameEn": "Spicy Chicken Burger",
+          "descriptionFi": "Rapeaksi leivitetty kananrinta, mausteinen majoneesi ja pikkelöity kurkku.",
+          "descriptionEn": "Crispy breaded chicken breast, spicy mayo, and pickled cucumber.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy spicy chicken burger",
+          "imageUrl": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwc3BpY3klMjBjaGlja2VuJTIwYnVyZ2VyfGVufDB8MHx8fDE3OTYwOTA0MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "chicken_tenders",
+      "nameFi": "Kana & Tenders",
+      "nameEn": "Chicken & Tenders",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "boneless_chicken_tenders",
+          "nameFi": "Boneless Kana-tenders",
+          "nameEn": "Boneless Chicken Tenders",
+          "descriptionFi": "5 kpl rapeaa, maustettua kanansiipitöntä kanaa. Sisältää dippikastikkeen.",
+          "descriptionEn": "5 pcs of crispy seasoned chicken tenders. Includes dipping sauce.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy chicken tenders with dipping sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1605291581926-df4bf7ee3e89?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwY2hpY2tlbiUyMHRlbmRlcnMlMjB3aXRoJTIwZGlwcGluZyUyMHNhdWNlfGVufDB8MHx8fDE3OTYxMzM3Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_popcorn",
+          "nameFi": "Kana-popcorn",
+          "nameEn": "Chicken Popcorn",
+          "descriptionFi": "Pieniä ja rapeita kanapaloja, täydellinen naposteluun.",
+          "descriptionEn": "Small and crispy chicken bites, perfect for snacking.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken popcorn bites",
+          "imageUrl": "https://images.unsplash.com/photo-1767469576675-0c02a8d66f4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMHBvcGNvcm4lMjBiaXRlc3xlbnwwfDB8fHwxNzk2MTMzNzY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Kultaisen rapeat ranskalaiset.",
+          "descriptionEn": "Golden crispy french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Annoskoko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "onion_rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Leivitettyjä ja rapeita sipulirenkaita.",
+          "descriptionEn": "Breaded and crispy onion rings.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1612487439058-0564e17f761b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwb25pb24lMjByaW5nc3xlbnwwfDB8fHwxNzk2MDc5OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "sauce_selection",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Choose sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "garlic_mayo",
+                  "nameFi": "Valkosipulimajoneesi",
+                  "nameEn": "Garlic Mayo",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "barbecue",
+                  "nameFi": "BBQ-kastike",
+                  "nameEn": "BBQ Sauce",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:02:48.369028+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,157 @@
+{
+  "id": "osm-207121332",
+  "slug": "k-market-2",
+  "osmId": "node/207121332",
+  "name": "K-Market",
+  "venueType": "grocery",
+  "descriptionFi": "K-Market on helppokäyttöinen ruokakauppa, joka tarjoaa laajan valikoiman päivittäistavaroita ja valmiita ruokia.",
+  "descriptionEn": "K-Market is a convenient grocery store offering a wide range of daily goods and ready-to-eat foods.",
+  "cuisines": [
+    "Ruoka",
+    "Kauppa"
+  ],
+  "address": "Hämeentie 31",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.187732,
+    "lng": 24.9634139
+  },
+  "website": "https://www.k-ruoka.fi/kauppa/k-market-sorkka",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "K-Market Helsinki",
+  "rating": 4.9,
+  "reviewCount": 170,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-23:00; Sa 09:00-23:00; Su 10:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "leipomotuotteet",
+      "nameFi": "Leipomotuotteet",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kakkukakku",
+          "nameFi": "Kakkukakku",
+          "nameEn": "Chocolate Cake",
+          "descriptionFi": "Maitoherkka ja suklaa, täydellinen jälkiruoka.",
+          "descriptionEn": "Creamy chocolate cake, perfect dessert.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate cake",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [
+            "VEG"
+          ],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "koko",
+              "nameFi": "Valitse koko",
+              "nameEn": "Choose size",
+              "minSelect": 1,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "pieni",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": true
+                },
+                {
+                  "id": "keskikoko",
+                  "nameFi": "Keskikoko",
+                  "nameEn": "Medium",
+                  "priceDeltaCents": 200,
+                  "isDefault": false
+                },
+                {
+                  "id": "suuri",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 400,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leipä",
+          "nameFi": "Leipä",
+          "nameEn": "Bread",
+          "descriptionFi": "Tuoretta ja rapeaa, sopii täydellisesti voileipien pohjaksi.",
+          "descriptionEn": "Fresh and crisp, perfect for sandwiches.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T13:57:57.314598+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

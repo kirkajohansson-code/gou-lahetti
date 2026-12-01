@@ -1,0 +1,237 @@
+{
+  "id": "osm-6060938889",
+  "slug": "bik-bok",
+  "osmId": "node/6060938889",
+  "name": "Bik Bok",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs ja moderni vaatekauppa, joka tarjoaa kuratoituja muotikokoelmia.",
+  "descriptionEn": "A stylish and modern fashion boutique offering curated collections.",
+  "cuisines": [],
+  "address": "Hermannin rantatie 5",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1867991,
+    "lng": 24.9779145
+  },
+  "website": "https://www.bikbok.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern minimalist fashion boutique interior",
+  "rating": 4.4,
+  "reviewCount": 582,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Yläosat",
+      "nameEn": "Tops",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Oversize-puuvillapaita",
+          "nameEn": "Oversize Cotton Shirt",
+          "descriptionFi": "Rennot ja laadukkaat puuvillapaidat jokapäiväiseen tyyliin.",
+          "descriptionEn": "Relaxed and high-quality cotton shirts for everyday style.",
+          "priceCents": 4590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist oversized white cotton shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Neulottu huppari",
+          "nameEn": "Knitted Hoodie",
+          "descriptionFi": "Pehmeä ja tyylikäs neulottu huppari.",
+          "descriptionEn": "Soft and stylish knitted hoodie.",
+          "priceCents": 6900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "premium beige knitted hoodie",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Silkkitoppi",
+          "nameEn": "Silk Top",
+          "descriptionFi": "Elegantti silkkitoppi juhlavampiin tilaisuuksiin.",
+          "descriptionEn": "Elegant silk top for more formal occasions.",
+          "priceCents": 5490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "elegant silk camisole top",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Alaosat",
+      "nameEn": "Bottoms",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Suorat kangashousut",
+          "nameEn": "Straight Leg Trousers",
+          "descriptionFi": "Klassiset suorat housut, jotka sopivat niin toimistoon kuin vapaa-aikaan.",
+          "descriptionEn": "Classic straight trousers suitable for both office and leisure.",
+          "priceCents": 7900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist straight leg trousers beige",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Denim-hame",
+          "nameEn": "Denim Skirt",
+          "descriptionFi": "Ajaton denim-hame eri pituuksissa.",
+          "descriptionEn": "Timeless denim skirt available in different lengths.",
+          "priceCents": 3990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic denim midi skirt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_xs",
+                  "nameFi": "XS",
+                  "nameEn": "XS",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_s",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_m",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_l",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Nahkainen vyö",
+          "nameEn": "Leather Belt",
+          "descriptionFi": "Korkealaatuinen nahkavyö minimalistisella soljella.",
+          "descriptionEn": "High-quality leather belt with a minimalist buckle.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist black leather belt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:34:53.460640+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

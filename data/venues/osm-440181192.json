@@ -260,8 +260,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T01:40:12.328624+00:00",
-  "woltStatus": "wolt_only",
+  "woltStatus": "not_on_wolt",
   "woltCheckMethod": "website_check",
-  "woltUrl": "https://wolt.com/fi/fin/turku/restaurant/nummis-kebab-pizzeria?srsltid=afmboory1hzo_rq2papkj2n9ohtnf_bzf5z8naidhxyfnoxkvjs-x1s2",
+  "woltUrl": null,
   "hasOwnOrdering": false
 }

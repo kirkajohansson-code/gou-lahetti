@@ -1,0 +1,225 @@
+{
+  "id": "osm-6060938896",
+  "slug": "the-body-shop",
+  "osmId": "node/6060938896",
+  "name": "The Body Shop",
+  "venueType": "beauty",
+  "descriptionFi": "Laadukkaita ja eettisiä ihonhoitotuotteita ja luonnonkosmetiikkaa.",
+  "descriptionEn": "High-quality, ethical skincare and natural cosmetics.",
+  "cuisines": [
+    "beauty"
+  ],
+  "address": "Hermannin rantatie 5",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1872586,
+    "lng": 24.9784447
+  },
+  "website": "https://www.thebodyshop.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "the body shop store front",
+  "rating": 4.9,
+  "reviewCount": 92,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "skincare_best_sellers",
+      "nameFi": "Suosituimmat ihonhoitotuotteet",
+      "nameEn": "Skincare Best Sellers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "tea_tree_oil_cleanser",
+          "nameFi": "Tea Tree -Puhdistusgeeli",
+          "nameEn": "Tea Tree Cleansing Gel",
+          "descriptionFi": "Raikas ja puhdistava geeli rasvaiselle ja epäpuhtaalle iholle.",
+          "descriptionEn": "A refreshing and purifying gel for oily and blemish-prone skin.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "tea tree cleansing gel bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vitamin_e_moisturizer",
+          "nameFi": "Vitamin E -Kosteusvoide",
+          "nameEn": "Vitamin E Moisturizer",
+          "descriptionFi": "Syväkosteuttava voide kuivalle ja herkälle iholle.",
+          "descriptionEn": "Deeply hydrating moisturizer for dry and sensitive skin.",
+          "priceCents": 2450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vitamin e moisturizer cream jar",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "aloe_soothing_gel",
+          "nameFi": "Aloe Vera -Rauhoittava geeli",
+          "nameEn": "Aloe Vera Soothing Gel",
+          "descriptionFi": "Lievittää ihoa ja antaa kosteutta auringon jälkeiseen hoitoon.",
+          "descriptionEn": "Soothes the skin and provides hydration for after-sun care.",
+          "priceCents": 1690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "aloe vera soothing gel",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "body_care",
+      "nameFi": "Vartalonhoito",
+      "nameEn": "Body Care",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "almond_milk_body_butter",
+          "nameFi": "Almond Milk -Vartalovoide",
+          "nameEn": "Almond Milk Body Butter",
+          "descriptionFi": "Rikas ja pehmentävä vartalovoide kuivalle iholle.",
+          "descriptionEn": "Rich and softening body butter for dry skin.",
+          "priceCents": 2290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "almond milk body butter jar",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "satsuma_shower_gel",
+          "nameFi": "Satsuma -Suihkugeeli",
+          "nameEn": "Satsuma Shower Gel",
+          "descriptionFi": "Energisoiva ja raikas suihkugeeli.",
+          "descriptionEn": "Energizing and refreshing shower gel.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "satsuma shower gel bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "gift_sets",
+      "nameFi": "Lahjasarjat",
+      "nameEn": "Gift Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "essential_skincare_set",
+          "nameFi": "Ihonhoito-lahjapaketti",
+          "nameEn": "Essential Skincare Gift Set",
+          "descriptionFi": "Valikoima suosituimpia tuotteitamme kauniissa paketissa.",
+          "descriptionEn": "A selection of our most popular products in a beautiful gift box.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "skincare gift set box",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "gift_wrap",
+              "nameFi": "Lahjapaperi",
+              "nameEn": "Gift Wrap",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "standard",
+                  "nameFi": "Ei lahjapaperia",
+                  "nameEn": "No gift wrap",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "eco_wrap",
+                  "nameFi": "Ekologinen lahjapaperi (+2,00 €)",
+                  "nameEn": "Eco-friendly gift wrap (+2.00 €)",
+                  "priceDeltaCents": 200,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:37:10.234437+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

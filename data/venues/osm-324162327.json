@@ -1,0 +1,264 @@
+{
+  "id": "osm-324162327",
+  "slug": "kanniston-leipomo",
+  "osmId": "node/324162327",
+  "name": "Kanniston leipomo",
+  "venueType": "bakery",
+  "descriptionFi": "Kanniston leipomo tarjoaa tuoretta, artesaanityylistä leipää ja herkullisia leivonnaisia suoraan uunista.",
+  "descriptionEn": "Kanniston leipomo offers fresh, artisanal bread and delicious pastries straight from the oven.",
+  "cuisines": [
+    "Bakery"
+  ],
+  "address": "Kankurinkatu 6",
+  "postalCode": "00150",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1592681,
+    "lng": 24.9368855
+  },
+  "website": "http://kannistonleipomo.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1587241321921-91a834d6d191?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXJ0aXNhbiUyMGJha2VyeSUyMGludGVyaW9yJTIwd2l0aCUyMGZyZXNoJTIwYnJlYWR8ZW58MHwwfHx8MTc5NjEzMjM4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "artisan bakery interior with fresh bread",
+  "rating": 4.5,
+  "reviewCount": 460,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "leivonnat",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korvapuusti_01",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen korvapuusti runsaalla kanelilla ja kuorrutteella.",
+          "descriptionEn": "A traditional Finnish cinnamon bun with plenty of cinnamon and icing.",
+          "priceCents": 340,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "karjalanpiirakka_01",
+          "nameFi": "Karjalanpiirakka ja munavoi",
+          "nameEn": "Karelian Pastry with Egg Butter",
+          "descriptionFi": "Rapea karjalanpiirakka täyteläisellä munavoilla.",
+          "descriptionEn": "Crispy Karelian pastry served with rich egg butter.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "karelian pastry egg butter karjalanpiirakka",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_01",
+          "nameFi": "Voicroissant",
+          "nameEn": "Butter Croissant",
+          "descriptionFi": "Lehtevä ja voinen ranskalainen croissant.",
+          "descriptionEn": "Flaky and buttery French croissant.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh butter croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1623334044303-241021148842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBidXR0ZXIlMjBjcm9pc3NhbnR8ZW58MHwwfHx8MTc5NjEzMjM4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "leipaa",
+      "nameFi": "Tuoretta leipää",
+      "nameEn": "Fresh Bread",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "hapanjuurileipä_01",
+          "nameFi": "Hapanjuurileipä",
+          "nameEn": "Sourdough Bread",
+          "descriptionFi": "Pitkään tekeytynyt, rapeakuorinen hapanjuurileipä.",
+          "descriptionEn": "Long-fermented sourdough bread with a crispy crust.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "artisan sourdough bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1586765501019-cbe3973ef8fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXJ0aXNhbiUyMHNvdXJkb3VnaCUyMGJyZWFkJTIwbG9hZnxlbnwwfDB8fHwxNzk2MTMyMzg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "annoskoko_leipä",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "puolikas",
+                  "nameFi": "Puolikas",
+                  "nameEn": "Half loaf",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "koko",
+                  "nameFi": "Koko leipä",
+                  "nameEn": "Full loaf",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ruisleipä_01",
+          "nameFi": "Tumma ruisleipä",
+          "nameEn": "Dark Rye Bread",
+          "descriptionFi": "Perinteistä, täyteläistä ja ravitsevaa tummaa ruisleipää.",
+          "descriptionEn": "Traditional, rich and nutritious dark rye bread.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "dark rye bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZGFyayUyMHJ5ZSUyMGJyZWFkJTIwbG9hZnxlbnwwfDB8fHwxNzk2MTMyMzg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "juomat",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kahvi_01",
+          "nameFi": "Suodatinkahvi",
+          "nameEn": "Filter Coffee",
+          "descriptionFi": "Tuoretta ja laadukasta suodatinkahvia.",
+          "descriptionEn": "Fresh and high-quality filter coffee.",
+          "priceCents": 300,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh filter coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1638202518327-956c496a5240?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBmaWx0ZXIlMjBjb2ZmZWUlMjBjdXB8ZW58MHwwfHx8MTc5NjEzMjM4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "maito_valinta",
+              "nameFi": "Valitse maito",
+              "nameEn": "Select milk",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "tavallinen",
+                  "nameFi": "Tavallinen",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "kaura",
+                  "nameFi": "Kaura",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mehu_01",
+          "nameFi": "Omenamehu",
+          "nameEn": "Apple Juice",
+          "descriptionFi": "Luonnollinen ja raikas omenamehu.",
+          "descriptionEn": "Natural and refreshing apple juice.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of apple juice",
+          "imageUrl": "https://images.unsplash.com/photo-1727989815707-1b9e8f376775?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjBvZiUyMGFwcGxlJTIwanVpY2V8ZW58MHwwfHx8MTc5NjEzMjM4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T13:39:47.921826+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "osm-6060937278",
+  "slug": "makaronitehdas",
+  "osmId": "node/6060937278",
+  "name": "Makaronitehdas",
+  "venueType": "restaurant",
+  "descriptionFi": "Tuoretta pastaa ja italialaisia makuja Hermannin rannalta.",
+  "descriptionEn": "Fresh pasta and Italian flavors from Hermanninranta.",
+  "cuisines": [
+    "pasta"
+  ],
+  "address": "Hermannin rantatie 5",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1864583,
+    "lng": 24.9793117
+  },
+  "website": "https://www.hangonmakaronitehdas.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "italian pasta restaurant interior",
+  "rating": 4.5,
+  "reviewCount": 596,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-21:00; Sa 11:00-18:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pasta-classics",
+      "nameFi": "Pastat",
+      "nameEn": "Pasta Classics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "p1",
+          "nameFi": "Klassinen Carbonara",
+          "nameEn": "Classic Carbonara",
+          "descriptionFi": "Aitoa italialaista carbonaraa: kananmunaa, pekonia, parmesaania ja mustapippuria.",
+          "descriptionEn": "Authentic Italian carbonara: egg, guanciale, parmesan, and black pepper.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "authentic spaghetti carbonara",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "p2",
+          "nameFi": "Pesto Genovese",
+          "nameEn": "Pesto Genovese",
+          "descriptionFi": "Tuoretta basilika-pestoa, pinjansiemeniä ja parmesaania.",
+          "descriptionEn": "Fresh basil pesto, pine nuts, and parmesan.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pasta pesto genovese",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "p3",
+          "nameFi": "Arabiata",
+          "nameEn": "Arrabbiata",
+          "descriptionFi": "Tulinen tomaattikastike, valkosipulia ja chiliä.",
+          "descriptionEn": "Spicy tomato sauce with garlic and chili.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pasta arrabbiata spicy tomato sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "specialties",
+      "nameFi": "Erikoispastat",
+      "nameEn": "Pasta Specialties",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "p4",
+          "nameFi": "Sienikrema",
+          "nameEn": "Mushroom Cream",
+          "descriptionFi": "Paistettuja metsäsieniä, kermaa ja timjamia.",
+          "descriptionEn": "Sautéed wild mushrooms, cream, and thyme.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy mushroom pasta",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "p5",
+          "nameFi": "Bolognese",
+          "nameEn": "Bolognese",
+          "descriptionFi": "Haudutettua naudanlihaa ja tomaattia.",
+          "descriptionEn": "Slow-cooked beef and tomato ragu.",
+          "priceCents": 1550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "spaghetti bolognese",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisät)",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "s1",
+          "nameFi": "Focaccia",
+          "nameEn": "Focaccia",
+          "descriptionFi": "Tuoretta yrttifocacciaa.",
+          "descriptionEn": "Fresh herb focaccia.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "herb focaccia bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:30:01.766515+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,160 @@
+{
+  "id": "osm-354513857",
+  "slug": "ristorante-da-vinci",
+  "osmId": "node/354513857",
+  "name": "Ristorante Da Vinci",
+  "venueType": "restaurant",
+  "descriptionFi": "Ristorante Da Vinci on perinteinen italialainen ravintola Helsingin sydämessä, jossa tarjoillaan aitoa neapolilaista pizzaa ja herkullista pastaa.",
+  "descriptionEn": "Ristorante Da Vinci is a traditional Italian restaurant in the heart of Helsinki, serving authentic Neapolitan pizza and delicious pasta.",
+  "cuisines": [
+    "Italialainen",
+    "Pizza"
+  ],
+  "address": "Siltasaarenkatu 11",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1802614,
+    "lng": 24.9499593
+  },
+  "website": "https://www.davincibarristorante.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1564936281403-f92f66f89ee0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXJ0aXNhbmFsJTIwd29vZC1maXJlZCUyMHBpenphJTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDB8MHx8fDE3OTYxMzM3NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "artisanal wood-fired pizza restaurant interior",
+  "rating": 4.7,
+  "reviewCount": 349,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 3,
+  "openingHoursRaw": "Mo-Th 10:30-22:00; Fr 10:30-23:00; Sa 11:30-23:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzat",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen neapolilaista pizzaa, tuoreista tomaatteista ja mozzarellasta.",
+          "descriptionEn": "Classic Neapolitan pizza with fresh tomatoes and mozzarella.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWFyZ2hlcml0YSUyMHBpenphfGVufDB8MHx8fDE3OTYxMDUxNjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [
+            "VEG"
+          ],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pepperoni",
+          "nameFi": "Pepperoni",
+          "nameEn": "Pepperoni",
+          "descriptionFi": "Myrkkyinen pepperoni, juustoinen ja rapea.",
+          "descriptionEn": "Spicy pepperoni, cheesy and crispy.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emF8ZW58MHwwfHx8MTc5NjA4MzMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [
+            "G",
+            "M"
+          ],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size",
+              "nameFi": "Valitse annoskoko",
+              "nameEn": "Choose portion size",
+              "minSelect": 1,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": true
+                },
+                {
+                  "id": "medium",
+                  "nameFi": "Keskikokoinen",
+                  "nameEn": "Medium",
+                  "priceDeltaCents": 200,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 400,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:02:28.177270+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

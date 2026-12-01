@@ -1,0 +1,232 @@
+{
+  "id": "osm-60072511",
+  "slug": "cafe-succes",
+  "osmId": "node/60072511",
+  "name": "Café Succès",
+  "venueType": "cafe",
+  "descriptionFi": "Café Succès tarjoaa tunnelmallisia herkkuja Helsingin sydämessä.",
+  "descriptionEn": "Café Succès offers atmospheric delights in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Korkeavuorenkatu 2",
+  "postalCode": "00140",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1599267,
+    "lng": 24.9464208
+  },
+  "website": "https://www.succes.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1795159215862-6e5edb889caf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGNhZmUlMjBpbnRlcmlvciUyMGhlbHNpbmtpfGVufDB8MHx8fDE3OTYxMzIyNzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy cafe interior helsinki",
+  "rating": 4.7,
+  "reviewCount": 484,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-18:00; Sa 10:00-17:00; Su 12:00-17:00; Jul 01-31 Sa-Su off; PH off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_brunch",
+      "nameFi": "Aamiainen & Brunch",
+      "nameEn": "Breakfast & Brunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast_001",
+          "nameFi": "Avokadoleipä ja kananmuna",
+          "nameEn": "Avocado Toast with Egg",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa, chiliä ja paistettu kananmuna.",
+          "descriptionEn": "Toasted sourdough bread, avocado, chili, and a fried egg.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast with fried egg",
+          "imageUrl": "https://images.unsplash.com/photo-1613769049987-b31b641f25b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXZvY2FkbyUyMHRvYXN0JTIwd2l0aCUyMGZyaWVkJTIwZWdnfGVufDB8MHx8fDE3OTYxMzIyNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "fluffy_pancakes_002",
+          "nameFi": "Pehmeät pannukakut",
+          "nameEn": "Fluffy Pancakes",
+          "descriptionFi": "Marjoilla ja vaahterasiirapilla tarjoiltavat pehmeät pannukakut.",
+          "descriptionEn": "Fluffy pancakes served with berries and maple syrup.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fluffy pancakes with berries and syrup",
+          "imageUrl": "https://images.unsplash.com/photo-1541288097308-7b8e3f58c4c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Zmx1ZmZ5JTIwcGFuY2FrZXMlMjB3aXRoJTIwYmVycmllcyUyMGFuZCUyMHN5cnVwfGVufDB8MHx8fDE3OTYxMzIyNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_delights",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon_salad_003",
+          "nameFi": "Lohi-salaatti",
+          "nameEn": "Salmon Salad",
+          "descriptionFi": "Paistettua lohta, tuoreita vihanneksia ja kermaviilikastiketta.",
+          "descriptionEn": "Pan-seared salmon, fresh vegetables, and creamy dill dressing.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled salmon salad with vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1475332363216-323c9b7f1e81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JpbGxlZCUyMHNhbG1vbiUyMHNhbGFkJTIwd2l0aCUyMHZlZ2V0YWJsZXN8ZW58MHwwfHx8MTc5NjEzMjI3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "club_sandwich_004",
+          "nameFi": "Club Sandwich",
+          "nameEn": "Club Sandwich",
+          "descriptionFi": "Klassinen kerrosleipä kanalla, pekonilla ja salaatilla.",
+          "descriptionEn": "Classic club sandwich with chicken, bacon, and lettuce.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic club sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1553909489-cd47e0907980?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNsdWIlMjBzYW5kd2ljaHxlbnwwfDB8fHwxNzk2MTIzMTk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks_and_sweets",
+      "nameFi": "Juomat & Herkut",
+      "nameEn": "Drinks & Sweets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cappuccino_005",
+          "nameFi": "Cappuccino",
+          "nameEn": "Cappuccino",
+          "descriptionFi": "Täyteläinen kahvi ja pehmeä maitovaahto.",
+          "descriptionEn": "Rich coffee with smooth milk foam.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino coffee art",
+          "imageUrl": "https://images.unsplash.com/photo-1506372023823-741c83b836fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcHVjY2lubyUyMGNvZmZlZSUyMGFydHxlbnwwfDB8fHwxNzk2MTMyMjc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_type",
+              "nameFi": "Maitovalinta",
+              "nameEn": "Milk Choice",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "oat_milk",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat Milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "soy_milk",
+                  "nameFi": "Soijamaito",
+                  "nameEn": "Soy Milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "oat_milk_extra",
+                  "nameFi": "Kauramaito (+)",
+                  "nameEn": "Oat Milk (+)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chocolate_muffin_006",
+          "nameFi": "Suklaamuffin",
+          "nameEn": "Chocolate Muffin",
+          "descriptionFi": "Mehevä suklaamuffin täyteläisellä täytteellä.",
+          "descriptionEn": "Moist chocolate muffin with a rich filling.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate muffin",
+          "imageUrl": "https://images.unsplash.com/photo-1611329695518-1763319f3551?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwbXVmZmlufGVufDB8MHx8fDE3OTYxMzIyODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T13:38:00.366182+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

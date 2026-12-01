@@ -1,0 +1,201 @@
+{
+  "id": "osm-92762548",
+  "slug": "doner-osman",
+  "osmId": "node/92762548",
+  "name": "Döner Osman",
+  "venueType": "restaurant",
+  "descriptionFi": "Döner Osman tarjoaa autenttisia ja meheviä kebab-annoksia Helsingin sydämessä.",
+  "descriptionEn": "Döner Osman offers authentic and juicy kebab dishes in the heart of Helsinki.",
+  "cuisines": [
+    "kebab"
+  ],
+  "address": "Siltasaarenkatu 11",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1808222,
+    "lng": 24.949884
+  },
+  "website": "https://dönerosman.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "doner kebab plate with salad and sauce",
+  "rating": 4.4,
+  "reviewCount": 567,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:30-22:30; Fr 10:30-03:00; Sa 11:00-03:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Dönerit ja Kebabit",
+      "nameEn": "Doners & Kebabs",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Döner Kebab",
+          "nameEn": "Doner Kebab",
+          "descriptionFi": "Mehevää döner-lihaa, tuoretta salaattia, tomaattia, kurkkua ja kastikkeita pitaleivässä.",
+          "descriptionEn": "Juicy doner meat, fresh salad, tomato, cucumber and sauces in pita bread.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "doner kebab pita sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kebab Rulla",
+          "nameEn": "Kebab Wrap",
+          "descriptionFi": "Kebablihaa ja tuoreita kasviksia rullattuna pehmeään tortillaan.",
+          "descriptionEn": "Kebab meat and fresh vegetables rolled in a soft tortilla.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "doner kebab wrap tortilla",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Döner Lautanen",
+          "nameEn": "Doner Plate",
+          "descriptionFi": "Runsas annos döner-lihaa, riisiä, salaattia ja valitsemasi kastikkeet.",
+          "descriptionEn": "A generous portion of doner meat, rice, salad and your choice of sauces.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "doner kebab plate with rice and salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Valkosipulimajoneesi",
+          "nameEn": "Garlic Mayo",
+          "descriptionFi": "Täyteläinen valkosipulinen dippi.",
+          "descriptionEn": "Rich garlic mayonnaise dip.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "garlic mayonnaise dip",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Pepsi",
+          "nameEn": "Pepsi",
+          "descriptionFi": "33cl kylmä virvoitusjuoma.",
+          "descriptionEn": "33cl cold soft drink.",
+          "priceCents": 290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepsi can",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T13:55:28.073016+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

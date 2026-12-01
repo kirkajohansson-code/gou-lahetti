@@ -1,0 +1,201 @@
+{
+  "id": "osm-600428205",
+  "slug": "grotesk-restaurant-bar",
+  "osmId": "node/600428205",
+  "name": "Grotesk Restaurant & Bar",
+  "venueType": "restaurant",
+  "descriptionFi": "Grotesk Restaurant & Bar tarjoaa modernia eurooppalaista fuusiokeittiötä Helsingin sydämessä.",
+  "descriptionEn": "Grotesk Restaurant & Bar offers modern European fusion cuisine in the heart of Helsinki.",
+  "cuisines": [
+    "Restaurant"
+  ],
+  "address": "Ludviginkatu 10",
+  "postalCode": "00130",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1656635,
+    "lng": 24.9443157
+  },
+  "website": "https://www.grotesk.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern restaurant interior cocktail bar",
+  "rating": 4.4,
+  "reviewCount": 519,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "We-Th 19:00-01:00; Fr-Sa 18:00-02:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starters_001",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Paahdettu parsakaali ja feta",
+          "nameEn": "Roasted Broccoli & Feta",
+          "descriptionFi": "Paahdettua parsakaalia, kreikkalaista fetaa, chiliöljyä ja sitruunamuusia.",
+          "descriptionEn": "Roasted broccoli, Greek feta, chili oil, and lemon puree.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "roasted broccoli with feta cheese and chili oil",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Siankylki ja pikkelöity sipuli",
+          "nameEn": "Pork Belly & Pickled Onion",
+          "descriptionFi": "Rapeaa siankylkeä, hapanimeläkastiketta ja paahdettua sipulia.",
+          "descriptionEn": "Crispy pork belly, sweet and sour sauce, and roasted onion.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy pork belly with pickled onions",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains_002",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Härän sisäfilee ja tryffelimuusi",
+          "nameEn": "Beef Tenderloin & Truffle Mash",
+          "descriptionFi": "Härän sisäfileetä, tryffelillä maustettua perunamuusia ja punaviinikastiketta.",
+          "descriptionEn": "Beef tenderloin, truffle mashed potatoes, and red wine reduction.",
+          "priceCents": 3290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef tenderloin with truffle mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Paistettu lohi ja fenkoli",
+          "nameEn": "Pan-seared Salmon & Fennel",
+          "descriptionFi": "Paistettua lohta, fenkolia, voikastiketta ja tilliä.",
+          "descriptionEn": "Pan-seared salmon, fennel, butter sauce, and dill.",
+          "priceCents": 2650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared salmon with fennel salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts_003",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku, vaniljajäätelöä ja marjoja.",
+          "descriptionEn": "Warm chocolate fondant, vanilla ice cream, and berries.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate fondant with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1673551490812-eaee2e9bf0ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwZm9uZGFudCUyMHdpdGglMjB2YW5pbGxhJTIwaWNlJTIwY3JlYW18ZW58MHwwfHx8MTc5NjA5MDQ4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Sitruunajälkiruoka",
+          "nameEn": "Lemon Posset",
+          "descriptionFi": "Samettinen sitruunajälkiruoka ja keksimuru.",
+          "descriptionEn": "Creamy lemon posset with biscuit crumble.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "lemon posset dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T13:41:46.400183+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

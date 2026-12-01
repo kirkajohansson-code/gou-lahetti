@@ -1,0 +1,249 @@
+{
+  "id": "osm-1529213500",
+  "slug": "k-market-5",
+  "osmId": "node/1529213500",
+  "name": "K-Market",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja helposti nautittavia välipaloja.",
+  "descriptionEn": "Fresh groceries and easy-to-eat snacks.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Hämeentie 16",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1818611,
+    "lng": 24.9548606
+  },
+  "website": "https://www.k-ruoka.fi/kauppa/k-market-kallio",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kmarket grocery store interior",
+  "rating": 4.5,
+  "reviewCount": 133,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 07:00-23:00; Su 10:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Mejeriat ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_oat_oatley",
+          "nameFi": "Kaurajuoma 1L",
+          "nameEn": "Oat Drink 1L",
+          "descriptionFi": "Kermainen kaurajuoma aamiaiseen ja kahviin.",
+          "descriptionEn": "Creamy oat drink for breakfast and coffee.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1553301803-768cd4a59b9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGNhcnRvbnxlbnwwfDB8fHwxNzk2MDk0MTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "greek_yogurt_berry",
+          "nameFi": "Kreikkalainen jogurtti marjoilla",
+          "nameEn": "Greek Yogurt with Berries",
+          "descriptionFi": "Paksua ja täyteläistä jogurttia aidoilla marjoilla.",
+          "descriptionEn": "Thick and creamy yogurt with real berries.",
+          "priceCents": 389,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek yogurt with berries",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_small",
+                  "nameFi": "Pieni (150g)",
+                  "nameEn": "Small (150g)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Iso (500g)",
+                  "nameEn": "Large (500g)",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bakery_and_snacks",
+      "nameFi": "Leipomo ja välipalat",
+      "nameEn": "Bakery & Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sourdough_bread",
+          "nameFi": "Hapanjuurileipä",
+          "nameEn": "Sourdough Bread",
+          "descriptionFi": "Paikkaan leivottu rapeakuorinen hapanjuurileipä.",
+          "descriptionEn": "Freshly baked sourdough bread with a crispy crust.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sourdough bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1586765501019-cbe3973ef8fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c291cmRvdWdoJTIwYnJlYWQlMjBsb2FmfGVufDB8MHx8fDE3OTYxMTIzNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_butter",
+          "nameFi": "Voicroissant",
+          "nameEn": "Butter Croissant",
+          "descriptionFi": "Lehtevä ja voinen ranskalainen croissant.",
+          "descriptionEn": "Flaky and buttery French croissant.",
+          "priceCents": 295,
+          "vatRate": 14.0,
+          "imageSearchQuery": "butter croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1623334044303-241021148842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YnV0dGVyJTIwY3JvaXNzYW50fGVufDB8MHx8fDE3OTYwODMyOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "ready_to_eat",
+      "nameFi": "Valmisruoat",
+      "nameEn": "Ready to Eat",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "chicken_salad",
+          "nameFi": "Kana-salaatti",
+          "nameEn": "Chicken Salad",
+          "descriptionFi": "Tuoretta salaattia mehevällä kanalla.",
+          "descriptionEn": "Fresh salad with juicy chicken.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra_toppings",
+              "nameFi": "Lisää täytteitä",
+              "nameEn": "Add toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_cheese",
+                  "nameFi": "Juustoraaste",
+                  "nameEn": "Cheese shreds",
+                  "priceDeltaCents": 80,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra_egg",
+                  "nameFi": "Keitetty kananmuna",
+                  "nameEn": "Boiled egg",
+                  "priceDeltaCents": 120,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sandwich_ham_cheese",
+          "nameFi": "Kinkku-juustoleipä",
+          "nameEn": "Ham & Cheese Sandwich",
+          "descriptionFi": "Klassinen täytetty leipä kinkulla ja juustolla.",
+          "descriptionEn": "Classic sandwich with ham and cheese.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ham and cheese sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1553909489-cd47e0907980?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aGFtJTIwYW5kJTIwY2hlZXNlJTIwc2FuZHdpY2h8ZW58MHwwfHx8MTc5NjA5NDE2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:15:02.991376+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

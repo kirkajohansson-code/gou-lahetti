@@ -1,0 +1,225 @@
+{
+  "id": "osm-1530480605",
+  "slug": "nesteen-kahvio",
+  "osmId": "node/1530480605",
+  "name": "Nesteen kahvio",
+  "venueType": "cafe",
+  "descriptionFi": "Nesteen kahvio tarjoaa herkullisia välipaloja, tuoreita leivonnaisia ja laadukkaita kahveja matkan varrelle.",
+  "descriptionEn": "Nesteen kahvio offers delicious snacks, fresh pastries, and high-quality coffees for your journey.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Sörnäisten rantatie 21",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1834425,
+    "lng": 24.962522
+  },
+  "website": "https://www.neste.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern cafe interior coffee shop",
+  "rating": 4.2,
+  "reviewCount": 124,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_macchiato",
+          "nameFi": "Latte Macchiato",
+          "nameEn": "Latte Macchiato",
+          "descriptionFi": "Kerroksittainen maitokahvi.",
+          "descriptionEn": "Layered milk coffee.",
+          "priceCents": 480,
+          "vatRate": 14.0,
+          "imageSearchQuery": "latte macchiato coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "filter_coffee",
+          "nameFi": "Suodatinkahvi",
+          "nameEn": "Filter Coffee",
+          "descriptionFi": "Tuoretta ja aromikasta suodatinkahvia.",
+          "descriptionEn": "Fresh and aromatic filter coffee.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh filter coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1638202518327-956c496a5240?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBmaWx0ZXIlMjBjb2ZmZWUlMjBjdXB8ZW58MHwwfHx8MTc5NjEzMjM4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pastries",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_plain",
+          "nameFi": "Voileipäleivonnainen",
+          "nameEn": "Savory Pastry",
+          "descriptionFi": "Mehevä suolainen leivonnainen.",
+          "descriptionEn": "Savory flaky pastry.",
+          "priceCents": 540,
+          "vatRate": 14.0,
+          "imageSearchQuery": "savory pastry croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "blueberry_muffin",
+          "nameFi": "Mustikkamuffin",
+          "nameEn": "Blueberry Muffin",
+          "descriptionFi": "Mehevä mustikkamuffin.",
+          "descriptionEn": "Juicy blueberry muffin.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry muffin",
+          "imageUrl": "https://images.unsplash.com/photo-1607958996333-41aef7caefaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Ymx1ZWJlcnJ5JTIwbXVmZmlufGVufDB8MHx8fDE3OTYwOTc2NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_snacks",
+      "nameFi": "Lounas & Välipalat",
+      "nameEn": "Lunch & Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "club_sandwich",
+          "nameFi": "Club Sandwich",
+          "nameEn": "Club Sandwich",
+          "descriptionFi": "Klassinen kerrosleipä kananmunalla ja pekonilla.",
+          "descriptionEn": "Classic club sandwich with egg and bacon.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "club sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra_cheese",
+              "nameFi": "Lisää täytteitä",
+              "nameEn": "Add toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_cheese_opt",
+                  "nameFi": "Juusto",
+                  "nameEn": "Cheese",
+                  "priceDeltaCents": 120,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra_bacon_opt",
+                  "nameFi": "Pekoni",
+                  "nameEn": "Bacon",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "yogurt_granola",
+          "nameFi": "Jogurtti ja granola",
+          "nameEn": "Yogurt and Granola",
+          "descriptionFi": "Raikas jogurtti ja rapeaa granolaa.",
+          "descriptionEn": "Fresh yogurt with crunchy granola.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "yogurt with granola bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:15:23.040240+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

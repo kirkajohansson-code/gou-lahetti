@@ -1,0 +1,201 @@
+{
+  "id": "osm-371554820",
+  "slug": "weeruska",
+  "osmId": "node/371554820",
+  "name": "Weeruska",
+  "venueType": "restaurant",
+  "descriptionFi": "Weeruska tarjoaa herkullisia kotimaisia makuja ja moderneja klassikoita Helsingin sydämessä.",
+  "descriptionEn": "Weeruska offers delicious local flavors and modern classics in the heart of Helsinki.",
+  "cuisines": [
+    "Restaurant"
+  ],
+  "address": "Porvoonkatu 19",
+  "postalCode": "00510",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1908082,
+    "lng": 24.9462775
+  },
+  "website": "https://www.weeruska.com",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1538334421852-687c439c92f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwY296eSUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MTMzODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern cozy restaurant interior",
+  "rating": 4.4,
+  "reviewCount": 608,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:45-22:00; Fr 10:45-23:00; Sa 12:00-23:00; Su off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Lohikeitto klassikko",
+          "nameEn": "Classic Salmon Soup",
+          "descriptionFi": "Samettista lohikeittoa tuoreesta lohesta, kermasta ja tillistä.",
+          "descriptionEn": "Creamy salmon soup made with fresh salmon, cream, and dill.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy nordic salmon soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Jauhelihapihvi ja perunamuusi",
+          "nameEn": "Beef Patty with Mashed Potatoes",
+          "descriptionFi": "Mehevä naudan jauhelihapihvi, kermainen perunamuusi ja paistetut sipulit.",
+          "descriptionEn": "Juicy beef patty, creamy mashed potatoes, and sautéed onions.",
+          "priceCents": 1690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef patty mashed potatoes onions",
+          "imageUrl": "https://images.unsplash.com/photo-1644031995443-b13f0dffd50d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmVlZiUyMHBhdHR5JTIwbWFzaGVkJTIwcG90YXRvZXMlMjBvbmlvbnN8ZW58MHwwfHx8MTc5NjEzMzgwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvispannu",
+          "nameEn": "Vegetable Pan",
+          "descriptionFi": "Paistettuja sesongin kasviksia ja halloumi-juustoa.",
+          "descriptionEn": "Sautéed seasonal vegetables and halloumi cheese.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sautéed vegetables with halloumi",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kana-avokadosalaatti",
+          "nameEn": "Chicken & Avocado Salad",
+          "descriptionFi": "Tuoretta salaattia, grillattua kanaa, avokadoa ja balsamico-kastiketta.",
+          "descriptionEn": "Fresh greens, grilled chicken, avocado, and balsamic dressing.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken avocado salad",
+          "imageUrl": "https://images.unsplash.com/photo-1543339308-43e59d6b73a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMGF2b2NhZG8lMjBzYWxhZHxlbnwwfDB8fHwxNzk2MDk0MDY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Karpalokasalaatti",
+          "nameEn": "Cranberry Salad",
+          "descriptionFi": "Pähkinäinen salaatti, jossa on makeaa karpaloa ja vuohenjuustoa.",
+          "descriptionEn": "Nutty salad with sweet cranberries and goat cheese.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "goat cheese cranberry salad",
+          "imageUrl": "https://images.unsplash.com/photo-1599345570681-9d0f97335b8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z29hdCUyMGNoZWVzZSUyMGNyYW5iZXJyeSUyMHNhbGFkfGVufDB8MHx8fDE3OTYxMzM4MDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Leipäjuusto ja lakritsi",
+          "nameEn": "Leipäjuusto with Licorice",
+          "descriptionFi": "Lämmin leipäjuusto ja suolainen lakritsikastike.",
+          "descriptionEn": "Warm leipäjuusto cheese with salty licorice sauce.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish leipäjuusto dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1630958461674-d0fbfaaf2190?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMGxlaXAlQzMlQTRqdXVzdG8lMjBkZXNzZXJ0fGVufDB8MHx8fDE3OTYxMTU5NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:03:29.811778+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

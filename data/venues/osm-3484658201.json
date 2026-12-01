@@ -1,0 +1,226 @@
+{
+  "id": "osm-3484658201",
+  "slug": "else",
+  "osmId": "node/3484658201",
+  "name": "Else",
+  "venueType": "restaurant",
+  "descriptionFi": "Else tarjoaa modernia ja laadukasta bistro-ruokaa Helsingin sydämessä.",
+  "descriptionEn": "Else offers modern and high-quality bistro cuisine in the heart of Helsinki.",
+  "cuisines": [
+    "Bistro",
+    "Modern European"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1918305,
+    "lng": 25.0254652
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwYmlzdHJvJTIwcmVzdGF1cmFudCUyMGludGVyaW9yJTIwYWVzdGhldGljfGVufDB8MHx8fDE3OTYwOTA0Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern bistro restaurant interior aesthetic",
+  "rating": 4.6,
+  "reviewCount": 467,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-19:00, Sa 10:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starter_1",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistettu Burrata",
+          "nameEn": "Roasted Burrata",
+          "descriptionFi": "Paahdettua tomaattia, basilikaöljyä ja rapeaa hapanjuurileipää.",
+          "descriptionEn": "Roasted tomatoes, basil oil, and crispy sourdough bread.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "roasted burrata salad with tomatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Sienet ja valkosipuli",
+          "nameEn": "Wild Mushroom Medley",
+          "descriptionFi": "Paistettuja metsäsieniä, valkosipulivaahtoa ja timjamia.",
+          "descriptionEn": "Sautéed wild mushrooms, garlic foam, and thyme.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sautéed wild mushrooms garlic foam",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Härän sisäfilee",
+          "nameEn": "Beef Tenderloin",
+          "descriptionFi": "Härän sisäfileetä, perunamuusia, parsaa ja punaviinikastiketta.",
+          "descriptionEn": "Beef tenderloin, mashed potatoes, asparagus, and red wine reduction.",
+          "priceCents": 2890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef tenderloin mashed potatoes asparagus",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Paistettu lohi",
+          "nameEn": "Pan-Seared Salmon",
+          "descriptionFi": "Paistettua lohta, tilli-voikastetta ja uunijuureksia.",
+          "descriptionEn": "Pan-seared salmon, dill butter sauce, and roasted root vegetables.",
+          "priceCents": 2250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared salmon dill sauce vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kasvispasta",
+          "nameEn": "Vegetable Pasta",
+          "descriptionFi": "Tuoretta pastaa, sesongin kasviksia ja parmesaania.",
+          "descriptionEn": "Fresh pasta, seasonal vegetables, and parmesan cheese.",
+          "priceCents": 1790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh vegetable pasta parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dessert_1",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaafondant ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate fondant and vanilla ice cream.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate fondant vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse lisä",
+              "nameEn": "Choose extra",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Lisää vadelmia (+1,50 €)",
+                  "nameEn": "Add raspberries (+1.50 €)",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Lisää vaniljajäätelöä (+2,50 €)",
+                  "nameEn": "Extra vanilla ice cream (+2.50 €)",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:27:56.448488+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

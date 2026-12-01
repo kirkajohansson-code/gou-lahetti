@@ -1,0 +1,225 @@
+{
+  "id": "osm-207107581",
+  "slug": "lounaskahvila-raiku",
+  "osmId": "node/207107581",
+  "name": "Lounaskahvila Raiku",
+  "venueType": "restaurant",
+  "descriptionFi": "Lounaskahvila Raiku tarjoaa herkullisia alueellisia makuja ja kodikasta lounasympäristöä Helsingin sydämessä.",
+  "descriptionEn": "Lounaskahvila Raiku offers delicious regional flavors and a cozy lunch atmosphere in the heart of Helsinki.",
+  "cuisines": [
+    "regional"
+  ],
+  "address": "Hämeentie 1",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1803856,
+    "lng": 24.9518554
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior restaurant",
+  "rating": 4.4,
+  "reviewCount": 362,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Lounasannokset",
+      "nameEn": "Lunch Specials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Puuron ja makkaran lounas",
+          "nameEn": "Traditional Porridge and Sausage Lunch",
+          "descriptionFi": "Perinteinen suomalainen lounas: kermainen puuro, paistettu makkara ja paistetut sipulit.",
+          "descriptionEn": "Traditional Finnish lunch: creamy porridge, fried sausage, and sautéed onions.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish porridge and sausage",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Lohilohikeitto",
+          "nameEn": "Creamy Salmon Soup",
+          "descriptionFi": "Samettinen lohikeitto tuoreilla yrteillä ja perunalla.",
+          "descriptionEn": "Creamy salmon soup with fresh herbs and potatoes.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy salmon soup",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Paistettu siika ja juurekset",
+          "nameEn": "Pan-fried Pike-perch with Root Vegetables",
+          "descriptionFi": "Paistettua siikaa, paahdettuja juureksia ja voikastiketta.",
+          "descriptionEn": "Pan-fried pike-perch, roasted root vegetables, and butter sauce.",
+          "priceCents": 1690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan fried pike perch with vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Salaatit ja kevyet",
+      "nameEn": "Salads & Light Bites",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Paistettu halloumi-salaatti",
+          "nameEn": "Fried Halloumi Salad",
+          "descriptionFi": "Tuoretta salaattia, paistettua halloumia ja balsamico-kastiketta.",
+          "descriptionEn": "Fresh salad, fried halloumi, and balsamic dressing.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "halloumi salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kananpensalaatti",
+          "nameEn": "Chicken Caesar Salad",
+          "descriptionFi": "Rapeaa romaines-salaattia, kanaa, parmesaania ja krutonkeja.",
+          "descriptionEn": "Crispy romaine lettuce, chicken, parmesan, and croutons.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Leipäjuusto ja lakkahillo",
+          "nameEn": "Squeaky Cheese with Cloudberry Jam",
+          "descriptionFi": "Lämmin leipäjuusto ja aito pohjoinen lakkahillo.",
+          "descriptionEn": "Warm squeaky cheese with authentic northern cloudberry jam.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish leipäjuusto cloudberry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Iso annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T13:56:28.755483+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

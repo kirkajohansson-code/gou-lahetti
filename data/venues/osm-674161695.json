@@ -1,0 +1,225 @@
+{
+  "id": "osm-674161695",
+  "slug": "merihaan-sivuapteekki",
+  "osmId": "node/674161695",
+  "name": "Merihaan sivuapteekki",
+  "venueType": "pharmacy",
+  "descriptionFi": "Merihaan sivuapteekki tarjoaa nopean toimituksen päivittäisiin tarpeisiisi ja ensiaputuotteisiin.",
+  "descriptionEn": "Merihaan sivuapteekki provides fast delivery for your daily needs and first aid products.",
+  "cuisines": [
+    "pharmacy"
+  ],
+  "address": "Haapaniemenkatu 14",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1796531,
+    "lng": 24.9608314
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern pharmacy interior",
+  "rating": 4.7,
+  "reviewCount": 301,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "first_aid",
+      "nameFi": "Ensiapu ja haavanhoito",
+      "nameEn": "First Aid & Wound Care",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "plaster_set",
+          "nameFi": "Laastari-setti (erikokoiset)",
+          "nameEn": "Plaster Assortment",
+          "descriptionFi": "Kokoelma erilaisia laastareita pieniin haavoihin.",
+          "descriptionEn": "A collection of various plasters for minor wounds.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "assorted adhesive bandages",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "disinfectant_spray",
+          "nameFi": "Desinfiointiaine spray",
+          "nameEn": "Disinfectant Spray",
+          "descriptionFi": "Tehokas desinfiointiaine pintojen ja ihon puhdistukseen.",
+          "descriptionEn": "Effective disinfectant for surfaces and skin.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "disinfectant spray bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pain_relief",
+      "nameFi": "Kivunlievitys",
+      "nameEn": "Pain Relief",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "ibuprofen_pack",
+          "nameFi": "Ibuprofeeni 400mg (pakkaus)",
+          "nameEn": "Ibuprofen 400mg (pack)",
+          "descriptionFi": "Tehokas apu särkyyn ja tulehdukseen.",
+          "descriptionEn": "Effective relief for pain and inflammation.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ibuprofen tablets pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "paracetamol_pack",
+          "nameFi": "Parasetamoli 500mg (pakkaus)",
+          "nameEn": "Paracetamol 500mg (pack)",
+          "descriptionFi": "Klassinen apu kuumeeseen ja särkyyn.",
+          "descriptionEn": "Classic relief for fever and pain.",
+          "priceCents": 750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "paracetamol tablets",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "wellness",
+      "nameFi": "Hyvinvointi ja hygienia",
+      "nameEn": "Wellness & Hygiene",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "hand_sanitizer",
+          "nameFi": "Käsihuuhde",
+          "nameEn": "Hand Sanitizer",
+          "descriptionFi": "Nopeasti kuivuva ja ihoa hellävarainen käsidesi.",
+          "descriptionEn": "Fast-drying and skin-friendly hand sanitizer.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hand sanitizer gel",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni (50ml)",
+                  "nameEn": "Small (50ml)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri (250ml)",
+                  "nameEn": "Large (250ml)",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vitamin_c",
+          "nameFi": "C-vitamiini tabletit",
+          "nameEn": "Vitamin C Tablets",
+          "descriptionFi": "Tuetaan vastustuskykyä päivittäisellä vitamiinilla.",
+          "descriptionEn": "Support your immunity with daily vitamins.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vitamin c supplement bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1648139346494-2b961c5a2bb7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dml0YW1pbiUyMGMlMjBzdXBwbGVtZW50JTIwYm90dGxlfGVufDB8MHx8fDE3OTYxMDg3NzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:08:33.573771+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

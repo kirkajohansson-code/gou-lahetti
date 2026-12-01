@@ -1,0 +1,203 @@
+{
+  "id": "osm-1529213460",
+  "slug": "yamy-bar",
+  "osmId": "node/1529213460",
+  "name": "Yamy Bar",
+  "venueType": "restaurant",
+  "descriptionFi": "Yamy Bar tarjoaa parhaat pizzat, burgerit ja intialaiset maut Helsingin sydämessä.",
+  "descriptionEn": "Yamy Bar offers the best pizzas, burgers, and Indian flavors in the heart of Helsinki.",
+  "cuisines": [
+    "pizza",
+    "burger",
+    "indian"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1795478,
+    "lng": 24.9550179
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1538334421852-687c439c92f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwY296eSUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MTMzODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern cozy restaurant interior",
+  "rating": 4.8,
+  "reviewCount": 489,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Su-Tu 11:00-24:00, We-Sa 11:00-02:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "piz_001",
+          "nameFi": "Napolilainen Pepperoni",
+          "nameEn": "Neapolitan Pepperoni",
+          "descriptionFi": "Klassinen italialainen pizza runsaalla pepperonilla ja mozzarellalla.",
+          "descriptionEn": "Classic Italian pizza with plenty of pepperoni and mozzarella.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "neapolitan pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_002",
+          "nameFi": "Vegetarian Garden",
+          "nameEn": "Vegetarian Garden",
+          "descriptionFi": "Tuoreita sesongin kasviksia, oliiveja ja fetaa.",
+          "descriptionEn": "Fresh seasonal vegetables, olives, and feta cheese.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetarian pizza with vegetables and feta",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "burg_001",
+          "nameFi": "Yamy Signature Burger",
+          "nameEn": "Yamy Signature Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, karamellisoitu sipuli, cheddar ja erikoiskastike.",
+          "descriptionEn": "Juicy beef patty, caramelized onion, cheddar, and special sauce.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet beef cheeseburger with caramelized onions",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "burg_002",
+          "nameFi": "Crispy Chicken Burger",
+          "nameEn": "Crispy Chicken Burger",
+          "descriptionFi": "Rapea kanankoipi, coleslaw ja majoneesi briossisämpylässä.",
+          "descriptionEn": "Crispy chicken fillet, coleslaw, and mayo in a brioche bun.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy fried chicken burger brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "indian",
+      "nameFi": "Intialaiset maut",
+      "nameEn": "Indian Flavors",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "ind_001",
+          "nameFi": "Butter Chicken",
+          "nameEn": "Butter Chicken",
+          "descriptionFi": "Klassinen kermainen ja miedosti maustettu kana kastikkeessa.",
+          "descriptionEn": "Classic creamy and mildly spiced chicken in sauce.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "butter chicken curry with naan",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "ind_002",
+          "nameFi": "Paneer Tikka Masala",
+          "nameEn": "Paneer Tikka Masala",
+          "descriptionFi": "Paistettua paneer-juustoa täyteläisessä tomaattikastikkeessa.",
+          "descriptionEn": "Fried paneer cheese in a rich tomato sauce.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "paneer tikka masala curry",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:14:21.406817+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

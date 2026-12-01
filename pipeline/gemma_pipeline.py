@@ -173,13 +173,49 @@ def default_opening_hours() -> list[OpeningHourEntry]:
     ]
 
 
+def generate_venue_with_groq(prompt: str, api_key: str) -> Optional[GeneratedVenuePayload]:
+    """Fast 1-2s generation via free Groq API, returning None on rate limit/error for Gemma fallback."""
+    schema_hint = json.dumps(GeneratedVenuePayload.model_json_schema(), ensure_ascii=False)
+    try:
+        r = httpx.post(
+            "https://api.groq.com/openai/v1/chat/completions",
+            headers={
+                "Authorization": f"Bearer {api_key}",
+                "Content-Type": "application/json",
+            },
+            json={
+                "model": os.getenv("GROQ_MODEL", "openai/gpt-oss-20b"),
+                "temperature": 0.4,
+                "response_format": {"type": "json_object"},
+                "messages": [
+                    {
+                        "role": "system",
+                        "content": (
+                            "Palauta VAIN validi JSON-objekti, joka noudattaa täsmälleen tätä JSON-skeemaa:\n"
+                            f"{schema_hint}"
+                        ),
+                    },
+                    {"role": "user", "content": prompt},
+                ],
+            },
+            timeout=25.0,
+        )
+        if r.status_code == 200:
+            content = r.json()["choices"][0]["message"]["content"]
+            return GeneratedVenuePayload.model_validate_json(content)
+        print(f"  [groq] HTTP {r.status_code}, falling back to local Gemma 4...")
+    except Exception as exc:
+        print(f"  [groq] Fallback to local Gemma 4 ({exc})")
+    return None
+
+
 def generate_venue_with_gemma(
     raw: dict,
     model: str,
     markdown_text: Optional[str] = None,
     items_target: int = 10,
 ) -> GeneratedVenuePayload:
-    """Call local Ollama Gemma 4 with strict Pydantic JSON schema and thinking disabled."""
+    """Call Groq API (if GROQ_API_KEY is set) with automatic fallback to local Ollama Gemma 4."""
     vat_hint = "10.0 (lääkkeet) tai 25.5 (muut)" if raw["venueType"] == "pharmacy" else "14.0 (ruoka/juoma)"
 
     if markdown_text:
@@ -209,6 +245,12 @@ def generate_venue_with_gemma(
         f"- Jokaiselle tuotteelle tarkka englanninkielinen `imageSearchQuery` (esim. 'neapolitan pepperoni pizza').\n"
         f"- Merkitse 2–3 suosituinta tuotetta `isPopular: true`.\n"
     )
+
+    groq_key = os.getenv("GROQ_API_KEY", "").strip()
+    if groq_key:
+        groq_result = generate_venue_with_groq(prompt, groq_key)
+        if groq_result is not None:
+            return groq_result
 
     response = ollama.chat(
         model=model,

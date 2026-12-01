@@ -1,0 +1,249 @@
+{
+  "id": "osm-344399659",
+  "slug": "dfh-asian-market",
+  "osmId": "node/344399659",
+  "name": "DFH Asian Market",
+  "venueType": "grocery",
+  "descriptionFi": "DFH Asian Market tarjoaa laajan valikoiman aitoja aasialaisia raaka-aineita ja valmisruokia.",
+  "descriptionEn": "DFH Asian Market offers a wide selection of authentic Asian ingredients and ready-to-eat meals.",
+  "cuisines": [
+    "Asian Grocery"
+  ],
+  "address": "Miina Sillanpään katu 3",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1799549,
+    "lng": 24.9532409
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1781579239593-c76d875c55cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXNpYW4lMjBncm9jZXJ5JTIwc3RvcmUlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MTMzNjk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "asian grocery store interior",
+  "rating": 4.7,
+  "reviewCount": 442,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:30-20:00, Sa 09:30-18:00, Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "ready_meals",
+      "nameFi": "Valmisruoat",
+      "nameEn": "Ready Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "thai_green_curry",
+          "nameFi": "Thaimaalainen vihreä curry",
+          "nameEn": "Thai Green Curry",
+          "descriptionFi": "Mausteinen vihreä curry kasviksilla ja kookosmaidolla.",
+          "descriptionEn": "Spicy green curry with vegetables and coconut milk.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai green curry bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1547496502-affa22d38842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dGhhaSUyMGdyZWVuJTIwY3VycnklMjBib3dsfGVufDB8MHx8fDE3OTYxMzM2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "yakisoba_noodles",
+          "nameFi": "Yakisoba-nuudelit",
+          "nameEn": "Yakisoba Noodles",
+          "descriptionFi": "Paistettuja japanilaisia nuudeleita vihannesten kera.",
+          "descriptionEn": "Fried Japanese noodles with vegetables.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "yakisoba noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1680675494363-75bbf9838a09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8eWFraXNvYmElMjBub29kbGVzfGVufDB8MHx8fDE3OTYxMzM2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "snacks_drinks",
+      "nameFi": "Snacks & Juomat",
+      "nameEn": "Snacks & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pocky_strawberry",
+          "nameFi": "Pocky-keksimuistut mansikka",
+          "nameEn": "Pocky Strawberry Sticks",
+          "descriptionFi": "Suosittu japanilainen keksimuistut.",
+          "descriptionEn": "Popular Japanese biscuit sticks.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pocky strawberry sticks",
+          "imageUrl": "https://images.unsplash.com/photo-1649432975088-7fe604351b30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cG9ja3klMjBzdHJhd2JlcnJ5JTIwc3RpY2tzfGVufDB8MHx8fDE3OTYxMzM2OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "iced_tea_lychee",
+          "nameFi": "Lychee-kylmätee",
+          "nameEn": "Lychee Iced Tea",
+          "descriptionFi": "Virkistävä hedelmäinen kylmätee.",
+          "descriptionEn": "Refreshing fruity iced tea.",
+          "priceCents": 295,
+          "vatRate": 14.0,
+          "imageSearchQuery": "lychee iced tea bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1511715112108-9acc6c3ff61f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bHljaGVlJTIwaWNlZCUyMHRlYSUyMGJvdHRsZXxlbnwwfDB8fHwxNzk2MTMzNjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pantry_essentials",
+      "nameFi": "Kuivatuotteet",
+      "nameEn": "Pantry Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "jasmine_rice",
+          "nameFi": "Jasmiiniriisi",
+          "nameEn": "Jasmine Rice",
+          "descriptionFi": "Laadukas ja tuoksuva jasmiiniriisi (1kg).",
+          "descriptionEn": "High quality and fragrant jasmine rice (1kg).",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "jasmine rice bag",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_500g",
+                  "nameFi": "500g",
+                  "nameEn": "500g",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_1kg",
+                  "nameFi": "1kg",
+                  "nameEn": "1kg",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "soy_sauce",
+          "nameFi": "Soijakastike",
+          "nameEn": "Soy Sauce",
+          "descriptionFi": "Aito aasialainen soijakastike.",
+          "descriptionEn": "Authentic Asian soy sauce.",
+          "priceCents": 380,
+          "vatRate": 14.0,
+          "imageSearchQuery": "soy sauce bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1582581720432-de83a98176ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c295JTIwc2F1Y2UlMjBib3R0bGV8ZW58MHwwfHx8MTc5NjEzMzY5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "flavor_selection",
+              "nameFi": "Valitse tyyppi",
+              "nameEn": "Select type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "regular",
+                  "nameFi": "Perinteinen",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "low_sodium",
+                  "nameFi": "Vähäsuolainen",
+                  "nameEn": "Low Sodium",
+                  "priceDeltaCents": 20,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:01:39.731101+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

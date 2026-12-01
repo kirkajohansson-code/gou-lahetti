@@ -1,0 +1,229 @@
+{
+  "id": "osm-1533456538",
+  "slug": "belmont",
+  "osmId": "node/1533456538",
+  "name": "Belmont",
+  "venueType": "restaurant",
+  "descriptionFi": "Belmont tarjoaa aitoja New York -tyylisiä pizzoja ja italialaisia klassikoita Helsingin sydämessä.",
+  "descriptionEn": "Belmont offers authentic New York-style pizzas and Italian classics in the heart of Helsinki.",
+  "cuisines": [
+    "italian",
+    "pizza",
+    "new_york",
+    "american",
+    "pasta"
+  ],
+  "address": "Hakaniemenkatu 7",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1788939,
+    "lng": 24.9546317
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "new york style pizza restaurant interior",
+  "rating": 4.5,
+  "reviewCount": 410,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Tu 11:00-14:00; We-Th 11:00-14:00, 16:30-22:00; Fr 11:00-14:00, 16:30-23:00; Sa 16:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "piz_001",
+          "nameFi": "Classic Pepperoni",
+          "nameEn": "Classic Pepperoni",
+          "descriptionFi": "New York -tyylinen rapea pizza runsaalla pepperonilla ja mozzarellalla.",
+          "descriptionEn": "New York-style crispy pizza topped with generous pepperoni and mozzarella.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "new york style pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_002",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassikko: tomaattikastike, mozzarella ja tuore basilika.",
+          "descriptionEn": "The classic: tomato sauce, mozzarella, and fresh basil.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMG1hcmdoZXJpdGElMjBwaXp6YXxlbnwwfDB8fHwxNzk2MTE5NTcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_003",
+          "nameFi": "BBQ Chicken",
+          "nameEn": "BBQ Chicken",
+          "descriptionFi": "Grillattua kanaa, BBQ-kastiketta, punasipulia ja mozzarellaa.",
+          "descriptionEn": "Grilled chicken, BBQ sauce, red onion, and mozzarella.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "bbq chicken pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pastas",
+      "nameFi": "Pastat",
+      "nameEn": "Pastas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pas_001",
+          "nameFi": "Spagetti Bolognese",
+          "nameEn": "Spaghetti Bolognese",
+          "descriptionFi": "Hitaasti haudutettua jauhelihakastiketta ja parmesaania.",
+          "descriptionEn": "Slow-cooked meat sauce and parmesan cheese.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "spaghetti bolognese",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pas_002",
+          "nameFi": "Penne Arrabbiata",
+          "nameEn": "Penne Arrabbiata",
+          "descriptionFi": "Mausteinen tomaattikastike, valkosipuli ja chili.",
+          "descriptionEn": "Spicy tomato sauce, garlic, and chili.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "penne arrabbiata",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sid_001",
+          "nameFi": "Mozzarellatikut",
+          "nameEn": "Mozzarella Sticks",
+          "descriptionFi": "Rapeaksi paistetut juustotikut dippikastikkeella.",
+          "descriptionEn": "Crispy fried cheese sticks with dipping sauce.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mozzarella sticks",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:15:45.141355+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

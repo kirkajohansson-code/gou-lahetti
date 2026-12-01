@@ -224,8 +224,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T00:18:32.656038+00:00",
-  "woltStatus": "wolt_and_own_site",
+  "woltStatus": "not_on_wolt",
   "woltCheckMethod": "website_check",
-  "woltUrl": "https://wolt.com/fi/fin/tampere/restaurant/aloha-ramen?gclsrc=aw.ds&amp;&amp;utm_source=google&amp;utm_medium=cpc&amp;utm_term=f%3aaggregator_serp%3afeature_id_fprint%3d2281898136451938269&amp;utm_campaign=fin_web_ftu_search_online-local-ad_all_fi&amp;gclid=cjwkcaia_6yfbhbneiwakmxy51ojsvgti-8d5ley-syfbmvaum1tn1aqpbddqa-ttnim3tbflpkbhbocquwqavd_bwe",
-  "hasOwnOrdering": true
+  "woltUrl": null,
+  "hasOwnOrdering": false
 }

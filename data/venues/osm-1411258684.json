@@ -226,8 +226,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T00:40:05.660015+00:00",
-  "woltStatus": "wolt_and_own_site",
+  "woltStatus": "not_on_wolt",
   "woltCheckMethod": "website_check",
-  "woltUrl": "https://wolt.com/fi/fin/tampere/restaurant/hook-tampere",
-  "hasOwnOrdering": true
+  "woltUrl": null,
+  "hasOwnOrdering": false
 }

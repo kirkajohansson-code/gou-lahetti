@@ -179,8 +179,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T04:05:22.454483+00:00",
-  "woltStatus": "wolt_and_own_site",
+  "woltStatus": "not_on_wolt",
   "woltCheckMethod": "website_check",
-  "woltUrl": "https://wolt.com/fi/fin/tampere/restaurant/pancho-villa-satakunnankatu?srsltid=afmboor0flgv1idkm2nv4jvbclg7qq7djl9xhh2msrcd3wyywxuonuw8",
-  "hasOwnOrdering": true
+  "woltUrl": null,
+  "hasOwnOrdering": false
 }

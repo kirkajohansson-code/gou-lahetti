@@ -1,0 +1,249 @@
+{
+  "id": "osm-92758639",
+  "slug": "s-market",
+  "osmId": "node/92758639",
+  "name": "S-market",
+  "venueType": "grocery",
+  "descriptionFi": "S-market Siltasaari tarjoaa tuoreita päivittäistavaroita ja helposti nautittavia välipaloja.",
+  "descriptionEn": "S-market Siltasaari offers fresh groceries and easy-to-enjoy snacks.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Siltasaarenkatu 18-20",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1802596,
+    "lng": 24.9491087
+  },
+  "website": "https://www.s-kaupat.fi/myymala/s-market-ympyratalo/625910286",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "s grocery store interior",
+  "rating": 4.8,
+  "reviewCount": 110,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "24/7",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_dairy_001",
+      "nameFi": "Meijerituotteet",
+      "nameEn": "Dairy Products",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_milk_001",
+          "nameFi": "Valio Kulta Maito 1%, 1l",
+          "nameEn": "Valio Kulta Milk 1%, 1l",
+          "descriptionFi": "Tuoretta ja täyteläistä maitoa.",
+          "descriptionEn": "Fresh and creamy milk.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_butter_001",
+          "nameFi": "Oltermanni Voita 50g",
+          "nameEn": "Oltermanni Butter 50g",
+          "descriptionFi": "Luonnollista ja maukasta voita.",
+          "descriptionEn": "Natural and tasty butter.",
+          "priceCents": 245,
+          "vatRate": 14.0,
+          "imageSearchQuery": "butter block",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_bakery_002",
+      "nameFi": "Leipä ja leivonnaiset",
+      "nameEn": "Bakery & Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_bread_001",
+          "nameFi": "Ruisleipä Viipaleet",
+          "nameEn": "Rye Bread Slices",
+          "descriptionFi": "Perinteistä suomalaista ruisleipää.",
+          "descriptionEn": "Traditional Finnish rye bread.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "rye bread slices",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_croissant_001",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Croissant Sandwich",
+          "descriptionFi": "Herkullinen täytetty croissant.",
+          "descriptionEn": "Delicious filled croissant.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ham and cheese croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_filling_001",
+              "nameFi": "Valitse täyte",
+              "nameEn": "Choose filling",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_fill_001",
+                  "nameFi": "Kinkku & Juusto",
+                  "nameEn": "Ham & Cheese",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_fill_002",
+                  "nameFi": "Kala & Tuorejuusto",
+                  "nameEn": "Fish & Cream Cheese",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_ready_003",
+      "nameFi": "Valmisruoat",
+      "nameEn": "Ready Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_salad_001",
+          "nameFi": "Kana-Couscoussalaatti",
+          "nameEn": "Chicken Couscous Salad",
+          "descriptionFi": "Raikas salaatti kanapaloilla.",
+          "descriptionEn": "Fresh salad with chicken pieces.",
+          "priceCents": 699,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken couscous salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size_001",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_size_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_size_large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prod_soup_001",
+          "nameFi": "Tomaattikeitto",
+          "nameEn": "Tomato Soup",
+          "descriptionFi": "Samettinen tomaattikeitto.",
+          "descriptionEn": "Velvety tomato soup.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "tomato soup bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T13:53:00.165003+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

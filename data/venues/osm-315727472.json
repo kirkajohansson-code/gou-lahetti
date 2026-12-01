@@ -1,0 +1,249 @@
+{
+  "id": "osm-315727472",
+  "slug": "alepa-4",
+  "osmId": "node/315727472",
+  "name": "Alepa",
+  "venueType": "grocery",
+  "descriptionFi": "Alepa - Tuoreita elintarvikkeita ja päivittäistavaroita kotiovellesi.",
+  "descriptionEn": "Alepa - Fresh groceries and daily essentials delivered to your door.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Castréninkatu 9",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1850968,
+    "lng": 24.9470977
+  },
+  "website": "https://www.s-kaupat.fi/myymala/alepa-kallio/514030865",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "alepa grocery store storefront",
+  "rating": 4.7,
+  "reviewCount": 128,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 06:30-23:00; Su 09:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Meierituotteet ja aamiainen",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_2l",
+          "nameFi": "Maitoa 2l",
+          "nameEn": "Milk 2L",
+          "descriptionFi": "Tuoretta täysmaitoa.",
+          "descriptionEn": "Fresh whole milk.",
+          "priceCents": 289,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh whole milk bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1635436338433-89747d0ca0ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjB3aG9sZSUyMG1pbGslMjBib3R0bGV8ZW58MHwwfHx8MTc5NjEzMzY3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "oat_milk_1l",
+          "nameFi": "Kaurajuoma 1l",
+          "nameEn": "Oat Drink 1L",
+          "descriptionFi": "Herkullinen ja kaurapohjainen juoma.",
+          "descriptionEn": "Delicious oat-based drink.",
+          "priceCents": 199,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1553301803-768cd4a59b9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGNhcnRvbnxlbnwwfDB8fHwxNzk2MDk0MTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_and_bread",
+      "nameFi": "Leipä ja leivonnaiset",
+      "nameEn": "Bakery & Bread",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "rye_bread_loaf",
+          "nameFi": "Ruisleipä",
+          "nameEn": "Rye Bread",
+          "descriptionFi": "Perinteistä suomalaista ruisleipää.",
+          "descriptionEn": "Traditional Finnish rye bread.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish rye bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMHJ5ZSUyMGJyZWFkJTIwbG9hZnxlbnwwfDB8fHwxNzk2MTMzNjczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_fresh",
+          "nameFi": "Tuore croissant",
+          "nameEn": "Fresh Croissant",
+          "descriptionFi": "Voiista ja rapeaa.",
+          "descriptionEn": "Buttery and crispy.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh golden croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1763207291761-e27bb059d851?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBnb2xkZW4lMjBjcm9pc3NhbnR8ZW58MHwwfHx8MTc5NjEyMzE5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_regular",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 45,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snacks_and_drinks",
+      "nameFi": "Snacks ja juomat",
+      "nameEn": "Snacks & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "potato_chips_classic",
+          "nameFi": "Perunalastut klassikko",
+          "nameEn": "Classic Potato Chips",
+          "descriptionFi": "Suolaisia ja rapeita perunalastuja.",
+          "descriptionEn": "Salty and crispy potato chips.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic potato chips bag",
+          "imageUrl": "https://images.unsplash.com/photo-1613919113640-25732ec5e61f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMHBvdGF0byUyMGNoaXBzJTIwYmFnfGVufDB8MHx8fDE3OTYxMzM2NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cola_can",
+          "nameFi": "Koolaus 330ml",
+          "nameEn": "Cola 330ml",
+          "descriptionFi": "Kylmä ja virkistävä juoma.",
+          "descriptionEn": "Cold and refreshing drink.",
+          "priceCents": 179,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cola soda can",
+          "imageUrl": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29sYSUyMHNvZGElMjBjYW58ZW58MHwwfHx8MTc5NjEzMzY3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_temperature",
+              "nameFi": "Lämpötila",
+              "nameEn": "Temperature",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "temp_cold",
+                  "nameFi": "Kylmä",
+                  "nameEn": "Cold",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "temp_room",
+                  "nameFi": "Huoneenlämpöinen",
+                  "nameEn": "Room Temperature",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:01:15.466696+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

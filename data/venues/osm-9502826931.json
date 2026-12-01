@@ -195,8 +195,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T04:25:00.653352+00:00",
-  "woltStatus": "wolt_only",
+  "woltStatus": "not_on_wolt",
   "woltCheckMethod": "website_check",
-  "woltUrl": "https://wolt.com/en/fin/helsinki/restaurant/burgers-wine-tripla",
+  "woltUrl": null,
   "hasOwnOrdering": false
 }

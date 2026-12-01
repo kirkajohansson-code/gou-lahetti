@@ -1,0 +1,225 @@
+{
+  "id": "osm-6060938899",
+  "slug": "volt",
+  "osmId": "node/6060938899",
+  "name": "Volt",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs vaatekauppa Helsingin sydämessä. Löydät meiltä sesongin kuumimmat trendit ja ajattomia klassikoita.",
+  "descriptionEn": "A stylish fashion boutique in the heart of Helsinki. Discover the season's hottest trends and timeless classics.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Hermannin rantatie 5",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.187453,
+    "lng": 24.97789
+  },
+  "website": "https://www.voltfashion.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern minimalist clothing boutique interior",
+  "rating": 4.4,
+  "reviewCount": 514,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "topit_001",
+      "nameFi": "Yläosat",
+      "nameEn": "Tops",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Oversize puuvillapaita",
+          "nameEn": "Oversize Cotton Shirt",
+          "descriptionFi": "Mukava ja laadukas väljä puuvillapaita, joka sopii niin arkeen kuin juhlaan.",
+          "descriptionEn": "A comfortable and high-quality loose cotton shirt, perfect for both casual and formal occasions.",
+          "priceCents": 4590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist beige oversized cotton shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Neulottu merinovillapaita",
+          "nameEn": "Merino Wool Knit Sweater",
+          "descriptionFi": "Pehmeä ja lämmin merinovillapaita tyylikkäällä kuviolla.",
+          "descriptionEn": "Soft and warm merino wool sweater with a stylish pattern.",
+          "priceCents": 8900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "premium merino wool knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Basic t-paita",
+          "nameEn": "Basic T-shirt",
+          "descriptionFi": "Monikäyttöinen perustuote jokaisen vaatekaapin ydin.",
+          "descriptionEn": "A versatile essential for every wardrobe.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "high quality white basic t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "alaosat_002",
+      "nameFi": "Alaosat",
+      "nameEn": "Bottoms",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "High waist -farkut",
+          "nameEn": "High Waist Jeans",
+          "descriptionFi": "Istuvuus on täydellinen. Nämä farkut korostavat vyötäröä.",
+          "descriptionEn": "Perfect fit. These jeans accentuate the waist.",
+          "priceCents": 7900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "high waisted denim jeans blue",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Klassiset kangashousut",
+          "nameEn": "Classic Chinos",
+          "descriptionFi": "Tyylikkäät ja mukavat kangashousut eri tilanteisiin.",
+          "descriptionEn": "Stylish and comfortable chinos for various occasions.",
+          "priceCents": 5490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic beige chino trousers",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "asusteet_003",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Kestävä ja tyylikäs nahkainen lompakko.",
+          "descriptionEn": "Durable and stylish leather wallet.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist brown leather wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_color_001",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_color_black",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_color_brown",
+                  "nameFi": "Ruskea",
+                  "nameEn": "Brown",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:37:26.388393+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

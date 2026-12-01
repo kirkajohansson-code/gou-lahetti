@@ -194,8 +194,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T04:08:14.149708+00:00",
-  "woltStatus": "wolt_only",
+  "woltStatus": "not_on_wolt",
   "woltCheckMethod": "website_check",
-  "woltUrl": "https://wolt.com/fi/fin/tampere/restaurant/gurus-kitchen-bar-1",
+  "woltUrl": null,
   "hasOwnOrdering": false
 }

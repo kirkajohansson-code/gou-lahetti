@@ -1,0 +1,144 @@
+{
+  "id": "osm-294976827",
+  "slug": "hesburger",
+  "osmId": "node/294976827",
+  "name": "Hesburger",
+  "venueType": "fast_food",
+  "descriptionFi": "Hesburger on helppokäyttöinen ja suomalaisten suosima hampurilaisravintola, joka tarjoaa nopeita ja maukkaita aterioita Helsingin sydämessä.",
+  "descriptionEn": "Hesburger is an easy-to-use and popular Finnish burger restaurant, offering quick and tasty meals in the heart of Helsinki.",
+  "cuisines": [
+    "Burger",
+    "Fast food",
+    "Suomi"
+  ],
+  "address": "Helsinginkatu 28",
+  "postalCode": "00510",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1863364,
+    "lng": 24.9479755
+  },
+  "website": "https://www.hesburger.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "Hesburger fast food restaurant interior",
+  "rating": 4.3,
+  "reviewCount": 304,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:00-24:00; Fr-Sa 10:00-01:00; Su 10:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgerit",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "hesburger-classic",
+          "nameFi": "Hesburger Classic",
+          "nameEn": "Hesburger Classic",
+          "descriptionFi": "Perinteinen hampurilainen naudanlihasta, juustoa ja salaatista.",
+          "descriptionEn": "Classic beef burger with cheese and lettuce.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic beef burger with cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGJlZWYlMjBidXJnZXIlMjB3aXRoJTIwY2hlZXNlfGVufDB8MHx8fDE3OTYxMzM2MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [
+            "G",
+            "M"
+          ],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 1,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pienikokoinen",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": true
+                },
+                {
+                  "id": "medium",
+                  "nameFi": "Normaali",
+                  "nameEn": "Medium",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 200,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:00:18.021594+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

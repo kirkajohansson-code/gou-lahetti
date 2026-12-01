@@ -1,0 +1,202 @@
+{
+  "id": "osm-174972705",
+  "slug": "herttoniemen-pizza-express",
+  "osmId": "node/174972705",
+  "name": "Herttoniemen Pizza Express",
+  "venueType": "restaurant",
+  "descriptionFi": "Herttoniemen Pizza Express tarjoaa herkullisia pizzoja ja meheviä kebabteemaisia annoksia suoraan ovenovellesi.",
+  "descriptionEn": "Herttoniemi Pizza Express offers delicious pizzas and juicy kebab-style dishes delivered straight to your door.",
+  "cuisines": [
+    "pizza",
+    "kebab"
+  ],
+  "address": "Laivalahdenportti 6",
+  "postalCode": "00810",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1911289,
+    "lng": 25.0344154
+  },
+  "website": "https://www.pizzaexpresshertsika.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "italian pizza and kebab restaurant interior",
+  "rating": 4.7,
+  "reviewCount": 117,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:00-22:00; Fr 10:00-23:00; Sa 11:00-23:00; Su 11:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "piz_margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen tomaattikastike, mozzarella ja basilika.",
+          "descriptionEn": "Classic tomato sauce, mozzarella, and basil.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic margherita pizza with basil",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMG1hcmdoZXJpdGElMjBwaXp6YSUyMHdpdGglMjBiYXNpbHxlbnwwfDB8fHwxNzk2MDgzMzA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_pepperoni",
+          "nameFi": "Pepperoni Pizza",
+          "nameEn": "Pepperoni Pizza",
+          "descriptionFi": "Runsas pepperoni, mozzarella ja mausteinen tomaattikastike.",
+          "descriptionEn": "Generous pepperoni, mozzarella, and spicy tomato sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepperoni pizza with melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_special",
+          "nameFi": "Herttoniemi Special",
+          "nameEn": "Herttoniemi Special",
+          "descriptionFi": "Kinkku, ananas, herkkusieni ja oliivi.",
+          "descriptionEn": "Ham, pineapple, mushroom, and olive.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hawaiian style pizza with ham and pineapple",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "kebabs",
+      "nameFi": "Kebabit",
+      "nameEn": "Kebabs",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kebab_plate",
+          "nameFi": "Kebabannos",
+          "nameEn": "Kebab Plate",
+          "descriptionFi": "Mehevää kebablihaa, salaattia, tomaattia, kurkkua ja valkosipulimajoneesia.",
+          "descriptionEn": "Juicy kebab meat, salad, tomato, cucumber, and garlic mayo.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "turkish kebab plate with salad and sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kebab_wrap",
+          "nameFi": "Kebabrulla",
+          "nameEn": "Kebab Wrap",
+          "descriptionFi": "Kebablihaa ja tuoreita kasviksia tortillaan käärittynä.",
+          "descriptionEn": "Kebab meat and fresh vegetables wrapped in a tortilla.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "doner kebab wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:21:06.600006+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

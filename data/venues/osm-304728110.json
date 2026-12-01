@@ -1,0 +1,249 @@
+{
+  "id": "osm-304728110",
+  "slug": "alepa",
+  "osmId": "node/304728110",
+  "name": "Alepa",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja suosittuja elintarvikkeita.",
+  "descriptionEn": "Fresh groceries and popular everyday essentials.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Perämiehenkatu 10",
+  "postalCode": "00150",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.158769,
+    "lng": 24.9344426
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "aleka grocery store interior",
+  "rating": 4.6,
+  "reviewCount": 230,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "24/7",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Mejeriat ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_2l",
+          "nameFi": "Maitoa 2l",
+          "nameEn": "Milk 2l",
+          "descriptionFi": "Täysmaito 2 litran pakkaus.",
+          "descriptionEn": "Full cream milk 2 liter pack.",
+          "priceCents": 289,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh milk carton 2l",
+          "imageUrl": "https://images.unsplash.com/photo-1635436338433-89747d0ca0ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBtaWxrJTIwY2FydG9uJTIwMmx8ZW58MHwwfHx8MTc5NjEzMjI5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "oat_milk_1l",
+          "nameFi": "Kaurajuoma 1l",
+          "nameEn": "Oat drink 1l",
+          "descriptionFi": "Makeutamatonta kaurajuomaa.",
+          "descriptionEn": "Unsweetened oat drink.",
+          "priceCents": 199,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1553301803-768cd4a59b9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGNhcnRvbnxlbnwwfDB8fHwxNzk2MDk0MTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_and_bread",
+      "nameFi": "Leipä ja leivonnaiset",
+      "nameEn": "Bakery & Bread",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sourdough_bread",
+          "nameFi": "Hapanjuurileipä",
+          "nameEn": "Sourdough bread",
+          "descriptionFi": "Paistettu tuore hapanjuurileipä.",
+          "descriptionEn": "Freshly baked sourdough bread.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh sourdough bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1586765501019-cbe3973ef8fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBzb3VyZG91Z2glMjBicmVhZCUyMGxvYWZ8ZW58MHwwfHx8MTc5NjEzMjI5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_pack",
+          "nameFi": "Voicroissantit (2 kpl)",
+          "nameEn": "Butter croissants (2 pcs)",
+          "descriptionFi": "Herkulliset voicroissantit.",
+          "descriptionEn": "Delicious butter croissants.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "butter croissants",
+          "imageUrl": "https://images.unsplash.com/photo-1623334044303-241021148842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YnV0dGVyJTIwY3JvaXNzYW50c3xlbnwwfDB8fHwxNzk2MTMyMjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "warming",
+              "nameFi": "Lämmitetäänkö?",
+              "nameEn": "Warm it up?",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "no",
+                  "nameFi": "Ei kiitos",
+                  "nameEn": "No thanks",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "yes",
+                  "nameFi": "Kyllä, lämmitä",
+                  "nameEn": "Yes, warm it up",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "produce_fresh",
+      "nameFi": "Hedelmät ja vihannekset",
+      "nameEn": "Fruits & Vegetables",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "banana_kg",
+          "nameFi": "Banaani (per kg)",
+          "nameEn": "Banana (per kg)",
+          "descriptionFi": "Makeita ja kypsiä banaaneja.",
+          "descriptionEn": "Sweet and ripe bananas.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh yellow bananas",
+          "imageUrl": "https://images.unsplash.com/photo-1640958900081-7b069dd23e9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjB5ZWxsb3clMjBiYW5hbmFzfGVufDB8MHx8fDE3OTYxMzIyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "ripeness",
+              "nameFi": "Kypsyysaste",
+              "nameEn": "Ripeness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "green",
+                  "nameFi": "Vihreä (ei vielä kypsä)",
+                  "nameEn": "Green (not ripe yet)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "yellow",
+                  "nameFi": "Keltainen (valmis syötäväksi)",
+                  "nameEn": "Yellow (ready to eat)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "avocado_single",
+          "nameFi": "Avokado (kpl)",
+          "nameEn": "Avocado (pc)",
+          "descriptionFi": "Yksi kypsä avokado.",
+          "descriptionEn": "One ripe avocado.",
+          "priceCents": 179,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ripe avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1519162808019-7de1683fa2ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cmlwZSUyMGF2b2NhZG98ZW58MHwwfHx8MTc5NjEzMjI5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T13:38:18.255201+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

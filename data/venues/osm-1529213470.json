@@ -1,0 +1,249 @@
+{
+  "id": "osm-1529213470",
+  "slug": "mytajaisten-kotileipomo",
+  "osmId": "node/1529213470",
+  "name": "Mytäjäisten Kotileipomo",
+  "venueType": "cafe",
+  "descriptionFi": "Mytäjäisten Kotileipomo tarjoaa herkullista kahvia, lounasta ja leivonnaisia.",
+  "descriptionEn": "Mytäjäisten Kotileipomo offers delicious coffee, lunch, and pastries.",
+  "cuisines": [
+    "Kahvi",
+    "Lounas",
+    "Leivonnaiset"
+  ],
+  "address": "Haapaniemenkatu 3",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1815183,
+    "lng": 24.9570566
+  },
+  "website": "https://www.mytajaistenkotileipomo.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy Finnish cafe interior",
+  "rating": 4.7,
+  "reviewCount": 266,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-17:30; Sa 10:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "coffee-tea",
+      "nameFi": "Kahvi & tee",
+      "nameEn": "Coffee & Tea",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "espresso",
+          "nameFi": "Espresso",
+          "nameEn": "Espresso",
+          "descriptionFi": "Klassinen vahva kahvi.",
+          "descriptionEn": "Classic strong coffee.",
+          "priceCents": 200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "espresso shot",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [
+            "V"
+          ],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "classic-coffee",
+          "nameFi": "Klassinen kahvi",
+          "nameEn": "Classic coffee",
+          "descriptionFi": "Klassinen kahvi kaakaolla.",
+          "descriptionEn": "Classic coffee with cocoa.",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [
+            "V"
+          ],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "lunch-wrap",
+          "nameFi": "Lounaswrap",
+          "nameEn": "Lunch Wrap",
+          "descriptionFi": "Täytetty wrap kana- ja vihannesten kera.",
+          "descriptionEn": "Filled wrap with chicken and vegetables.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken vegetable wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [
+            "G",
+            "L"
+          ],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 1,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": true
+                },
+                {
+                  "id": "medium",
+                  "nameFi": "Keskikokoinen",
+                  "nameEn": "Medium",
+                  "priceDeltaCents": 100,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 200,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pasta-bolognese",
+          "nameFi": "Pasta Bolognese",
+          "nameEn": "Pasta Bolognese",
+          "descriptionFi": "Perinteinen italialainen pasta.",
+          "descriptionEn": "Traditional Italian pasta.",
+          "priceCents": 850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pasta bolognese",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [
+            "G",
+            "L"
+          ],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "chocolate-cake",
+          "nameFi": "Suklaakakku",
+          "nameEn": "Chocolate Cake",
+          "descriptionFi": "Maukas suklaakakku.",
+          "descriptionEn": "Delicious chocolate cake.",
+          "priceCents": 400,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate cake slice",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [
+            "G",
+            "V"
+          ],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "water-bottle",
+          "nameFi": "Vesipullo",
+          "nameEn": "Water Bottle",
+          "descriptionFi": "Kylmä vesi.",
+          "descriptionEn": "Cold water.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "water bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [
+            "V"
+          ],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:14:25.893379+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

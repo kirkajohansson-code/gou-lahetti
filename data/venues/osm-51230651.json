@@ -1,0 +1,223 @@
+{
+  "id": "osm-51230651",
+  "slug": "herttoniemen-apteekki",
+  "osmId": "node/51230651",
+  "name": "Herttoniemen apteekki",
+  "venueType": "pharmacy",
+  "descriptionFi": "Herttoniemen apteekki tarjoaa laajan valikoiman apteekkituotteita, päivittäistavaroita ja hyvinvointituotteita kotiinkuljetuksella.",
+  "descriptionEn": "Herttoniemi Pharmacy offers a wide selection of pharmaceutical products, daily essentials, and wellness items delivered to your door.",
+  "cuisines": [],
+  "address": "Hiihtomäentie 14",
+  "postalCode": "00810",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1952818,
+    "lng": 25.0304721
+  },
+  "website": "https://www.herttoniemenapteekki.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern pharmacy interior shelves",
+  "rating": 4.6,
+  "reviewCount": 344,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-20:00; Sa 09:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_wellness",
+      "nameFi": "Hyvinvointi ja vitamiinit",
+      "nameEn": "Wellness & Vitamins",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_vit_c",
+          "nameFi": "C-vitamiini kapselit (30 kpl)",
+          "nameEn": "Vitamin C capsules (30 pcs)",
+          "descriptionFi": "Vahvistaa vastustuskykyä. Sisältää 500mg C-vitamiinia.",
+          "descriptionEn": "Boosts your immune system. Contains 500mg of Vitamin C.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vitamin c capsules bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_magnesium",
+          "nameFi": "Magnesiumtabletit (60 kpl)",
+          "nameEn": "Magnesium tablets (60 pcs)",
+          "descriptionFi": "Auttaa lihasten ja hermoston toimintaan.",
+          "descriptionEn": "Supports muscle and nervous system function.",
+          "priceCents": 1550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "magnesium supplement bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1633171029787-3a1022cfc922?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWFnbmVzaXVtJTIwc3VwcGxlbWVudCUyMGJvdHRsZXxlbnwwfDB8fHwxNzk2MTA4Nzc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_first_aid",
+      "nameFi": "Ensiapu ja haavanhoito",
+      "nameEn": "First Aid & Wound Care",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_plaster",
+          "nameFi": "Laastipaketti (erikokoiset)",
+          "nameEn": "Assorted Plasters Pack",
+          "descriptionFi": "Monipuolinen paketti erilaisia laastareita pieniin haavoihin.",
+          "descriptionEn": "Versatile pack of various plasters for minor wounds.",
+          "priceCents": 449,
+          "vatRate": 14.0,
+          "imageSearchQuery": "assorted adhesive bandages pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_standard",
+                  "nameFi": "Standard",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_disinfectant",
+          "nameFi": "Desinfiointiaine (spray)",
+          "nameEn": "Disinfectant Spray",
+          "descriptionFi": "Tehokas käsiin ja pinnoille tarkoitettu desinfiointi.",
+          "descriptionEn": "Effective disinfectant for hands and surfaces.",
+          "priceCents": 590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hand sanitizer spray bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_hygiene",
+      "nameFi": "Hygienia",
+      "nameEn": "Hygiene",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_handwash",
+          "nameFi": "Käsien desinfiointiaine (70%)",
+          "nameEn": "Hand Sanitizer (70%)",
+          "descriptionFi": "Nopeasti kuivuva ja ihoa hellävarainen.",
+          "descriptionEn": "Quick-drying and gentle on the skin.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hand sanitizer gel bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_face_mask",
+          "nameFi": "Kasvomaskit (5 kpl)",
+          "nameEn": "Face Masks (5 pcs)",
+          "descriptionFi": "Suojaavat hengitysteitä tehokkaasti.",
+          "descriptionEn": "Effectively protects the respiratory tract.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "disposable blue face masks",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:17:13.173731+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "osm-6060937277",
+  "slug": "jungle-juice-bar",
+  "osmId": "node/6060937277",
+  "name": "Jungle Juice Bar",
+  "venueType": "fast_food",
+  "descriptionFi": "Tuoreet ja raikkaat puristukset suoraan Hermannin rannalta!",
+  "descriptionEn": "Fresh and vibrant juices squeezed right from Hermanninranta!",
+  "cuisines": [
+    "juice"
+  ],
+  "address": "Hermannin rantatie 5",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1868305,
+    "lng": 24.9784264
+  },
+  "website": "https://www.junglejuicebar.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fresh fruit juice splash",
+  "rating": 4.4,
+  "reviewCount": 351,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:30-21:00; Sa 09:00-18:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_juices",
+      "nameFi": "Tuorepuristetut mehut",
+      "nameEn": "Freshly Squeezed Juices",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_green_glow",
+          "nameFi": "Green Glow",
+          "nameEn": "Green Glow",
+          "descriptionFi": "Vihreä omenan, kurkun, lehtikaalin ja limen raikas yhdistelmä.",
+          "descriptionEn": "A refreshing blend of green apple, cucumber, kale, and lime.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "green detox juice kale cucumber apple",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_tropical_sun",
+          "nameFi": "Tropical Sun",
+          "nameEn": "Tropical Sun",
+          "descriptionFi": "Aurinkoinen sekoitus mangoa, ananasta ja appelsiinia.",
+          "descriptionEn": "A sunny blend of mango, pineapple, and orange.",
+          "priceCents": 750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "tropical mango pineapple orange juice",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_berry_blast",
+          "nameFi": "Berry Blast",
+          "nameEn": "Berry Blast",
+          "descriptionFi": "Marjainen herätys: mansikka, mustikka ja vadelma.",
+          "descriptionEn": "A berry wake-up call: strawberry, blueberry, and raspberry.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mixed berry smoothie juice",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_smoothies",
+      "nameFi": "Smoothiet",
+      "nameEn": "Smoothies",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_protein_boost",
+          "nameFi": "Protein Boost",
+          "nameEn": "Protein Boost",
+          "descriptionFi": "Banaani, maapähkinävoi ja kauramaito täyttävään aamiaiseen.",
+          "descriptionEn": "Banana, peanut butter, and oat milk for a filling breakfast.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "banana peanut butter smoothie",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_acai_bowl",
+          "nameFi": "Acai Bowl",
+          "nameEn": "Acai Bowl",
+          "descriptionFi": "Acai-marjaa, granolaa ja tuoreita marjoja.",
+          "descriptionEn": "Acai berry topped with granola and fresh berries.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "acai bowl granola berries",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_add_ons",
+      "nameFi": "Lisät",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_extra_protein",
+          "nameFi": "Lisää proteiinia",
+          "nameEn": "Extra Protein",
+          "descriptionFi": "Lisää proteiinijauhetta suosikkiin smoothieeseesi.",
+          "descriptionEn": "Add protein powder to your favorite smoothie.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "protein powder scoop",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:29:46.365502+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

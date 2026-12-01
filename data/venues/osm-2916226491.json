@@ -1,0 +1,201 @@
+{
+  "id": "osm-2916226491",
+  "slug": "yemeni-restaurant",
+  "osmId": "node/2916226491",
+  "name": "Yemeni Restaurant",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja ja mausteisia jemeniläisiä makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic and spicy Yemeni flavors in the heart of Helsinki.",
+  "cuisines": [
+    "regional"
+  ],
+  "address": "Abraham Wetterin tie 6",
+  "postalCode": "00880",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.192753,
+    "lng": 25.0430923
+  },
+  "website": "https://linktr.ee/resturantyemeni",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "yemeni food platter middle eastern cuisine",
+  "rating": 4.5,
+  "reviewCount": 617,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mandi_lamb",
+          "nameFi": "Mandi-lammilla",
+          "nameEn": "Lamb Mandi",
+          "descriptionFi": "Hitaasti haudutettua lammasta, pitkulaisriisiä ja mausteista kastiketta.",
+          "descriptionEn": "Slow-cooked lamb served with long-grain basmati rice and spicy sauce.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "lamb mandi rice middle eastern",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "hasky_chicken",
+          "nameFi": "Hasky-kana",
+          "nameEn": "Hasky Chicken",
+          "descriptionFi": "Mausteinen kana-annos, joka tarjoillaan perinteisen leivän ja riisin kera.",
+          "descriptionEn": "Spicy chicken dish served with traditional bread and rice.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "roasted spicy chicken middle eastern",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "fatteh_vegetarian",
+          "nameFi": "Fatteh (Kasvis)",
+          "nameEn": "Fatteh (Vegetarian)",
+          "descriptionFi": "Kerroksittainen annos kikherneitä, rapeaa leipää ja valkosipulista jogurttia.",
+          "descriptionEn": "Layered dish of chickpeas, crispy bread, and garlic yogurt sauce.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fatteh chickpeas yogurt bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "hummus_plate",
+          "nameFi": "Hummus-lautanen",
+          "nameEn": "Hummus Plate",
+          "descriptionFi": "Samettista kikherne tahnaa, oliiviöljyä ja tuoretta pitaa.",
+          "descriptionEn": "Creamy chickpea dip with olive oil and fresh pita.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hummus with olive oil and pita",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sambusa_meat",
+          "nameFi": "Sambusa-piiraat",
+          "nameEn": "Sambusa Pastries",
+          "descriptionFi": "Rapeita täytettyjä piiraita lihalla ja mausteilla (3 kpl).",
+          "descriptionEn": "Crispy fried pastries filled with spiced meat (3 pcs).",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sambusa meat pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_bread",
+          "nameFi": "Lisäleipä",
+          "nameEn": "Extra Bread",
+          "descriptionFi": "Tuoretta jemeniläistä leipää.",
+          "descriptionEn": "Fresh Yemeni bread.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "middle eastern flatbread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:27:18.928505+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,202 @@
+{
+  "id": "osm-283309197",
+  "slug": "saba",
+  "osmId": "node/283309197",
+  "name": "Saba",
+  "venueType": "fast_food",
+  "descriptionFi": "Saba tarjoaa parhaat maut Intian mausteista ja italialaisesta pizzasta yhdessä paikassa!",
+  "descriptionEn": "Saba offers the best of Indian spices and Italian pizza in one place!",
+  "cuisines": [
+    "indian",
+    "pizza"
+  ],
+  "address": "Hämeentie 7",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1816981,
+    "lng": 24.9555196
+  },
+  "website": "http://www.ravintolasaba.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1682778418768-16081e4470a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aW5kaWFuJTIwcGl6emElMjBmdXNpb24lMjByZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc5NjEzMzYxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "indian pizza fusion restaurant interior",
+  "rating": 4.3,
+  "reviewCount": 338,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "indian_classics",
+      "nameFi": "Intialaiset klassikot",
+      "nameEn": "Indian Classics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "butter_chicken_1",
+          "nameFi": "Butter Chicken",
+          "nameEn": "Butter Chicken",
+          "descriptionFi": "Kermainen ja täyteläinen kanariisi mausteisessa kastikkeessa.",
+          "descriptionEn": "Creamy and rich chicken in a flavorful sauce served with rice.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy butter chicken with rice",
+          "imageUrl": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3JlYW15JTIwYnV0dGVyJTIwY2hpY2tlbiUyMHdpdGglMjByaWNlfGVufDB8MHx8fDE3OTYxMzM2MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "paneer_tikka_1",
+          "nameFi": "Paneer Tikka Masala",
+          "nameEn": "Paneer Tikka Masala",
+          "descriptionFi": "Paistettua paneer-juustoa tomaattisessa ja mausteisessa kastikkeessa.",
+          "descriptionEn": "Fried paneer cheese in a spicy tomato-based sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "paneer tikka masala",
+          "imageUrl": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFuZWVyJTIwdGlra2ElMjBtYXNhbGF8ZW58MHwwfHx8MTc5NjA5NzcxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "margherita_1",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen pizza mozzarellalla, tomaattikastikkeella ja basilialla.",
+          "descriptionEn": "Classic pizza with mozzarella, tomato sauce, and basil.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMG1hcmdoZXJpdGElMjBwaXp6YXxlbnwwfDB8fHwxNzk2MTE5NTcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spicy_chicken_pizza_1",
+          "nameFi": "Spicy Chicken Pizza",
+          "nameEn": "Spicy Chicken Pizza",
+          "descriptionFi": "Mausteista kanaa, sipulia ja chiliä.",
+          "descriptionEn": "Spicy chicken, onion, and chili.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "spicy chicken pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3BpY3klMjBjaGlja2VuJTIwcGl6emF8ZW58MHwwfHx8MTc5NjEzMzYxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_and_extras",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "garlic_naan_1",
+          "nameFi": "Valkosipulinaan",
+          "nameEn": "Garlic Naan",
+          "descriptionFi": "Tuoretta ja pehmeää naan-leipää valkosipulilla.",
+          "descriptionEn": "Fresh and soft naan bread with garlic.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "garlic naan bread",
+          "imageUrl": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2FybGljJTIwbmFhbiUyMGJyZWFkfGVufDB8MHx8fDE3OTYwOTc3MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "side_salad_1",
+          "nameFi": "Salaatti",
+          "nameEn": "Side Salad",
+          "descriptionFi": "Raikas vihersalaatti.",
+          "descriptionEn": "Fresh green salad.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh green salad",
+          "imageUrl": "https://images.unsplash.com/photo-1569760142069-bc6838de16c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBncmVlbiUyMHNhbGFkfGVufDB8MHx8fDE3OTYxMzM2MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:00:14.032328+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

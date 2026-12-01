@@ -1,0 +1,141 @@
+{
+  "id": "osm-315519186",
+  "slug": "ravintola-salpimienta",
+  "osmId": "node/315519186",
+  "name": "Ravintola Salpimienta",
+  "venueType": "restaurant",
+  "descriptionFi": "Salpimienta on nykyaikainen pizza- ja tapasravintola, jossa yhdistyvät italialainen perinne ja suomalaisten makujen rohkea leikki.",
+  "descriptionEn": "Salpimienta is a modern pizza and tapas restaurant that blends Italian tradition with bold Finnish flavors.",
+  "cuisines": [
+    "Pizza",
+    "Italialainen",
+    "Tapas"
+  ],
+  "address": "Agricolankatu 7",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.184836,
+    "lng": 24.9532716
+  },
+  "website": "https://www.salpimienta.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1597506892627-7a2ac4e95db1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwcGl6emElMjByZXN0YXVyYW50JTIwaW50ZXJpb3IlMjB3aXRoJTIwd29vZC1maXJlZCUyMG92ZW58ZW58MHwwfHx8MTc5NjEzMzY1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern pizza restaurant interior with wood-fired oven",
+  "rating": 4.4,
+  "reviewCount": 521,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzat",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": "Klassiset ja luovat pizzat",
+      "sortOrder": 1,
+      "items": [
+        {
+          "id": "margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen tomaatti-juusto-pizza.",
+          "descriptionEn": "Classic tomato and cheese pizza.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMG1hcmdoZXJpdGElMjBwaXp6YXxlbnwwfDB8fHwxNzk2MTE5NTcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 1,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": true
+                },
+                {
+                  "id": "medium",
+                  "nameFi": "Keskikokoinen",
+                  "nameEn": "Medium",
+                  "priceDeltaCents": 200,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 400,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:00:56.479830+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

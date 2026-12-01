@@ -1,0 +1,226 @@
+{
+  "id": "osm-668244336",
+  "slug": "brahen-apteekki",
+  "osmId": "node/668244336",
+  "name": "Brahen Apteekki",
+  "venueType": "pharmacy",
+  "descriptionFi": "Brahen Apteekki tarjoaa laajan valikoiman apteekkituotteita, hyvinvointituotteita ja päivittäistavaroita suoraan kotiisi.",
+  "descriptionEn": "Brahen Apteekki offers a wide selection of pharmacy products, wellness items, and daily essentials delivered straight to your door.",
+  "cuisines": [
+    "Pharmacy",
+    "Health & Beauty"
+  ],
+  "address": "Helsinginkatu 24",
+  "postalCode": "00510",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1863694,
+    "lng": 24.9500882
+  },
+  "website": "https://brahenapteekki.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1788487638290-b93e4e9333a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGhhcm1hY3klMjBpbnRlcmlvciUyMHNoZWx2ZXN8ZW58MHwwfHx8MTc5NjA4Nzk2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "pharmacy interior shelves",
+  "rating": 4.5,
+  "reviewCount": 594,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:30-19:00; Sa 09:00-16:00; Su off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Ennaltaehkäisy ja Vitamiinit",
+      "nameEn": "Prevention & Vitamins",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_1",
+          "nameFi": "Monivitamiini (30 kpl)",
+          "nameEn": "Multivitamin (30 pcs)",
+          "descriptionFi": "Kattava monivitamiini päivittäiseen käyttöön.",
+          "descriptionEn": "Comprehensive multivitamin for daily use.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "multivitamin bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_2",
+          "nameFi": "D-vitamiini kapselit (50 kpl)",
+          "nameEn": "Vitamin D capsules (50 pcs)",
+          "descriptionFi": "Laadukas D-vitamiini vahvistamaan vastustuskykyä.",
+          "descriptionEn": "High-quality Vitamin D to boost immunity.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vitamin d capsules",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Ihonhoito",
+      "nameEn": "Skincare",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_3",
+          "nameFi": "Kosteuttava kasvovesi",
+          "nameEn": "Moisturizing facial toner",
+          "descriptionFi": "Hellävarainen ja kosteuttava kasvovesi herkälle iholle.",
+          "descriptionEn": "Gentle and moisturizing facial toner for sensitive skin.",
+          "priceCents": 1850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "facial toner bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_4",
+          "nameFi": "Aurinkovoide SPF 50",
+          "nameEn": "Sunscreen SPF 50",
+          "descriptionFi": "Korkean suojan aurinkovoide kasvoille.",
+          "descriptionEn": "High protection sunscreen for the face.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sunscreen tube",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Ensiapu ja Hygienia",
+      "nameEn": "First Aid & Hygiene",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_5",
+          "nameFi": "Desinfiointiaine (100 ml)",
+          "nameEn": "Hand sanitizer (100 ml)",
+          "descriptionFi": "Tehokas käsidesi pienessä pakkauksessa.",
+          "descriptionEn": "Effective hand sanitizer in a compact size.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hand sanitizer spray",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_6",
+          "nameFi": "Laastaripakkaus",
+          "nameEn": "Plaster pack",
+          "descriptionFi": "Erilaisia laastareita pieniin haavoihin.",
+          "descriptionEn": "Assorted plasters for minor wounds.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "adhesive bandages pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Standard",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:07:32.098518+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

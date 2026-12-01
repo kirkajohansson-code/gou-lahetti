@@ -1,0 +1,250 @@
+{
+  "id": "osm-957080720",
+  "slug": "ravintola-kookos",
+  "osmId": "node/957080720",
+  "name": "Ravintola Kookos",
+  "venueType": "restaurant",
+  "descriptionFi": "Ravintola Kookos tarjoaa herkullista suomalaista ja kansainvälistä ruokaa kaupungin sydämessä.",
+  "descriptionEn": "Ravintola Kookos serves delicious Finnish and international cuisine in the heart of the city.",
+  "cuisines": [
+    "Suomalainen",
+    "Kansainvälinen"
+  ],
+  "address": "Haapaniemenkatu 6",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1811545,
+    "lng": 24.9588963
+  },
+  "website": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/helsinki/kookos/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy modern Finnish restaurant interior",
+  "rating": 4.9,
+  "reviewCount": 234,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 08:30-17:00; Fr 08:30-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "paaraoat",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pasta-penne",
+          "nameFi": "Penne-tomaattikastikkeella",
+          "nameEn": "Penne with Tomato Sauce",
+          "descriptionFi": "Klassinen penne-tomaattikastike, valkoinen valkosipuli ja basilika.",
+          "descriptionEn": "Classic penne with tomato sauce, garlic and basil.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "penne pasta with tomato sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pasta-penne-vegetarian",
+          "nameFi": "Penne kasvisvariantti",
+          "nameEn": "Penne Vegetarian",
+          "descriptionFi": "Penne-tomaattikastike, vihanneksia ja parmesaania.",
+          "descriptionEn": "Penne with tomato sauce, vegetables and parmesan.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "penne pasta with vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [
+            "VEG"
+          ],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lisukkeet",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "burger-juustokinkku",
+          "nameFi": "Juustokinkkuburgeri",
+          "nameEn": "Cheese and Ham Burger",
+          "descriptionFi": "Juustokinkkuburgeri tuoreella leipäviipaleella, salaatilla ja kastikkeella.",
+          "descriptionEn": "Cheese and ham burger on fresh bun with lettuce and sauce.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cheese and ham burger",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 1,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "medium",
+                  "nameFi": "Keskikokoinen",
+                  "nameEn": "Medium",
+                  "priceDeltaCents": 200,
+                  "isDefault": true
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 400,
+                  "isDefault": false
+                }
+              ]
+            },
+            {
+              "id": "toppings",
+              "nameFi": "Täytteet",
+              "nameEn": "Toppings",
+              "minSelect": 0,
+              "maxSelect": 3,
+              "options": [
+                {
+                  "id": "bacon",
+                  "nameFi": "Bacon",
+                  "nameEn": "Bacon",
+                  "priceDeltaCents": 100,
+                  "isDefault": false
+                },
+                {
+                  "id": "avocado",
+                  "nameFi": "Avokado",
+                  "nameEn": "Avocado",
+                  "priceDeltaCents": 100,
+                  "isDefault": false
+                },
+                {
+                  "id": "jalapeno",
+                  "nameFi": "Jalapeno",
+                  "nameEn": "Jalapeno",
+                  "priceDeltaCents": 100,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jalkiruoat",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cake-caramel",
+          "nameFi": "Karamellikakku",
+          "nameEn": "Caramel Cake",
+          "descriptionFi": "Kermakastikkeen ja karamellin täytteinen kakku.",
+          "descriptionEn": "Creamy caramel-filled cake.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "caramel cake",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cake-vanilja",
+          "nameFi": "Vaniljakakku",
+          "nameEn": "Vanilla Cake",
+          "descriptionFi": "Klassinen vaniljakakku tuoreella kermalla.",
+          "descriptionEn": "Classic vanilla cake with fresh cream.",
+          "priceCents": 1040,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vanilla cake",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:09:59.349417+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

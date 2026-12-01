@@ -194,8 +194,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-11-30T23:42:12.459559+00:00",
-  "woltStatus": "wolt_only",
+  "woltStatus": "not_on_wolt",
   "woltCheckMethod": "website_check",
-  "woltUrl": "https://wolt.com/fi/fin/helsinki/restaurant/zen-sushi-hki",
+  "woltUrl": null,
   "hasOwnOrdering": false
 }

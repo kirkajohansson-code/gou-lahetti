@@ -1,0 +1,201 @@
+{
+  "id": "osm-875845806",
+  "slug": "satama-bar-bistro",
+  "osmId": "node/875845806",
+  "name": "Satama Bar & Bistro",
+  "venueType": "restaurant",
+  "descriptionFi": "Satama Bar & Bistro tarjoaa parhaat välimerelliset maut Helsingin sydämessä. Nauti tuoreista raaka-aineista ja rennosta tunnelmasta.",
+  "descriptionEn": "Satama Bar & Bistro offers the best Mediterranean flavors in the heart of Helsinki. Enjoy fresh ingredients and a relaxed atmosphere.",
+  "cuisines": [
+    "mediterranean"
+  ],
+  "address": "Hitsaajankatu 22",
+  "postalCode": "00810",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1928337,
+    "lng": 25.0341625
+  },
+  "website": "https://www.satamabar.com/herttoniemi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern mediterranean restaurant interior bar",
+  "rating": 4.5,
+  "reviewCount": 623,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "starter_1",
+          "nameFi": "Hummus & Pita",
+          "nameEn": "Hummus & Pita",
+          "descriptionFi": "Täyteläistä kikhernehummusta, oliiviöljyä ja rapeaa pitaleipää.",
+          "descriptionEn": "Creamy chickpea hummus, olive oil, and crispy pita bread.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hummus with pita bread and olive oil",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "starter_2",
+          "nameFi": "Halloumi-juusto",
+          "nameEn": "Grilled Halloumi",
+          "descriptionFi": "Paistettua halloumi-juustoa, yrttiöljyä ja grillattuja kasviksia.",
+          "descriptionEn": "Grilled halloumi cheese, herb oil, and roasted vegetables.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled halloumi cheese with vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "main_1",
+          "nameFi": "Kreikkalainen Salaatti & Grillattu Kana",
+          "nameEn": "Greek Salad & Grilled Chicken",
+          "descriptionFi": "Tuoretta kreikkalaista salaattia, fetaa ja mehevää grillattua kanaa.",
+          "descriptionEn": "Fresh Greek salad, feta cheese, and juicy grilled chicken.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek salad with grilled chicken breast",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "main_2",
+          "nameFi": "Merellinen Pasta",
+          "nameEn": "Seafood Pasta",
+          "descriptionFi": "Pastaa, katkarapuja, simpukoita ja valkosipulista tomaattikastiketta.",
+          "descriptionEn": "Pasta with prawns, mussels, and garlic tomato sauce.",
+          "priceCents": 2250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "seafood pasta with prawns and mussels",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "main_3",
+          "nameFi": "Lamb Kofta",
+          "nameEn": "Lamb Kofta",
+          "descriptionFi": "Maustettuja lammasta, riisiä, salaattia ja tzatzikia.",
+          "descriptionEn": "Spiced lamb meatballs, rice, salad, and tzatziki.",
+          "priceCents": 1950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "lamb kofta with rice and tzatziki",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisät",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_1",
+          "nameFi": "Extra Feta",
+          "nameEn": "Extra Feta",
+          "descriptionFi": "Lisää fetaa salaattiisi.",
+          "descriptionEn": "Extra feta cheese for your salad.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "feta cheese cubes",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:23:57.590846+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}
