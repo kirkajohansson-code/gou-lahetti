@@ -2,7 +2,7 @@
 
 import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { Clock, Star, Truck } from "lucide-react";
+import { Star, Truck } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import {
   fetchVenues,
@@ -70,15 +70,13 @@ function getBrandStyle(venue: Venue): BrandLogoStyle {
   return { match: "", bg: "bg-[#003da5]", text: "text-white", shortLabel: initials || "G" };
 }
 
-type SortOption = "popular" | "fastest" | "cheapest" | "rating";
-
-function VenueCard({ venue }: { venue: Venue }) {
+function DiscoveryCard({ venue }: { venue: Venue }) {
   return (
     <Link
       href={`/venue/${venue.slug}`}
       className="group overflow-hidden rounded-2xl border border-gray-200/70 bg-white shadow-xs transition hover:-translate-y-0.5 hover:shadow-md"
     >
-      <div className="relative aspect-[16/9] w-full overflow-hidden bg-gray-100">
+      <div className="relative aspect-[16/10] w-full overflow-hidden bg-gray-100">
         {venue.coverImageUrl && (
           <img
             src={venue.coverImageUrl}
@@ -87,9 +85,11 @@ function VenueCard({ venue }: { venue: Venue }) {
             className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
           />
         )}
-        <div className="absolute right-2.5 top-2.5 rounded-lg bg-white/95 px-2 py-0.5 text-[11px] font-bold text-gray-900 shadow-xs">
-          {venue.estimatedDeliveryMin}–{venue.estimatedDeliveryMax} min
-        </div>
+        {venue.deliveryFeeCents === 0 && (
+          <span className="absolute left-2.5 top-2.5 rounded-full bg-[#ffd100] px-2.5 py-0.5 text-[11px] font-extrabold text-[#002b75] shadow-xs">
+            0 € kuljetusmaksu
+          </span>
+        )}
       </div>
 
       <div className="p-3.5">
@@ -99,27 +99,62 @@ function VenueCard({ venue }: { venue: Venue }) {
               {venue.name}
             </h3>
             <p className="mt-0.5 truncate text-xs text-gray-500">
-              {venue.cuisines.slice(0, 2).join(" • ")} • {venue.city}
+              {venue.descriptionFi}
             </p>
           </div>
-          <div className="flex shrink-0 items-center gap-0.5 rounded-md bg-gray-100 px-1.5 py-0.5 text-xs font-bold text-gray-800">
-            <Star className="h-3 w-3 fill-amber-400 text-amber-400" />
-            <span>{venue.rating.toFixed(1)}</span>
-          </div>
+          <span className="shrink-0 rounded-lg bg-[#e8f0fe] px-2 py-1 text-center text-[11px] font-extrabold leading-tight text-[#003da5]">
+            {venue.estimatedDeliveryMin}–{venue.estimatedDeliveryMax}
+            <br />
+            min
+          </span>
         </div>
 
-        <div className="mt-2.5 flex items-center justify-between border-t border-gray-100 pt-2 text-xs text-gray-500">
+        <div className="mt-2.5 flex items-center gap-2 border-t border-gray-100 pt-2 text-xs text-gray-500">
           <span className="flex items-center gap-1 font-semibold text-gray-700">
             <Truck className="h-3.5 w-3.5 text-[#003da5]" />
             {venue.deliveryFeeCents === 0 ? "0,00 €" : formatEur(venue.deliveryFeeCents)}
           </span>
-          <span className="flex items-center gap-1 text-[11px]">
-            <Clock className="h-3 w-3" />
-            {"€".repeat(venue.priceRange)}
+          <span>•</span>
+          <span>{"€".repeat(venue.priceRange)}</span>
+          <span>•</span>
+          <span className="inline-flex items-center gap-0.5 font-semibold text-gray-700">
+            <Star className="h-3 w-3 fill-amber-400 text-amber-400" />
+            {venue.rating.toFixed(1)}
           </span>
         </div>
       </div>
     </Link>
+  );
+}
+
+function SectionRow({
+  title,
+  venues,
+  onSeeAll,
+}: {
+  title: string;
+  venues: Venue[];
+  onSeeAll: () => void;
+}) {
+  if (venues.length === 0) return null;
+  return (
+    <section className="mb-10">
+      <div className="mb-4 flex items-center justify-between">
+        <h2 className="text-xl font-extrabold text-gray-900">{title}</h2>
+        <button
+          type="button"
+          onClick={onSeeAll}
+          className="text-xs font-extrabold text-[#003da5] hover:underline"
+        >
+          Kaikki →
+        </button>
+      </div>
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        {venues.slice(0, 4).map((v) => (
+          <DiscoveryCard key={v.id} venue={v} />
+        ))}
+      </div>
+    </section>
   );
 }
 
@@ -130,7 +165,7 @@ export default function HomePage() {
   const [selectedDistrict, setSelectedDistrict] = useState<string>("Kaikki");
   const [selectedType, setSelectedType] = useState<"all" | VenueType>("all");
   const [onlyFreeDelivery, setOnlyFreeDelivery] = useState(false);
-  const [sortBy, setSortBy] = useState<SortOption>("popular");
+  const [showAllMode, setShowAllMode] = useState(false);
   const [visibleCount, setVisibleCount] = useState(24);
 
   useEffect(() => {
@@ -139,38 +174,37 @@ export default function HomePage() {
     });
   }, []);
 
+  const cityVenues = useMemo(() => {
+    return venues.filter((v) => {
+      if (selectedCity !== "Kaikki" && v.city !== selectedCity) return false;
+      if (
+        selectedCity === "Helsinki" &&
+        selectedDistrict !== "Kaikki" &&
+        getHelsinkiDistrict(v) !== selectedDistrict
+      ) {
+        return false;
+      }
+      return true;
+    });
+  }, [venues, selectedCity, selectedDistrict]);
+
   const filtered = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
-    return venues
-      .filter((v) => {
-        if (selectedCity !== "Kaikki" && v.city !== selectedCity) return false;
-        if (
-          selectedCity === "Helsinki" &&
-          selectedDistrict !== "Kaikki" &&
-          getHelsinkiDistrict(v) !== selectedDistrict
-        ) {
-          return false;
-        }
-        if (selectedType !== "all" && v.venueType !== selectedType) return false;
-        if (onlyFreeDelivery && v.deliveryFeeCents !== 0) return false;
-        if (!q) return true;
-        return (
-          v.name.toLowerCase().includes(q) ||
-          v.address.toLowerCase().includes(q) ||
-          v.cuisines.some((c) => c.toLowerCase().includes(q))
-        );
-      })
-      .sort((a, b) => {
-        if (sortBy === "fastest") return a.estimatedDeliveryMin - b.estimatedDeliveryMin;
-        if (sortBy === "cheapest") return a.deliveryFeeCents - b.deliveryFeeCents;
-        if (sortBy === "rating") return b.rating - a.rating;
-        return b.reviewCount - a.reviewCount;
-      });
-  }, [venues, searchQuery, selectedCity, selectedDistrict, selectedType, onlyFreeDelivery, sortBy]);
+    return cityVenues.filter((v) => {
+      if (selectedType !== "all" && v.venueType !== selectedType) return false;
+      if (onlyFreeDelivery && v.deliveryFeeCents !== 0) return false;
+      if (!q) return true;
+      return (
+        v.name.toLowerCase().includes(q) ||
+        v.address.toLowerCase().includes(q) ||
+        v.cuisines.some((c) => c.toLowerCase().includes(q))
+      );
+    });
+  }, [cityVenues, searchQuery, selectedType, onlyFreeDelivery]);
 
   const featuredBrands = useMemo(
     () =>
-      venues
+      cityVenues
         .filter((v) => BRAND_LOGOS.some((b) => v.name.toLowerCase().includes(b.match)))
         .filter(
           (v, idx, arr) =>
@@ -179,92 +213,123 @@ export default function HomePage() {
             ) === idx
         )
         .slice(0, 8),
-    [venues]
+    [cityVenues]
   );
 
-  const fastestVenues = useMemo(
+  const freeDeliveryRow = useMemo(
+    () => cityVenues.filter((v) => v.deliveryFeeCents === 0).slice(0, 4),
+    [cityVenues]
+  );
+
+  const fastestRow = useMemo(
     () =>
-      [...filtered]
+      [...cityVenues]
         .sort((a, b) => a.estimatedDeliveryMin - b.estimatedDeliveryMin)
         .slice(0, 4),
-    [filtered]
+    [cityVenues]
   );
 
-  const isFiltering = Boolean(
-    searchQuery || selectedType !== "all" || onlyFreeDelivery || selectedCity !== "Kaikki"
+  const burgerRow = useMemo(
+    () =>
+      cityVenues
+        .filter(
+          (v) =>
+            v.venueType === "fast_food" ||
+            v.name.toLowerCase().includes("burger") ||
+            v.cuisines.some((c) => c.toLowerCase().includes("burger"))
+        )
+        .slice(0, 4),
+    [cityVenues]
+  );
+
+  const topRatedRow = useMemo(
+    () => [...cityVenues].sort((a, b) => b.rating - a.rating).slice(0, 4),
+    [cityVenues]
+  );
+
+  const groceryRow = useMemo(
+    () => cityVenues.filter((v) => v.venueType === "grocery").slice(0, 4),
+    [cityVenues]
+  );
+
+  const isFilteredView = Boolean(
+    showAllMode || searchQuery || selectedType !== "all" || onlyFreeDelivery
   );
 
   return (
     <div className="min-h-screen bg-white">
       <Navbar searchQuery={searchQuery} onSearchChange={setSearchQuery} />
 
-      <main className="mx-auto max-w-7xl px-4 py-6 sm:px-6">
-        {/* Clean, airy Banana Yellow Promo Hero */}
-        <section className="mb-8 rounded-3xl border-2 border-[#ffd100] bg-gradient-to-r from-[#fff9db] via-[#fff3b0] to-[#ffd100] p-6 sm:p-8">
-          <div className="flex flex-wrap items-center justify-between gap-4">
-            <div>
-              <h1 className="text-3xl font-black tracking-tight text-[#002b75] sm:text-4xl">
-                Ruokaa ja kauppaostokset kotiovellesi
-              </h1>
-              <p className="mt-1.5 text-sm font-semibold text-[#002b75]/80">
-                Valitse kaupunki ja tilaa suosikeistasi 0 € aloituskuljetuksella.
-              </p>
-            </div>
-            <div className="flex flex-wrap gap-1.5">
-              {CITIES.map((city) => (
-                <button
-                  key={city}
-                  type="button"
-                  onClick={() => {
-                    setSelectedCity(city);
-                    setSelectedDistrict("Kaikki");
-                    setVisibleCount(24);
-                  }}
-                  className={`rounded-full px-3.5 py-1.5 text-xs font-extrabold transition ${
-                    selectedCity === city
-                      ? "bg-[#003da5] text-white shadow-xs"
-                      : "bg-white/80 text-[#002b75] hover:bg-white"
-                  }`}
-                >
-                  {city}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          {selectedCity === "Helsinki" && (
-            <div className="mt-4 flex flex-wrap gap-1.5 border-t border-[#002b75]/10 pt-3">
+      <main className="mx-auto max-w-7xl px-4 py-5 sm:px-6">
+        {/* Compact City + District bar */}
+        <div className="mb-5 flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-1.5">
+            {CITIES.map((city) => (
               <button
+                key={city}
                 type="button"
-                onClick={() => setSelectedDistrict("Kaikki")}
-                className={`rounded-full px-3 py-1 text-[11px] font-bold transition ${
-                  selectedDistrict === "Kaikki"
-                    ? "bg-[#003da5] text-white"
-                    : "bg-white/75 text-[#002b75] hover:bg-white"
+                onClick={() => {
+                  setSelectedCity(city);
+                  setSelectedDistrict("Kaikki");
+                }}
+                className={`rounded-full px-3.5 py-1 text-xs font-extrabold transition ${
+                  selectedCity === city
+                    ? "bg-[#ffd100] text-[#002b75] shadow-xs"
+                    : "bg-gray-100 text-gray-700 hover:bg-gray-200"
                 }`}
               >
-                Kaikki kaupunginosat
+                {city}
               </button>
-              {HELSINKI_DISTRICTS.map((d) => (
-                <button
-                  key={d}
-                  type="button"
-                  onClick={() => setSelectedDistrict(d)}
-                  className={`rounded-full px-3 py-1 text-[11px] font-bold transition ${
-                    selectedDistrict === d
-                      ? "bg-[#003da5] text-white"
-                      : "bg-white/75 text-[#002b75] hover:bg-white"
-                  }`}
-                >
-                  {d}
-                </button>
-              ))}
-            </div>
+            ))}
+          </div>
+          {isFilteredView && (
+            <button
+              type="button"
+              onClick={() => {
+                setSearchQuery("");
+                setSelectedType("all");
+                setOnlyFreeDelivery(false);
+                setShowAllMode(false);
+              }}
+              className="text-xs font-extrabold text-[#003da5] hover:underline"
+            >
+              ← Takaisin etusivulle
+            </button>
           )}
-        </section>
+        </div>
 
-        {/* Clean 14-icon vertical strip */}
-        <section className="mb-10 grid grid-cols-4 gap-2.5 pt-1 sm:grid-cols-7 lg:grid-cols-14">
+        {selectedCity === "Helsinki" && (
+          <div className="mb-5 flex flex-wrap gap-1.5">
+            <button
+              type="button"
+              onClick={() => setSelectedDistrict("Kaikki")}
+              className={`rounded-full border px-3 py-1 text-[11px] font-bold transition ${
+                selectedDistrict === "Kaikki"
+                  ? "border-[#003da5] bg-[#e8f0fe] text-[#003da5]"
+                  : "border-gray-200 bg-white text-gray-600 hover:bg-gray-50"
+              }`}
+            >
+              Kaikki kaupunginosat
+            </button>
+            {HELSINKI_DISTRICTS.map((d) => (
+              <button
+                key={d}
+                type="button"
+                onClick={() => setSelectedDistrict(d)}
+                className={`rounded-full border px-3 py-1 text-[11px] font-bold transition ${
+                  selectedDistrict === d
+                    ? "border-[#003da5] bg-[#e8f0fe] text-[#003da5]"
+                    : "border-gray-200 bg-white text-gray-600 hover:bg-gray-50"
+                }`}
+              >
+                {d}
+              </button>
+            ))}
+          </div>
+        )}
+
+        {/* 14 Vertical Category Icon Tiles */}
+        <section className="mb-8 grid grid-cols-4 gap-2.5 pt-1 sm:grid-cols-7 lg:grid-cols-14">
           {VENUE_TYPE_TABS.map((tab) => {
             const active = selectedType === tab.id;
             return (
@@ -273,6 +338,7 @@ export default function HomePage() {
                 type="button"
                 onClick={() => {
                   setSelectedType(tab.id);
+                  setShowAllMode(tab.id !== "all");
                   setVisibleCount(24);
                 }}
                 className="group flex flex-col items-center gap-1.5 text-center"
@@ -296,14 +362,87 @@ export default function HomePage() {
           })}
         </section>
 
-        {/* Curated rows when not actively searching */}
-        {!isFiltering && (
+        {!isFilteredView ? (
           <>
+            {/* 2 Big Visual Hero Cards */}
+            <section className="mb-10 grid grid-cols-1 gap-5 md:grid-cols-2">
+              <button
+                type="button"
+                onClick={() => {
+                  setOnlyFreeDelivery(true);
+                  setShowAllMode(true);
+                }}
+                className="group relative flex h-64 flex-col justify-end overflow-hidden rounded-3xl bg-gradient-to-br from-[#003da5] via-[#002b75] to-[#0a1931] p-7 text-left text-white shadow-sm transition hover:shadow-lg"
+              >
+                <span className="mb-2 inline-block w-fit rounded-full bg-[#ffd100] px-3 py-1 text-xs font-black text-[#002b75]">
+                  0 € KULJETUS
+                </span>
+                <h1 className="text-3xl font-black tracking-tight">
+                  Kaupungin parhaat annokset
+                </h1>
+                <p className="mt-1 text-sm text-white/85">
+                  Reilu 5 % komissio ravintoloille — samat hinnat kuin paikan päältä.
+                </p>
+              </button>
+
+              {topRatedRow[0] && (
+                <Link
+                  href={`/venue/${topRatedRow[0].slug}`}
+                  className="group relative flex h-64 flex-col justify-end overflow-hidden rounded-3xl bg-gray-900 p-7 text-white shadow-sm transition hover:shadow-lg"
+                >
+                  {topRatedRow[0].coverImageUrl && (
+                    <img
+                      src={topRatedRow[0].coverImageUrl}
+                      alt={topRatedRow[0].name}
+                      className="absolute inset-0 h-full w-full object-cover opacity-75 transition duration-500 group-hover:scale-105"
+                    />
+                  )}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
+                  <div className="relative">
+                    <span className="text-[11px] font-extrabold uppercase tracking-widest text-[#ffd100]">
+                      SUOSITTELEMME
+                    </span>
+                    <h2 className="mt-1 text-3xl font-black tracking-tight">
+                      {topRatedRow[0].name}
+                    </h2>
+                    <p className="mt-1 line-clamp-1 text-sm text-white/90">
+                      {topRatedRow[0].descriptionFi}
+                    </p>
+                  </div>
+                </Link>
+              )}
+            </section>
+
+            <SectionRow
+              title="Tarjouksia lähelläsi"
+              venues={freeDeliveryRow}
+              onSeeAll={() => {
+                setOnlyFreeDelivery(true);
+                setShowAllMode(true);
+              }}
+            />
+
+            <SectionRow
+              title="Nopein kuljetus"
+              venues={fastestRow}
+              onSeeAll={() => setShowAllMode(true)}
+            />
+
+            {/* Suositut ravintolat - Brand Logo Strip */}
             {featuredBrands.length > 0 && (
               <section className="mb-10">
-                <h2 className="mb-4 text-xl font-extrabold text-gray-900">
-                  Suositut ravintolat
-                </h2>
+                <div className="mb-4 flex items-center justify-between">
+                  <h2 className="text-xl font-extrabold text-gray-900">
+                    Suositut ravintolat
+                  </h2>
+                  <button
+                    type="button"
+                    onClick={() => setShowAllMode(true)}
+                    className="text-xs font-extrabold text-[#003da5] hover:underline"
+                  >
+                    Katso kaikki →
+                  </button>
+                </div>
                 <div className="no-scrollbar flex gap-4 overflow-x-auto pb-2">
                   {featuredBrands.map((venue) => {
                     const brand = getBrandStyle(venue);
@@ -311,7 +450,7 @@ export default function HomePage() {
                       <Link
                         key={venue.id}
                         href={`/venue/${venue.slug}`}
-                        className="group flex w-40 shrink-0 flex-col overflow-hidden rounded-2xl border border-gray-200/70 bg-white shadow-xs transition hover:-translate-y-0.5 hover:shadow-md"
+                        className="group flex w-44 shrink-0 flex-col overflow-hidden rounded-2xl border border-gray-200/70 bg-white shadow-xs transition hover:-translate-y-0.5 hover:shadow-md"
                       >
                         <div
                           className={`flex h-36 w-full items-center justify-center p-4 ${brand.bg} ${brand.text}`}
@@ -326,7 +465,7 @@ export default function HomePage() {
                             <span className="text-3xl font-black">{brand.shortLabel}</span>
                           )}
                         </div>
-                        <div className="truncate bg-white px-3 py-2.5 text-xs font-bold text-gray-900">
+                        <div className="truncate bg-white px-3.5 py-2.5 text-xs font-bold text-gray-900">
                           {venue.name}
                         </div>
                       </Link>
@@ -336,32 +475,101 @@ export default function HomePage() {
               </section>
             )}
 
-            {fastestVenues.length > 0 && (
-              <section className="mb-10">
-                <h2 className="mb-4 text-xl font-extrabold text-gray-900">
-                  Nopein toimitus lähelläsi
-                </h2>
-                <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-                  {fastestVenues.map((v) => (
-                    <VenueCard key={v.id} venue={v} />
-                  ))}
+            {/* Soft Banana Yellow Highlight Strip: Esittelyssä Goussa */}
+            <section className="mb-10 rounded-3xl bg-[#fff9db] p-6">
+              <div className="mb-4 flex items-center justify-between">
+                <div>
+                  <h2 className="text-xl font-extrabold text-[#002b75]">
+                    Esittelyssä Goussa
+                  </h2>
+                  <p className="text-xs font-semibold text-[#002b75]/70">
+                    Paikallisia suosikkeja suoraan lähelläsi
+                  </p>
                 </div>
-              </section>
-            )}
+                <button
+                  type="button"
+                  onClick={() => setShowAllMode(true)}
+                  className="text-xs font-extrabold text-[#003da5] hover:underline"
+                >
+                  Kaikki →
+                </button>
+              </div>
+              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                {topRatedRow.map((v) => (
+                  <DiscoveryCard key={v.id} venue={v} />
+                ))}
+              </div>
+            </section>
+
+            <SectionRow
+              title="Burgerifaneille"
+              venues={burgerRow}
+              onSeeAll={() => {
+                setSelectedType("fast_food");
+                setShowAllMode(true);
+              }}
+            />
+
+            <SectionRow
+              title="Parhaat ruokakaupat"
+              venues={groceryRow}
+              onSeeAll={() => {
+                setSelectedType("grocery");
+                setShowAllMode(true);
+              }}
+            />
+
+            {/* Gou pähkinänkuoressa - 3 Editorial Cards */}
+            <section className="mb-6">
+              <h2 className="mb-4 text-xl font-extrabold text-gray-900">
+                Gou pähkinänkuoressa
+              </h2>
+              <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
+                {[
+                  {
+                    tag: "REILU MALLI",
+                    title: "Vain 5 % komissio ravintoloille",
+                    desc: "Tuemme paikallisia yrittäjiä ja pidämme hinnat reiluina.",
+                    href: "/info/reilu-malli",
+                    bg: "from-[#003da5] to-[#002b75]",
+                  },
+                  {
+                    tag: "LÄHETEILLE",
+                    title: "Vapaus ajaa omassa tahdissa",
+                    desc: "Näet palkkion ja osoitteen aina ennen keikan hyväksyntää.",
+                    href: "/couriers",
+                    bg: "from-[#0a1931] to-[#1e3a5f]",
+                  },
+                  {
+                    tag: "YRITYKSILLE",
+                    title: "Gou Yrityksille & lounasedut",
+                    desc: "Tilaa kokoustarjoilut ja lounaat yhdelle kuukausilaskulle.",
+                    href: "/info/gou-yrityksille",
+                    bg: "from-[#0052cc] to-[#003da5]",
+                  },
+                ].map((card) => (
+                  <Link
+                    key={card.title}
+                    href={card.href}
+                    className={`flex h-44 flex-col justify-end rounded-3xl bg-gradient-to-br ${card.bg} p-6 text-white shadow-xs transition hover:-translate-y-0.5 hover:shadow-md`}
+                  >
+                    <span className="text-[10px] font-extrabold uppercase tracking-widest text-[#ffd100]">
+                      {card.tag}
+                    </span>
+                    <h3 className="mt-1 text-xl font-extrabold">{card.title}</h3>
+                    <p className="mt-1 text-xs text-white/85">{card.desc}</p>
+                  </Link>
+                ))}
+              </div>
+            </section>
           </>
-        )}
-
-        {/* Minimal filter bar + paginated venue grid */}
-        <section>
-          <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
-            <h2 className="text-xl font-extrabold text-gray-900">
-              {selectedCity === "Kaikki" ? "Kaikki toimipaikat" : selectedCity}{" "}
-              <span className="text-sm font-semibold text-gray-400">
-                ({filtered.length})
-              </span>
-            </h2>
-
-            <div className="flex flex-wrap items-center gap-2">
+        ) : (
+          /* Filtered Grid View (only shown when searching or clicking a category / "Kaikki") */
+          <section>
+            <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
+              <h2 className="text-2xl font-extrabold text-gray-900">
+                {filtered.length} toimipaikkaa
+              </h2>
               <button
                 type="button"
                 onClick={() => setOnlyFreeDelivery((v) => !v)}
@@ -373,57 +581,27 @@ export default function HomePage() {
               >
                 0 € kuljetus
               </button>
-              <select
-                value={sortBy}
-                onChange={(e) => setSortBy(e.target.value as SortOption)}
-                className="rounded-full border border-gray-200 bg-white px-3.5 py-1.5 text-xs font-bold text-gray-700 focus:border-[#003da5] focus:outline-none"
-              >
-                <option value="popular">Suosituimmat</option>
-                <option value="fastest">Nopein toimitus</option>
-                <option value="cheapest">Edullisin kuljetus</option>
-                <option value="rating">Paras arvosana</option>
-              </select>
             </div>
-          </div>
 
-          {filtered.length === 0 ? (
-            <div className="rounded-2xl border border-dashed border-gray-300 py-14 text-center text-gray-500">
-              <p className="font-bold text-gray-700">Ei hakutuloksia</p>
-              <button
-                type="button"
-                onClick={() => {
-                  setSearchQuery("");
-                  setSelectedType("all");
-                  setSelectedCity("Kaikki");
-                  setOnlyFreeDelivery(false);
-                }}
-                className="mt-3 rounded-full bg-[#003da5] px-4 py-1.5 text-xs font-bold text-white"
-              >
-                Tyhjennä suodattimet
-              </button>
+            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {filtered.slice(0, visibleCount).map((venue) => (
+                <DiscoveryCard key={venue.id} venue={venue} />
+              ))}
             </div>
-          ) : (
-            <>
-              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-                {filtered.slice(0, visibleCount).map((venue) => (
-                  <VenueCard key={venue.id} venue={venue} />
-                ))}
+
+            {visibleCount < filtered.length && (
+              <div className="mt-8 text-center">
+                <button
+                  type="button"
+                  onClick={() => setVisibleCount((c) => c + 24)}
+                  className="rounded-full border-2 border-[#003da5] bg-white px-6 py-2.5 text-sm font-extrabold text-[#003da5] transition hover:bg-[#003da5] hover:text-white"
+                >
+                  Näytä lisää ({filtered.length - visibleCount} jäljellä)
+                </button>
               </div>
-
-              {visibleCount < filtered.length && (
-                <div className="mt-8 text-center">
-                  <button
-                    type="button"
-                    onClick={() => setVisibleCount((c) => c + 24)}
-                    className="rounded-full border-2 border-[#003da5] bg-white px-6 py-2.5 text-sm font-extrabold text-[#003da5] transition hover:bg-[#003da5] hover:text-white"
-                  >
-                    Näytä lisää toimipaikkoja ({filtered.length - visibleCount} jäljellä)
-                  </button>
-                </div>
-              )}
-            </>
-          )}
-        </section>
+            )}
+          </section>
+        )}
       </main>
     </div>
   );
