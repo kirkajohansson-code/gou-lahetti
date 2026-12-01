@@ -1,0 +1,201 @@
+{
+  "id": "osm-3217030314",
+  "slug": "art-ice-cream-turku",
+  "osmId": "node/3217030314",
+  "name": "Art & Ice Cream",
+  "venueType": "cafe",
+  "descriptionFi": "Art & Ice Cream on tunnelmallinen kahvila Turun sydämessä, joka yhdistää taiteellisen tunnelman ja herkulliset jäätelöt sekä kahvijuomat.",
+  "descriptionEn": "Art & Ice Cream is a charming cafe in the heart of Turku, combining an artistic atmosphere with delicious ice creams and coffee specialties.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4531809,
+    "lng": 22.2855651
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "aesthetic cafe interior with ice cream and coffee",
+  "rating": 4.6,
+  "reviewCount": 349,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "ice_cream_bowls",
+      "nameFi": "Jäätelöannokset",
+      "nameEn": "Ice Cream Bowls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Klassinen kolmen pallon annos",
+          "nameEn": "Classic Three-Scoop Bowl",
+          "descriptionFi": "Kolme täyteläistä palloa suosikkijäätelöitäsi.",
+          "descriptionEn": "Three generous scoops of your favorite ice cream flavors.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "three scoops of colorful ice cream in a bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Artisti-erikoisannos",
+          "nameEn": "Artist's Special Bowl",
+          "descriptionFi": "Kaksi palloa jäätelöä, kastike ja koristeet.",
+          "descriptionEn": "Two scoops of ice cream, sauce, and toppings.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet ice cream sundae with chocolate sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "coffee_drinks",
+      "nameFi": "Kahvi ja Juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Pehmeä ja kermainen maitokahvi.",
+          "descriptionEn": "Smooth and creamy milk coffee.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Cappuccino",
+          "nameEn": "Cappuccino",
+          "descriptionFi": "Perinteinen italialainen kahvi vaahdolla.",
+          "descriptionEn": "Traditional Italian coffee with milk foam.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino with foam",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pastries",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Koristeltu Croissant",
+          "nameEn": "Decorated Croissant",
+          "descriptionFi": "Rapea ja voinen croissant.",
+          "descriptionEn": "Flaky and buttery croissant.",
+          "priceCents": 540,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh golden croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Päivän leivonnainen",
+          "nameEn": "Pastry of the Day",
+          "descriptionFi": "Tarkista saatavuus tiskiltä.",
+          "descriptionEn": "Check availability at the counter.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "assorted pastries",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:07:50.396396+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

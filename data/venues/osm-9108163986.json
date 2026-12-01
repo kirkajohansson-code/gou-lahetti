@@ -1,0 +1,225 @@
+{
+  "id": "osm-9108163986",
+  "slug": "takkitalo-hilden-tampere",
+  "osmId": "node/9108163986",
+  "name": "Takkitalo Hildén",
+  "venueType": "fashion",
+  "descriptionFi": "Takkitalo Hildén on tyylikäs vaateliike, joka tarjoaa laadukkaita asusteita ja ajatonta muotia.",
+  "descriptionEn": "Takkitalo Hildén is a stylish fashion boutique offering high-quality accessories and timeless fashion.",
+  "cuisines": [
+    "Fashion & Accessories"
+  ],
+  "address": "Hämeenkatu 29",
+  "postalCode": "33200",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4971127,
+    "lng": 23.7547173
+  },
+  "website": "https://hilden.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "boutique storefront aesthetic",
+  "rating": 4.2,
+  "reviewCount": 114,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:30-17:30; Sa 09:00-14:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Käsintehty villahuivi",
+          "nameEn": "Handmade Wool Scarf",
+          "descriptionFi": "Pehmeä ja lämmin laadukas villahuivi talven varalle.",
+          "descriptionEn": "A soft and warm high-quality wool scarf for the winter.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "premium wool scarf beige",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Nahkaiset käsineet",
+          "nameEn": "Leather Gloves",
+          "descriptionFi": "Tyylikkäät ja kestävä nahkaiset käsineet.",
+          "descriptionEn": "Stylish and durable leather gloves.",
+          "priceCents": 6900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic leather gloves brown",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Pipo (Merinovilla)",
+          "nameEn": "Beanie (Merino Wool)",
+          "descriptionFi": "Klassinen merinovillapipo eri väreissä.",
+          "descriptionEn": "Classic merino wool beanie available in different colors.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "merino wool beanie grey",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Laukut",
+      "nameEn": "Bags",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Nahkainen olkalaukku",
+          "nameEn": "Leather Shoulder Bag",
+          "descriptionFi": "Klassinen ja monikäyttöinen nahkalaukku.",
+          "descriptionEn": "A classic and versatile leather shoulder bag.",
+          "priceCents": 12900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist leather shoulder bag",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_color_black",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_color_tan",
+                  "nameFi": "Ruskea",
+                  "nameEn": "Tan",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kangaslaukku",
+          "nameEn": "Canvas Tote Bag",
+          "descriptionFi": "Rento ja kestävä kangaskassi arkeen.",
+          "descriptionEn": "A casual and durable canvas tote bag for everyday use.",
+          "priceCents": 1500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "aesthetic canvas tote bag",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lahjat",
+      "nameEn": "Gifts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Korurasia",
+          "nameEn": "Jewelry Box",
+          "descriptionFi": "Tyylikäs lahjapakkaus koruille.",
+          "descriptionEn": "A stylish gift box for jewelry.",
+          "priceCents": 2450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "velvet jewelry box",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:19:59.977904+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

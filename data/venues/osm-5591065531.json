@@ -1,0 +1,201 @@
+{
+  "id": "osm-5591065531",
+  "slug": "ravintola-tampella-tampere",
+  "osmId": "node/5591065531",
+  "name": "Ravintola Tampella",
+  "venueType": "restaurant",
+  "descriptionFi": "Ravintola Tampella tarjoaa klassisia eurooppalaisia makuja ja laadukkaita raaka-aineita Tampellan historiallisessa miljöössä.",
+  "descriptionEn": "Restaurant Tampella offers classic European flavors and high-quality ingredients in the historical setting of Tampella.",
+  "cuisines": [
+    "european"
+  ],
+  "address": "Kelloportinkatu 1",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5017633,
+    "lng": 23.7627572
+  },
+  "website": "https://www.ravintolatampella.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1552283920-b250167917b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGV1cm9wZWFuJTIwcmVzdGF1cmFudCUyMGludGVyaW9yJTIwVGFtcGVyZXxlbnwwfDB8fHwxNzk2MDk3NzUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "classic european restaurant interior Tampere",
+  "rating": 4.5,
+  "reviewCount": 189,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-23:00; Fr 11:00-24:00; Sa 12:00-24:00; Su 13:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starters_main_course",
+      "nameFi": "Alkupalat & Pääruoat",
+      "nameEn": "Starters & Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Sienirisotto",
+          "nameEn": "Mushroom Risotto",
+          "descriptionFi": "Samettista risottoa, paistettuja metsäsieniä ja parmesaania.",
+          "descriptionEn": "Creamy risotto with sautéed wild mushrooms and parmesan.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mushroom risotto parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1633964913295-ceb43826e7c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bXVzaHJvb20lMjByaXNvdHRvJTIwcGFybWVzYW58ZW58MHwwfHx8MTc5NjA5Nzc1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Paistettu lohi",
+          "nameEn": "Pan-seared Salmon",
+          "descriptionFi": "Paistettua lohta, uunijuureksia ja tillikastiketta.",
+          "descriptionEn": "Pan-seared salmon with roasted root vegetables and dill sauce.",
+          "priceCents": 2290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared salmon roasted vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1601316585772-ba1e6dae9cfc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFuJTIwc2VhcmVkJTIwc2FsbW9uJTIwcm9hc3RlZCUyMHZlZ2V0YWJsZXN8ZW58MHwwfHx8MTc5NjA4NzE4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Naudan sisäfilee",
+          "nameEn": "Beef Tenderloin",
+          "descriptionFi": "Mureaa naudan sisäfileetä, perunapyreetä ja punaviinikastiketta.",
+          "descriptionEn": "Tender beef tenderloin with mashed potatoes and red wine sauce.",
+          "priceCents": 2850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef tenderloin mashed potatoes red wine sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1676300185292-e23bb3db50fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmVlZiUyMHRlbmRlcmxvaW4lMjBtYXNoZWQlMjBwb3RhdG9lcyUyMHJlZCUyMHdpbmUlMjBzYXVjZXxlbnwwfDB8fHwxNzk2MDk3NzUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads_light_meals",
+      "nameFi": "Salaatit & Kevyet",
+      "nameEn": "Salads & Light Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan and Caesar dressing.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNhZXNhciUyMHNhbGFkfGVufDB8MHx8fDE3OTYwOTc3NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kreikkalainen salaatti",
+          "nameEn": "Greek Salad",
+          "descriptionFi": "Tuoreita kasviksia, fetajuustoa, oliiveja ja oreganoa.",
+          "descriptionEn": "Fresh vegetables, feta cheese, olives and oregano.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek salad feta olives",
+          "imageUrl": "https://images.unsplash.com/photo-1622637103261-ae624e188bd0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JlZWslMjBzYWxhZCUyMGZldGElMjBvbGl2ZXN8ZW58MHwwfHx8MTc5NjA5NDEyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate fondant with vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate fondant vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:02:33.247522+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-3219072032",
+  "slug": "oriental-food-market-turku",
+  "osmId": "node/3219072032",
+  "name": "Oriental Food Market",
+  "venueType": "grocery",
+  "descriptionFi": "Oriental Food Market tarjoaa laajan valikoiman aitoja aasialaisia raaka-aineita, mausteita ja valmisruokia suoraan kotiovellesi.",
+  "descriptionEn": "Oriental Food Market offers a wide selection of authentic Asian ingredients, spices, and ready meals delivered straight to your door.",
+  "cuisines": [
+    "Asian Grocery"
+  ],
+  "address": "Brahenkatu 4",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4518109,
+    "lng": 22.2714087
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "asian grocery store interior",
+  "rating": 4.6,
+  "reviewCount": 640,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-19:00; Sa 10:00-16:00; Su 12:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_noodles_1",
+      "nameFi": "Nuudelit ja Valmisruoat",
+      "nameEn": "Noodles & Ready Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Paistetut Pad Thai -nuudelit",
+          "nameEn": "Fried Pad Thai Noodles",
+          "descriptionFi": "Aito thaimaalainen nuudeliruoka, jossa on mausteinen tamarindikastike.",
+          "descriptionEn": "Authentic Thai noodle dish with a spicy tamarind sauce.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pad thai noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Red Curry -annos",
+          "nameEn": "Red Curry Bowl",
+          "descriptionFi": "Tulinen punainen curry kasviksilla ja kookosmaidolla.",
+          "descriptionEn": "Spicy red curry with vegetables and coconut milk.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai red curry bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Ramen-keitto",
+          "nameEn": "Ramen Soup",
+          "descriptionFi": "Tuhti japanilainen nuudelikeitto kevätsipulilla.",
+          "descriptionEn": "Hearty Japanese noodle soup with spring onions.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "japanese ramen soup",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_sauces_2",
+      "nameFi": "Kastikkeet ja Mausteet",
+      "nameEn": "Sauces & Spices",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Sriracha-chilikastike",
+          "nameEn": "Sriracha Chili Sauce",
+          "descriptionFi": "Tulinen ja suosittu thaimaalainen chilikastike.",
+          "descriptionEn": "Spicy and popular Thai chili sauce.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sriracha sauce bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Sojasieni",
+          "nameEn": "Soy Sauce",
+          "descriptionFi": "Aito aasialainen soijakastike ruoan maustamiseen.",
+          "descriptionEn": "Authentic Asian soy sauce for seasoning.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "soy sauce bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size_1",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "Pieni (250ml)",
+                  "nameEn": "Small (250ml)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Suuri (500ml)",
+                  "nameEn": "Large (500ml)",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "category_snacks_3",
+      "nameFi": "Snacksit",
+      "nameEn": "Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Wasabi-herneet",
+          "nameEn": "Wasabi Peas",
+          "descriptionFi": "Rapeita ja tulisia wasabi-maustettuja herneitä.",
+          "descriptionEn": "Crunchy and spicy wasabi-flavored peas.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "wasabi peas snack",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:16:33.562495+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

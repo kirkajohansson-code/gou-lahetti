@@ -1,0 +1,201 @@
+{
+  "id": "osm-4876352572",
+  "slug": "lang-bakke-turku",
+  "osmId": "node/4876352572",
+  "name": "Lang Bakke",
+  "venueType": "restaurant",
+  "descriptionFi": "Lang Bakke tarjoaa modernia pohjoismaista bistro-ruokaa parhaista raaka-aineista valmistettuna.",
+  "descriptionEn": "Lang Bakke offers modern Nordic bistro cuisine made from the finest ingredients.",
+  "cuisines": [
+    "Nordic Bistro"
+  ],
+  "address": "Postikatu 2",
+  "postalCode": "20250",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4555821,
+    "lng": 22.236891
+  },
+  "website": "https://langbakke.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern nordic restaurant interior cozy lighting",
+  "rating": 4.3,
+  "reviewCount": 62,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistettu lohi ja uudet perunat",
+          "nameEn": "Pan-seared Salmon and New Potatoes",
+          "descriptionFi": "Paistettua lohta, uusia perunoita, tilli-dippikastiketta ja höyrytettyä parsakaalia.",
+          "descriptionEn": "Pan-seared salmon, new potatoes, dill dip, and steamed broccoli.",
+          "priceCents": 2290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared salmon with new potatoes and broccoli",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Härän sisäfileepihvi",
+          "nameEn": "Beef Tenderloin Steak",
+          "descriptionFi": "Mehevä härän sisäfilee, paistettuja juureksia ja punaviinikastiketta.",
+          "descriptionEn": "Juicy beef tenderloin, roasted root vegetables, and red wine reduction.",
+          "priceCents": 2850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef tenderloin steak with roasted vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvisbouillon ja paahdettu parsa",
+          "nameEn": "Vegetable Bouillon and Roasted Asparagus",
+          "descriptionFi": "Raikas kasvisliemi, paahdettua parsaa ja parmesaanilastuja.",
+          "descriptionEn": "Fresh vegetable broth, roasted asparagus, and parmesan shavings.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable broth with roasted asparagus",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads_starters",
+      "nameFi": "Salaatit ja alkupalat",
+      "nameEn": "Salads & Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Nordic Caesar -salaatti",
+          "nameEn": "Nordic Caesar Salad",
+          "descriptionFi": "Romainesalaattia, kylmäsavulohta, kapriksia ja krutonkeja.",
+          "descriptionEn": "Romaine lettuce, cold-smoked salmon, capers, and croutons.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon caesar salad with capers",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Sienimuhennos ja leipä",
+          "nameEn": "Mushroom Stew and Bread",
+          "descriptionFi": "Paistettuja metsäsieniä kermaviilipohjassa, tarjoillaan hapanjuurileivän kanssa.",
+          "descriptionEn": "Sautéed wild mushrooms in a creamy sauce, served with sourdough bread.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy mushroom stew with sourdough bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Marjapiirakka ja vaniljajäätelö",
+          "nameEn": "Berry Pie with Vanilla Ice Cream",
+          "descriptionFi": "Lämmin marjapiirakka ja pehmeä vaniljajäätelö.",
+          "descriptionEn": "Warm berry pie served with soft vanilla ice cream.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "berry pie with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:51:04.528455+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

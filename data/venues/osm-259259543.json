@@ -1,0 +1,201 @@
+{
+  "id": "osm-259259543",
+  "slug": "nera-turku",
+  "osmId": "node/259259543",
+  "name": "Nerå",
+  "venueType": "restaurant",
+  "descriptionFi": "Lämminhenkinen turkulainen bistro, joka tarjoaa laadukkaita kotimaisia raaka-aineita ja klassisia suomalaisia makuja.",
+  "descriptionEn": "A cozy bistro in Turku offering high-quality local ingredients and classic Finnish flavors.",
+  "cuisines": [
+    "Restaurant"
+  ],
+  "address": "Läntinen Rantakatu 37",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4434267,
+    "lng": 22.2509731
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy restaurant interior lighting",
+  "rating": 4.4,
+  "reviewCount": 306,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistettu lohi ja perunamuusi",
+          "nameEn": "Pan-seared Salmon and Mashed Potatoes",
+          "descriptionFi": "Mehevä lohifilee, kermainen perunamuusi ja paistetut juurekset.",
+          "descriptionEn": "Juicy salmon fillet, creamy mashed potatoes, and roasted root vegetables.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared salmon with mashed potatoes and vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Lihapullat ja muusi",
+          "nameEn": "Swedish Meatballs with Mashed Potatoes",
+          "descriptionFi": "Perinteiset lihapullat, kermainen muusi ja puolukkahillo.",
+          "descriptionEn": "Traditional meatballs, creamy mashed potatoes, and lingonberry jam.",
+          "priceCents": 1550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "swedish meatballs with mashed potatoes and lingonberry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvispiiras",
+          "nameEn": "Vegetable Pie",
+          "descriptionFi": "Kevyt kasvispiiras tuoreilla sesongin kasviksilla.",
+          "descriptionEn": "Light vegetable pie with fresh seasonal vegetables.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "savory vegetable pie",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kana-avokadosalaatti",
+          "nameEn": "Chicken and Avocado Salad",
+          "descriptionFi": "Tuoretta salaattia, grillattua kanaa, avokadoa ja öljykastiketta.",
+          "descriptionEn": "Fresh greens, grilled chicken, avocado, and vinaigrette.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled chicken avocado salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Leipäjuusto ja lakritsi",
+          "nameEn": "Leipäjuusto with Licorice",
+          "descriptionFi": "Lämmin leipäjuusto ja laadukas lakritsikastike.",
+          "descriptionEn": "Warm leipäjuusto cheese with premium licorice sauce.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish leipäjuusto dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:31:36.839713+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

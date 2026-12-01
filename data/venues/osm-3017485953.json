@@ -1,0 +1,271 @@
+{
+  "id": "osm-3017485953",
+  "slug": "tiirikkala-turku",
+  "osmId": "node/3017485953",
+  "name": "Tiirikkala",
+  "venueType": "restaurant",
+  "descriptionFi": "Tiirikkala tarjoaa laadukkaita kotimaisia raaka-aineita ja suosittuja klassikoita Turun sydämessä.",
+  "descriptionEn": "Tiirikkala offers high-quality local ingredients and popular classics in the heart of Turku.",
+  "cuisines": [
+    "Restaurant"
+  ],
+  "address": "Linnankatu 3",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4518235,
+    "lng": 22.2735142
+  },
+  "website": "https://www.tiirikkala.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy restaurant interior turku",
+  "rating": 4.6,
+  "reviewCount": 71,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Sa 09:30-20:00; Su 11:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Lounasannokset",
+      "nameEn": "Lunch Specials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Pihvi ja perunamuusi",
+          "nameEn": "Beef Steak with Mashed Potatoes",
+          "descriptionFi": "Mehevä naudanpihvi, kermainen perunamuusi ja paistetut kasvikset.",
+          "descriptionEn": "Juicy beef steak, creamy mashed potatoes, and sautéed vegetables.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef steak with mashed potatoes and vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Lohikeitto",
+          "nameEn": "Finnish Salmon Soup",
+          "descriptionFi": "Perinteistä lohikeittoa kermalla ja tuoreilla yrteillä.",
+          "descriptionEn": "Traditional Finnish salmon soup with cream and fresh herbs.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish salmon soup creamy",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kana-pastasalaatti",
+          "nameEn": "Chicken Pasta Salad",
+          "descriptionFi": "Kylmä pastasalaatti grillatulla kanalla ja pesto-kastikkeella.",
+          "descriptionEn": "Cold pasta salad with grilled chicken and pesto sauce.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken pasta salad pesto",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Lohipala ja uudet perunat",
+          "nameEn": "Salmon Fillet and New Potatoes",
+          "descriptionFi": "Paistettua lohta, uusia perunoita ja tillikastiketta.",
+          "descriptionEn": "Pan-fried salmon, new potatoes, and dill sauce.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan fried salmon with new potatoes and dill sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kasvispannu",
+          "nameEn": "Vegetable Pan",
+          "descriptionFi": "Paistettuja sesongin kasviksia ja halloumi-juustoa.",
+          "descriptionEn": "Sautéed seasonal vegetables and halloumi cheese.",
+          "priceCents": 1550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sautéed vegetables with halloumi cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_1",
+          "nameFi": "Annoskoko",
+          "nameEn": "Portion Size",
+          "descriptionFi": "Valitse annoksen koko",
+          "descriptionEn": "Choose your portion size",
+          "priceCents": 100,
+          "vatRate": 14.0,
+          "imageSearchQuery": "food portion icon",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_group_1",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_val_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_val_2",
+                  "nameFi": "Iso annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "opt_2",
+          "nameFi": "Extra kastike",
+          "nameEn": "Extra Sauce",
+          "descriptionFi": "Lisää kastike annoksen kaveriksi",
+          "descriptionEn": "Add extra sauce to your meal",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sauce bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_group_2",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Choose sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_val_3",
+                  "nameFi": "Pesto",
+                  "nameEn": "Pesto",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_val_4",
+                  "nameFi": "Hapanimeläkastike",
+                  "nameEn": "Sweet and sour sauce",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_val_5",
+                  "nameFi": "Valkosipulidippi",
+                  "nameEn": "Garlic dip",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:55:50.996495+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

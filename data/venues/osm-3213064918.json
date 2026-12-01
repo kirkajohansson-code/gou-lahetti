@@ -1,0 +1,256 @@
+{
+  "id": "osm-3213064918",
+  "slug": "merkitys-turku",
+  "osmId": "node/3213064918",
+  "name": "Merkitys",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs vaateboutique, josta löydät kuratoidun valikoiman sesongin trendikkäimpiä asusteita ja asusteita.",
+  "descriptionEn": "A stylish fashion boutique offering a curated selection of seasonal trends and accessories.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Linnankatu 19",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4484835,
+    "lng": 22.2639564
+  },
+  "website": "https://merkitysshop.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1784537642955-9d371c0cbf91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMGFlc3RoZXRpYyUyMGNsb3RoaW5nJTIwYm91dGlxdWUlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MDkwNTM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "minimalist aesthetic clothing boutique interior",
+  "rating": 4.9,
+  "reviewCount": 587,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-18:00; Sa 11:00-16:00; Su 12:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Minimalistinen kangaskassi",
+          "nameEn": "Minimalist Canvas Tote Bag",
+          "descriptionFi": "Kestävä ja tyylikäs kangaskassi jokapäiväiseen käyttöön.",
+          "descriptionEn": "Durable and stylish canvas tote bag for everyday use.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist beige canvas tote bag",
+          "imageUrl": "https://images.unsplash.com/photo-1574365569389-a10d488ca3fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMGJlaWdlJTIwY2FudmFzJTIwdG90ZSUyMGJhZ3xlbnwwfDB8fHwxNzk2MDkwNTM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Aurinkolasit - Retro",
+          "nameEn": "Retro Sunglasses",
+          "descriptionFi": "Ajaton retro-malli, joka täydentää asuasi.",
+          "descriptionEn": "Timeless retro style to complete your look.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "retro vintage sunglasses",
+          "imageUrl": "https://images.unsplash.com/photo-1587310311582-aa7610e90826?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cmV0cm8lMjB2aW50YWdlJTIwc3VuZ2xhc3Nlc3xlbnwwfDB8fHwxNzk2MDkwNTM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Silkkihuivi",
+          "nameEn": "Silk Scarf",
+          "descriptionFi": "Pieni mutta näyttävä lisäys asuun.",
+          "descriptionEn": "A small but striking addition to your outfit.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "elegant patterned silk scarf",
+          "imageUrl": "https://images.unsplash.com/photo-1776127839720-c0ab710d9d37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZWxlZ2FudCUyMHBhdHRlcm5lZCUyMHNpbGslMjBzY2FyZnxlbnwwfDB8fHwxNzk2MDkwNTE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Koruvalikoima",
+      "nameEn": "Jewelry",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kultainen rengas",
+          "nameEn": "Gold Ring",
+          "descriptionFi": "Minimalistinen kultainen rengas.",
+          "descriptionEn": "Minimalist gold ring.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist gold ring jewelry",
+          "imageUrl": "https://images.unsplash.com/photo-1684616290775-9b1722dbe9b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMGdvbGQlMjByaW5nJTIwamV3ZWxyeXxlbnwwfDB8fHwxNzk2MDkwNTM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "S (50)",
+                  "nameEn": "S (50)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "M (54)",
+                  "nameEn": "M (54)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_3",
+                  "nameFi": "L (58)",
+                  "nameEn": "L (58)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Helminauha",
+          "nameEn": "Pearl Necklace",
+          "descriptionFi": "Klassinen helminauha hienostuneeseen tyyliin.",
+          "descriptionEn": "Classic pearl necklace for a sophisticated style.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "elegant white pearl necklace",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lahjat",
+      "nameEn": "Gifts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Tuoksukynttilä",
+          "nameEn": "Scented Candle",
+          "descriptionFi": "Luo tunnelmaa kotiisi laadukkaalla tuoksulla.",
+          "descriptionEn": "Create atmosphere in your home with a high-quality scent.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "aesthetic scented candle jar",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Tuoksu",
+              "nameEn": "Scent",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Laventeli",
+                  "nameEn": "Lavender",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Vanilja",
+                  "nameEn": "Vanilla",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:02:17.786065+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

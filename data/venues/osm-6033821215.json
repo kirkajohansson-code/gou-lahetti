@@ -1,0 +1,202 @@
+{
+  "id": "osm-6033821215",
+  "slug": "tivoli-tampere",
+  "osmId": "node/6033821215",
+  "name": "Tivoli",
+  "venueType": "restaurant",
+  "descriptionFi": "Tervetuloa Tivolin tunnelmaan! Tarjoamme aitoja skandinaavisia ja tanskalaisia makuja Tampereen sydämessä.",
+  "descriptionEn": "Welcome to Tivoli! We serve authentic Scandinavian and Danish flavors in the heart of Tampere.",
+  "cuisines": [
+    "danish",
+    "scandinavian"
+  ],
+  "address": "Tampere keskusta",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5009815,
+    "lng": 23.7591287
+  },
+  "website": "https://www.tivolibar.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "scandinavian restaurant interior cozy lighting",
+  "rating": 4.7,
+  "reviewCount": 499,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "smorgaasd_category",
+      "nameFi": "Smørrebrød - Avokreepit",
+      "nameEn": "Smørrebrød - Open Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Tanskalainen Katkarapu-smørrebrød",
+          "nameEn": "Danish Shrimp Smørrebrød",
+          "descriptionFi": "Tuoreita katkarapuja, tilliä, kermaviiliä ja sitruunaa leivän päällä.",
+          "descriptionEn": "Fresh shrimps, dill, sour cream, and lemon on rye bread.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "danish shrimp smorrebrod",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Savulohi & Piparjuuri",
+          "nameEn": "Smoked Salmon & Horseradish",
+          "descriptionFi": "Laadukasta savulohta, tilliä ja raikasta piparjuurimoussea.",
+          "descriptionEn": "Premium smoked salmon, dill, and fresh horseradish mousse.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "smoked salmon smorrebrod",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pääruoat_category",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Skandinaavinen Lohikeitto",
+          "nameEn": "Scandinavian Salmon Soup",
+          "descriptionFi": "Samettinen kermainen lohikeitto tillillä ja paistetulla leivällä.",
+          "descriptionEn": "Creamy salmon soup with dill and toasted bread.",
+          "priceCents": 1550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "scandinavian salmon soup creamy",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Tanskalaiset lihapullat",
+          "nameEn": "Danish Meatballs",
+          "descriptionFi": "Perinteiset lihapullat, paistetut sipulit ja perunamuusi.",
+          "descriptionEn": "Traditional meatballs with fried onions and mashed potatoes.",
+          "priceCents": 1790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "danish meatballs with mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "jälkiruoat_category",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Aito Rødgrød",
+          "nameEn": "Authentic Rødgrød",
+          "descriptionFi": "Perinteinen punainen marjapuuro ja vaniljakiisseli.",
+          "descriptionEn": "Traditional red berry pudding with vanilla custard.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "red berry pudding dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Leipomotuotteet",
+          "nameEn": "Pastry Selection",
+          "descriptionFi": "Päivän tuoreet skandinaaviset leivonnaiset.",
+          "descriptionEn": "Freshly baked Scandinavian pastries.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "scandinavian pastries cinnamon rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:04:51.411727+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,232 @@
+{
+  "id": "osm-3211228603",
+  "slug": "tv-saarni-turku",
+  "osmId": "node/3211228603",
+  "name": "TV-Saarni",
+  "venueType": "electronics",
+  "descriptionFi": "TV-Saarni tarjoaa laadukkaita elektroniikkatuotteita ja oheislaitteita suoraan Turun sydämeen.",
+  "descriptionEn": "TV-Saarni offers high-quality electronics and accessories delivered straight to the heart of Turku.",
+  "cuisines": [
+    "Electronics"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4499695,
+    "lng": 22.2693962
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern electronics store interior",
+  "rating": 4.2,
+  "reviewCount": 246,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Äänentoisto & Kuuntelu",
+      "nameEn": "Audio & Listening",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_1",
+          "nameFi": "Langattomat vastamelukuulokkeet",
+          "nameEn": "Wireless Noise Cancelling Headphones",
+          "descriptionFi": "Korkealaatuiset Bluetooth-kuulokkeet, joissa tehokas vastamelutoiminto.",
+          "descriptionEn": "High-quality Bluetooth headphones with effective noise cancelling technology.",
+          "priceCents": 18990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "premium wireless noise cancelling headphones",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_2",
+          "nameFi": "Bluetooth-kaiutin",
+          "nameEn": "Portable Bluetooth Speaker",
+          "descriptionFi": "Kestävä ja vedenpitävä kannettava kaiutin ulkokäyttöön.",
+          "descriptionEn": "Durable and waterproof portable speaker for outdoor use.",
+          "priceCents": 5990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "portable bluetooth speaker outdoor",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Tietokone & Lisälaitteet",
+      "nameEn": "Computing & Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_3",
+          "nameFi": "Optinen hiiri",
+          "nameEn": "Optical Wireless Mouse",
+          "descriptionFi": "Ergonominen ja hiljainen langaton hiiri.",
+          "descriptionEn": "Ergonomic and silent wireless mouse.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "modern wireless optical mouse",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_4",
+          "nameFi": "USB-C Hub",
+          "nameEn": "USB-C Multiport Adapter",
+          "descriptionFi": "Monipuolinen adapteri useille liitännöille.",
+          "descriptionEn": "Versatile adapter for multiple connectivity options.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "usb c hub multiport adapter",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lataus & Kaapelit",
+      "nameEn": "Charging & Cables",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_5",
+          "nameFi": "Pikalatausjohto (2m)",
+          "nameEn": "Fast Charging Cable (2m)",
+          "descriptionFi": "Kestävä USB-C kaapeli nopeaan lataukseen.",
+          "descriptionEn": "Durable USB-C cable for fast charging.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white usb c charging cable",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse pituus",
+              "nameEn": "Select length",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_a",
+                  "nameFi": "1 metri",
+                  "nameEn": "1 meter",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_b",
+                  "nameFi": "2 metriä",
+                  "nameEn": "2 meters",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_c",
+                  "nameFi": "3 metriä",
+                  "nameEn": "3 meters",
+                  "priceDeltaCents": 500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prod_6",
+          "nameFi": "Varavirtalähde",
+          "nameEn": "Power Bank",
+          "descriptionFi": "Kevyt ja tehokas varavirtalähde matkakäyttöön.",
+          "descriptionEn": "Lightweight and powerful power bank for travel.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "slim portable power bank",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:59:29.619584+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

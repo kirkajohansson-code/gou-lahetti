@@ -1,0 +1,210 @@
+{
+  "id": "osm-8705216862",
+  "slug": "manoushe-tampere",
+  "osmId": "node/8705216862",
+  "name": "Manoushe",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja libanonilaisia makuja Tampereen sydämessä.",
+  "descriptionEn": "Authentic Lebanese flavors in the heart of Tampere.",
+  "cuisines": [
+    "lebanese"
+  ],
+  "address": "Tampereen valtatie 12",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4915562,
+    "lng": 23.7637419
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "lebanese food platter mediterranean",
+  "rating": 4.7,
+  "reviewCount": 126,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Sa 10:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "meze",
+      "nameFi": "Meze - Alkupalat",
+      "nameEn": "Meze - Appetizers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "hummus_plate",
+          "nameFi": "Hummus-lautanen",
+          "nameEn": "Hummus Plate",
+          "descriptionFi": "Samettista kikherne tahnaa, oliiviöljyä ja pitaleipää.",
+          "descriptionEn": "Creamy chickpea puree with olive oil and pita bread.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hummus with pita bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "falafel_plate",
+          "nameFi": "Falafel-lautanen",
+          "nameEn": "Falafel Plate",
+          "descriptionFi": "Paistettuja kikherneaterveellisiä palloja ja tahinia.",
+          "descriptionEn": "Fried chickpea balls served with tahini sauce.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "falafel appetizer",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "chicken_shawarma",
+          "nameFi": "Kana-Shawarma",
+          "nameEn": "Chicken Shawarma",
+          "descriptionFi": "Maustettua kanaa, tuoretta salaattia ja valkosipulikäyrää.",
+          "descriptionEn": "Spiced chicken, fresh salad and garlic sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken shawarma wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lamb_kofta",
+          "nameFi": "Lammasta ja Kofta",
+          "nameEn": "Lamb Kofta",
+          "descriptionFi": "Mausteisia lammasta kebabvartaiden muotoisia lihapullia.",
+          "descriptionEn": "Spiced lamb meatballs served with rice and salad.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "lamb kofta mediterranean",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "baklava",
+          "nameFi": "Baklava",
+          "nameEn": "Baklava",
+          "descriptionFi": "Makea leivonnainen pähkinöillä ja siirapilla.",
+          "descriptionEn": "Sweet pastry with nuts and syrup.",
+          "priceCents": 690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "baklava dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "options_shawarma",
+      "nameFi": "Valitse lisukkeet",
+      "nameEn": "Choose toppings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_tahini",
+          "nameFi": "Lisää tahinia",
+          "nameEn": "Extra tahini",
+          "descriptionFi": "Lisää tahinikastiketta.",
+          "descriptionEn": "Add extra tahini sauce.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "tahini sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:13:09.540615+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

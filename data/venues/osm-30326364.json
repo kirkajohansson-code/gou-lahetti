@@ -1,0 +1,249 @@
+{
+  "id": "osm-30326364",
+  "slug": "s-market-turku",
+  "osmId": "node/30326364",
+  "name": "S-market",
+  "venueType": "grocery",
+  "descriptionFi": "S-market Pitkämäenkatu tarjoaa tuoreimmat päivittäistavarat ja helpot arkiruuat suoraan kotiovellesi.",
+  "descriptionEn": "S-market Pitkämäenkatu offers the freshest daily groceries and easy everyday meals delivered straight to your door.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Pitkämäenkatu 4",
+  "postalCode": "20250",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.457508,
+    "lng": 22.2335554
+  },
+  "website": "https://www.s-kaupat.fi/myymala/s-market-manhattan/668574494",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "s grocery store interior",
+  "rating": 4.7,
+  "reviewCount": 478,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "24/7",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Mejeriat ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_oat_oatley",
+          "nameFi": "Oatley kaurajuoma 1L",
+          "nameEn": "Oatley Oat Drink 1L",
+          "descriptionFi": "Samettinen ja täyteläinen kaurajuoma kahviin tai puuroon.",
+          "descriptionEn": "Creamy and smooth oat drink for coffee or porridge.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "greek_yogurt_large",
+          "nameFi": "Kreikkalainen jogurtti 1kg",
+          "nameEn": "Greek Yogurt 1kg",
+          "descriptionFi": "Paksua ja proteiinipitoista kreikkalaista jogurttia.",
+          "descriptionEn": "Thick and protein-rich Greek yogurt.",
+          "priceCents": 599,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek yogurt tub",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "500g",
+                  "nameFi": "500g",
+                  "nameEn": "500g",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "1kg",
+                  "nameFi": "1kg",
+                  "nameEn": "1kg",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bakery_and_bread",
+      "nameFi": "Leipä ja leivonnaiset",
+      "nameEn": "Bakery & Bread",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sourdough_bread",
+          "nameFi": "Hapanjuurileipä",
+          "nameEn": "Sourdough Bread",
+          "descriptionFi": "Rapeakuorinen ja mehevä hapanjuurileipä.",
+          "descriptionEn": "Crusty and soft sourdough bread.",
+          "priceCents": 449,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh sourdough bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_plain",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Butter Croissant",
+          "descriptionFi": "Herkullinen ja voinen ranskalainen croissant.",
+          "descriptionEn": "Delicious and buttery French croissant.",
+          "priceCents": 299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "golden butter croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "fresh_produce",
+      "nameFi": "Hedelmät ja vihannekset",
+      "nameEn": "Fresh Produce",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_ripe",
+          "nameFi": "Kypsä avokado",
+          "nameEn": "Ripe Avocado",
+          "descriptionFi": "Yksi laadukas ja kypsä avokado.",
+          "descriptionEn": "One high-quality ripe avocado.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ripe avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "quantity",
+              "nameFi": "Määrä",
+              "nameEn": "Quantity",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "1pc",
+                  "nameFi": "1 kpl",
+                  "nameEn": "1 pc",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "2pc",
+                  "nameFi": "2 kpl",
+                  "nameEn": "2 pcs",
+                  "priceDeltaCents": 189,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "banana_bunch",
+          "nameFi": "Banaani",
+          "nameEn": "Banana",
+          "descriptionFi": "Makea ja energinen banaani.",
+          "descriptionEn": "Sweet and energetic banana.",
+          "priceCents": 129,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh yellow banana",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:21:16.387035+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

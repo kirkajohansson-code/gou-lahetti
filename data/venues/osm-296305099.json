@@ -1,0 +1,232 @@
+{
+  "id": "osm-296305099",
+  "slug": "cafe-paawo-turku",
+  "osmId": "node/296305099",
+  "name": "Cafe Paawo",
+  "venueType": "cafe",
+  "descriptionFi": "Cafe Paawo tarjoaa tunnelmallisia herkkuja ja laadukkaita kahveja Turun sydämessä.",
+  "descriptionEn": "Cafe Paawo offers cozy treats and high-quality coffees in the heart of Turku.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4481508,
+    "lng": 22.269631
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.4,
+  "reviewCount": 412,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_brunch",
+      "nameFi": "Aamupala & Brunch",
+      "nameEn": "Breakfast & Brunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast_01",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadomuusia, chilihiutaleita ja kananmunaa.",
+          "descriptionEn": "Toasted sourdough bread, avocado mash, chili flakes, and egg.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast with egg",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "porridge_berry_01",
+          "nameFi": "Marja-kaura",
+          "nameEn": "Berry Oatmeal",
+          "descriptionFi": "Kermainen kaurapuuro tuoreilla metsämarrjoilla ja hunajalla.",
+          "descriptionEn": "Creamy oatmeal with fresh forest berries and honey.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "berry oatmeal bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_savory",
+      "nameFi": "Lounas & Suolaiset",
+      "nameEn": "Lunch & Savory",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "club_sandwich_01",
+          "nameFi": "Club-sandwich",
+          "nameEn": "Club Sandwich",
+          "descriptionFi": "Kanaa, pekonia, salaattia, tomaattia ja majoneesia paahtoleivässä.",
+          "descriptionEn": "Chicken, bacon, lettuce, tomato, and mayo in toasted bread.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic club sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "soup_daily_01",
+          "nameFi": "Päivän keitto",
+          "nameEn": "Soup of the Day",
+          "descriptionFi": "Tarkista päivän tuore keitto. Tarjoillaan ruisleivän kanssa.",
+          "descriptionEn": "Check today's fresh soup. Served with rye bread.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy vegetable soup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks_coffee",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_special_01",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milk coffee.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_choice",
+              "nameFi": "Valitse maito",
+              "nameEn": "Choose milk",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "cow_milk",
+                  "nameFi": "Lehmänmaito",
+                  "nameEn": "Cow's milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "oat_milk",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                },
+                {
+                  "id": "soy_milk",
+                  "nameFi": "Soijamaito",
+                  "nameEn": "Soy milk",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hot_chocolate_01",
+          "nameFi": "Kaakao",
+          "nameEn": "Hot Chocolate",
+          "descriptionFi": "Tummaa suklaata ja kuumaa maitoa.",
+          "descriptionEn": "Dark chocolate and hot milk.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hot chocolate with marshmallows",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:35:19.967915+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

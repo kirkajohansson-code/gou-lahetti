@@ -1,0 +1,201 @@
+{
+  "id": "osm-5990322687",
+  "slug": "bianco-tampere",
+  "osmId": "node/5990322687",
+  "name": "Bianco",
+  "venueType": "restaurant",
+  "descriptionFi": "Bianco - Aitoja kebab-makuja Tampereen sydämessä.",
+  "descriptionEn": "Bianco - Authentic kebab flavors in the heart of Tampere.",
+  "cuisines": [
+    "kebab"
+  ],
+  "address": "Otavalankatu 9",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4966012,
+    "lng": 23.7709939
+  },
+  "website": "https://pizzeria-ravintolabianco.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "delicious kebab platter with pita and salad",
+  "rating": 4.5,
+  "reviewCount": 163,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:45-22:00; Fr 10:45-23:00; Sa 12:00-23:00; Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "kebab_rolls",
+      "nameFi": "Kebabrullat",
+      "nameEn": "Kebab Rolls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Klassinen Kebabrulla",
+          "nameEn": "Classic Kebab Roll",
+          "descriptionFi": "Mehevä kebabliha, rapea salaatti, tomaatti, kurkku ja valkosipulimajoneesi pitaleivässä.",
+          "descriptionEn": "Juicy kebab meat, fresh salad, tomato, cucumber and garlic mayo in pita bread.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "turkish kebab wrap pita",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Spicy Chicken Kebab",
+          "nameEn": "Spicy Chicken Kebab",
+          "descriptionFi": "Mausteinen kanankinkku, chili-majoneesi, sipuli ja tuore salaatti.",
+          "descriptionEn": "Spicy chicken, chili mayo, onion and fresh salad.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "spicy chicken kebab wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Falafelrulla (V)",
+          "nameEn": "Falafel Roll (V)",
+          "descriptionFi": "Rapea falafel, hummus, salaatti ja tomaatti.",
+          "descriptionEn": "Crispy falafel, hummus, salad and tomato.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "falafel wrap pita",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "platters",
+      "nameFi": "Lautaset",
+      "nameEn": "Platters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Bianco Kebablautanen",
+          "nameEn": "Bianco Kebab Platter",
+          "descriptionFi": "Runsas annos kebablihaa, riisiä tai ranskalaisia, salaattia ja valikoima kastikkeita.",
+          "descriptionEn": "Generous portion of kebab meat, rice or fries, salad and a selection of sauces.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kebab platter with rice and salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Falafellautanen (V)",
+          "nameEn": "Falafel Platter (V)",
+          "descriptionFi": "Falafelpalloja, riisiä, hummusia, salaattia ja tuoreita kasviksia.",
+          "descriptionEn": "Falafel balls, rice, hummus, salad and fresh vegetables.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "falafel platter with rice",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisät",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:04:19.942350+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

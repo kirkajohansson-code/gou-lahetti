@@ -1,0 +1,201 @@
+{
+  "id": "osm-7184016487",
+  "slug": "ola-greek-food-tampere",
+  "osmId": "node/7184016487",
+  "name": "Ola Greek Food",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja kreikkalaisia makuja Tampereen sydämessä.",
+  "descriptionEn": "Authentic Greek flavors in the heart of Tampere.",
+  "cuisines": [
+    "greek"
+  ],
+  "address": "Itsenäisyydenkatu 5",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4990874,
+    "lng": 23.7776519
+  },
+  "website": "https://olaravintola.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "greek food platter mediterranean",
+  "rating": 4.6,
+  "reviewCount": 300,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "We-Sa 12:00-05:00; Su-Tu 12:00-02:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starter_greek",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Kreikkalainen salaatti",
+          "nameEn": "Greek Salad",
+          "descriptionFi": "Tuoretta kurkkua, tomaattia, punasipulia, oliiveja ja aitoa fetaa.",
+          "descriptionEn": "Fresh cucumber, tomato, red onion, olives, and authentic feta cheese.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek salad feta olives",
+          "imageUrl": "https://images.unsplash.com/photo-1622637103261-ae624e188bd0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JlZWslMjBzYWxhZCUyMGZldGElMjBvbGl2ZXN8ZW58MHwwfHx8MTc5NjA5NDEyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Gyros-annos",
+          "nameEn": "Gyros Plate",
+          "descriptionFi": "Mausteista lammasta ja kanaa, tarjoillaan pitaleivän ja tzatzikin kanssa.",
+          "descriptionEn": "Spiced lamb and chicken served with pita bread and tzatziki.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek gyros plate pita",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_greek",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Moussaka",
+          "nameEn": "Moussaka",
+          "descriptionFi": "Perinteinen kreikkalainen kerrosruoka: paistettua munakoisoa, jauhelihaa ja bechamel-kastiketta.",
+          "descriptionEn": "Traditional Greek layered dish: roasted eggplant, minced meat, and béchamel sauce.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek moussaka dish",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Souvlaki-vartaat",
+          "nameEn": "Souvlaki Skewers",
+          "descriptionFi": "Kaksi mehevää vartaata (kana tai lammas) ja kreikkalainen salaatti.",
+          "descriptionEn": "Two juicy skewers (chicken or lamb) served with Greek salad.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek souvlaki skewers",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dessert_greek",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Baklava",
+          "nameEn": "Baklava",
+          "descriptionFi": "Hunajaisia lehtitaikinakerroksia pähkinöillä.",
+          "descriptionEn": "Honey-soaked phyllo pastry layers with nuts.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek baklava dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Kreikkalainen jogurtti hunajalla",
+          "nameEn": "Greek Yogurt with Honey",
+          "descriptionFi": "Paksua kreikkalaista jogurttia, paikallista hunajaa ja pähkinöitä.",
+          "descriptionEn": "Thick Greek yogurt with local honey and nuts.",
+          "priceCents": 850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek yogurt honey nuts",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:08:29.881950+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

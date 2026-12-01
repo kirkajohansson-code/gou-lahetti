@@ -1,0 +1,202 @@
+{
+  "id": "osm-646615975",
+  "slug": "toki-nuki-tampere",
+  "osmId": "node/646615975",
+  "name": "Toki Nuki",
+  "venueType": "restaurant",
+  "descriptionFi": "Aito japanilainen ramen-ravintola Tampereen sydämessä.",
+  "descriptionEn": "Authentic Japanese ramen restaurant in the heart of Tampere.",
+  "cuisines": [
+    "ramen",
+    "japanese"
+  ],
+  "address": "Pinninkatu 32",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5010094,
+    "lng": 23.7779257
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1614563637806-1d0e645e0940?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8amFwYW5lc2UlMjByYW1lbiUyMGJvd2wlMjBhZXN0aGV0aWN8ZW58MHwwfHx8MTc5NjA5NDA0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "japanese ramen bowl aesthetic",
+  "rating": 4.3,
+  "reviewCount": 325,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Sa 11:00-20:00; Su 12:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "ramen_main_dishes",
+      "nameFi": "Ramen-kulhot",
+      "nameEn": "Ramen Bowls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Tonkotsu Ramen",
+          "nameEn": "Tonkotsu Ramen",
+          "descriptionFi": "Tuhti ja kermainen porsaanluuliemi, nuudelit, chashu-porsas, keitetty kananmuna ja kevätsipuli.",
+          "descriptionEn": "Rich and creamy pork bone broth, noodles, chashu pork, soft boiled egg, and spring onion.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "tonkotsu ramen pork chashu egg",
+          "imageUrl": "https://images.unsplash.com/photo-1772217261042-0175d0b2fcb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dG9ua290c3UlMjByYW1lbiUyMHBvcmslMjBjaGFzaHUlMjBlZ2d8ZW58MHwwfHx8MTc5NjA5NDA0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Miso Ramen",
+          "nameEn": "Miso Ramen",
+          "descriptionFi": "Miedosti maustettu miso-pohjainen liemi, nuudelit, paistettu tofu, maissi ja bambunverso.",
+          "descriptionEn": "Mild miso-based broth, noodles, fried tofu, corn, and bamboo shoots.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "miso ramen tofu corn",
+          "imageUrl": "https://images.unsplash.com/photo-1546069901-55d1670321aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWlzbyUyMHJhbWVuJTIwdG9mdSUyMGNvcm58ZW58MHwwfHx8MTc5NjA5NDA0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Shoyu Ramen",
+          "nameEn": "Shoyu Ramen",
+          "descriptionFi": "Kirkas ja aromikas soijapohjainen liemi, nuudelit, kana, nori-merilevä ja kevätsipuli.",
+          "descriptionEn": "Clear and aromatic soy sauce based broth, noodles, chicken, nori seaweed, and spring onion.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "shoyu ramen chicken nori",
+          "imageUrl": "https://images.unsplash.com/photo-1614563637806-1d0e645e0940?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2hveXUlMjByYW1lbiUyMGNoaWNrZW4lMjBub3JpfGVufDB8MHx8fDE3OTYwOTQwNDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_and_starters",
+      "nameFi": "Lisukkeet ja alkupalat",
+      "nameEn": "Sides & Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Gyoza (5 kpl)",
+          "nameEn": "Gyoza (5 pcs)",
+          "descriptionFi": "Paistettuja japanilaisia täytettyjä nyyttejä.",
+          "descriptionEn": "Pan-fried Japanese dumplings.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "japanese gyoza dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1638502338747-f7f368214cce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8amFwYW5lc2UlMjBneW96YSUyMGR1bXBsaW5nc3xlbnwwfDB8fHwxNzk2MDk0MDUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Edamame",
+          "nameEn": "Edamame",
+          "descriptionFi": "Höyrytettyjä soijapapuja merisuolalla.",
+          "descriptionEn": "Steamed edamame beans with sea salt.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "edamame beans salt",
+          "imageUrl": "https://images.unsplash.com/photo-1611810174991-5cdd99a2c6b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZWRhbWFtZSUyMGJlYW5zJTIwc2FsdHxlbnwwfDB8fHwxNzk2MDk0MDUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Vihreä tee",
+          "nameEn": "Green Tea",
+          "descriptionFi": "Kuuma tai kylmä japanilainen vihreä tee.",
+          "descriptionEn": "Hot or cold Japanese green tea.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "japanese green tea cup",
+          "imageUrl": "https://images.unsplash.com/photo-1606377695906-236fdfcef767?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8amFwYW5lc2UlMjBncmVlbiUyMHRlYSUyMGN1cHxlbnwwfDB8fHwxNzk2MDk0MDUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:00:51.784405+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

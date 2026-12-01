@@ -1,0 +1,201 @@
+{
+  "id": "osm-4806979265",
+  "slug": "st1-sibylla-turku-sata1-turku",
+  "osmId": "node/4806979265",
+  "name": "St1 Sibylla Turku Sata1",
+  "venueType": "fast_food",
+  "descriptionFi": "Nopeaa ja herkullista pikaruokaa St1 Sibylla Turku Sata1 -toimipaikasta.",
+  "descriptionEn": "Quick and delicious fast food from St1 Sibylla Turku Sata1.",
+  "cuisines": [
+    "fast_food"
+  ],
+  "address": "Aninkaistenkatu 15",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4574819,
+    "lng": 22.2699081
+  },
+  "website": "https://st1.fi/asemat/turku-sata1",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fast food burger and fries combo",
+  "rating": 4.8,
+  "reviewCount": 200,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "24/7",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers_and_wraps",
+      "nameFi": "Burgerit ja Wrapit",
+      "nameEn": "Burgers & Wraps",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_beef_burger",
+          "nameFi": "Klassinen Naudanlihaburger",
+          "nameEn": "Classic Beef Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juusto, salaatti ja kastike.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, lettuce, and sauce.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger with lettuce",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_wrap",
+          "nameFi": "Kana-wrap",
+          "nameEn": "Chicken Wrap",
+          "descriptionFi": "Paistettua kanaa, rapeaa salaattia ja majoneesia tortillassa.",
+          "descriptionEn": "Grilled chicken, fresh lettuce, and mayo in a tortilla.",
+          "priceCents": 740,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken tortilla wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_nuggets",
+          "nameFi": "Kanannuggetit",
+          "nameEn": "Chicken Nuggets",
+          "descriptionFi": "6 kpl rapeita kanannuggetteja.",
+          "descriptionEn": "6 pieces of crispy chicken nuggets.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken nuggets",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cola_large",
+          "nameFi": "Cola 0,5l",
+          "nameEn": "Cola 0.5l",
+          "descriptionFi": "Kylmä ja virkistävä Cola.",
+          "descriptionEn": "Cold and refreshing Cola.",
+          "priceCents": 290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cola bottle 0.5l",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mineral_water",
+          "nameFi": "Kuplavesi",
+          "nameEn": "Sparkling Water",
+          "descriptionFi": "Kuplahiilihapotettua vettä.",
+          "descriptionEn": "Sparkling mineral water.",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sparkling water glass",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:49:50.493830+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

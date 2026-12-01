@@ -1,0 +1,227 @@
+{
+  "id": "osm-2361291329",
+  "slug": "pub-niska-turku",
+  "osmId": "node/2361291329",
+  "name": "Pub Niska",
+  "venueType": "restaurant",
+  "descriptionFi": "Pub Niska tarjoaa klassisia pubiruokia ja suosittuja annoksia Turun sydämessä.",
+  "descriptionEn": "Pub Niska offers classic pub food and popular dishes in the heart of Turku.",
+  "cuisines": [
+    "Pub Food",
+    "Burgers",
+    "Finger Food"
+  ],
+  "address": "Kristiinankatu 1",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4480686,
+    "lng": 22.2662107
+  },
+  "website": "https://www.niskaturku.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy pub interior with wooden tables and warm lighting",
+  "rating": 4.6,
+  "reviewCount": 605,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-23:00; Fr 11:00-23:00; Sa 12:00-23:00; Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers_and_main",
+      "nameFi": "Burgerit ja pääruoat",
+      "nameEn": "Burgers & Mains",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_pub_burger",
+          "nameFi": "Niskan Klassikko-burgeri",
+          "nameEn": "Niska Classic Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juustoa, maustekurkkua ja salaattia briossisämpylässä.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, pickles, and lettuce in a brioche bun.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger with brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "crispy_chicken_burger",
+          "nameFi": "Rapea kanaburgeri",
+          "nameEn": "Crispy Chicken Burger",
+          "descriptionFi": "Leivitetty kananrintapala, coleslaw-salaattia ja chilimajoneesia.",
+          "descriptionEn": "Breaded chicken breast, coleslaw, and chili mayonnaise.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy chicken burger with coleslaw",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "veggie_burger",
+          "nameFi": "Kasvisburgeri",
+          "nameEn": "Veggie Burger",
+          "descriptionFi": "Kasvispihvi, avokadoa, tomaattia ja vegaanista majoneesia.",
+          "descriptionEn": "Veggie patty, avocado, tomato, and vegan mayonnaise.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "veggie burger with avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "finger_food",
+      "nameFi": "Naposteltavat",
+      "nameEn": "Finger Food",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "chicken_wings",
+          "nameFi": "Hot Wings",
+          "nameEn": "Hot Wings",
+          "descriptionFi": "Mausteiset kanansiivet ja dippikastike.",
+          "descriptionEn": "Spicy chicken wings served with a dipping sauce.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "spicy buffalo chicken wings",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "loaded_fries",
+          "nameFi": "Lohikäärmeranskanperunat",
+          "nameEn": "Loaded Fries",
+          "descriptionFi": "Rapeita ranskanperunoita juustokastikkeella ja sipulilla.",
+          "descriptionEn": "Crispy fries topped with cheese sauce and onions.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "loaded cheesy fries",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_cheese",
+          "nameFi": "Lisää juustoa",
+          "nameEn": "Extra Cheese",
+          "descriptionFi": "Lisää mehevyyttä annokseesi.",
+          "descriptionEn": "Add more richness to your dish.",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "melted cheddar cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "cheese_type",
+              "nameFi": "Valitse juusto",
+              "nameEn": "Choose cheese",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "cheddar",
+                  "nameFi": "Cheddar",
+                  "nameEn": "Cheddar",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "blue_cheese",
+                  "nameFi": "Sinihomejuusto",
+                  "nameEn": "Blue Cheese",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:54:21.157789+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

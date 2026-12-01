@@ -1,0 +1,256 @@
+{
+  "id": "osm-3211205061",
+  "slug": "puf-turku",
+  "osmId": "node/3211205061",
+  "name": "Puf",
+  "venueType": "fashion",
+  "descriptionFi": "Puf on tyylikäs muotiliike, joka tarjoaa kuratoituja trendikkäitä asusteita ja vaatteita.",
+  "descriptionEn": "Puf is a stylish fashion boutique offering curated trendy accessories and apparel.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Linnankatu 6",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4502665,
+    "lng": 22.2702835
+  },
+  "website": "https://www.pufstore.com",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "aesthetic boutique storefront",
+  "rating": 4.4,
+  "reviewCount": 421,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-18:00; Sa 11:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Minimalistinen kultainen kaulakoru",
+          "nameEn": "Minimalist Gold Necklace",
+          "descriptionFi": "Tyylikäs ja ajaton kultainen kaulakoru, joka sopii jokaiseen asuun.",
+          "descriptionEn": "A stylish and timeless gold necklace that complements any outfit.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist gold necklace jewelry",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Korkealaatuinen musta nahkalompakko.",
+          "descriptionEn": "High-quality black leather wallet.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "black leather minimalist wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Värikäs silkkihuivi",
+          "nameEn": "Colorful Silk Scarf",
+          "descriptionFi": "Pehmeä silkkihuivi upeilla kuvioilla.",
+          "descriptionEn": "Soft silk scarf with beautiful patterns.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "colorful silk patterned scarf",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "apparel",
+      "nameFi": "Vaatteet",
+      "nameEn": "Apparel",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Oversize-neule",
+          "nameEn": "Oversize Knit Sweater",
+          "descriptionFi": "Mukava ja pehmeä oversize-neule sesongin väreissä.",
+          "descriptionEn": "Comfortable and soft oversize knit sweater in seasonal colors.",
+          "priceCents": 5900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oversized knit sweater aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_s",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_m",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_l",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Puuvillainen t-paita",
+          "nameEn": "Cotton T-Shirt",
+          "descriptionFi": "Perusmallinen laadukas puuvillainen t-paita.",
+          "descriptionEn": "Classic high-quality cotton t-shirt.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "plain white cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bags",
+      "nameFi": "Laukut",
+      "nameEn": "Bags",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Canvas-kassi",
+          "nameEn": "Canvas Tote Bag",
+          "descriptionFi": "Kestävä ja tyylikäs kangaskassi arkeen.",
+          "descriptionEn": "Durable and stylish canvas tote bag for everyday use.",
+          "priceCents": 1500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist canvas tote bag",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "color_selection",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_beige",
+                  "nameFi": "Beige",
+                  "nameEn": "Beige",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_black",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:58:56.811796+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

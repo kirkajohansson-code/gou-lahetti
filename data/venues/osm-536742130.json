@@ -1,0 +1,249 @@
+{
+  "id": "osm-536742130",
+  "slug": "k-market-tampere",
+  "osmId": "node/536742130",
+  "name": "K-Market",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja helposti nautittavia välipaloja.",
+  "descriptionEn": "Fresh groceries and easy-to-eat snacks.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Nekalankulma 5",
+  "postalCode": "33800",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4804547,
+    "lng": 23.8042134
+  },
+  "website": "https://www.k-ruoka.fi/kauppa/k-market-nekalankulma",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kmarket grocery store interior",
+  "rating": 4.7,
+  "reviewCount": 598,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 08:00-22:00; Su 09:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_dairy_bakery",
+      "nameFi": "Mejeriat ja leivonnainen",
+      "nameEn": "Dairy & Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Aamupalan jogurttipakkaus",
+          "nameEn": "Breakfast Yogurt Pack",
+          "descriptionFi": "Herkullinen ja ravitseva marjajogurtti.",
+          "descriptionEn": "Delicious and nutritious berry yogurt.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "berry yogurt cup",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Paistettu croissant",
+          "nameEn": "Baked Croissant",
+          "descriptionFi": "Leivonnainen, joka on valmistettu tuoreista raaka-aineista.",
+          "descriptionEn": "Pastry made from fresh ingredients.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_ready_meals",
+      "nameFi": "Valmisruoat",
+      "nameEn": "Ready Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Lihapullat ja perunamuusi",
+          "nameEn": "Meatballs and Mashed Potatoes",
+          "descriptionFi": "Klassinen suomalainen kotiruoka.",
+          "descriptionEn": "A classic Finnish home-cooked meal.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "swedish meatballs with mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Kasvissosekeitto",
+          "nameEn": "Vegetable Soup",
+          "descriptionFi": "Lämmin ja täyttävä kasviskeitto.",
+          "descriptionEn": "Warm and filling vegetable soup.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy vegetable soup",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_size_std",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_size_large",
+                  "nameFi": "Iso annos",
+                  "nameEn": "Large Portion",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_snacks",
+      "nameFi": "Välipalat",
+      "nameEn": "Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Sipsi-perunalastut",
+          "nameEn": "Potato Chips",
+          "descriptionFi": "Rapeita ja suolaisia perunalastuja.",
+          "descriptionEn": "Crispy and salty potato chips.",
+          "priceCents": 299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "potato chips in bag",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_flavor",
+              "nameFi": "Maku",
+              "nameEn": "Flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_salt",
+                  "nameFi": "Suola",
+                  "nameEn": "Salt",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_sourcream",
+                  "nameFi": "Hapankerma",
+                  "nameEn": "Sour Cream",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Omenamehu",
+          "nameEn": "Apple Juice",
+          "descriptionFi": "100% aitoa omenamehua.",
+          "descriptionEn": "100% pure apple juice.",
+          "priceCents": 220,
+          "vatRate": 14.0,
+          "imageSearchQuery": "apple juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:57:59.843044+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

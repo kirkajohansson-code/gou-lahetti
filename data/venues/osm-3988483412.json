@@ -1,0 +1,225 @@
+{
+  "id": "osm-3988483412",
+  "slug": "holiday-club-kesakahvila-tampere",
+  "osmId": "node/3988483412",
+  "name": "Holiday Club kesäkahvila",
+  "venueType": "cafe",
+  "descriptionFi": "Kesäkahvilan raikkaat herkut kesäpäivän nauttimiseen.",
+  "descriptionEn": "Fresh summer delights for your summer day enjoyment.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Lapinniemenranta",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5107913,
+    "lng": 23.7729679
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "summer cafe outdoor seating Tampere",
+  "rating": 4.7,
+  "reviewCount": 519,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_1",
+      "nameFi": "Kesäiset lounaat",
+      "nameEn": "Summer Lunches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kesäinen salaattiannos",
+          "nameEn": "Summer Salad Bowl",
+          "descriptionFi": "Tuoretta kauden vihanneksia, mozzarellaa ja balsamico-kastiketta.",
+          "descriptionEn": "Fresh seasonal vegetables, mozzarella, and balsamic dressing.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh greek salad with mozzarella",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Klassinen uunimakkara ja perunamuusi",
+          "nameEn": "Classic Sausage with Mashed Potatoes",
+          "descriptionFi": "Mehevä uunimakkara, pehmeä perunamuusi ja paistetut sipulit.",
+          "descriptionEn": "Juicy baked sausage, creamy mashed potatoes, and fried onions.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish baked sausage with mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kevyt kana-pastasalaatti",
+          "nameEn": "Light Chicken Pasta Salad",
+          "descriptionFi": "Paistettua kanaa, pastaa ja kevätsalaattia.",
+          "descriptionEn": "Grilled chicken, pasta, and spring greens.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken pasta salad",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_2",
+      "nameFi": "Leivonnaiset ja herkut",
+      "nameEn": "Pastries & Treats",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Finnish Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla.",
+          "descriptionEn": "Traditional Finnish cinnamon bun.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Mustikkapiirakka",
+          "nameEn": "Blueberry Pie",
+          "descriptionFi": "Kotitekoinen mustikkapiirakka vaniljalla.",
+          "descriptionEn": "Homemade blueberry pie with vanilla sauce.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry pie with vanilla sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_3",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Kylmä haudutettu tee",
+          "nameEn": "Cold Brew Tea",
+          "descriptionFi": "Raikas ja luonnollinen jäätee.",
+          "descriptionEn": "Refreshing and natural iced tea.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "iced tea glass",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_group_1",
+              "nameFi": "Valitse makeutus",
+              "nameEn": "Choose Sweetener",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_1",
+                  "nameFi": "Ei makeutusta",
+                  "nameEn": "No sweetener",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_2",
+                  "nameFi": "Hunaja",
+                  "nameEn": "Honey",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:51:54.344429+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

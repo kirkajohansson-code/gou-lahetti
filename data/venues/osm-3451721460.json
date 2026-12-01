@@ -1,0 +1,225 @@
+{
+  "id": "osm-3451721460",
+  "slug": "raunistulan-apteekki-turku",
+  "osmId": "node/3451721460",
+  "name": "Raunistulan apteekki",
+  "venueType": "pharmacy",
+  "descriptionFi": "Raunistulan apteekki tarjoaa laajan valikoiman apteekkituotteita, kuten lääkkeitä, hygieniaartikkeleita ja hyvinvointituotteita kotiinkuljetuksella.",
+  "descriptionEn": "Raunistulan apteekki offers a wide selection of pharmacy products, such as medicines, hygiene items, and wellness products delivered to your home.",
+  "cuisines": [
+    "Pharmacy"
+  ],
+  "address": "Autistenkatu 1",
+  "postalCode": "20300",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4610798,
+    "lng": 22.2654391
+  },
+  "website": "https://www.raunistulanapteekki.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1788487638290-b93e4e9333a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGhhcm1hY3klMjBpbnRlcmlvciUyMHNoZWx2ZXN8ZW58MHwwfHx8MTc5NjA4Nzk2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "pharmacy interior shelves",
+  "rating": 4.5,
+  "reviewCount": 390,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-19:00; Sa 09:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Särkylääkkeet ja ensiapu",
+      "nameEn": "Painkillers and First Aid",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_1",
+          "nameFi": "Burana 400 mg (10 kpl)",
+          "nameEn": "Burana 400 mg (10 pcs)",
+          "descriptionFi": "Tehokas ibuprofeeni kivunlievitykseen.",
+          "descriptionEn": "Effective ibuprofen for pain relief.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ibuprofen tablets pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_2",
+          "nameFi": "Panadol Extra",
+          "nameEn": "Panadol Extra",
+          "descriptionFi": "Parasetamoli ja kofeiini tehokkaaseen kivunlievitykseen.",
+          "descriptionEn": "Paracetamol and caffeine for effective pain relief.",
+          "priceCents": 750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "paracetamol tablets",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Hygienia ja ihonhoito",
+      "nameEn": "Hygiene and Skincare",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_3",
+          "nameFi": "Avene Toleriane Hydrating Cream",
+          "nameEn": "Avene Toleriane Hydrating Cream",
+          "descriptionFi": "Kosteuttava voide herkälle iholle.",
+          "descriptionEn": "Moisturizing cream for sensitive skin.",
+          "priceCents": 2890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avene facial cream",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_4",
+          "nameFi": "Desinfiointiaine (70% alkoholi)",
+          "nameEn": "Disinfectant (70% alcohol)",
+          "descriptionFi": "Tehokas käsidesi bakteerien torjuntaan.",
+          "descriptionEn": "Effective hand sanitizer for bacteria protection.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hand sanitizer spray bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Vitamiinit ja lisäravinteet",
+      "nameEn": "Vitamins and Supplements",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_5",
+          "nameFi": "D-vitamiini kapselit (30 kpl)",
+          "nameEn": "Vitamin D capsules (30 pcs)",
+          "descriptionFi": "Tukee vastustuskykyä ja luustoa.",
+          "descriptionEn": "Supports immunity and bone health.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vitamin d capsules",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Annostus",
+              "nameEn": "Dosage",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Päivittäinen annos",
+                  "nameEn": "Daily dose",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Suurempi annos",
+                  "nameEn": "Higher dose",
+                  "priceDeltaCents": 500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prod_6",
+          "nameFi": "Magnesiumtabletit",
+          "nameEn": "Magnesium tablets",
+          "descriptionFi": "Auttaa lihasten ja hermoston toimintaan.",
+          "descriptionEn": "Helps muscle and nervous system function.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "magnesium supplement tablets",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:47:07.978472+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

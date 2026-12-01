@@ -1,0 +1,249 @@
+{
+  "id": "osm-4890607829",
+  "slug": "o-learys-turku",
+  "osmId": "node/4890607829",
+  "name": "O'Learys",
+  "venueType": "restaurant",
+  "descriptionFi": "O'Learys Turku tarjoaa parhaat amerikkalaiset klassikot: meheviä burgereita, täyteläisiä burgereita ja herkullisia wingsejä.",
+  "descriptionEn": "O'Learys Turku offers the best American classics: juicy burgers, hearty bites, and delicious wings.",
+  "cuisines": [
+    "american"
+  ],
+  "address": "Kongressikuja 1",
+  "postalCode": "20540",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4607796,
+    "lng": 22.2912027
+  },
+  "website": "https://olearys.fi/turku-holiday-club-caribia/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "american restaurant interior pub atmosphere",
+  "rating": 4.8,
+  "reviewCount": 450,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 16:00-23:00; Sa 14:00-23:00; Su 16:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic-cheeseburger",
+          "nameFi": "Classic Cheeseburger",
+          "nameEn": "Classic Cheeseburger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juustoa, salaattia, tomaattia ja maustekastiketta briossisämpylässä.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, lettuce, tomato, and special sauce in a brioche bun.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger with brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bbq-bacon-burger",
+          "nameFi": "BBQ Bacon Burger",
+          "nameEn": "BBQ Bacon Burger",
+          "descriptionFi": "Naudanlihapihvi, rapeaa pekonia, BBQ-kastiketta, sipulia ja cheddar-juustoa.",
+          "descriptionEn": "Beef patty, crispy bacon, BBQ sauce, onion, and cheddar cheese.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "bbq bacon cheeseburger",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "wings-and-sides",
+      "nameFi": "Siivet ja lisukkeet",
+      "nameEn": "Wings & Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "buffalo-wings",
+          "nameFi": "Buffalo Wings",
+          "nameEn": "Buffalo Wings",
+          "descriptionFi": "10 kpl tulisia Buffalo-siipiä tarjoiltuna sinikastikkeen ja sellerin kera.",
+          "descriptionEn": "10 pcs spicy Buffalo wings served with blue cheese dip and celery.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "buffalo chicken wings with blue cheese dip",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "onion-rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Rapeaksi paistetut sipulirenkaat dippikastikkeella.",
+          "descriptionEn": "Crispy fried onion rings served with a dipping sauce.",
+          "priceCents": 690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1612487439058-0564e17f761b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwb25pb24lMjByaW5nc3xlbnwwfDB8fHwxNzk2MDc5OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Mains",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "ribs-bbq",
+          "nameFi": "BBQ-kyljykset",
+          "nameEn": "BBQ Ribs",
+          "descriptionFi": "Hitaasti haudutetut kyljykset täyteläisessä BBQ-kastikkeessa.",
+          "descriptionEn": "Slow-cooked ribs in a rich BBQ sauce.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "bbq pork ribs plate",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "side-choice",
+              "nameFi": "Valitse lisuke",
+              "nameEn": "Choose your side",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "fries",
+                  "nameFi": "Ranskalaiset",
+                  "nameEn": "French Fries",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "salad",
+                  "nameFi": "Salaatti",
+                  "nameEn": "Side Salad",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chicken-tender",
+          "nameFi": "Chicken Tenders",
+          "nameEn": "Chicken Tenders",
+          "descriptionFi": "Rapeaksi paneroituja broilerin leikkeitä.",
+          "descriptionEn": "Crispy breaded chicken tenders.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy chicken tenders",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "sauce-choice",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Choose your sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "honey-mustard",
+                  "nameFi": "Hunajasinappi",
+                  "nameEn": "Honey Mustard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "barbecue",
+                  "nameFi": "BBQ-kastike",
+                  "nameEn": "BBQ Sauce",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:52:26.743980+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

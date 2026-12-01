@@ -1,0 +1,225 @@
+{
+  "id": "osm-601105986",
+  "slug": "k-market-tampere-4",
+  "osmId": "node/601105986",
+  "name": "K-Market",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja helposti valmistettavia aterioita.",
+  "descriptionEn": "Fresh groceries and easy-to-prepare meals.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Tammelan puistokatu 29",
+  "postalCode": "33500",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5004834,
+    "lng": 23.7800543
+  },
+  "website": "https://www.k-market.fi/kaupat/vellamonkatu/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kmarket grocery store interior",
+  "rating": 4.6,
+  "reviewCount": 185,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 06:00-23:30; Sa 09:00-23:30; Su 09:00-23:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "ready_meals",
+      "nameFi": "Valmisateriat",
+      "nameEn": "Ready Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Lohikeitto (400g)",
+          "nameEn": "Salmon Soup (400g)",
+          "descriptionFi": "Kermainen ja täyteläinen lohikeitto.",
+          "descriptionEn": "Creamy and rich salmon soup.",
+          "priceCents": 749,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy salmon soup bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1678007698628-0c214c4ef18e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3JlYW15JTIwc2FsbW9uJTIwc291cCUyMGJvd2x8ZW58MHwwfHx8MTc5NjA4MzIxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Karjalanpiirakka ja munavoi",
+          "nameEn": "Karelian Pastry with Egg Butter",
+          "descriptionFi": "Perinteinen suomalainen välipala.",
+          "descriptionEn": "Traditional Finnish snack.",
+          "priceCents": 495,
+          "vatRate": 14.0,
+          "imageSearchQuery": "karelian pastry egg butter",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kana-riisiboksi",
+          "nameEn": "Chicken and Rice Box",
+          "descriptionFi": "Helppo ja täyttävä lounas.",
+          "descriptionEn": "Easy and filling lunch.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken rice meal box",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "nameFi": "Leipomo",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Pehmeä ja mausteinen korvapuusti.",
+          "descriptionEn": "Soft and spicy cinnamon bun.",
+          "priceCents": 299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1633785587635-a5c1df91fa90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMGNpbm5hbW9uJTIwYnVufGVufDB8MHx8fDE3OTYwODMyMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Ruisleipä",
+          "nameEn": "Rye Bread",
+          "descriptionFi": "Aito suomalainen ruisleipä.",
+          "descriptionEn": "Authentic Finnish rye bread.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "dark rye bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_slice_count",
+              "nameFi": "Viipaleiden määrä",
+              "nameEn": "Number of slices",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1",
+                  "nameFi": "Koko leipä",
+                  "nameEn": "Whole loaf",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2",
+                  "nameFi": "5 viipaletta",
+                  "nameEn": "5 slices",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Maito 2% (1L)",
+          "nameEn": "Milk 2% (1L)",
+          "descriptionFi": "Tuoretta maitoa.",
+          "descriptionEn": "Fresh milk.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "milk carton 1 liter",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:59:00.134601+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

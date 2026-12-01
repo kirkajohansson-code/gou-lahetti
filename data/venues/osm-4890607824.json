@@ -1,0 +1,264 @@
+{
+  "id": "osm-4890607824",
+  "slug": "aura-yangtze-turku",
+  "osmId": "node/4890607824",
+  "name": "Aura Yangtze",
+  "venueType": "restaurant",
+  "descriptionFi": "Aura Yangtze tarjoaa aitoja ja maukkaita kiinalaisia makuja Turun sydämessä.",
+  "descriptionEn": "Aura Yangtze offers authentic and delicious Chinese flavors in the heart of Turku.",
+  "cuisines": [
+    "chinese"
+  ],
+  "address": "Helsinginkatu 15",
+  "postalCode": "20500",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.460095,
+    "lng": 22.2797412
+  },
+  "website": "https://yangtze.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "chinese food restaurant interior",
+  "rating": 4.4,
+  "reviewCount": 606,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-21:00;Fr 11:00-22:00;Sa12:00-22:00;Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kanaa, maapähkinöitä, kasviksia ja chiliä.",
+          "descriptionEn": "Spicy chicken with peanuts, vegetables, and chili.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kung pao chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Sweet and Sour -kana",
+          "nameEn": "Sweet and Sour Chicken",
+          "descriptionFi": "Makea ja hapan kana ananaksella ja paprikalla.",
+          "descriptionEn": "Sweet and sour chicken with pineapple and bell peppers.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sweet and sour chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Paistetut nuudelit kasviksilla",
+          "nameEn": "Fried Noodles with Vegetables",
+          "descriptionFi": "Paistettuja nuudeleita ja tuoreita sesongin kasviksia.",
+          "descriptionEn": "Fried noodles with fresh seasonal vegetables.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable fried noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_specialties",
+      "nameFi": "Erikoisuudet",
+      "nameEn": "Specialties",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Pekingin ankka",
+          "nameEn": "Peking Duck",
+          "descriptionFi": "Rapeaa ankan nahkaa, tarjoillaan ohuen ohuen lettujen ja kastikkeen kanssa.",
+          "descriptionEn": "Crispy duck skin, served with thin pancakes and sauce.",
+          "priceCents": 2290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "peking duck",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Katkarapuwok",
+          "nameEn": "Shrimp Wok",
+          "descriptionFi": "Jättikatkarapuja, vihreitä kasviksia ja kevätsipulia.",
+          "descriptionEn": "Jumbo shrimp, green vegetables, and spring onions.",
+          "priceCents": 1790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "shrimp stir fry wok",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_add_ons",
+      "nameFi": "Lisätietoa",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_size",
+          "nameFi": "Annoskoko",
+          "nameEn": "Portion Size",
+          "descriptionFi": "Valitse annoksen koko.",
+          "descriptionEn": "Choose your portion size.",
+          "priceCents": 100,
+          "vatRate": 14.0,
+          "imageSearchQuery": "rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size_group",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_reg",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "opt_spice",
+          "nameFi": "Mausteisuus",
+          "nameEn": "Spiciness",
+          "descriptionFi": "Valitse mausteisuustaso.",
+          "descriptionEn": "Choose your spiciness level.",
+          "priceCents": 100,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chili pepper",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_spice_group",
+              "nameFi": "Mausteisuus",
+              "nameEn": "Spiciness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_mild",
+                  "nameFi": "Mieto",
+                  "nameEn": "Mild",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_hot",
+                  "nameFi": "Tulinen",
+                  "nameEn": "Hot",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:52:09.472928+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

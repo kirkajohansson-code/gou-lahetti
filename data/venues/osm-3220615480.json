@@ -1,0 +1,202 @@
+{
+  "id": "osm-3220615480",
+  "slug": "subway-turku-3",
+  "osmId": "node/3220615480",
+  "name": "Subway",
+  "venueType": "fast_food",
+  "descriptionFi": "Tuoreita ja täyteläisiä voileipiä ja salaatteja.",
+  "descriptionEn": "Fresh and flavorful sandwiches and salads.",
+  "cuisines": [
+    "sandwich",
+    "fast_food"
+  ],
+  "address": "Satakunnantie 8",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4603068,
+    "lng": 22.2651815
+  },
+  "website": "http://www.subway.fi/mobile/ravintolat/turku-raunistula",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "subway sandwich shop storefront",
+  "rating": 4.5,
+  "reviewCount": 145,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:00-22:00; Fr 10:00-24:00; Sa 11:00-24:00; Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sandwiches",
+      "nameFi": "Sandwichit",
+      "nameEn": "Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sub_turkey_club",
+          "nameFi": "Kalkkunaclub",
+          "nameEn": "Turkey Club",
+          "descriptionFi": "Mehevä kalkkuna, rapeaa pekonia ja tuoreita kasviksia.",
+          "descriptionEn": "Juicy turkey, crispy bacon, and fresh vegetables.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "turkey club sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sub_tuna_melt",
+          "nameFi": "Tuna Melt",
+          "nameEn": "Tuna Melt",
+          "descriptionFi": "Täyteläinen tonnikala ja sulatettu juusto.",
+          "descriptionEn": "Creamy tuna and melted cheese.",
+          "priceCents": 840,
+          "vatRate": 14.0,
+          "imageSearchQuery": "tuna melt sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sub_italian_bites",
+          "nameFi": "Italian B.M.T.",
+          "nameEn": "Italian B.M.T.",
+          "descriptionFi": "Salami, pepperoni ja kinkkuäiti.",
+          "descriptionEn": "Salami, pepperoni, and ham.",
+          "priceCents": 920,
+          "vatRate": 14.0,
+          "imageSearchQuery": "italian meat sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salad_chicken",
+          "nameFi": "Kana-salaatti",
+          "nameEn": "Chicken Salad",
+          "descriptionFi": "Tuoretta salaattia ja grillattua kanaa.",
+          "descriptionEn": "Fresh salad greens and grilled chicken.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled chicken salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salad_veggie",
+          "nameFi": "Kasvissalaatti",
+          "nameEn": "Veggie Salad",
+          "descriptionFi": "Runsaasti tuoreita kasviksia ja kastiketta.",
+          "descriptionEn": "Plenty of fresh vegetables and dressing.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "garden vegetable salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisät",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_cookies",
+          "nameFi": "Suklaakeksi",
+          "nameEn": "Chocolate Chip Cookie",
+          "descriptionFi": "Pehmeä ja täyteläinen suklaakeksi.",
+          "descriptionEn": "Soft and chewy chocolate chip cookie.",
+          "priceCents": 290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate chip cookie",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:41:23.476959+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

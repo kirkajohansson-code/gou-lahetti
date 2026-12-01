@@ -1,0 +1,202 @@
+{
+  "id": "osm-4813171396",
+  "slug": "helmisimpukka-tampere-lahdenperankatu-tampere",
+  "osmId": "node/4813171396",
+  "name": "HelmiSimpukka Tampere Lahdenperänkatu",
+  "venueType": "restaurant",
+  "descriptionFi": "HelmiSimpukka tarjoaa tuoreita ja maukkaita mereneläviä sekä klassisia suomalaisia makuja.",
+  "descriptionEn": "HelmiSimpukka offers fresh and tasty seafood and classic Finnish flavors.",
+  "cuisines": [
+    "Seafood",
+    "Finnish"
+  ],
+  "address": "Lahdenperänkatu 7",
+  "postalCode": "33820",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4767656,
+    "lng": 23.7723288
+  },
+  "website": "https://helmisimpukka.fi/asemat/tampere-lahdenperankatu",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fresh seafood platter restaurant",
+  "rating": 4.7,
+  "reviewCount": 397,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Su 05:00-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_seafood_classics",
+      "nameFi": "Merelliset klassikot",
+      "nameEn": "Seafood Classics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Paistettu lohi ja perunamuusi",
+          "nameEn": "Pan-fried Salmon with Mashed Potatoes",
+          "descriptionFi": "Mehevä lohifilee, kermainen perunamuusi ja voissa paistetut kasvikset.",
+          "descriptionEn": "Juicy salmon fillet, creamy mashed potatoes, and butter-sauteed vegetables.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan fried salmon with mashed potatoes and vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Jättiläishapukala",
+          "nameEn": "Giant Scallops",
+          "descriptionFi": "Kolme suurta kampasimpukkaa voikastikkeessa ja parsa.",
+          "descriptionEn": "Three large scallops in butter sauce with asparagus.",
+          "priceCents": 2250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "seared scallops with asparagus",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Kalakeitto",
+          "nameEn": "Finnish Fish Soup",
+          "descriptionFi": "Perinteinen kermainen kalakeitto lohifileellä ja tillillä.",
+          "descriptionEn": "Traditional creamy fish soup with salmon fillet and dill.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy finnish fish soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_sandwiches",
+      "nameFi": "Lounasleivät",
+      "nameEn": "Lunch Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Kalakukko",
+          "nameEn": "Traditional Kalakukko",
+          "descriptionFi": "Aito savulohi-riisitäyteinen perinteinen kalakukko.",
+          "descriptionEn": "Authentic Finnish fish pastry with smoked salmon and rice.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish kalakukko fish pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Katkarapuleipä",
+          "nameEn": "Shrimp Sandwich",
+          "descriptionFi": "Raikas leipä katkaravuilla, kermaviilillä ja tillillä.",
+          "descriptionEn": "Fresh bread topped with shrimp, sour cream, and dill.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "shrimp open faced sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_sides",
+      "nameFi": "Lisät",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Extra dippi",
+          "nameEn": "Extra Dip",
+          "descriptionFi": "Valitse suosikkidippisi.",
+          "descriptionEn": "Choose your favorite dip.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sauce bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:59:06.416163+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

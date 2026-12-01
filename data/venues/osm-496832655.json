@@ -1,0 +1,226 @@
+{
+  "id": "osm-496832655",
+  "slug": "yi-sushi-tampere",
+  "osmId": "node/496832655",
+  "name": "Yi Sushi",
+  "venueType": "restaurant",
+  "descriptionFi": "YI Sushi tarjoaa parhaat aasialaiset maut Tampereen keskustassa. Nauti tuoreesta sushista ja maukkaista kiinalaisista klassikoista.",
+  "descriptionEn": "YI Sushi offers the best Asian flavors in the heart of Tampere. Enjoy fresh sushi and delicious Chinese classics.",
+  "cuisines": [
+    "chinese",
+    "sushi"
+  ],
+  "address": "Tampere keskusta",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4972978,
+    "lng": 23.7765598
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "sushi platter and chinese food aesthetic",
+  "rating": 4.4,
+  "reviewCount": 445,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sushi-rolls",
+      "nameFi": "Sushirullat",
+      "nameEn": "Sushi Rolls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon-avocado-roll",
+          "nameFi": "Lohi-avokadorulla",
+          "nameEn": "Salmon Avocado Roll",
+          "descriptionFi": "Tuoretta lohta ja pehmeää avokadoa norirullan sisällä.",
+          "descriptionEn": "Fresh salmon and creamy avocado inside a nori roll.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon avocado sushi roll",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spicy-tuna-roll",
+          "nameFi": "Spicy Tuna Roll",
+          "nameEn": "Spicy Tuna Roll",
+          "descriptionFi": "Mausteista tonnikalaa ja kurkkua.",
+          "descriptionEn": "Spicy tuna and cucumber.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "spicy tuna sushi roll",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vegetarian-roll",
+          "nameFi": "Kasvisrulla",
+          "nameEn": "Vegetarian Roll",
+          "descriptionFi": "Kurkkua, porkkanaa ja avokadoa.",
+          "descriptionEn": "Cucumber, carrot, and avocado.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable sushi roll",
+          "imageUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "chinese-classics",
+      "nameFi": "Kiinalaiset klassikot",
+      "nameEn": "Chinese Classics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kung-pao-chicken",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kanaruoka maapähkinöillä ja chilillä.",
+          "descriptionEn": "Spicy chicken dish with peanuts and chili.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kung pao chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sweet-and-sour-pork",
+          "nameFi": "Makea ja hapan -porsas",
+          "nameEn": "Sweet and Sour Pork",
+          "descriptionFi": "Rapeaa porsaanlihaa ananaksella ja paprikalla.",
+          "descriptionEn": "Crispy pork with pineapple and bell peppers.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sweet and sour pork",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "steamed-rice",
+          "nameFi": "Höyrytetty riisi",
+          "nameEn": "Steamed Rice",
+          "descriptionFi": "Pehmeää ja kuumaa jasmiiniriisiä.",
+          "descriptionEn": "Soft and hot jasmine rice.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "steamed jasmine rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "rice-size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:57:44.314250+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

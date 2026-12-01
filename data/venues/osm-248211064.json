@@ -1,0 +1,217 @@
+{
+  "id": "osm-248211064",
+  "slug": "brahen-kellari-turku",
+  "osmId": "node/248211064",
+  "name": "Brahen Kellari",
+  "venueType": "restaurant",
+  "descriptionFi": "Brahen Kellari tarjoaa perinteisiä suomalaisia makuja ja kodikkaan tunnelman Turun sydämessä.",
+  "descriptionEn": "Brahen Kellari offers traditional Finnish flavors and a cozy atmosphere in the heart of Turku.",
+  "cuisines": [
+    "Finnish",
+    "Restaurant"
+  ],
+  "address": "Linnankatu 17",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4489974,
+    "lng": 22.2658004
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy finnish restaurant interior",
+  "rating": 4.8,
+  "reviewCount": 599,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 11:00-23:00; Sa 13:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "alkupalat",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "lohi_tartar",
+          "nameFi": "Graavilohi-tartar",
+          "nameEn": "Gravlax Salmon Tartare",
+          "descriptionFi": "Graavilohta, kapriksia, punasipulia ja tilliä.",
+          "descriptionEn": "Gravlax salmon with capers, red onion, and dill.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon tartare with dill",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "karjalanpaistisalaatti",
+          "nameFi": "Karjalanpaistinsalaatti",
+          "nameEn": "Karelian Stew Salad",
+          "descriptionFi": "Lämminä tarjoiltava salaatti karjalanpaistilla ja suolakurkuilla.",
+          "descriptionEn": "Warm salad served with Karelian stew and pickled cucumbers.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "karelian stew salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pääruoat",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "poronkäristys",
+          "nameFi": "Poronkäristys",
+          "nameEn": "Sautéed Reindeer",
+          "descriptionFi": "Perinteistä poronkäristystä, perunamuusia ja puolukkaa.",
+          "descriptionEn": "Traditional sautéed reindeer with mashed potatoes and lingonberries.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sautéed reindeer with mashed potatoes and lingonberries",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "paistettu_siika",
+          "nameFi": "Paistettu siika",
+          "nameEn": "Pan-fried Whitefish",
+          "descriptionFi": "Paistettua siikaa, voikastiketta ja uusia perunoita.",
+          "descriptionEn": "Pan-fried whitefish with butter sauce and new potatoes.",
+          "priceCents": 2150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan fried whitefish with potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lihapullat",
+          "nameFi": "Isoäidin lihapullat",
+          "nameEn": "Grandma's Meatballs",
+          "descriptionFi": "Isossa annoksessa lihapullia, herne-maissi-pavut ja perunamuusia.",
+          "descriptionEn": "Large portion of meatballs with peas, corn, beans, and mashed potatoes.",
+          "priceCents": 1790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "swedish meatballs with mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lisät",
+      "nameFi": "Lisävalinnat",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "lisaporsi_peruna",
+          "nameFi": "Lisäporsi PERUNA",
+          "nameEn": "Extra portion POTATO",
+          "descriptionFi": "Lisäannos pehmeää perunamuusia.",
+          "descriptionEn": "Extra portion of creamy mashed potatoes.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lisaporsi_juusto",
+          "nameFi": "Lisäporsi LEIPÄJUUSTO",
+          "nameEn": "Extra portion RUSSIAN BREAD CHEESE",
+          "descriptionFi": "Lämmin leipäjuusto ja hilloke.",
+          "descriptionEn": "Warm squeaky cheese with berry jam.",
+          "priceCents": 690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish leipäjuusto",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:29:00.805869+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

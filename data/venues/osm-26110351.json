@@ -1,0 +1,225 @@
+{
+  "id": "osm-26110351",
+  "slug": "kasken-apteekki-turku",
+  "osmId": "node/26110351",
+  "name": "Kasken apteekki",
+  "venueType": "pharmacy",
+  "descriptionFi": "Kasken apteekki tarjoaa laajan valikoiman apteekkituotteita, itsehoitotuotteita ja päivittäistavaroita kotiinkuljetuksella.",
+  "descriptionEn": "Kasken apteekki offers a wide selection of pharmacy products, self-care items, and daily essentials delivered to your door.",
+  "cuisines": [
+    "pharmacy"
+  ],
+  "address": "Kaskenkatu 10",
+  "postalCode": "20700",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4452747,
+    "lng": 22.2749378
+  },
+  "website": "https://www.kaskenapteekki.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1788487638290-b93e4e9333a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGhhcm1hY3klMjBpbnRlcmlvciUyMHNoZWx2ZXN8ZW58MHwwfHx8MTc5NjA4Nzk2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "pharmacy interior shelves",
+  "rating": 4.8,
+  "reviewCount": 320,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "self_care",
+      "nameFi": "Itsehoito ja hygienia",
+      "nameEn": "Self-care & Hygiene",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Kivunlievitys (Parasetamoli 500mg)",
+          "nameEn": "Pain Relief (Paracetamol 500mg)",
+          "descriptionFi": "Tehokas apu päänsärkyyn ja kuumeeseen. 20 kappaletta.",
+          "descriptionEn": "Effective relief for headaches and fever. 20 tablets.",
+          "priceCents": 690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "paracetamol tablets blister pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Desinfiointiaine (70% alkoholi)",
+          "nameEn": "Disinfectant (70% alcohol)",
+          "descriptionFi": "Tehokas käsidesi ja pintojen puhdistusaine. 500 ml.",
+          "descriptionEn": "Effective hand sanitizer and surface disinfectant. 500 ml.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hand sanitizer spray bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Multivitaminiinitabletit",
+          "nameEn": "Multivitamin Tablets",
+          "descriptionFi": "Päivittäinen vitamiinilisä hyvinvointia varten.",
+          "descriptionEn": "Daily vitamin supplement for well-being.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "multivitamin supplement bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "first_aid",
+      "nameFi": "Ensiapu",
+      "nameEn": "First Aid",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Laastaripakkaus (Eri koot)",
+          "nameEn": "Plaster Pack (Assorted sizes)",
+          "descriptionFi": "Laadukkaita laastareita pieniin haavoihin.",
+          "descriptionEn": "High-quality plasters for minor wounds.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "adhesive bandages pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Steriloitu suojalaastari",
+          "nameEn": "Sterile Bandage",
+          "descriptionFi": "Suurempien haavojen suojaamiseen.",
+          "descriptionEn": "For protecting larger wounds.",
+          "priceCents": 240,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sterile medical bandage",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "daily_essentials",
+      "nameFi": "Päivittäistavarat",
+      "nameEn": "Daily Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Kasvovoidet (Kosteuttava)",
+          "nameEn": "Face Cream (Moisturizing)",
+          "descriptionFi": "Hellävarainen kosteuttava voide herkälle iholle.",
+          "descriptionEn": "Gentle moisturizing cream for sensitive skin.",
+          "priceCents": 1850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "moisturizing face cream jar",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:19:27.839176+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/en/fin/turku/venue/kasken-apteekki",
+  "hasOwnOrdering": true
+}

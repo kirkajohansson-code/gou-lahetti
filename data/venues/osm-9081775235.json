@@ -1,0 +1,249 @@
+{
+  "id": "osm-9081775235",
+  "slug": "tampereen-pieni-lelukauppa-tampere",
+  "osmId": "node/9081775235",
+  "name": "Tampereen pieni lelukauppa",
+  "venueType": "toys",
+  "descriptionFi": "Tampereen lelukauppa tarjoaa laadukkaita ja suosittuja leluja lapsille ja keräilijöille.",
+  "descriptionEn": "Tampere Toy Store offers high-quality and popular toys for children and collectors.",
+  "cuisines": [
+    "toys"
+  ],
+  "address": "Tampere keskusta",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4976567,
+    "lng": 23.7577146
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "toy store interior aesthetic",
+  "rating": 4.6,
+  "reviewCount": 79,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 09:00-20:00; Su 11:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "building_blocks",
+      "nameFi": "Rakennuspalikat",
+      "nameEn": "Building Blocks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "lego_set_city",
+          "nameFi": "LEGO City -rakennussarja",
+          "nameEn": "LEGO City Building Set",
+          "descriptionFi": "Luova rakennussarja pienille rakentajille.",
+          "descriptionEn": "A creative building set for little builders.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "lego city building set box",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "wooden_blocks_set",
+          "nameFi": "Puiset rakennuspalikat",
+          "nameEn": "Wooden Building Blocks",
+          "descriptionFi": "Luonnonmukainen ja kestävä puupalikkasarja.",
+          "descriptionEn": "Natural and durable wooden block set.",
+          "priceCents": 2450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "natural wooden building blocks for kids",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "plushies",
+      "nameFi": "Pehmolelut",
+      "nameEn": "Plush Toys",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "fluffy_bear",
+          "nameFi": "Pehmeä Nalle",
+          "nameEn": "Fluffy Teddy Bear",
+          "descriptionFi": "Erittäin pehmeä ja halattava nalle.",
+          "descriptionEn": "An extremely soft and huggable teddy bear.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cute brown teddy bear plush",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "dragon_plush",
+          "nameFi": "Lohikäärme-pehmolelu",
+          "nameEn": "Dragon Plushie",
+          "descriptionFi": "Seikkailunhaluisille lapsille sopiva lohikäärme.",
+          "descriptionEn": "A dragon perfect for adventurous children.",
+          "priceCents": 2200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "green dragon plush toy",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "color_selection",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "green",
+                  "nameFi": "Vihreä",
+                  "nameEn": "Green",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "blue",
+                  "nameFi": "Sininen",
+                  "nameEn": "Blue",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "puzzles",
+      "nameFi": "Palapelit",
+      "nameEn": "Puzzles",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "animal_puzzle",
+          "nameFi": "Eläinpalapeli",
+          "nameEn": "Animal Puzzle",
+          "descriptionFi": "Värikäs palapeli 50 palan koossa.",
+          "descriptionEn": "A colorful 50-piece puzzle.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "colorful animal jigsaw puzzle for kids",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "space_puzzle",
+          "nameFi": "Avaruuspalapeli",
+          "nameEn": "Space Puzzle",
+          "descriptionFi": "Upea avaruusteemainen palapeli.",
+          "descriptionEn": "A wonderful space-themed puzzle.",
+          "priceCents": 1550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "outer space jigsaw puzzle",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni (24 palaa)",
+                  "nameEn": "Small (24 pieces)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri (100 palaa)",
+                  "nameEn": "Large (100 pieces)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:17:27.954431+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

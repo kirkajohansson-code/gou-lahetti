@@ -1,0 +1,225 @@
+{
+  "id": "osm-3224859399",
+  "slug": "tigo-turku",
+  "osmId": "node/3224859399",
+  "name": "Tigo",
+  "venueType": "fashion",
+  "descriptionFi": "Tigo on moderni muotiliike, joka tarjoaa kuratoituja vaatteita ja asusteita tyylikkääseen arkipukeutumiseen.",
+  "descriptionEn": "Tigo is a modern fashion boutique offering curated clothing and accessories for stylish everyday wear.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4503206,
+    "lng": 22.2612881
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1770226415002-dbbd40327ec7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwbWluaW1hbGlzdCUyMGNsb3RoaW5nJTIwYm91dGlxdWUlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MDgxNzcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern minimalist clothing boutique interior",
+  "rating": 4.7,
+  "reviewCount": 49,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-18:00; Sa 10:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "clothing_essentials",
+      "nameFi": "Vaateperus",
+      "nameEn": "Clothing Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Oversize puuvillat-T-paita",
+          "nameEn": "Oversize Cotton T-Shirt",
+          "descriptionFi": "Laadukas ja mukava väljä t-paita puhtaasta puuvillasta.",
+          "descriptionEn": "High-quality and comfortable loose-fit t-shirt made from pure cotton.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist oversized white cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Klassinen neule",
+          "nameEn": "Classic Knit Sweater",
+          "descriptionFi": "Ajaton neule, joka sopii niin juhlaan kuin arkeen.",
+          "descriptionEn": "Timeless knit sweater perfect for both special occasions and everyday wear.",
+          "priceCents": 5990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beige minimalist knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Denim-housut",
+          "nameEn": "Denim Jeans",
+          "descriptionFi": "Suora malli, jossa on täydellinen istuvuus.",
+          "descriptionEn": "Straight leg fit with a perfect silhouette.",
+          "priceCents": 7990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "straight leg blue denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Minimalistinen ja kestävä nahkalompakko.",
+          "descriptionEn": "Minimalist and durable leather wallet.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist black leather wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1579014134953-1580d7f123f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMGJsYWNrJTIwbGVhdGhlciUyMHdhbGxldHxlbnwwfDB8fHwxNzk2MDgxNzczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Kangasreppu",
+          "nameEn": "Canvas Backpack",
+          "descriptionFi": "Kevyt ja tyylikäs reppu päivittäiseen käyttöön.",
+          "descriptionEn": "Lightweight and stylish backpack for daily use.",
+          "priceCents": 5500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist canvas backpack beige",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "special_offers",
+      "nameFi": "Erikoistarjoukset",
+      "nameEn": "Special Offers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Huivi",
+          "nameEn": "Scarf",
+          "descriptionFi": "Pehmeä huivi kylmiin päiviin.",
+          "descriptionEn": "Soft scarf for colder days.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist wool scarf",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "color_selection",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_black",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_grey",
+                  "nameFi": "Harmaa",
+                  "nameEn": "Grey",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:42:17.228966+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

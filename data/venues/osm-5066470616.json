@@ -1,0 +1,232 @@
+{
+  "id": "osm-5066470616",
+  "slug": "kahvila-pikku-otava-turku",
+  "osmId": "node/5066470616",
+  "name": "Kahvila pikku Otava",
+  "venueType": "cafe",
+  "descriptionFi": "Kodikas kahvila Turun sydämessä. Tarjoamme tuoreita leivonnaisia, laadukkaita kahveja ja herkullisia lounasannoksia.",
+  "descriptionEn": "A cozy cafe in the heart of Turku. We offer fresh pastries, high-quality coffees, and delicious lunch options.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Volter Kilven katu 2",
+  "postalCode": "20800",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4453782,
+    "lng": 22.2655713
+  },
+  "website": "https://www.kahvila-otava.fi/maauimalan-kahvila",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.6,
+  "reviewCount": 140,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Tu,Th-Fr 08:00-19:30; We 10:00-19:30; Sa-Su 08:30-18:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Lounas & Suolaiset",
+      "nameEn": "Lunch & Savory",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Päivän keitto ja leipä",
+          "nameEn": "Soup of the day & bread",
+          "descriptionFi": "Tuoretta päivän keittoa ja rapeaa hapanjuurileipää.",
+          "descriptionEn": "Fresh soup of the day served with crispy sourdough bread.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy vegetable soup with sourdough bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kaurapasta pesto",
+          "nameEn": "Oat pasta pesto",
+          "descriptionFi": "Kasvispestoa, paahdettuja pinjansiemeniä ja parmesaania.",
+          "descriptionEn": "Vegetable pesto, roasted pine nuts, and parmesan.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pasta pesto with pine nuts",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Klassinen Clubhouse-sandwich",
+          "nameEn": "Classic Clubhouse sandwich",
+          "descriptionFi": "Kolmikerroksinen täyteläinen sandwich kananmunalla ja pekonilla.",
+          "descriptionEn": "Triple-decker sandwich with egg and bacon.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "clubhouse sandwich stack",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Leivonnaiset & Herkut",
+      "nameEn": "Pastries & Sweets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla.",
+          "descriptionEn": "Traditional Finnish cinnamon bun.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Mustikkapiirakka",
+          "nameEn": "Blueberry pie",
+          "descriptionFi": "Kotitekoinen mustikkapiirakka vaniljalla.",
+          "descriptionEn": "Homemade blueberry pie with vanilla cream.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry pie with cream",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milk coffee.",
+          "priceCents": 520,
+          "vatRate": 14.0,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Täysmaito",
+                  "nameEn": "Whole milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_3",
+                  "nameFi": "Mantelimaito",
+                  "nameEn": "Almond milk",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:52:56.590014+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-4189425453",
+  "slug": "apteekki-manhattan-turku",
+  "osmId": "node/4189425453",
+  "name": "Apteekki Manhattan",
+  "venueType": "pharmacy",
+  "descriptionFi": "Apteekki Manhattan tarjoaa apua ja perustuotteita kotiinkuljetuksella.",
+  "descriptionEn": "Pharmacy Manhattan provides assistance and essential products via home delivery.",
+  "cuisines": [
+    "pharmacy"
+  ],
+  "address": "Pitkämäenkatu 4",
+  "postalCode": "20250",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4572784,
+    "lng": 22.2346782
+  },
+  "website": "https://www.apteekkimanhattan.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1788487638290-b93e4e9333a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGhhcm1hY3klMjBpbnRlcmlvciUyMHNoZWx2ZXN8ZW58MHwwfHx8MTc5NjA4Nzk2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "pharmacy interior shelves",
+  "rating": 4.3,
+  "reviewCount": 334,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_medicines",
+      "nameFi": "Särkylääkkeet ja ensiapu",
+      "nameEn": "Painkillers and First Aid",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_paracetamol",
+          "nameFi": "Parasetamoli 500 mg (20 kpl)",
+          "nameEn": "Paracetamol 500 mg (20 pcs)",
+          "descriptionFi": "Tehokas särkylääke päänsärkyyn ja kuumeeseen.",
+          "descriptionEn": "Effective pain reliever for headaches and fever.",
+          "priceCents": 690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "paracetamol blister pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_ibuprofen",
+          "nameFi": "Ibuprofeeni 400 mg (20 kpl)",
+          "nameEn": "Ibuprofen 400 mg (20 pcs)",
+          "descriptionFi": "Tulehduskipulääke kipuun ja turvotukseen.",
+          "descriptionEn": "Anti-inflammatory pain reliever for pain and swelling.",
+          "priceCents": 850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ibuprofen tablets",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_plasters",
+          "nameFi": "Laastit (erikokoiset)",
+          "nameEn": "Plasters (various sizes)",
+          "descriptionFi": "Suojaa haavoja ja naarmuja.",
+          "descriptionEn": "Protects wounds and scratches.",
+          "priceCents": 340,
+          "vatRate": 14.0,
+          "imageSearchQuery": "adhesive bandages",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 120,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "category_hygiene",
+      "nameFi": "Hygienia ja hyvinvointi",
+      "nameEn": "Hygiene and Wellness",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_hand_sanitizer",
+          "nameFi": "Käsihuuhde 250 ml",
+          "nameEn": "Hand Sanitizer 250 ml",
+          "descriptionFi": "Tehokas ja ihoa hellävarainen käsihuuhde.",
+          "descriptionEn": "Effective and gentle hand sanitizer.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hand sanitizer bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_face_masks",
+          "nameFi": "Kasvomaskit (5 kpl)",
+          "nameEn": "Face Masks (5 pcs)",
+          "descriptionFi": "Suojaavat kirurgiset maskit.",
+          "descriptionEn": "Protective surgical masks.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blue surgical face masks",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_vitamins",
+      "nameFi": "Vitamiinit ja ravintolisät",
+      "nameEn": "Vitamins and Supplements",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_vitamin_c",
+          "nameFi": "C-vitamiini 500 mg",
+          "nameEn": "Vitamin C 500 mg",
+          "descriptionFi": "Tukee vastustuskykyä.",
+          "descriptionEn": "Supports the immune system.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vitamin c supplement bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:48:14.124088+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

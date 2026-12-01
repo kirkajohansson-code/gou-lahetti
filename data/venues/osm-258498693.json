@@ -1,0 +1,250 @@
+{
+  "id": "osm-258498693",
+  "slug": "kellariravintola-turku",
+  "osmId": "node/258498693",
+  "name": "Kellariravintola",
+  "venueType": "restaurant",
+  "descriptionFi": "Tunnelmallinen kellariravintola Turun sydämessä. Tarjoamme laadukkaita kotimaisia raaka-aineita ja klassisia makuja rennossa ilmapiirissä.",
+  "descriptionEn": "A cozy cellar restaurant in the heart of Turku. We serve high-quality local ingredients and classic flavors in a relaxed atmosphere.",
+  "cuisines": [
+    "Finnish",
+    "European"
+  ],
+  "address": "Linnankatu 16",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4488579,
+    "lng": 22.2661002
+  },
+  "website": "https://kellariravintola.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cellar restaurant interior dim lighting",
+  "rating": 4.8,
+  "reviewCount": 228,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo,Tu 11:00-15:00; We,Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starter_cat_001",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Paistettu siika ja uunijuurekset",
+          "nameEn": "Pan-seared pike-perch and roasted root vegetables",
+          "descriptionFi": "Tuoretta siikaa, paahdettuja juureksia ja voikastiketta.",
+          "descriptionEn": "Fresh pike-perch, roasted root vegetables, and butter sauce.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared pike perch with roasted vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Klassinen kellarin kaviaariannos",
+          "nameEn": "Classic cellar caviar plate",
+          "descriptionFi": "Klassinen alkupala tarjoiltuna blinien ja kermaviilin kera.",
+          "descriptionEn": "A classic starter served with blinis and sour cream.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "caviar blinis sour cream",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_cat_002",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Härän sisäfilee ja perunapyree",
+          "nameEn": "Beef tenderloin and potato puree",
+          "descriptionFi": "Mureaa härän sisäfileetä, samettista perunapyreetä ja punaviinikastiketta.",
+          "descriptionEn": "Tender beef tenderloin, velvety potato puree, and red wine sauce.",
+          "priceCents": 2890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef tenderloin potato puree red wine sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Kevyt kellarin pasta",
+          "nameEn": "Light cellar pasta",
+          "descriptionFi": "Tuoretta pastaa, metsäsienikastiketta ja parmesaania.",
+          "descriptionEn": "Fresh pasta with wild mushroom sauce and parmesan.",
+          "priceCents": 1950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy wild mushroom pasta parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Lohikeitto kellarin tyyliin",
+          "nameEn": "Cellar-style salmon soup",
+          "descriptionFi": "Rikasta lohikeittoa tillillä ja kermalla.",
+          "descriptionEn": "Rich salmon soup with dill and cream.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy salmon soup dill",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size_001",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_size_reg",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_size_large",
+                  "nameFi": "Iso annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dessert_cat_003",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Suklaafondant ja vaniljajäätelö",
+          "nameEn": "Chocolate fondant and vanilla ice cream",
+          "descriptionFi": "Lämmin suklaafondant ja laadukas vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate fondant and premium vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate fondant vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_topping_001",
+              "nameFi": "Valitse lisäke",
+              "nameEn": "Choose topping",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_topping_none",
+                  "nameFi": "Ei lisäkkeitä",
+                  "nameEn": "No topping",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_topping_berries",
+                  "nameFi": "Marjakastike",
+                  "nameEn": "Berry sauce",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:31:06.215271+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "osm-4805693823",
+  "slug": "moth-lyf-tampere",
+  "osmId": "node/4805693823",
+  "name": "Moth Lyf",
+  "venueType": "fashion",
+  "descriptionFi": "Moth Lyf on moderni muotikauppa, joka tarjoaa kuratoituja vaate- ja asustevalikoimia.",
+  "descriptionEn": "Moth Lyf is a modern fashion boutique offering curated clothing and accessory collections.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Tuomiokirkonkatu 36",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4967065,
+    "lng": 23.7703311
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1784537642955-9d371c0cbf91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMGFlc3RoZXRpYyUyMGNsb3RoaW5nJTIwYm91dGlxdWUlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MDkwNTM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "minimalist aesthetic clothing boutique interior",
+  "rating": 4.6,
+  "reviewCount": 241,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 13:00-18:00; Sa 12:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Vaatteet",
+      "nameEn": "Clothing",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Oversized puuvillat-T-paita",
+          "nameEn": "Oversized Cotton T-shirt",
+          "descriptionFi": "Laadukas ja mukava perus-T-paita luonnollisesta puuvillasta.",
+          "descriptionEn": "High-quality and comfortable basic T-shirt made from natural cotton.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist oversized white cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kuvioitu neulepusero",
+          "nameEn": "Patterned Knit Sweater",
+          "descriptionFi": "Tyylikäs ja lämmin neule, joka sopii niin arkeen kuin juhlaan.",
+          "descriptionEn": "Stylish and warm knit sweater perfect for both casual and formal occasions.",
+          "priceCents": 7900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "aesthetic patterned knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Denim-housut",
+          "nameEn": "Denim Jeans",
+          "descriptionFi": "Klassiset istuvat farkut kestävästä denimistä.",
+          "descriptionEn": "Classic fit jeans made from durable denim.",
+          "priceCents": 6500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic straight leg blue denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kangasreppu",
+          "nameEn": "Canvas Backpack",
+          "descriptionFi": "Kestävä ja minimalistinen reppu päivittäiseen käyttöön.",
+          "descriptionEn": "Durable and minimalist backpack for everyday use.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist beige canvas backpack",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Beanie-pipo",
+          "nameEn": "Beanie Hat",
+          "descriptionFi": "Pehmeä pipo, joka pitää lämpimänä talven yli.",
+          "descriptionEn": "Soft beanie to keep you warm throughout the winter.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist ribbed beanie hat",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisävalinnat",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Koko valinta",
+          "nameEn": "Size Selection",
+          "descriptionFi": "Valitse sopiva koko (S, M, L, XL).",
+          "descriptionEn": "Select your size (S, M, L, XL).",
+          "priceCents": 100,
+          "vatRate": 14.0,
+          "imageSearchQuery": "clothing size icon",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:57:19.324600+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

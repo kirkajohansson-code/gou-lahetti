@@ -1,0 +1,249 @@
+{
+  "id": "osm-3646362723",
+  "slug": "lahiruokapuoti-lempi-tampere",
+  "osmId": "node/3646362723",
+  "name": "Lähiruokapuoti Lempi",
+  "venueType": "grocery",
+  "descriptionFi": "Lähiruokapuoti Lempi tarjoaa parhaat paikalliset herkut ja laadukkaat lähituotteet suoraan Tampereen sydämestä.",
+  "descriptionEn": "Lähiruokapuoti Lempi offers the best local delicacies and high-quality local products directly from the heart of Tampere.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Aaltosenkatu 27-29",
+  "postalCode": "33500",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5023559,
+    "lng": 23.7812509
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "local organic grocery store interior",
+  "rating": 4.9,
+  "reviewCount": 118,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo off; Tu-Fr 10:00-17:00; Sa 10:00-15:00; Su off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_1",
+      "nameFi": "Leipomotuotteet",
+      "nameEn": "Bakery Products",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Hapanjuurileipä (500g)",
+          "nameEn": "Sourdough Bread (500g)",
+          "descriptionFi": "Perinteinen, hitaasti kohotettu hapanjuurinen maalaisleipä.",
+          "descriptionEn": "Traditional, slow-risen sourdough country bread.",
+          "priceCents": 540,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh sourdough bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Roll",
+          "descriptionFi": "Mehevä ja mausteinen klassikko.",
+          "descriptionEn": "Juicy and spicy classic cinnamon roll.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "swedish cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_2",
+      "nameFi": "Paikalliset Juustot",
+      "nameEn": "Local Cheeses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Pientilajuuston palaset",
+          "nameEn": "Artisan Cheese Wedges",
+          "descriptionFi": "Valitse suosikkisi paikalliselta tilalta.",
+          "descriptionEn": "Choose your favorite from a local farm.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "artisan cheese wedge",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse juusto",
+              "nameEn": "Choose cheese",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Lehmänmaito - Puolihalu",
+                  "nameEn": "Cow milk - Semi-hard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Vuohi - Pehmeä",
+                  "nameEn": "Goat - Soft",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Aamupalamaito",
+          "nameEn": "Breakfast Milk",
+          "descriptionFi": "Tuoretta maitoa suoraan lähitilalta.",
+          "descriptionEn": "Fresh milk directly from a nearby farm.",
+          "priceCents": 240,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh glass of milk",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_3",
+      "nameFi": "Herkurastit",
+      "nameEn": "Delicacies",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Suomalainen Hunaja",
+          "nameEn": "Finnish Honey",
+          "descriptionFi": "Luonnonmakuista ja kirkasta hunajaa.",
+          "descriptionEn": "Natural tasting and clear honey.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass jar of honey",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Marjahillo",
+          "nameEn": "Berry Jam",
+          "descriptionFi": "Käsin poimittuja metsämarjoja.",
+          "descriptionEn": "Hand-picked forest berries.",
+          "priceCents": 690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "berry jam jar",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Pieni (250g)",
+                  "nameEn": "Small (250g)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Iso (500g)",
+                  "nameEn": "Large (500g)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:49:16.934642+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

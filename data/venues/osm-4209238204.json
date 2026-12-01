@@ -1,0 +1,202 @@
+{
+  "id": "osm-4209238204",
+  "slug": "aitoleipa-pyynikki-tampere",
+  "osmId": "node/4209238204",
+  "name": "Aitoleipä Pyynikki",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoleipä Pyynikki tarjoaa perinteisiä ja täyteläisiä suomalaisia leipäannoksia Pyynikin upeiden maisemien äärellä.",
+  "descriptionEn": "Aitoleipä Pyynikki offers traditional and hearty Finnish open sandwiches and deli specialties in the beautiful Pyynikki area.",
+  "cuisines": [
+    "Finnish",
+    "Deli"
+  ],
+  "address": "Pyynikintie 25",
+  "postalCode": "33230",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4933013,
+    "lng": 23.7256544
+  },
+  "website": "https://aitoleipa.fi/ravintolat/aitoleipa-pyynikki/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "traditional finnish open sandwich rye bread",
+  "rating": 4.5,
+  "reviewCount": 310,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Aitoleivät & Äitien suosikit",
+      "nameEn": "Signature Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Pyynikin Klassikko",
+          "nameEn": "Pyynikki Classic",
+          "descriptionFi": "Tummaa ruisleipää, savulohta, tuoretta tilliä, sipulia ja kermaviilipohjaista kastiketta.",
+          "descriptionEn": "Dark rye bread topped with smoked salmon, fresh dill, onion, and a creamy dill dressing.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish salmon open sandwich rye bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Savustettu Karjalanpaisti-leipä",
+          "nameEn": "Smoked Meat Rye Sandwich",
+          "descriptionFi": "Runsas kerros savustettua naudanlihaa, pikkelöityä kurkkua ja sinappimajoneesia.",
+          "descriptionEn": "Generous layer of smoked beef, pickled cucumber, and mustard mayonnaise on rye bread.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish smoked meat rye sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kananmuna & Katkarapu",
+          "nameEn": "Egg & Shrimp Sandwich",
+          "descriptionFi": "Klassinen yhdistelmä keitettyä kananmunaa ja meitä kerran pyydystettyjä katkarapuja.",
+          "descriptionEn": "A classic combination of boiled egg and fresh shrimp on rye bread.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish shrimp and egg open sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Lämmin & Tuhti",
+      "nameEn": "Warm & Hearty",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Lämmin Leipäjuustoannos",
+          "nameEn": "Warm Cloudberry Cheese",
+          "descriptionFi": "Paistettua leipäjuustoa ja aitoa pohjoista kuusenkuusenmarjahunajaa.",
+          "descriptionEn": "Fried squeaky cheese served with authentic northern cloudberry honey.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish fried leipäjuusto cloudberry",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Puuroruisen Täytetty Leipä",
+          "nameEn": "Savory Porridge Sandwich",
+          "descriptionFi": "Suolainen puuroannos, jossa on paistettua pekonia ja sipuliconfitia.",
+          "descriptionEn": "Savory porridge topped with crispy bacon and onion confit.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish savory porridge breakfast",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Puuronmakuinen Kaakao",
+          "nameEn": "Finnish Hot Cocoa",
+          "descriptionFi": "Täyteläinen kaakao, jossa on ripaus kanelia ja neilikkaa.",
+          "descriptionEn": "Rich hot chocolate with a hint of cinnamon and cloves.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hot chocolate with cinnamon",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:52:28.533055+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

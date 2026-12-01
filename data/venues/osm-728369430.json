@@ -1,0 +1,249 @@
+{
+  "id": "osm-728369430",
+  "slug": "punanaamio-turku",
+  "osmId": "node/728369430",
+  "name": "Punanaamio",
+  "venueType": "fashion",
+  "descriptionFi": "Punanaamio on tyylikäs muotiliike, joka tarjoaa kuratoituja vaate- ja asustevalikoimia. Nyt saat tyylikkäimmät asusteemme suoraan kotiovellesi.",
+  "descriptionEn": "Punanaamio is a stylish fashion boutique offering curated clothing and accessory collections. Now you can get our trendiest accessories delivered straight to your door.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Humalistonkatu 4",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4496851,
+    "lng": 22.2602379
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "stylish boutique interior aesthetic",
+  "rating": 4.7,
+  "reviewCount": 324,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-18:00; Sa 10:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Minimalistinen nahkavyö",
+          "nameEn": "Minimalist Leather Belt",
+          "descriptionFi": "Klassinen musta nahkavyö, joka sopii mihin tahansa asuun.",
+          "descriptionEn": "A classic black leather belt that complements any outfit.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist black leather belt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kultainen koruranneke",
+          "nameEn": "Golden Bangle",
+          "descriptionFi": "Tyylikäs ja ajaton kultainen rannekoru.",
+          "descriptionEn": "A stylish and timeless golden bangle.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "elegant gold bangle bracelet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Pellavainen huivi",
+          "nameEn": "Linen Scarf",
+          "descriptionFi": "Kevyt ja hengittävä pellavahuivi kesäkäyttöön.",
+          "descriptionEn": "A lightweight and breathable linen scarf for summer use.",
+          "priceCents": 2450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beige linen scarf",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Laukut",
+      "nameEn": "Bags",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Canvas-olkalaukku",
+          "nameEn": "Canvas Tote Bag",
+          "descriptionFi": "Kestävä ja käytännöllinen kangaskassi arkeen.",
+          "descriptionEn": "Durable and practical canvas tote bag for everyday use.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist canvas tote bag",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Väri",
+              "nameEn": "Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Luonnonvalkoinen",
+                  "nameEn": "Off-white",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Kompakti lompakko laadukkaasta nahasta.",
+          "descriptionEn": "Compact wallet made of high-quality leather.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "brown leather minimalist wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Koru",
+      "nameEn": "Jewelry",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Hopeinen kaulakoru",
+          "nameEn": "Silver Necklace",
+          "descriptionFi": "Hienostunut hopeinen ketju.",
+          "descriptionEn": "Sophisticated silver chain necklace.",
+          "priceCents": 3990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist silver necklace",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Pituus",
+              "nameEn": "Length",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "40 cm",
+                  "nameEn": "40 cm",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "50 cm",
+                  "nameEn": "50 cm",
+                  "priceDeltaCents": 500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:47:37.657397+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

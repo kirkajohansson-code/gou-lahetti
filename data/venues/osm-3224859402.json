@@ -1,0 +1,108 @@
+{
+  "id": "osm-3224859402",
+  "slug": "sifonki-turku",
+  "osmId": "node/3224859402",
+  "name": "Sifonki",
+  "venueType": "fashion",
+  "descriptionFi": "Sifonki on tyylikäs ja moderni muotitalo ja lifestyle-konsepti Turun sydämessä. Tarjoamme kuratoituja vaate- ja asustekokoelmia, jotka yhdistävät skandinaavisen minimalismin ja urbaanin tyylin.",
+  "descriptionEn": "Sifonki is a stylish and modern fashion house and lifestyle concept in the heart of Turku. We offer curated clothing and accessory collections that blend Scandinavian minimalism with urban style.",
+  "cuisines": [
+    "fashion"
+  ],
+  "address": "Yliopistonkatu 24",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4503912,
+    "lng": 22.2615317
+  },
+  "website": "https://www.sifonkisecondhand.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern minimalist boutique interior",
+  "rating": 4.5,
+  "reviewCount": 642,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 11:00-18:00; Sa 11:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Kokoelmat / Collections",
+      "nameEn": "Collections",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet / Accessories",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lahjat / Gifts",
+      "nameEn": "Gifts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:42:39.039687+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

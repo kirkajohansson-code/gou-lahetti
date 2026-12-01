@@ -1,0 +1,225 @@
+{
+  "id": "osm-559439547",
+  "slug": "bistro-vilja-tampere",
+  "osmId": "node/559439547",
+  "name": "Bistro Vilja",
+  "venueType": "restaurant",
+  "descriptionFi": "Bistro Vilja tarjoaa laadukkaita, kotimaisia makuja modernilla otteella.",
+  "descriptionEn": "Bistro Vilja offers high-quality, local flavors with a modern twist.",
+  "cuisines": [
+    "Restaurant"
+  ],
+  "address": "Hatanpään valtatie 40",
+  "postalCode": "33900",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4837725,
+    "lng": 23.7626946
+  },
+  "website": "https://www.bistrovilja.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern cozy bistro interior restaurant",
+  "rating": 4.6,
+  "reviewCount": 564,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 11:00-16:00; Tu-We 11:00-22:00; Th 11:00-22:00; Fr 11:00-24:00; Sa 12:00-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Lounaat & Annokset",
+      "nameEn": "Mains & Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Bistro Viljan Lohi",
+          "nameEn": "Bistro Vilja Salmon",
+          "descriptionFi": "Paistettua lohta, paistettua perunaa, tillikastiketta ja höyrytettyjä kasviksia.",
+          "descriptionEn": "Pan-seared salmon, roasted potatoes, dill sauce, and steamed vegetables.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared salmon with potatoes and dill sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Karjalanpaisti",
+          "nameEn": "Karelian Stew",
+          "descriptionFi": "Perinteistä hitaasti haudutettua naudanlihapataa, tarjoillaan perunamuusin ja suolakurkkujen kanssa.",
+          "descriptionEn": "Traditional slow-cooked beef stew served with mashed potatoes and pickled cucumbers.",
+          "priceCents": 1550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "traditional finnish beef stew karelian stew",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvispala",
+          "nameEn": "Vegetarian Delight",
+          "descriptionFi": "Paahdettua juuresta ja kvinoaa, kylmällä cashewpähkinäkastikkeella.",
+          "descriptionEn": "Roasted root vegetables and quinoa with a cold cashew dressing.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "roasted root vegetables with quinoa",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Salaatit & Keitot",
+      "nameEn": "Salads & Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Puuronmakuinen Kasviskeitto",
+          "nameEn": "Creamy Vegetable Soup",
+          "descriptionFi": "Kausikasvisten ja kermaviilin täyteläinen yhdistelmä.",
+          "descriptionEn": "A rich combination of seasonal vegetables and cream.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy vegetable soup bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja kylmä kevyt kastike.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and a light creamy dressing.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic caesar salad with parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNhZXNhciUyMHNhbGFkJTIwd2l0aCUyMHBhcm1lc2FufGVufDB8MHx8fDE3OTYwOTA0ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Leipäjuusto & Hillokkeet",
+          "nameEn": "Leipäjuusto & Berries",
+          "descriptionFi": "Paistettu leipäjuusto ja erilaiset marjahillot.",
+          "descriptionEn": "Baked leipäjuusto cheese with various berry jams.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish leipäjuusto cheese with berry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse marjahillo",
+              "nameEn": "Choose your berry jam",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Mansikka",
+                  "nameEn": "Strawberry",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Vadelma",
+                  "nameEn": "Raspberry",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:58:16.471003+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

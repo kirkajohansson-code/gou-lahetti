@@ -1,0 +1,225 @@
+{
+  "id": "osm-9135406856",
+  "slug": "cybershop-tampere",
+  "osmId": "node/9135406856",
+  "name": "Cybershop",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs vaatekauppa Tampereen sydämessä. Tarjoamme kuratoitua muotia ja trendikkäitä asusteita.",
+  "descriptionEn": "Stylish fashion boutique in the heart of Tampere. We offer curated fashion and trendy accessories.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Hämeenkatu 10",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4984392,
+    "lng": 23.7683597
+  },
+  "website": "https://www.cybershop.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern clothing boutique interior",
+  "rating": 4.8,
+  "reviewCount": 80,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "clothing_essentials",
+      "nameFi": "Vaateperuspalat",
+      "nameEn": "Clothing Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Oversize puuvillat-T-paita",
+          "nameEn": "Oversize Cotton T-shirt",
+          "descriptionFi": "Mukava ja laadukas perust-T-paita, joka sopii mihin tahansa asuun.",
+          "descriptionEn": "A comfortable and high-quality basic T-shirt that fits any outfit.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist white oversized cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Klassiset denim-farkut",
+          "nameEn": "Classic Denim Jeans",
+          "descriptionFi": "Kestävä ja ajaton farkkumalli, jossa on täydellinen istuvuus.",
+          "descriptionEn": "Durable and timeless denim jeans with a perfect fit.",
+          "priceCents": 7990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic blue straight leg denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1546635834-78554e816d55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGJsdWUlMjBzdHJhaWdodCUyMGxlZyUyMGRlbmltJTIwamVhbnN8ZW58MHwwfHx8MTc5NjA4MTc3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Neulottu villapaita",
+          "nameEn": "Knitted Sweater",
+          "descriptionFi": "Pehmeä neule, joka pitää sinut lämpimänä tyylillä.",
+          "descriptionEn": "A soft knit sweater that keeps you warm in style.",
+          "priceCents": 5490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beige knitted wool sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1491245257527-395e9c480145?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmVpZ2UlMjBrbml0dGVkJTIwd29vbCUyMHN3ZWF0ZXJ8ZW58MHwwfHx8MTc5NjA4MzI3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Minimalistinen ja tyylikäs nahkalompakko.",
+          "descriptionEn": "Minimalist and stylish leather wallet.",
+          "priceCents": 3990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist black leather wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1579014134953-1580d7f123f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMGJsYWNrJTIwbGVhdGhlciUyMHdhbGxldHxlbnwwfDB8fHwxNzk2MDgxNzczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "color_selection",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_black",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_brown",
+                  "nameFi": "Ruskea",
+                  "nameEn": "Brown",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Aurinkolasit",
+          "nameEn": "Sunglasses",
+          "descriptionFi": "Trendikkäät aurinkolasit kesäpäiville.",
+          "descriptionEn": "Trendy sunglasses for sunny days.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "modern black wayfarer sunglasses",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sale_items",
+      "nameFi": "Viikon tarjoukset",
+      "nameEn": "Weekly Deals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Käsintehty huivi",
+          "nameEn": "Handmade Scarf",
+          "descriptionFi": "Pehmeä ja lämmin huivi, joka on täydellinen lahja.",
+          "descriptionEn": "A soft and warm scarf, perfect as a gift.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "soft grey wool scarf",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:22:00.934441+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

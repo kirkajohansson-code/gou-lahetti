@@ -1,0 +1,249 @@
+{
+  "id": "osm-3196185366",
+  "slug": "lidl-turku",
+  "osmId": "node/3196185366",
+  "name": "Lidl",
+  "venueType": "grocery",
+  "descriptionFi": "Lidl Turku - Eerikinkatu. Tuoreita elintarvikkeita ja päivittäistavaroita kotiovellesi.",
+  "descriptionEn": "Lidl Turku - Eerikinkatu. Fresh groceries and daily essentials delivered to your door.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Eerikinkatu 4",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4523813,
+    "lng": 22.2723676
+  },
+  "website": "https://www.lidl.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "lidl supermarket storefront",
+  "rating": 4.7,
+  "reviewCount": 277,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-21:00; Sa 08:00-21:00; Su 11:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "fresh_produce",
+      "nameFi": "Tuoretuotteet",
+      "nameEn": "Fresh Produce",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Luomubanaani (yks.), 1 kpl",
+          "nameEn": "Organic Banana (piece), 1 pc",
+          "descriptionFi": "Makea ja energinen luomubanaani.",
+          "descriptionEn": "Sweet and energetic organic banana.",
+          "priceCents": 59,
+          "vatRate": 14.0,
+          "imageSearchQuery": "single organic banana",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Suomalainen mansikka (paketti)",
+          "nameEn": "Finnish Strawberry (pack)",
+          "descriptionFi": "Makeita ja mehukkaita suomalaisia mansikoita.",
+          "descriptionEn": "Sweet and juicy Finnish strawberries.",
+          "priceCents": 399,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh strawberries in a punnet",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dairy_bakery",
+      "nameFi": "Meijerituotteet & Leipomo",
+      "nameEn": "Dairy & Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Aitoluonnon maito (1 litra)",
+          "nameEn": "Whole Milk (1 liter)",
+          "descriptionFi": "Täysmaito, luonnollisen makuinen.",
+          "descriptionEn": "Whole milk, natural taste.",
+          "priceCents": 169,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh whole milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Ruisleipä (paketti)",
+          "nameEn": "Rye Bread (pack)",
+          "descriptionFi": "Perinteistä suomalaista ruisleipää.",
+          "descriptionEn": "Traditional Finnish rye bread.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sliced rye bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "frozen_food",
+      "nameFi": "Pakasteet",
+      "nameEn": "Frozen Food",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Herne-maissi-paprika sekoitus",
+          "nameEn": "Peas, Corn & Bell Pepper Mix",
+          "descriptionFi": "Monipuolinen pakastevihannessekoitus.",
+          "descriptionEn": "Versatile frozen vegetable mix.",
+          "priceCents": 299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "frozen peas corn and bell pepper mix",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Paketinkoko",
+              "nameEn": "Pack Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_400g",
+                  "nameFi": "400g",
+                  "nameEn": "400g",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_800g",
+                  "nameFi": "800g",
+                  "nameEn": "800g",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Pulla (kpl)",
+          "nameEn": "Sweet Bun (pc)",
+          "descriptionFi": "Pehmeä ja herkullinen korvapuusti.",
+          "descriptionEn": "Soft and delicious cinnamon bun.",
+          "priceCents": 129,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_topping",
+              "nameFi": "Valitse lisä",
+              "nameEn": "Select Topping",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_none",
+                  "nameFi": "Ei lisuketta",
+                  "nameEn": "No topping",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_sugar",
+                  "nameFi": "Lisä sokeri",
+                  "nameEn": "Extra sugar",
+                  "priceDeltaCents": 10,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:56:57.575048+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

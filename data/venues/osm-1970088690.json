@@ -1,0 +1,225 @@
+{
+  "id": "osm-1970088690",
+  "slug": "dental-unica-turku",
+  "osmId": "node/1970088690",
+  "name": "Dental Unica",
+  "venueType": "restaurant",
+  "descriptionFi": "Dental Unica tarjoaa laadukkaita paikallisia makuja Turun sydämessä.",
+  "descriptionEn": "Dental Unica offers high-quality local flavors in the heart of Turku.",
+  "cuisines": [
+    "local"
+  ],
+  "address": "Lemminkäisenkatu 2",
+  "postalCode": "20520",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.449885,
+    "lng": 22.2924267
+  },
+  "website": "https://www.unica.fi/ravintolat/Kupittaa/dental/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern restaurant interior cozy lighting",
+  "rating": 4.4,
+  "reviewCount": 475,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:45-14:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistettu lohi ja perunamuusi",
+          "nameEn": "Pan-seared Salmon and Mashed Potatoes",
+          "descriptionFi": "Mehevä lohifilee, kermainen perunamuusi ja paistetut juurekset.",
+          "descriptionEn": "Juicy salmon fillet, creamy mashed potatoes, and roasted root vegetables.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared salmon with mashed potatoes and vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Lihapullat ja muusi",
+          "nameEn": "Meatballs and Mashed Potatoes",
+          "descriptionFi": "Perinteiset kotimaiset lihapullat, kermaviilikastike ja suolakurkku.",
+          "descriptionEn": "Traditional Finnish meatballs, cream sauce, and pickled cucumber.",
+          "priceCents": 1550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "swedish meatballs with mashed potatoes and gravy",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvispannu",
+          "nameEn": "Vegetable Pan",
+          "descriptionFi": "Sesonkin kasviksia, kvinoaa ja kevyt kastike.",
+          "descriptionEn": "Seasonal vegetables, quinoa, and a light sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "roasted seasonal vegetables with quinoa",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kana-avokadosalaatti",
+          "nameEn": "Chicken and Avocado Salad",
+          "descriptionFi": "Tuoretta salaattia, grillattua kanaa, avokadoa ja siemenmixiä.",
+          "descriptionEn": "Fresh greens, grilled chicken, avocado, and seed mix.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled chicken avocado salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Finnish Cinnamon Bun",
+          "descriptionFi": "Tuoretta ja pehmeää korvapuustia.",
+          "descriptionEn": "Fresh and soft Finnish cinnamon bun.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Lisää vaniljakippo",
+              "nameEn": "Add vanilla cream",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Kyllä",
+                  "nameEn": "Yes",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Ei kiitos",
+                  "nameEn": "No thanks",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:50:47.611638+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

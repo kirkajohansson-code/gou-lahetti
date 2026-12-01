@@ -1,0 +1,201 @@
+{
+  "id": "osm-7160804762",
+  "slug": "naughty-burger-tampere",
+  "osmId": "node/7160804762",
+  "name": "Naughty Burger",
+  "venueType": "restaurant",
+  "descriptionFi": "Meiltä saat kaupungin mehevimmät ja mehukkaimmat gourmet-hampurilaiset!",
+  "descriptionEn": "Get the juiciest and most delicious gourmet burgers in town from us!",
+  "cuisines": [
+    "Burgers"
+  ],
+  "address": "Hämeenkatu 23",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4972591,
+    "lng": 23.7569079
+  },
+  "website": "https://naughtybrgr.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "gourmet beef burger with melting cheese and brioche bun",
+  "rating": 4.5,
+  "reviewCount": 408,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers_category",
+      "nameFi": "Hampurilaiset",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_naughty_burger",
+          "nameFi": "Naughty Classic",
+          "nameEn": "Naughty Classic",
+          "descriptionFi": "Meheä naudanlihapihvi, cheddar-juustoa, suolakurkkua, sipulia ja Naughty-kastiketta briossisämpylässä.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, pickles, onion, and Naughty sauce in a brioche bun.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger with brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bacon_cheddar_burger",
+          "nameFi": "Bacon & Cheddar",
+          "nameEn": "Bacon & Cheddar",
+          "descriptionFi": "Naudanlihapihvi, rapeaa pekonia, cheddar-juustoa ja BBQ-kastiketta.",
+          "descriptionEn": "Beef patty, crispy bacon, cheddar cheese, and BBQ sauce.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "bacon cheeseburger with bbq sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spicy_chicken_burger",
+          "nameFi": "Spicy Chicken",
+          "nameEn": "Spicy Chicken",
+          "descriptionFi": "Rapeaksi paistettu kananrintapihvi, mausteinen majoneesi ja pikkelöity punasipuli.",
+          "descriptionEn": "Crispy fried chicken breast, spicy mayo, and pickled red onion.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy spicy chicken burger",
+          "imageUrl": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwc3BpY3klMjBjaGlja2VuJTIwYnVyZ2VyfGVufDB8MHx8fDE3OTYwOTA0MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_category",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "truffle_fries",
+          "nameFi": "Tryffeliperunat",
+          "nameEn": "Truffle Fries",
+          "descriptionFi": "Rapeita ranskalaisia, viimeistelty tryffeliöljyllä ja parmesaanilla.",
+          "descriptionEn": "Crispy fries finished with truffle oil and parmesan.",
+          "priceCents": 690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "truffle parmesan fries",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "onion_rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Tuoreet, leivitetut sipulirenkaat.",
+          "descriptionEn": "Fresh, battered onion rings.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1612487439058-0564e17f761b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwb25pb24lMjByaW5nc3xlbnwwfDB8fHwxNzk2MDc5OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks_category",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cola",
+          "nameFi": "Cola",
+          "nameEn": "Cola",
+          "descriptionFi": "Kylmä Coca-Cola.",
+          "descriptionEn": "Chilled Coca-Cola.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of coca cola with ice",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:07:58.955087+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

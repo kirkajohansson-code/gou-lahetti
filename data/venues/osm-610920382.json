@@ -1,0 +1,247 @@
+{
+  "id": "osm-610920382",
+  "slug": "kulman-grilli-ja-elintarvike-tampere",
+  "osmId": "node/610920382",
+  "name": "Kulman Grilli ja Elintarvike",
+  "venueType": "fast_food",
+  "descriptionFi": "Kulman Grilli tarjoaa klassisia suomalaisia pikaruokia ja täyteläisiä annoksia Tampereen sydämessä.",
+  "descriptionEn": "Kulman Grilli offers classic Finnish fast food and hearty meals in the heart of Tampere.",
+  "cuisines": [
+    "fast_food"
+  ],
+  "address": "Tampere keskusta",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4826522,
+    "lng": 23.8032612
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "classic finnish grill food burger and fries",
+  "rating": 4.9,
+  "reviewCount": 517,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 10:00-21:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers_and_more",
+      "nameFi": "Burgerit ja muut",
+      "nameEn": "Burgers & More",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_beef_burger",
+          "nameFi": "Kulman Klassikko-hampurilainen",
+          "nameEn": "Kulman Classic Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juustoa, salaattia, tomaattia ja maustekastiketta.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, lettuce, tomato, and special sauce.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger with lettuce and tomato",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_burger",
+          "nameFi": "Kana-maustekastikeburgeri",
+          "nameEn": "Chicken Sauce Burger",
+          "descriptionFi": "Paistettu broilerin filee, rapeaa salaattia ja täyteläinen kastike.",
+          "descriptionEn": "Fried chicken fillet, crispy lettuce, and rich sauce.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy chicken burger",
+          "imageUrl": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwY2hpY2tlbiUyMGJ1cmdlcnxlbnwwfDB8fHwxNzk2MDc5OTQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vege_burger",
+          "nameFi": "Kasvisburgeri",
+          "nameEn": "Veggie Burger",
+          "descriptionFi": "Kasvispihvi, vegaaninen juusto, sipuli ja tuore salaatti.",
+          "descriptionEn": "Veggie patty, vegan cheese, onion, and fresh lettuce.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "veggie burger with vegan cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1610970878459-a0e464d7592b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZ2llJTIwYnVyZ2VyJTIwd2l0aCUyMHZlZ2FuJTIwY2hlZXNlfGVufDB8MHx8fDE3OTYwNzk5NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_and_snacks",
+      "nameFi": "Lisukkeet ja välipalat",
+      "nameEn": "Sides & Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries_large",
+          "nameFi": "Ranskalaiset suurkina",
+          "nameEn": "Large French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "large portion of french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "sauce_selection",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Select sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "ketchup",
+                  "nameFi": "Ketsuppi",
+                  "nameEn": "Ketchup",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "garlic_mayo",
+                  "nameFi": "Valkosipulimajoneesi",
+                  "nameEn": "Garlic Mayo",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                },
+                {
+                  "id": "bbq",
+                  "nameFi": "BBQ-kastike",
+                  "nameEn": "BBQ Sauce",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chicken_wings",
+          "nameFi": "Kanansiivet (6 kpl)",
+          "nameEn": "Chicken Wings (6 pcs)",
+          "descriptionFi": "Mausteiset kanansiivet dippikastikkeella.",
+          "descriptionEn": "Spicy chicken wings with dipping sauce.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "buffalo chicken wings",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cola_can",
+          "nameFi": "Pepsi (0,35l)",
+          "nameEn": "Pepsi (0.35l)",
+          "descriptionFi": "Kylmä virvoitusjuoma.",
+          "descriptionEn": "Cold soft drink.",
+          "priceCents": 290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "can of pepsi",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "water_bottle",
+          "nameFi": "Vesi (0,5l)",
+          "nameEn": "Water (0.5l)",
+          "descriptionFi": "Puhdas luonnonvesi.",
+          "descriptionEn": "Pure natural water.",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "plastic water bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:59:44.829904+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

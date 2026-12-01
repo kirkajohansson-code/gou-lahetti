@@ -1,0 +1,201 @@
+{
+  "id": "osm-4254257359",
+  "slug": "restaurant-dynamo-tampere",
+  "osmId": "node/4254257359",
+  "name": "Restaurant Dynamo",
+  "venueType": "restaurant",
+  "descriptionFi": "Restaurant Dynamo tarjoaa parhaat paikalliset maut ja modernin tulkinnan suomalaisesta keittiöstä.",
+  "descriptionEn": "Restaurant Dynamo offers the best local flavors and a modern interpretation of Finnish cuisine.",
+  "cuisines": [
+    "regional"
+  ],
+  "address": "Hatanpään valtatie 24",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4910949,
+    "lng": 23.7719082
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern finnish restaurant interior cozy lighting",
+  "rating": 4.6,
+  "reviewCount": 70,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-14:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Savustettu siika ja tillikastike",
+          "nameEn": "Smoked vendace with dill sauce",
+          "descriptionFi": "Paikallista siikaa, uunipaprikaa ja tuoretta tillikastiketta.",
+          "descriptionEn": "Local vendace, roasted bell pepper, and fresh dill sauce.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "smoked vendace fish appetizer dill sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Sienimuhennos ja paahdettu leipä",
+          "nameEn": "Mushroom ragout and toasted bread",
+          "descriptionFi": "Metsäsieniä kermaviilipohjassa tarjoiltuna rapean hapanjuurileivän kera.",
+          "descriptionEn": "Forest mushrooms in a cream base served with crispy sourdough bread.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy mushroom ragout sourdough bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Ylikorven lohi ja paahdettu peruna",
+          "nameEn": "Salmon from Ylikorpi and roasted potatoes",
+          "descriptionFi": "Uunilohi, voikastike, paahdettu peruna ja höyryävät kasvikset.",
+          "descriptionEn": "Oven-baked salmon, butter sauce, roasted potatoes, and steamed vegetables.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "baked salmon roasted potatoes vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Haudutettu karitsanpaisti",
+          "nameEn": "Braised lamb shank",
+          "descriptionFi": "Mureaksi haudutettua karitsaa, juurespyreetä ja punaviinikastiketta.",
+          "descriptionEn": "Slow-cooked lamb shank, root vegetable puree, and red wine reduction.",
+          "priceCents": 2850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "braised lamb shank root puree",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Mustikkapiirakka ja vaniljajäätelö",
+          "nameEn": "Blueberry pie and vanilla ice cream",
+          "descriptionFi": "Klassinen suomalainen mustikkapiirakka laadukkaalla vaniljajäätelöllä.",
+          "descriptionEn": "Classic Finnish blueberry pie served with premium vanilla ice cream.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry pie vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Suomalainen lakritsimousse",
+          "nameEn": "Finnish liquorice mousse",
+          "descriptionFi": "Samettinen lakritsimousse ja merisuolakaramellit.",
+          "descriptionEn": "Velvety liquorice mousse with sea salt caramel.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "liquorice mousse sea salt caramel",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:52:45.253799+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

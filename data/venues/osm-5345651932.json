@@ -1,0 +1,257 @@
+{
+  "id": "osm-5345651932",
+  "slug": "cafe-bakery-mimosa-tampere",
+  "osmId": "node/5345651932",
+  "name": "Cafe & Bakery Mimosa",
+  "venueType": "cafe",
+  "descriptionFi": "Cafe & Bakery Mimosa tarjoaa tuoreita leivonnaisia, herkullisia lounasannoksia ja laadukkaita kahveja Tampereen sydämessä.",
+  "descriptionEn": "Cafe & Bakery Mimosa offers fresh pastries, delicious lunch options, and high-quality coffees in the heart of Tampere.",
+  "cuisines": [
+    "Cafe",
+    "Bakery"
+  ],
+  "address": "Itsenäisyydenkatu 16",
+  "postalCode": "33500",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4988333,
+    "lng": 23.7844782
+  },
+  "website": "https://cafebakerymimosa.wordpress.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1780815227186-9adce46d69f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGNhZmUlMjBpbnRlcmlvciUyMHdpdGglMjBwYXN0cmllcyUyMGFuZCUyMGNvZmZlZXxlbnwwfDB8fHwxNzk2MDk0MDE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy cafe interior with pastries and coffee",
+  "rating": 4.8,
+  "reviewCount": 575,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 10:00-18:00; Sa 12:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bakery_pastries",
+      "nameFi": "Leivonnaiset & Aamupala",
+      "nameEn": "Pastries & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen korvapuusti runsaalla kanelilla.",
+          "descriptionEn": "A traditional Finnish cinnamon bun with plenty of cinnamon.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Käsiteleipä ja juusto",
+          "nameEn": "Cheese Sandwich",
+          "descriptionFi": "Paahdettu hapanjuurileipä, emmental-juustolla ja salaatilla.",
+          "descriptionEn": "Toasted sourdough bread with Emmental cheese and salad.",
+          "priceCents": 750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "toasted cheese sourdough sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1581574303858-f00f95088f7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dG9hc3RlZCUyMGNoZWVzZSUyMHNvdXJkb3VnaCUyMHNhbmR3aWNofGVufDB8MHx8fDE3OTYwOTc3MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_bread_type",
+              "nameFi": "Valitse leipä",
+              "nameEn": "Choose bread",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_001",
+                  "nameFi": "Hapanjuuri",
+                  "nameEn": "Sourdough",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_002",
+                  "nameFi": "Gluteeniton",
+                  "nameEn": "Gluten-free",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lunch_options",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Mimosan Lounasannos",
+          "nameEn": "Mimosa Lunch Special",
+          "descriptionFi": "Päivän vaihtuva lounas: salaatti, keitto ja leipä.",
+          "descriptionEn": "Daily changing lunch: salad, soup, and bread.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh gourmet lunch plate",
+          "imageUrl": "https://images.unsplash.com/photo-1599118732532-f1cdb1ae7389?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBnb3VybWV0JTIwbHVuY2glMjBwbGF0ZXxlbnwwfDB8fHwxNzk2MDk3NzM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Kana-avokado salaatti",
+          "nameEn": "Chicken & Avocado Salad",
+          "descriptionFi": "Tuoretta salaattia, grillattua kanaa ja täyteläistä avokadoa.",
+          "descriptionEn": "Fresh greens, grilled chicken, and creamy avocado.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken avocado salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1646487793655-bbf280273d2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMGF2b2NhZG8lMjBzYWxhZCUyMGJvd2x8ZW58MHwwfHx8MTc5NjA5NDEyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth and creamy milk coffee.",
+          "priceCents": 480,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte coffee art",
+          "imageUrl": "https://images.unsplash.com/photo-1506372023823-741c83b836fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcHVjY2lubyUyMGxhdHRlJTIwY29mZmVlJTIwYXJ0fGVufDB8MHx8fDE3OTYwOTQwMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_milk_type",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_milk_001",
+                  "nameFi": "Täysmaito",
+                  "nameEn": "Whole milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_milk_002",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_milk_003",
+                  "nameFi": "Mantelimaito",
+                  "nameEn": "Almond milk",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Tuoremehu",
+          "nameEn": "Fresh Juice",
+          "descriptionFi": "Appelsiini-porkkana-inkivääri.",
+          "descriptionEn": "Orange, carrot, and ginger.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh orange juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1613478223719-2ab802602423?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBvcmFuZ2UlMjBqdWljZSUyMGdsYXNzfGVufDB8MHx8fDE3OTYwOTc2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:02:16.325694+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,240 @@
+{
+  "id": "osm-241944142",
+  "slug": "dragon-palace-turku",
+  "osmId": "node/241944142",
+  "name": "Dragon palace",
+  "venueType": "restaurant",
+  "descriptionFi": "Dragon Palace tarjoaa aitoja ja maukkaita kiinalaisia makuja Turun sydämessä.",
+  "descriptionEn": "Dragon Palace offers authentic and delicious Chinese flavors in the heart of Turku.",
+  "cuisines": [
+    "chinese"
+  ],
+  "address": "Brahenkatu 12b",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4539808,
+    "lng": 22.2682941
+  },
+  "website": "https://www.dragonpalace.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "chinese food restaurant interior",
+  "rating": 4.5,
+  "reviewCount": 60,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kung_pao_chicken",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kana-annos, jossa on paahdettuja pähkinöitä, chiliä ja vihanneksia.",
+          "descriptionEn": "Spicy chicken dish with roasted peanuts, chili, and vegetables.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kung pao chicken with peanuts",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sweet_and_sour_pork",
+          "nameFi": "Makea ja hapan -porsas",
+          "nameEn": "Sweet and Sour Pork",
+          "descriptionFi": "Rapeaksi paistettua porsaanlihaa makeassa ja happamassa kastikkeessa.",
+          "descriptionEn": "Crispy fried pork in a sweet and sour sauce.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sweet and sour pork chinese food",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "beef_with_broccoli",
+          "nameFi": "Naudanliha ja parsakaali",
+          "nameEn": "Beef with Broccoli",
+          "descriptionFi": "Mureaa naudanlihaa ja tuoretta parsakaalia soijapohjaisessa kastikkeessa.",
+          "descriptionEn": "Tender beef and fresh broccoli in a soy-based sauce.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef and broccoli stir fry",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "noodles_and_rice",
+      "nameFi": "Nuudelit ja riisi",
+      "nameEn": "Noodles and Rice",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "egg_fried_rice",
+          "nameFi": "Paistettu kanariisi",
+          "nameEn": "Egg Fried Rice",
+          "descriptionFi": "Klassinen paistettu riisi kananmunalla ja kevätsipulilla.",
+          "descriptionEn": "Classic fried rice with egg and spring onions.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "egg fried rice",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pad_thai_style_noodles",
+          "nameFi": "Aasialaiset nuudelit",
+          "nameEn": "Asian Style Noodles",
+          "descriptionFi": "Mausteiset nuudelit vihanneksilla ja kastikkeella.",
+          "descriptionEn": "Spicy noodles with vegetables and sauce.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "stir fried asian noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spring_rolls",
+          "nameFi": "Kevätrullat",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeita kasvisrulleja, tarjoillaan makean chilikastikkeen kanssa.",
+          "descriptionEn": "Crispy vegetable rolls served with sweet chili sauce.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "options_rice",
+      "nameFi": "Valitse lisuke",
+      "nameEn": "Choose side",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "white_rice",
+          "nameFi": "Valkoinen riisi",
+          "nameEn": "White Rice",
+          "descriptionFi": "Pehmeä jasmiiniriisi.",
+          "descriptionEn": "Soft jasmine rice.",
+          "priceCents": 300,
+          "vatRate": 14.0,
+          "imageSearchQuery": "jasmine rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "fried_rice_extra",
+          "nameFi": "Paistettu riisi",
+          "nameEn": "Fried Rice",
+          "descriptionFi": "Maustettu paistettu riisi.",
+          "descriptionEn": "Seasoned fried rice.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fried rice",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:27:41.098050+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

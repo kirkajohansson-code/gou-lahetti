@@ -1,0 +1,232 @@
+{
+  "id": "osm-3217030319",
+  "slug": "naantalin-aurinkoinen-turku-2",
+  "osmId": "node/3217030319",
+  "name": "Naantalin Aurinkoinen",
+  "venueType": "cafe",
+  "descriptionFi": "Aurinkoinen Cafe tarjoaa herkullisia kahvihetkiä ja suomalaisia klassikoita Turun sydämessä.",
+  "descriptionEn": "Aurinkoinen Cafe offers delicious coffee moments and Finnish classics in the heart of Turku.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Hämeenkatu 3",
+  "postalCode": "20520",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.452955,
+    "lng": 22.2849036
+  },
+  "website": "https://aurinkoinen.fi/kahvilat/turku-hameenkatu/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior scandinavian style",
+  "rating": 4.8,
+  "reviewCount": 132,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-16:00; Sa 10:00-14:00; Su off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_brunch",
+      "nameFi": "Aamiainen & Brunch",
+      "nameEn": "Breakfast & Brunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Klassinen munakas ja paahtoleipä",
+          "nameEn": "Classic Omelette & Toast",
+          "descriptionFi": "Kolmen kananmunan munakas, tuoretta salaattia ja rapeaa paahtoleipää.",
+          "descriptionEn": "Three-egg omelette served with fresh salad and crispy toast.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic omelette with toast and salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Tuorepuuro marjoilla",
+          "nameEn": "Fresh Porridge with Berries",
+          "descriptionFi": "Kaurapuuroa, metsämarjoja ja loraus hunajaa.",
+          "descriptionEn": "Oatmeal topped with forest berries and a drizzle of honey.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oatmeal porridge with berries and honey",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_light",
+      "nameFi": "Lounas & Keitot",
+      "nameEn": "Lunch & Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Päivän keitto ja leipä",
+          "nameEn": "Soup of the Day & Bread",
+          "descriptionFi": "Maidontuntumaista päivän keittoa ja artesaanileipää.",
+          "descriptionEn": "Creamy soup of the day served with artisan bread.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy vegetable soup with bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Kalonen salaatti ja kanaa",
+          "nameEn": "Chicken Salad",
+          "descriptionFi": "Paistettua kanaa, rapeaa salaattia, avokadoa ja kastiketta.",
+          "descriptionEn": "Grilled chicken, fresh salad, avocado, and dressing.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled chicken salad with avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks_coffee",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth and creamy milk coffee.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte coffee art",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_type",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_1",
+                  "nameFi": "Täysmaito",
+                  "nameEn": "Whole milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_2",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_3",
+                  "nameFi": "Mantelimaito",
+                  "nameEn": "Almond milk",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Leivonnainen",
+          "nameEn": "Pastry",
+          "descriptionFi": "Päivän tuore leivonnainen.",
+          "descriptionEn": "Fresh pastry of the day.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh croissant pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:08:07.323705+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

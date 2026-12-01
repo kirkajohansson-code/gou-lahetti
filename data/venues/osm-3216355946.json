@@ -1,0 +1,216 @@
+{
+  "id": "osm-3216355946",
+  "slug": "saigon-sandwich-bakery-turku",
+  "osmId": "node/3216355946",
+  "name": "Saigon sandwich bakery",
+  "venueType": "restaurant",
+  "descriptionFi": "Tuoreet vietnamilaiset Bánh Mì -leivät valmistettuna päivittäin. Rapeaa patonkia ja autenttisia makuja Turun sydämessä.",
+  "descriptionEn": "Fresh Vietnamese Bánh Mì sandwiches made daily. Crispy baguettes and authentic flavors in the heart of Turku.",
+  "cuisines": [
+    "sandwich"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4482059,
+    "lng": 22.2498075
+  },
+  "website": "https://www.facebook.com/saigonbakeryturku/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "vietnamese banh mi sandwich platter",
+  "rating": 4.2,
+  "reviewCount": 115,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "classic_banh_mi",
+      "nameFi": "Klassiset Bánh Mì -leivät",
+      "nameEn": "Classic Bánh Mì Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "banh_mi_pork",
+          "nameFi": "Perinteinen porsas Bánh Mì",
+          "nameEn": "Traditional Pork Bánh Mì",
+          "descriptionFi": "Marinoitu porsaanliha, pikkelöityä porkkanaa ja retikkaa, korianteria ja chiliä.",
+          "descriptionEn": "Marinated pork, pickled carrots and radish, cilantro, and chili.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vietnamese pork banh mi sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "banh_mi_chicken",
+          "nameFi": "Sitruunainen kana Bánh Mì",
+          "nameEn": "Lemongrass Chicken Bánh Mì",
+          "descriptionFi": "Sitruunamelissillä maustettua kanaa, tuoreita yrttejä ja majoneesia.",
+          "descriptionEn": "Lemongrass marinated chicken, fresh herbs, and mayo.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "lemongrass chicken banh mi",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "banh_mi_tofu",
+          "nameFi": "Tofu & Kasvis Bánh Mì",
+          "nameEn": "Tofu & Veggie Bánh Mì",
+          "descriptionFi": "Paistettua tofua, avokadoa ja raikkaita vihanneksia.",
+          "descriptionEn": "Fried tofu, avocado, and fresh vegetables.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetarian tofu banh mi sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_and_extras",
+      "nameFi": "Lisätäytteet & Lisukkeet",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_egg",
+          "nameFi": "Lisää kananmuna",
+          "nameEn": "Add Fried Egg",
+          "descriptionFi": "Paistettu kananmuna tuomaan täyteläisyyttä.",
+          "descriptionEn": "Fried egg for extra richness.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fried egg on sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "side_spring_rolls",
+          "nameFi": "Keitetyt kevätrullat (3 kpl)",
+          "nameEn": "Fresh Spring Rolls (3 pcs)",
+          "descriptionFi": "Raikkaita kasvisrullia hapanimeläkastikkeen kera.",
+          "descriptionEn": "Fresh veggie spring rolls with sweet chili sauce.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vietnamese fresh spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "drink_coffee",
+          "nameFi": "Vietnamese Iced Coffee",
+          "nameEn": "Vietnamese Iced Coffee",
+          "descriptionFi": "Vahvaa vietnamilaista kahvia ja makeutettua maitoa.",
+          "descriptionEn": "Strong Vietnamese coffee with sweetened condensed milk.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vietnamese iced coffee with condensed milk",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "drink_tea",
+          "nameFi": "Jasmine Tee",
+          "nameEn": "Jasmine Tea",
+          "descriptionFi": "Kevyt ja aromaattinen jasmiinitee.",
+          "descriptionEn": "Light and aromatic jasmine tea.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "iced jasmine tea",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:05:05.390695+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

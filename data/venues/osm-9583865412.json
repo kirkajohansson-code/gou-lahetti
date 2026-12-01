@@ -1,0 +1,239 @@
+{
+  "id": "osm-9583865412",
+  "slug": "jack-jones-tampere",
+  "osmId": "node/9583865412",
+  "name": "Jack & Jones",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikästä muotia ja asusteita suoraan kotiovellesi.",
+  "descriptionEn": "Stylish fashion and accessories delivered straight to your door.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Hatanpään valtatie 1",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4952659,
+    "lng": 23.7672708
+  },
+  "website": "https://www.jackjones.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "jack and jones clothing store storefront",
+  "rating": 4.4,
+  "reviewCount": 371,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-18:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "clothing_essentials",
+      "nameFi": "Vaateperus",
+      "nameEn": "Clothing Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "jj_denim_jeans",
+          "nameFi": "Slim Fit Denim Jeans",
+          "nameEn": "Slim Fit Denim Jeans",
+          "descriptionFi": "Klassiset ja kestävämmät farkut tyylikkäällä leikkauksella.",
+          "descriptionEn": "Classic and durable denim jeans with a stylish cut.",
+          "priceCents": 5990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "men slim fit blue denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "jj_basic_tshirt",
+          "nameFi": "Basic Cotton T-Shirt",
+          "nameEn": "Basic Cotton T-Shirt",
+          "descriptionFi": "Pehmeä puuvillapaita, joka sopii jokaiseen tilanteeseen.",
+          "descriptionEn": "Soft cotton t-shirt perfect for any occasion.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "men basic white cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "jj_hoodie_essential",
+          "nameFi": "Essential Hoodie",
+          "nameEn": "Essential Hoodie",
+          "descriptionFi": "Mukava huppari rennon tyylin luomiseksi.",
+          "descriptionEn": "Comfortable hoodie for a relaxed look.",
+          "priceCents": 3990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "men grey casual hoodie",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "jj_leather_belt",
+          "nameFi": "Nahkavyö",
+          "nameEn": "Leather Belt",
+          "descriptionFi": "Tyylikäs nahkavyö asun viimeistelyyn.",
+          "descriptionEn": "Stylish leather belt to complete your outfit.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "men black leather belt",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "jj_baseball_cap",
+          "nameFi": "Lippalakki",
+          "nameEn": "Baseball Cap",
+          "descriptionFi": "Moderni lippalakki urbaaniin tyyliin.",
+          "descriptionEn": "Modern baseball cap for an urban style.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "men navy blue baseball cap",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "footwear",
+      "nameFi": "Jalkineet",
+      "nameEn": "Footwear",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "jj_sneakers_white",
+          "nameFi": "Valkoiset Sneakerit",
+          "nameEn": "White Sneakers",
+          "descriptionFi": "Minimalistiset ja siistit valkoiset tennarit.",
+          "descriptionEn": "Minimalist and clean white sneakers.",
+          "priceCents": 7990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "men white minimalist sneakers",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_42",
+                  "nameFi": "42",
+                  "nameEn": "42",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_43",
+                  "nameFi": "43",
+                  "nameEn": "43",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_44",
+                  "nameFi": "44",
+                  "nameEn": "44",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_45",
+                  "nameFi": "45",
+                  "nameEn": "45",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:26:47.081567+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

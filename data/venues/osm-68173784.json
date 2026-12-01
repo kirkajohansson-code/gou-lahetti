@@ -1,0 +1,201 @@
+{
+  "id": "osm-68173784",
+  "slug": "baan-thai-turku",
+  "osmId": "node/68173784",
+  "name": "Baan Thai",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja thaimaalaisia makuja Turun sydämessä.",
+  "descriptionEn": "Authentic Thai flavors in the heart of Turku.",
+  "cuisines": [
+    "thai"
+  ],
+  "address": "Kauppiaskatu 15",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4539391,
+    "lng": 22.265507
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "thai food restaurant interior",
+  "rating": 4.8,
+  "reviewCount": 619,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "thai_spring_rolls",
+          "nameFi": "Thaimaalaiset kevätrullat",
+          "nameEn": "Thai Spring Rolls",
+          "descriptionFi": "Rapeita kasvisrullia, tarjoillaan makean chilikastikkeen kera.",
+          "descriptionEn": "Crispy vegetable spring rolls served with sweet chili sauce.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "thai_chicken_satay",
+          "nameFi": "Kanavavartaat Satay",
+          "nameEn": "Chicken Satay Skewers",
+          "descriptionFi": "Grillattuja kananvartaita ja maapähkinäkastike.",
+          "descriptionEn": "Grilled chicken skewers served with peanut sauce.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken satay skewers peanut sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pad_thai_classic",
+          "nameFi": "Pad Thai",
+          "nameEn": "Pad Thai",
+          "descriptionFi": "Paistettua nuudelia, kananmunaa, tofuja, maapähkinöitä ja limettiä.",
+          "descriptionEn": "Stir-fried noodles with egg, tofu, peanuts, and lime.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic pad thai noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "green_curry_chicken",
+          "nameFi": "Vihreä curry kana",
+          "nameEn": "Green Curry Chicken",
+          "descriptionFi": "Kookosmaitoinen vihreä curry kanaa, bambua ja vihreitä kasviksia.",
+          "descriptionEn": "Creamy green curry with chicken, bamboo shoots, and green vegetables.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai green curry chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "red_curry_prawn",
+          "nameFi": "Punainen curry jättirapu",
+          "nameEn": "Red Curry Prawn",
+          "descriptionFi": "Mausteinen punainen curry ja mehukkaat jättiravut.",
+          "descriptionEn": "Spicy red curry with juicy king prawns.",
+          "priceCents": 1790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai red curry prawns",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "nameFi": "Lisät",
+      "nameEn": "Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_rice",
+          "nameFi": "Lisäriisi",
+          "nameEn": "Extra Rice",
+          "descriptionFi": "Lisäannos jasmiiniriisiä.",
+          "descriptionEn": "Extra portion of jasmine rice.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "jasmine rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:23:50.203894+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,249 @@
+{
+  "id": "osm-260722745",
+  "slug": "k-market-turku-2",
+  "osmId": "node/260722745",
+  "name": "K-Market",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja helposti nautittavia välipaloja.",
+  "descriptionEn": "Fresh groceries and easy-to-eat snacks.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Martinkatu 5",
+  "postalCode": "20810",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4427254,
+    "lng": 22.2574711
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kmarket grocery store interior",
+  "rating": 4.4,
+  "reviewCount": 505,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 10:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Mejeriat ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_oat_oatley",
+          "nameFi": "Oatley kaurajuoma 1L",
+          "nameEn": "Oatley Oat Drink 1L",
+          "descriptionFi": "Kermainen ja täydellinen kahvin kanssa.",
+          "descriptionEn": "Creamy and perfect with coffee.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "greek_yogurt_berry",
+          "nameFi": "Kreikkalainen jogurtti marjoilla",
+          "nameEn": "Greek Yogurt with Berries",
+          "descriptionFi": "Paksu ja täyteläinen jogurtti aamupalaksi.",
+          "descriptionEn": "Thick and creamy yogurt for breakfast.",
+          "priceCents": 289,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek yogurt with berries bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "ready_to_eat",
+      "nameFi": "Valmisateria",
+      "nameEn": "Ready to Eat",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sandwich_ham_cheese",
+          "nameFi": "Kinkku-juustoleipä",
+          "nameEn": "Ham and Cheese Sandwich",
+          "descriptionFi": "Tuore täyteherkku lounaaksi.",
+          "descriptionEn": "Fresh sandwich for lunch.",
+          "priceCents": 495,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ham and cheese sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salad_caesar",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Raikas salaatti Caesar-kastikkeella.",
+          "descriptionEn": "Fresh salad with Caesar dressing.",
+          "priceCents": 745,
+          "vatRate": 14.0,
+          "imageSearchQuery": "caesar salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra_dressing",
+              "nameFi": "Lisää kastiketta",
+              "nameEn": "Extra dressing",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_dressing_none",
+                  "nameFi": "Ei lisäystä",
+                  "nameEn": "No extra",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra_dressing_yes",
+                  "nameFi": "Lisää kastiketta (+0,50 €)",
+                  "nameEn": "Extra dressing (+0.50 €)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snacks_and_drinks",
+      "nameFi": "Snacks ja juomat",
+      "nameEn": "Snacks & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "potato_chips_salt",
+          "nameFi": "Lays perunalastut suola",
+          "nameEn": "Lay's Potato Chips Salt",
+          "descriptionFi": "Rapeita ja suolaisia perunalastuja.",
+          "descriptionEn": "Crispy and salty potato chips.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "potato chips bag",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "coke_zero_500ml",
+          "nameFi": "Coca-Cola Zero 500ml",
+          "nameEn": "Coca-Cola Zero 500ml",
+          "descriptionFi": "Raikas ja sokeriton virkistys.",
+          "descriptionEn": "Refreshing and sugar-free refreshment.",
+          "priceCents": 199,
+          "vatRate": 14.0,
+          "imageSearchQuery": "coca cola zero can",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_500ml",
+                  "nameFi": "500ml",
+                  "nameEn": "500ml",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_1500ml",
+                  "nameFi": "1.5L (+1,80 €)",
+                  "nameEn": "1.5L (+1.80 €)",
+                  "priceDeltaCents": 180,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:31:53.780709+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

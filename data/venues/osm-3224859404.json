@@ -1,0 +1,116 @@
+{
+  "id": "osm-3224859404",
+  "slug": "mimi-turku",
+  "osmId": "node/3224859404",
+  "name": "Mimi",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs ja moderni vaatekauppa Turun sydämessä.",
+  "descriptionEn": "A stylish and modern fashion boutique in the heart of Turku.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4504455,
+    "lng": 22.2616814
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1770226415002-dbbd40327ec7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwbWluaW1hbGlzdCUyMGNsb3RoaW5nJTIwYm91dGlxdWUlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MDgxNzcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern minimalist clothing boutique interior",
+  "rating": 4.4,
+  "reviewCount": 365,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:30-17:00; Sa 10:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "clothing_tops",
+      "nameFi": "Yläosat",
+      "nameEn": "Tops",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    },
+    {
+      "id": "clothing_bottoms",
+      "nameFi": "Alaosat",
+      "nameEn": "Bottoms",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    },
+    {
+      "id": "options_size",
+      "nameFi": "Valitse koko",
+      "nameEn": "Select size",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:43:00.128457+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

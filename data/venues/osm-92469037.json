@@ -1,0 +1,258 @@
+{
+  "id": "osm-92469037",
+  "slug": "milan-turku",
+  "osmId": "node/92469037",
+  "name": "Milan",
+  "venueType": "fast_food",
+  "descriptionFi": "Nopeaa ja herkullista katuruokaa: kebabia, pizzaa ja raikkaita salaatteja Turun sydämessä.",
+  "descriptionEn": "Fast and delicious street food: kebab, pizza, and fresh salads in the heart of Turku.",
+  "cuisines": [
+    "kebab",
+    "pizza",
+    "salad"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.452924,
+    "lng": 22.2727329
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fast food restaurant storefront",
+  "rating": 4.8,
+  "reviewCount": 172,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:30-22:00; Fr 10:30-24:00; Sa 11:00-24:00; Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizza_cat",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "piz_001",
+          "nameFi": "Pepperoni Pizza",
+          "nameEn": "Pepperoni Pizza",
+          "descriptionFi": "Klassinen pepperoni-pizza runsaalla juustolla.",
+          "descriptionEn": "Classic pepperoni pizza with plenty of cheese.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emF8ZW58MHwwfHx8MTc5NjA4MzMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_002",
+          "nameFi": "Margherita Pizza",
+          "nameEn": "Margherita Pizza",
+          "descriptionFi": "Yksinkertainen ja täyteläinen tomaatti-juustopizza.",
+          "descriptionEn": "Simple and rich tomato and cheese pizza.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "kebab_cat",
+      "nameFi": "Kebabit",
+      "nameEn": "Kebabs",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "keb_001",
+          "nameFi": "Kebab Rulla",
+          "nameEn": "Kebab Roll",
+          "descriptionFi": "Mehevä kebabliha täytettynä tuoreilla kasviksilla ja kastikkeella.",
+          "descriptionEn": "Juicy kebab meat filled with fresh vegetables and sauce.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "doner kebab wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "keb_002",
+          "nameFi": "Kebab Lautanen",
+          "nameEn": "Kebab Plate",
+          "descriptionFi": "Kebablihaa, riisiä, salaattia ja valitsemasi kastikkeet.",
+          "descriptionEn": "Kebab meat, rice, salad and your choice of sauces.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "doner kebab plate with rice",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_sauce",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Choose sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "sauce_garlic",
+                  "nameFi": "Valkosipuli",
+                  "nameEn": "Garlic",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "sauce_chili",
+                  "nameFi": "Chili",
+                  "nameEn": "Chili",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "sauce_yogurt",
+                  "nameFi": "Jogurtti",
+                  "nameEn": "Yogurt",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salad_cat",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sal_001",
+          "nameFi": "Kreikkalainen Salaatti",
+          "nameEn": "Greek Salad",
+          "descriptionFi": "Raikasta salaattia fetajuustolla, oliiveilla ja kurkulla.",
+          "descriptionEn": "Fresh salad with feta cheese, olives, and cucumber.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek salad with feta",
+          "imageUrl": "https://images.unsplash.com/photo-1606735584785-1848fdcaea57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JlZWslMjBzYWxhZCUyMHdpdGglMjBmZXRhfGVufDB8MHx8fDE3OTYwODMzMDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sal_002",
+          "nameFi": "Kana Salaatti",
+          "nameEn": "Chicken Salad",
+          "descriptionFi": "Proteiinipitoinen salaatti grillatulla kanalla.",
+          "descriptionEn": "Protein-rich salad with grilled chicken.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled chicken salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_reg",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_xl",
+                  "nameFi": "Iso annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:25:34.099944+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

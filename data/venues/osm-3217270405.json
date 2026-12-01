@@ -1,0 +1,256 @@
+{
+  "id": "osm-3217270405",
+  "slug": "miccishop-turku",
+  "osmId": "node/3217270405",
+  "name": "Miccishop",
+  "venueType": "flowers",
+  "descriptionFi": "Kauniita ja tuoreita kukkia jokaiseen tilanteeseen.",
+  "descriptionEn": "Beautiful and fresh flowers for every occasion.",
+  "cuisines": [
+    "Flowers"
+  ],
+  "address": "Maariankatu 3",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4537458,
+    "lng": 22.2657981
+  },
+  "website": "https://www.verkkokauppa-miccishop.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "flower shop aesthetic bouquet",
+  "rating": 4.7,
+  "reviewCount": 646,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-18:10; Sa-Su 09:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquet_category",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Klassinen Ruusuvalikoima",
+          "nameEn": "Classic Rose Selection",
+          "descriptionFi": "Tyylikäs kimppu punaisia ja vaaleanpunaisia ruusuja.",
+          "descriptionEn": "A stylish bouquet of red and pink roses.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "red and pink rose bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kesäkukkakimppu",
+          "nameEn": "Summer Flower Bouquet",
+          "descriptionFi": "Värikäs ja pirteä valikoima kauden kukkia.",
+          "descriptionEn": "A colorful and bright selection of seasonal flowers.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "colorful seasonal flower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Minimalistinen Tulppaanikimppu",
+          "nameEn": "Minimalist Tulip Bouquet",
+          "descriptionFi": "Yksinkertainen ja elegantti tulppaanikimppu.",
+          "descriptionEn": "A simple and elegant tulip bouquet.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist tulip bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "plant_category",
+      "nameFi": "Huonekasvit",
+      "nameEn": "Houseplants",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Viherkasvi (Pieni)",
+          "nameEn": "Green Plant (Small)",
+          "descriptionFi": "Helppohoitoinen viherkasvi kauniissa ruukussa.",
+          "descriptionEn": "Easy-to-care-for green plant in a beautiful pot.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "small indoor potted plant",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_pot_color",
+              "nameFi": "Valitse ruukun väri",
+              "nameEn": "Select pot color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1",
+                  "nameFi": "Valkoinen",
+                  "nameEn": "White",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2",
+                  "nameFi": "Terrakotta",
+                  "nameEn": "Terracotta",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_3",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 200,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kaktus",
+          "nameEn": "Cactus",
+          "descriptionFi": "Tyylikäs kaktus pienessä ruukussa.",
+          "descriptionEn": "Stylish cactus in a small pot.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "small cactus in pot",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "gift_category",
+      "nameFi": "Lahjat",
+      "nameEn": "Gifts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaakonvehti",
+          "nameEn": "Chocolate Box",
+          "descriptionFi": "Laadukas suklaakonvehti kukkien pariksi.",
+          "descriptionEn": "A high-quality chocolate box to go with your flowers.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "luxury chocolate box",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:09:07.071368+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

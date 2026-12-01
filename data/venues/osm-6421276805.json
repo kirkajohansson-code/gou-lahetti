@@ -1,0 +1,232 @@
+{
+  "id": "osm-6421276805",
+  "slug": "siipiweikot-tampella-tampere",
+  "osmId": "node/6421276805",
+  "name": "Siipiweikot Tampella",
+  "venueType": "restaurant",
+  "descriptionFi": "Siipiweikot Tampella tarjoaa autenttista amerikkalaistyylistä BBQ-ruokaa ja meheviä siipiä Tampellan sydämessä.",
+  "descriptionEn": "Siipiweikot Tampella offers authentic American-style BBQ and juicy wings in the heart of Tampere.",
+  "cuisines": [
+    "barbecue"
+  ],
+  "address": "Juhlatalonkatu 5",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5036378,
+    "lng": 23.7639018
+  },
+  "website": "https://siipiweikot.fi/tampella/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "american barbecue restaurant interior",
+  "rating": 4.3,
+  "reviewCount": 375,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 14:00-22:00; Tu-Th 14:00-22:30; Fr-Sa 12:00-23:30; Su 12:00-22:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bbq_ribs_set",
+          "nameFi": "BBQ-kyljykset setillä",
+          "nameEn": "BBQ Ribs Set",
+          "descriptionFi": "Hitaasti savustetut kyljykset, BBQ-kastikkeella, tarjoillaan maissileivän ja coleslaw'n kanssa.",
+          "descriptionEn": "Slow-smoked ribs with BBQ sauce, served with cornbread and coleslaw.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "bbq pork ribs with coleslaw and cornbread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "buffalo_wings_classic",
+          "nameFi": "Buffalo-siivet (10 kpl)",
+          "nameEn": "Buffalo Wings (10 pcs)",
+          "descriptionFi": "Klassiset tuliset Buffalo-siivet, tarjoillaan sinikastikkeen ja varsinapalaan kanssa.",
+          "descriptionEn": "Classic spicy Buffalo wings, served with blue cheese dip and celery sticks.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "buffalo chicken wings with blue cheese dip",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pulled_pork_burger",
+          "nameFi": "Pulled Pork -hampurilainen",
+          "nameEn": "Pulled Pork Burger",
+          "descriptionFi": "Mehevä savustettu porsaanliha, BBQ-kastike, pikkelöity punasipuli ja majoneesi briossisämpylässä.",
+          "descriptionEn": "Juicy smoked pulled pork, BBQ sauce, pickled red onion, and mayo in a brioche bun.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pulled pork burger with brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mac_n_cheese",
+          "nameFi": "Mac & Cheese",
+          "nameEn": "Mac & Cheese",
+          "descriptionFi": "Täyteläinen juustokastike ja kypsät makaronit.",
+          "descriptionEn": "Creamy cheese sauce with cooked macaroni.",
+          "priceCents": 750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy macaroni and cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "loaded_fries",
+          "nameFi": "Loaded Fries",
+          "nameEn": "Loaded Fries",
+          "descriptionFi": "Ranskanperunat BBQ-kastikkeella, juustolla ja sipulilla.",
+          "descriptionEn": "French fries topped with BBQ sauce, cheese, and onions.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "loaded french fries with cheese and bbq sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sauces_options",
+      "nameFi": "Valinnat",
+      "nameEn": "Options",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sauce_choice",
+          "nameFi": "Valitse kastike",
+          "nameEn": "Choose your sauce",
+          "descriptionFi": "Valitse siipien tai lisukkeiden kastike.",
+          "descriptionEn": "Choose your sauce for wings or sides.",
+          "priceCents": 100,
+          "vatRate": 14.0,
+          "imageSearchQuery": "assorted barbecue sauces in small bowls",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "sauce_type",
+              "nameFi": "Kastike",
+              "nameEn": "Sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "classic_bbq",
+                  "nameFi": "Classic BBQ",
+                  "nameEn": "Classic BBQ",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "honey_mustard",
+                  "nameFi": "Hunaja-sinappi",
+                  "nameEn": "Honey Mustard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "spicy_buffalo",
+                  "nameFi": "Spicy Buffalo",
+                  "nameEn": "Spicy Buffalo",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:06:38.280189+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

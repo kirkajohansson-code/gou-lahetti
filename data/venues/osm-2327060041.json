@@ -1,0 +1,108 @@
+{
+  "id": "osm-2327060041",
+  "slug": "neula-sky-cafe-tampere",
+  "osmId": "node/2327060041",
+  "name": "Neula Sky Cafe",
+  "venueType": "cafe",
+  "descriptionFi": "Neula Sky Cafe tarjoaa herkullisia kahvihetkiä ja kevyitä lounaita upeissa maisemissa.",
+  "descriptionEn": "Neula Sky Cafe offers delicious coffee moments and light lunches with stunning views.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Särkänniemenraitti 3",
+  "postalCode": "33230",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5049527,
+    "lng": 23.7433426
+  },
+  "website": "https://sarkanniemi.fi/fi/ravintolat/neula-sky-cafe",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern cafe interior with view",
+  "rating": 4.5,
+  "reviewCount": 194,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_brunch",
+      "nameFi": "Aamiainen & Brunch",
+      "nameEn": "Breakfast & Brunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    },
+    {
+      "id": "lunch_light",
+      "nameFi": "Lounas & Kevyet",
+      "nameEn": "Lunch & Light Bites",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    },
+    {
+      "id": "drinks_coffee",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:45:20.760642+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

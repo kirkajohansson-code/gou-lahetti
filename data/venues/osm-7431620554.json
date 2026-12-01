@@ -1,0 +1,217 @@
+{
+  "id": "osm-7431620554",
+  "slug": "picnic-tampere",
+  "osmId": "node/7431620554",
+  "name": "Picnic",
+  "venueType": "cafe",
+  "descriptionFi": "Tuoreita täytettyjä leipiä ja bagel-herkkuja.",
+  "descriptionEn": "Freshly made sandwiches and delicious bagels.",
+  "cuisines": [
+    "sandwich",
+    "bagel"
+  ],
+  "address": "Vuolteenkatu 1",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4934516,
+    "lng": 23.7670958
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fresh bagel sandwich and cafe setting",
+  "rating": 4.4,
+  "reviewCount": 379,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bagels",
+      "nameFi": "Bagelit",
+      "nameEn": "Bagels",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bagel_classic_cream_cheese",
+          "nameFi": "Klassinen tuorejuusto-bagel",
+          "nameEn": "Classic Cream Cheese Bagel",
+          "descriptionFi": "Pehmeä bagel täytettynä täyteläisellä tuorejuustolla ja tuoreella tillillä.",
+          "descriptionEn": "Soft bagel filled with rich cream cheese and fresh dill.",
+          "priceCents": 649,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic bagel with cream cheese and dill",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bagel_salmon_avocado",
+          "nameFi": "Lohi & avokado -bagel",
+          "nameEn": "Salmon & Avocado Bagel",
+          "descriptionFi": "Suolaista lohta, kypsää avokadoa ja sipulia.",
+          "descriptionEn": "Smoked salmon, ripe avocado, and red onion.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon and avocado bagel",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bagel_veggie_delight",
+          "nameFi": "Kasvis-bagel",
+          "nameEn": "Veggie Delight Bagel",
+          "descriptionFi": "Paahdettua paprikaa, fetajuustoa ja rucolaa.",
+          "descriptionEn": "Roasted peppers, feta cheese, and arugula.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "veggie bagel with feta and peppers",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sandwiches",
+      "nameFi": "Sandwichit",
+      "nameEn": "Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sandwich_turkey_cheese",
+          "nameFi": "Kalkkuna & brie",
+          "nameEn": "Turkey & Brie Sandwich",
+          "descriptionFi": "Laadukasta kalkkunaa, brie-juustoa ja salaattia.",
+          "descriptionEn": "Premium turkey, brie cheese, and fresh lettuce.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "turkey and brie sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sandwich_caprese",
+          "nameFi": "Caprese-leipä",
+          "nameEn": "Caprese Sandwich",
+          "descriptionFi": "Mozzarellaa, tomaattia ja pestoa.",
+          "descriptionEn": "Mozzarella, tomato, and pesto.",
+          "priceCents": 850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "caprese sandwich mozzarella tomato pesto",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisätäytteet & Lisukkeet",
+      "nameEn": "Extras & Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_avocado",
+          "nameFi": "Lisää avokadoa",
+          "nameEn": "Extra Avocado",
+          "descriptionFi": "Lisää täyteläisyyttä annokseesi.",
+          "descriptionEn": "Add more richness to your meal.",
+          "priceCents": 190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sliced avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "extra_cheese",
+          "nameFi": "Lisää juustoa",
+          "nameEn": "Extra Cheese",
+          "descriptionFi": "Valitse suosikkijuustosi.",
+          "descriptionEn": "Choose your favorite cheese.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cheese slices",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:09:47.771245+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

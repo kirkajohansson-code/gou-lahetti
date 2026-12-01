@@ -1,0 +1,240 @@
+{
+  "id": "osm-9038677189",
+  "slug": "kukkakauppa-rose-vendela-tampere",
+  "osmId": "node/9038677189",
+  "name": "Kukkakauppa Rose Vendela",
+  "venueType": "flowers",
+  "descriptionFi": "Kauniita ja tuoreita kukkia suoraan kukkakaupasta.",
+  "descriptionEn": "Beautiful and fresh flowers delivered straight from the florist.",
+  "cuisines": [
+    "flowers"
+  ],
+  "address": "Sammonkatu 18",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4976685,
+    "lng": 23.7940475
+  },
+  "website": "https://rosevendela.ekukka.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "flower shop aesthetic bouquet",
+  "rating": 4.4,
+  "reviewCount": 542,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquets",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bouquet_classic_rose",
+          "nameFi": "Klassinen punainen ruusukimppu",
+          "nameEn": "Classic Red Rose Bouquet",
+          "descriptionFi": "Tyylikäs ja ajaton kimppu punaisia ruusuja.",
+          "descriptionEn": "A stylish and timeless bouquet of red roses.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic red rose bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bouquet_wildflower",
+          "nameFi": "Niittykukkakimppu",
+          "nameEn": "Wildflower Bouquet",
+          "descriptionFi": "Rento ja luonnonläheinen valikoima kauden kukkia.",
+          "descriptionEn": "A relaxed and natural selection of seasonal flowers.",
+          "priceCents": 2450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "wildflower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bouquet_tulip_spring",
+          "nameFi": "Kevään tulppaanikimppu",
+          "nameEn": "Spring Tulip Bouquet",
+          "descriptionFi": "Värikäs ja iloinen tulppaanikimppu.",
+          "descriptionEn": "A colorful and joyful tulip bouquet.",
+          "priceCents": 2700,
+          "vatRate": 14.0,
+          "imageSearchQuery": "colorful tulip bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "plants",
+      "nameFi": "Huonekasvit",
+      "nameEn": "Houseplants",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "plant_monstera",
+          "nameFi": "Monstera Deliciosa",
+          "nameEn": "Monstera Deliciosa",
+          "descriptionFi": "Suosittu ja näyttävä viherkasvi kotiin.",
+          "descriptionEn": "A popular and striking green plant for your home.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "monstera deliciosa plant",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "plant_succulent",
+          "nameFi": "Pieni mehikasvi",
+          "nameEn": "Small Succulent",
+          "descriptionFi": "Helppohoitoinen ja kaunis pieni mehikasvi.",
+          "descriptionEn": "An easy-to-care-for and beautiful small succulent.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "small succulent plant",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisävalinnat",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "add_card",
+          "nameFi": "Onnittelukortti",
+          "nameEn": "Greeting Card",
+          "descriptionFi": "Lisää henkilökohtainen viesti kukkien mukaan.",
+          "descriptionEn": "Add a personal message to your flowers.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blank greeting card",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "add_vase",
+          "nameFi": "Maljakko",
+          "nameEn": "Vase",
+          "descriptionFi": "Valitse tyylikäs maljakko kukkia varten.",
+          "descriptionEn": "Choose a stylish vase for your flowers.",
+          "priceCents": 1200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist glass vase",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "vase_style",
+              "nameFi": "Valitse maljakko",
+              "nameEn": "Select Vase",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "glass_clear",
+                  "nameFi": "Kirkas lasi",
+                  "nameEn": "Clear Glass",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "ceramic_white",
+                  "nameFi": "Valkoinen keramiikka",
+                  "nameEn": "White Ceramic",
+                  "priceDeltaCents": 500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:16:10.963535+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

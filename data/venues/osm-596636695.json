@@ -1,0 +1,240 @@
+{
+  "id": "osm-596636695",
+  "slug": "pizza-line-turku-2",
+  "osmId": "node/596636695",
+  "name": "Pizza Line",
+  "venueType": "restaurant",
+  "descriptionFi": "Aito italialainen maku Turun sydämessä.",
+  "descriptionEn": "Authentic Italian flavors in the heart of Turku.",
+  "cuisines": [
+    "italian"
+  ],
+  "address": "Yliopistonkatu 6",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4546008,
+    "lng": 22.2739129
+  },
+  "website": "https://www.pizzaline.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "italian restaurant pizza interior",
+  "rating": 4.6,
+  "reviewCount": 500,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 10:30-21:30; Su 11:00-21:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pizza_margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen pizza tomaattikastikkeella, mozzarellalla ja tuoreella basilialla.",
+          "descriptionEn": "Classic pizza with tomato sauce, mozzarella, and fresh basil.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "margherita pizza basil mozzarella",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_diavola",
+          "nameFi": "Diavola",
+          "nameEn": "Diavola",
+          "descriptionFi": "Tulinen klassikko: salamia, chiliä ja oliiveja.",
+          "descriptionEn": "Spicy classic: salami, chili, and olives.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "diavola spicy salami pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_prosciutto",
+          "nameFi": "Prosciutto e Funghi",
+          "nameEn": "Prosciutto e Funghi",
+          "descriptionFi": "Parmoninkinkkua ja herkkusieniä.",
+          "descriptionEn": "Parma ham and button mushrooms.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "prosciutto and mushroom pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salad_caprese",
+          "nameFi": "Caprese-salaatti",
+          "nameEn": "Caprese Salad",
+          "descriptionFi": "Mozzarellaa, tomaattia, basilikaa ja balsamicoa.",
+          "descriptionEn": "Mozzarella, tomato, basil, and balsamic glaze.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "caprese salad tomato mozzarella basil",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salad_caesar",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "caesar salad parmesan croutons",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "dessert_tiramisu",
+          "nameFi": "Tiramisu",
+          "nameEn": "Tiramisu",
+          "descriptionFi": "Aito italialainen kahvi-mascarponejälkiruoka.",
+          "descriptionEn": "Authentic Italian coffee and mascarpone dessert.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "tiramisu dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "extra_toppings",
+      "nameFi": "Valitse täytteet",
+      "nameEn": "Extra toppings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_cheese",
+          "nameFi": "Lisää juustoa",
+          "nameEn": "Extra cheese",
+          "descriptionFi": "Lisää reilusti mozzarellaa.",
+          "descriptionEn": "Add extra mozzarella.",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "shredded mozzarella cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "extra_pepperoni",
+          "nameFi": "Lisää Pepperonia",
+          "nameEn": "Extra Pepperoni",
+          "descriptionFi": "Lisää tulista pepperonia.",
+          "descriptionEn": "Add extra spicy pepperoni.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sliced pepperoni",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:42:48.995733+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

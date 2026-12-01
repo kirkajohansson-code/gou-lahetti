@@ -1,0 +1,225 @@
+{
+  "id": "osm-5744353848",
+  "slug": "schnitzelhaus-tampere",
+  "osmId": "node/5744353848",
+  "name": "Schnitzelhaus",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja saksalaisia makuja Tampereen sydämessä.",
+  "descriptionEn": "Authentic German flavors in the heart of Tampere.",
+  "cuisines": [
+    "german"
+  ],
+  "address": "Tammelan puistokatu 26-28",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5004775,
+    "lng": 23.7792206
+  },
+  "website": "https://www.schnitzelhaus.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "schnitzel and potato salad german food",
+  "rating": 4.9,
+  "reviewCount": 645,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-23:00; Fr 11:00-24:00, Sa 12:00-24:00; Su11:00-19:00; Fr 11:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "schnitzel-classics",
+      "nameFi": "Schnitzel-klassikot",
+      "nameEn": "Schnitzel Classics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "wiener-schnitzel",
+          "nameFi": "Wiener Schnitzel",
+          "nameEn": "Wiener Schnitzel",
+          "descriptionFi": "Klassinen leivitetty vasikka, tarjoillaan perunasalaatin ja sitruunan kera.",
+          "descriptionEn": "Classic breaded veal schnitzel served with potato salad and lemon.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "wiener schnitzel with potato salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pork-schnitzel-jager",
+          "nameFi": "Jäger-schnitzel",
+          "nameEn": "Jäger Schnitzel",
+          "descriptionFi": "Leivitetty porsaanleike, jonka päällä täyteläinen sienikastike.",
+          "descriptionEn": "Breaded pork schnitzel topped with a rich mushroom gravy.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pork schnitzel with mushroom gravy",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken-schnitzel",
+          "nameFi": "Kana-schnitzel",
+          "nameEn": "Chicken Schnitzel",
+          "descriptionFi": "Rapeaksi paistettu kananrintaleipä, tarjoillaan paistetun perunan kera.",
+          "descriptionEn": "Crispy fried chicken breast served with roasted potatoes.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken schnitzel with roasted potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides-and-extras",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sauerkraut",
+          "nameFi": "Hapankaali",
+          "nameEn": "Sauerkraut",
+          "descriptionFi": "Perinteinen saksalainen hapikaali.",
+          "descriptionEn": "Traditional German sauerkraut.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sauerkraut side dish",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "extra-sauce",
+          "nameFi": "Lisäkastike",
+          "nameEn": "Extra Sauce",
+          "descriptionFi": "Valitse suosikkisi: Sienikastike tai kermaviilikastike.",
+          "descriptionEn": "Choose your favorite: Mushroom gravy or sour cream sauce.",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mushroom gravy and sour cream sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "sauce-selection",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Select sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "mushroom",
+                  "nameFi": "Sienikastike",
+                  "nameEn": "Mushroom gravy",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "sourcream",
+                  "nameFi": "Kermaviilikastike",
+                  "nameEn": "Sour cream sauce",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "apple-strudel",
+          "nameFi": "Omenapiirakka (Apfelstrudel)",
+          "nameEn": "Apple Strudel",
+          "descriptionFi": "Lämmin omenapiirakka, tarjoillaan vaniljajäätelön kera.",
+          "descriptionEn": "Warm apple strudel served with vanilla ice cream.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "apple strudel with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:03:10.441388+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

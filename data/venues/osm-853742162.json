@@ -1,0 +1,242 @@
+{
+  "id": "osm-853742162",
+  "slug": "k-market-tampere-8",
+  "osmId": "node/853742162",
+  "name": "K-Market",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja helposti valmistettavia aterioita.",
+  "descriptionEn": "Fresh groceries and easy-to-prepare meals.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Puuvillatehtaankatu 12",
+  "postalCode": "33210",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5014417,
+    "lng": 23.7487453
+  },
+  "website": "https://www.k-ruoka.fi/kauppa/k-market-puuvillatehtaankatu",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kmarket grocery store interior",
+  "rating": 4.4,
+  "reviewCount": 399,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-23:00; Sa 08:00-23:00; Su 09:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "ready_meals",
+      "nameFi": "Valmisateriat",
+      "nameEn": "Ready Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "lasagne_classic",
+          "nameFi": "Lihalasagne",
+          "nameEn": "Beef Lasagne",
+          "descriptionFi": "Mehevä lihalasagne juustolla kuorrutettuna.",
+          "descriptionEn": "Juicy beef lasagne topped with cheese.",
+          "priceCents": 749,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef lasagne meal",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salmon_salad",
+          "nameFi": "Lohi-perunasalaatti",
+          "nameEn": "Salmon Potato Salad",
+          "descriptionFi": "Tuoretta lohta ja perunaa kermaviilikastikkeessa.",
+          "descriptionEn": "Fresh salmon and potatoes in a creamy dressing.",
+          "priceCents": 699,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon potato salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "nameFi": "Leipomotuotteet",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "rye_bread",
+          "nameFi": "Ruisleipä",
+          "nameEn": "Rye Bread",
+          "descriptionFi": "Perinteistä suomalaista täysjyväruisleipää.",
+          "descriptionEn": "Traditional Finnish whole grain rye bread.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish rye bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_plain",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Croissant Sandwich",
+          "descriptionFi": "Pehmeä croissant täytettynä kinkulla ja juustolla.",
+          "descriptionEn": "Soft croissant filled with ham and cheese.",
+          "priceCents": 549,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ham and cheese croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra_cheese",
+              "nameFi": "Lisää täytteitä",
+              "nameEn": "Extra toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_cheese_slice",
+                  "nameFi": "Lisää juustoviipale",
+                  "nameEn": "Extra cheese slice",
+                  "priceDeltaCents": 80,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dairy",
+      "nameFi": "Meijerituotteet",
+      "nameEn": "Dairy",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_whole",
+          "nameFi": "Klassinen Täysmaito",
+          "nameEn": "Classic Whole Milk",
+          "descriptionFi": "Tuoretta ja täyteläistä maitoa.",
+          "descriptionEn": "Fresh and creamy whole milk.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of milk",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "yogurt_berry",
+          "nameFi": "Marjajogurtti",
+          "nameEn": "Berry Yogurt",
+          "descriptionFi": "Sileä marjajogurtti.",
+          "descriptionEn": "Smooth berry yogurt.",
+          "priceCents": 229,
+          "vatRate": 14.0,
+          "imageSearchQuery": "berry yogurt cup",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_small",
+                  "nameFi": "Pieni (250g)",
+                  "nameEn": "Small (250g)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Iso (500g)",
+                  "nameEn": "Large (500g)",
+                  "priceDeltaCents": 120,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:03:33.317300+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "osm-6033821216",
+  "slug": "speakeasy-tampere",
+  "osmId": "node/6033821216",
+  "name": "Speakeasy",
+  "venueType": "restaurant",
+  "descriptionFi": "Speakeasy on tyylikäs ja tunnelmallinen ravintola Tampereen sydämessä. Tarjoamme laadukkaita annoksia ja klassisia drinkkejä.",
+  "descriptionEn": "Speakeasy is a stylish and atmospheric restaurant in the heart of Tampere. We offer high-quality dishes and classic drinks.",
+  "cuisines": [
+    "Restaurant"
+  ],
+  "address": "Tampere keskusta",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5012383,
+    "lng": 23.7596707
+  },
+  "website": "https://www.speakeasy.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "dimly lit speakeasy bar interior",
+  "rating": 4.8,
+  "reviewCount": 281,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "small_plates",
+      "nameFi": "Pientä purtavaa",
+      "nameEn": "Small Plates",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Täyteläinen burgari ja ranskalaiset",
+          "nameEn": "Juicy Burger & Fries",
+          "descriptionFi": "Naudanlihapihvi, cheddarjuusto, karamellisoitu sipuli ja rapeat ranskalaiset.",
+          "descriptionEn": "Beef patty, cheddar cheese, caramelized onion, and crispy fries.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet beef cheeseburger with fries",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Klassinen Caesar-salaatti",
+          "nameEn": "Classic Caesar Salad",
+          "descriptionFi": "Romainesalaattia, parmesaania, krutonkeja ja rapeaa kanaa.",
+          "descriptionEn": "Romaine lettuce, parmesan, croutons, and crispy chicken.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic caesar salad with chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Lohta ja paahdettua parsaa",
+          "nameEn": "Salmon & Roasted Asparagus",
+          "descriptionFi": "Paistettua lohta, uunipotattia ja hollandaise-kastiketta.",
+          "descriptionEn": "Pan-seared salmon, roasted potato, and hollandaise sauce.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared salmon with asparagus and potato",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Pasta Carbonara",
+          "nameEn": "Pasta Carbonara",
+          "descriptionFi": "Aito italialainen resepti: kananmunaa, pekonia ja parmesaania.",
+          "descriptionEn": "Authentic Italian recipe: egg, bacon, and parmesan.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "authentic spaghetti carbonara",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate lava cake and vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate lava cake with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Marjapiirakka",
+          "nameEn": "Berry Pie",
+          "descriptionFi": "Kausialueen marjoja ja vaniljakiisseliä.",
+          "descriptionEn": "Seasonal berries and vanilla custard.",
+          "priceCents": 850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "berry pie with custard",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:05:07.741066+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

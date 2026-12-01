@@ -1,0 +1,202 @@
+{
+  "id": "osm-440181190",
+  "slug": "pizzeria-ali-baba-turku",
+  "osmId": "node/440181190",
+  "name": "Pizzeria Ali Baba",
+  "venueType": "restaurant",
+  "descriptionFi": "Pizzeria Ali Baba tarjoaa herkullisia pizzoja ja meheviä kebabteja Turun sydämessä.",
+  "descriptionEn": "Pizzeria Ali Baba offers delicious pizzas and juicy kebabs in the heart of Turku.",
+  "cuisines": [
+    "pizza",
+    "kebab"
+  ],
+  "address": "Vanha Hämeentie 11",
+  "postalCode": "20540",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4553249,
+    "lng": 22.3008377
+  },
+  "website": "https://www.alibabaturku.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "italian pizza and kebab platter",
+  "rating": 4.6,
+  "reviewCount": 338,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:30-22:00; Sa,Su 11:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pizza_margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen tomaattikastike, mozzarella ja basilika.",
+          "descriptionEn": "Classic tomato sauce, mozzarella, and basil.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "margherita pizza basil",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_pepperoni",
+          "nameFi": "Pepperoni",
+          "nameEn": "Pepperoni",
+          "descriptionFi": "Runsas pepperoni, mozzarella ja tomaattikastike.",
+          "descriptionEn": "Generous pepperoni, mozzarella, and tomato sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emF8ZW58MHwwfHx8MTc5NjA4MzMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_special",
+          "nameFi": "Ali Baban erikoispizza",
+          "nameEn": "Ali Baba Special",
+          "descriptionFi": "Kinkku, ananas, herkkusieni ja maissi.",
+          "descriptionEn": "Ham, pineapple, mushroom, and corn.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hawaiian style pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "kebabs",
+      "nameFi": "Kebabit",
+      "nameEn": "Kebabs",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kebab_plate",
+          "nameFi": "Kebabannos",
+          "nameEn": "Kebab Plate",
+          "descriptionFi": "Mehevä kebabliha, riisiä, salaattia ja valkosipulimajoneesia.",
+          "descriptionEn": "Juicy kebab meat, rice, salad, and garlic mayo.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "doner kebab plate with rice and salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kebab_wrap",
+          "nameFi": "Kebabrulla",
+          "nameEn": "Kebab Wrap",
+          "descriptionFi": "Kebablihaa, salaattia ja kastikkeita tortilla-rullassa.",
+          "descriptionEn": "Kebab meat, salad, and sauces in a tortilla wrap.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "doner kebab wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisät",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_cheese",
+          "nameFi": "Lisäjuusto",
+          "nameEn": "Extra Cheese",
+          "descriptionFi": "Lisää lisää juustoa annokseesi.",
+          "descriptionEn": "Add extra cheese to your dish.",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "melted mozzarella cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:39:54.159728+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

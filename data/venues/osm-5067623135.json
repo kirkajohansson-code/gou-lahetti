@@ -1,0 +1,201 @@
+{
+  "id": "osm-5067623135",
+  "slug": "vnamese-turku",
+  "osmId": "node/5067623135",
+  "name": "Vnamese",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja vietnamilaisia makuja Turun sydämessä.",
+  "descriptionEn": "Authentic Vietnamese flavors in the heart of Turku.",
+  "cuisines": [
+    "vietnamese"
+  ],
+  "address": "Eerikinkatu 16",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4494508,
+    "lng": 22.2666335
+  },
+  "website": "https://vnamese.wordpress.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "vietnamese food bowl pho noodles",
+  "rating": 4.6,
+  "reviewCount": 125,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-18:00; Sa 10:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_pho",
+      "nameFi": "Pho-keitot",
+      "nameEn": "Pho Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_pho_beef",
+          "nameFi": "Pho Bo",
+          "nameEn": "Pho Bo",
+          "descriptionFi": "Perinteinen naudanlihakeitto, jossa on riisinuudelit, tuore korianteri, sipuli ja erilaisia yrttejä.",
+          "descriptionEn": "Traditional beef noodle soup with rice noodles, fresh coriander, onion, and various herbs.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vietnamese beef pho soup",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_pho_tofu",
+          "nameFi": "Pho Tofu",
+          "nameEn": "Pho Tofu",
+          "descriptionFi": "Kasvisversio klassikosta: paistettua tofua, riisinuudelit ja raikkaat yrtit.",
+          "descriptionEn": "Vegetarian version of the classic: fried tofu, rice noodles, and fresh herbs.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable pho tofu soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_main",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_bun_cha",
+          "nameFi": "Bun Cha",
+          "nameEn": "Bun Cha",
+          "descriptionFi": "Grillattua porsaanlihaa, kylmiä riisinuudeleita, raikkaita yrttejä ja suolakurkkua.",
+          "descriptionEn": "Grilled pork, cold rice noodles, fresh herbs, and pickled vegetables.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vietnamese bun cha pork noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_spring_rolls",
+          "nameFi": "Kevätkääryleet",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeita kevätkääryleitä, joissa täytteenä kasviksia ja nuudeleita.",
+          "descriptionEn": "Crispy spring rolls filled with vegetables and noodles.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vietnamese spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_sides",
+      "nameFi": "Lisukkeet & Valinnat",
+      "nameEn": "Sides & Options",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_extra_protein",
+          "nameFi": "Lisää proteiinia",
+          "nameEn": "Extra Protein",
+          "descriptionFi": "Lisää annokseen kanaa, tofua tai extra naudanlihaa.",
+          "descriptionEn": "Add chicken, tofu, or extra beef to your dish.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cooked chicken tofu beef",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_size_large",
+          "nameFi": "Isompi annoskoko",
+          "nameEn": "Large Portion",
+          "descriptionFi": "Nälkäinen? Valitse suurempi annoskoko.",
+          "descriptionEn": "Hungry? Choose a larger portion size.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "large bowl of noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:53:10.714902+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

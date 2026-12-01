@@ -1,0 +1,225 @@
+{
+  "id": "osm-1177382333",
+  "slug": "new-garden-tampere",
+  "osmId": "node/1177382333",
+  "name": "New Garden",
+  "venueType": "restaurant",
+  "descriptionFi": "New Garden - Aitoja aasialaisia makuja Tampereen sydämessä.",
+  "descriptionEn": "Authentic Asian flavors in the heart of Tampere.",
+  "cuisines": [
+    "chinese"
+  ],
+  "address": "Tampere keskusta",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4976341,
+    "lng": 23.7942709
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "chinese food restaurant interior",
+  "rating": 4.6,
+  "reviewCount": 126,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 10:30-16:00; Tu-Fr 10:30-21:00; Sa 11:00-22:00; Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kana-kasviswokki maapähkinöillä ja chilillä.",
+          "descriptionEn": "Spicy chicken and vegetable stir-fry with peanuts and chili.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kung pao chicken stir fry",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Sweet & Sour -kana",
+          "nameEn": "Sweet and Sour Chicken",
+          "descriptionFi": "Klassinen kana-ananaswokki makeassa kastikkeessa.",
+          "descriptionEn": "Classic chicken and pineapple stir-fry in sweet sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sweet and sour chicken chinese food",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Paistetut nuudelit",
+          "nameEn": "Fried Noodles",
+          "descriptionFi": "Värikkäitä nuudeleita paahdetuilla kasviksilla ja soijalla.",
+          "descriptionEn": "Colorful noodles with roasted vegetables and soy sauce.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chinese fried noodles vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Keitot",
+      "nameEn": "Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Wonton-keitto",
+          "nameEn": "Wonton Soup",
+          "descriptionFi": "Herkullinen liemikeitto täytetyillä wonton-nyyteillä.",
+          "descriptionEn": "Delicious broth with filled wonton dumplings.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "wonton soup chinese",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Maissikeitto",
+          "nameEn": "Sweet Corn Soup",
+          "descriptionFi": "Samettinen ja täyteläinen maissikeitto.",
+          "descriptionEn": "Creamy and rich sweet corn soup.",
+          "priceCents": 850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chinese sweet corn soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Riisi / Nuudelit",
+          "nameEn": "Rice or Noodles",
+          "descriptionFi": "Valitse lisukkeeksi joko jasmiiniriisi tai paistetut nuudelit.",
+          "descriptionEn": "Choose either jasmine rice or fried noodles as a side.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "steamed jasmine rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse lisuke",
+              "nameEn": "Choose side",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Jasmiiniriisi",
+                  "nameEn": "Jasmine Rice",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Paistetut nuudelit",
+                  "nameEn": "Fried Noodles",
+                  "priceDeltaCents": 200,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:41:07.470032+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,223 @@
+{
+  "id": "osm-9081775241",
+  "slug": "marimekko-tampere",
+  "osmId": "node/9081775241",
+  "name": "Marimekko",
+  "venueType": "fashion",
+  "descriptionFi": "Marimekko Tampere - Tyylikkäitä muoti- ja lifestyle-tuotteita.",
+  "descriptionEn": "Marimekko Tampere - Stylish fashion and lifestyle products.",
+  "cuisines": [],
+  "address": "Hämeenkatu 19",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4973802,
+    "lng": 23.7583154
+  },
+  "website": "https://www.marimekko.com",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "marimekko pattern fabric",
+  "rating": 4.7,
+  "reviewCount": 411,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-18:00; Sa 10:00-17:00; Su 12:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "clothing_accessories",
+      "nameFi": "Vaatteet ja asusteet",
+      "nameEn": "Clothing & Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Unikko-mekko",
+          "nameEn": "Unikko Dress",
+          "descriptionFi": "Klassinen Unikko-kuvioinen kesämekko.",
+          "descriptionEn": "Classic Unikko pattern summer dress.",
+          "priceCents": 12900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "marimekko uniko dress",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Siirtolapuutarha-laukku",
+          "nameEn": "Siirtolapuutarha Bag",
+          "descriptionFi": "Tyylikäs kangaskassi ikoniseen kuosiin.",
+          "descriptionEn": "Stylish tote bag with iconic pattern.",
+          "priceCents": 3500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "marimekko tote bag",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Logoläppäri",
+          "nameEn": "Logo Cap",
+          "descriptionFi": "Minimalistinen lippalakki.",
+          "descriptionEn": "Minimalist logo cap.",
+          "priceCents": 2900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "marimekko cap",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "home_decor",
+      "nameFi": "Koti ja sisustus",
+      "nameEn": "Home & Decor",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Kukka-maljakko",
+          "nameEn": "Floral Vase",
+          "descriptionFi": "Klassinen keraaminen maljakko.",
+          "descriptionEn": "Classic ceramic vase.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "marimekko ceramic vase",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Tekstiilialunen",
+          "nameEn": "Fabric Coaster",
+          "descriptionFi": "Pieni ja kaunis alunen.",
+          "descriptionEn": "Small and beautiful coaster.",
+          "priceCents": 1200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "marimekko fabric coaster",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_color",
+              "nameFi": "Valitse kuosi",
+              "nameEn": "Select Pattern",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1",
+                  "nameFi": "Unikko",
+                  "nameEn": "Unikko",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2",
+                  "nameFi": "Lokki",
+                  "nameEn": "Lokki",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gift_ideas",
+      "nameFi": "Lahjaideat",
+      "nameEn": "Gift Ideas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Kynttilänjalka",
+          "nameEn": "Candle Holder",
+          "descriptionFi": "Tyylikäs lisä kotiin.",
+          "descriptionEn": "Stylish addition to your home.",
+          "priceCents": 2400,
+          "vatRate": 14.0,
+          "imageSearchQuery": "marimekko candle holder",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:17:44.233159+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

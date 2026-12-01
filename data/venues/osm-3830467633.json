@@ -1,0 +1,225 @@
+{
+  "id": "osm-3830467633",
+  "slug": "tullintorin-apteekki-tampere",
+  "osmId": "node/3830467633",
+  "name": "Tullintorin apteekki",
+  "venueType": "pharmacy",
+  "descriptionFi": "Tullintorin apteekki tarjoaa laajan valikoiman apteekkituotteita, hyvinvointituotteita ja päivittäistavaroita suoraan kotiisi.",
+  "descriptionEn": "Tullintorin apteekki offers a wide selection of pharmacy products, wellness items, and daily essentials delivered to your door.",
+  "cuisines": [
+    "Pharmacy & Wellness"
+  ],
+  "address": "Tullikatu 6",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4971421,
+    "lng": 23.777211
+  },
+  "website": "https://www.tullintorinapteekki.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern pharmacy interior",
+  "rating": 4.7,
+  "reviewCount": 280,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-18:00; Sa 10:00-14:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Ennaltaehkäisy ja hyvinvointi",
+      "nameEn": "Prevention & Wellness",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_1",
+          "nameFi": "Monivitamiini (30 kpl)",
+          "nameEn": "Multivitamin (30 pcs)",
+          "descriptionFi": "Kattava monivitamiini päivittäiseen käyttöön.",
+          "descriptionEn": "Comprehensive multivitamin for daily use.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "multivitamin bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_2",
+          "nameFi": "D3-vitamiini kapselit",
+          "nameEn": "Vitamin D3 capsules",
+          "descriptionFi": "Laadukas D3-vitamiini immuunijärjestelmän tueksi.",
+          "descriptionEn": "High-quality Vitamin D3 to support the immune system.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vitamin d3 capsules",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Ensiapu ja hygienia",
+      "nameEn": "First Aid & Hygiene",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_3",
+          "nameFi": "Laastaripakkaus",
+          "nameEn": "Plaster Assortment",
+          "descriptionFi": "Erilaisia laastareita pieniin haavoihin.",
+          "descriptionEn": "Various plasters for minor wounds.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "adhesive bandages pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_4",
+          "nameFi": "Käsidesinfiointi",
+          "nameEn": "Hand Sanitizer",
+          "descriptionFi": "Tehokas käsidesi bakteerien torjuntaan.",
+          "descriptionEn": "Effective hand sanitizer for bacteria protection.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hand sanitizer bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Ihonhoito",
+      "nameEn": "Skincare",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_5",
+          "nameFi": "Perusvoide (200 ml)",
+          "nameEn": "Moisturizing Cream (200 ml)",
+          "descriptionFi": "Lempeä kosteusvoide herkälle iholle.",
+          "descriptionEn": "Gentle moisturizing cream for sensitive skin.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "moisturizing face cream",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "200 ml",
+                  "nameEn": "200 ml",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "500 ml",
+                  "nameEn": "500 ml",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prod_6",
+          "nameFi": "Aurinkovoide SPF 30",
+          "nameEn": "Sunscreen SPF 30",
+          "descriptionFi": "Suojaa ihoa auringon UV-säteiltä.",
+          "descriptionEn": "Protects skin from UV rays.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sunscreen lotion spf 30",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:50:29.989961+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

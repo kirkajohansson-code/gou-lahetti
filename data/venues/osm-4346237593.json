@@ -1,0 +1,225 @@
+{
+  "id": "osm-4346237593",
+  "slug": "mr-gao-turku",
+  "osmId": "node/4346237593",
+  "name": "高 Mr. Gao",
+  "venueType": "restaurant",
+  "descriptionFi": "Mr. Gao tarjoaa aitoja ja maukkaita aasialaisia makuja Turun sydämessä.",
+  "descriptionEn": "Mr. Gao offers authentic and delicious Asian flavors in the heart of Turku.",
+  "cuisines": [
+    "Asian"
+  ],
+  "address": "Hämeenkatu 10",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4514403,
+    "lng": 22.2815241
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "asian food restaurant interior",
+  "rating": 4.4,
+  "reviewCount": 58,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pad_thai_shrimp",
+          "nameFi": "Katkarapupad thai",
+          "nameEn": "Shrimp Pad Thai",
+          "descriptionFi": "Paistettua nuudelia, katkarapuja, kananmunaa, maapähkinöitä ja limeä.",
+          "descriptionEn": "Stir-fried noodles with shrimp, egg, peanuts, and lime.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "shrimp pad thai noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "red_curry_chicken",
+          "nameFi": "Punainen curry kanaa",
+          "nameEn": "Red Curry Chicken",
+          "descriptionFi": "Kookosmaitoinen punainen curry kanaa, vihanneksia ja jasmiiniriisiä.",
+          "descriptionEn": "Thai red curry with chicken, vegetables, and jasmine rice.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai red curry chicken jasmine rice",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kung_pao_tofu",
+          "nameFi": "Kung Pao Tofu",
+          "nameEn": "Kung Pao Tofu",
+          "descriptionFi": "Paistettua tofua, cashew-pähkinöitä ja chiliä.",
+          "descriptionEn": "Stir-fried tofu with cashew nuts and chili.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kung pao tofu stir fry",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spring_rolls",
+          "nameFi": "Kevätrullat",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeita kasvisrullia, tarjoillaan chilikastikkeen kanssa.",
+          "descriptionEn": "Crispy vegetable spring rolls served with chili sauce.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwc3ByaW5nJTIwcm9sbHN8ZW58MHwwfHx8MTc5NjA5MDQ5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_satay",
+          "nameFi": "Kana-satay",
+          "nameEn": "Chicken Satay",
+          "descriptionFi": "Grillattuja kanavartaita maapähkinäkastikkeella.",
+          "descriptionEn": "Grilled chicken skewers with peanut sauce.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken satay skewers peanut sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "rice_bowls",
+      "nameFi": "Riisikulhot",
+      "nameEn": "Rice Bowls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "teriyaki_salmon",
+          "nameFi": "Teriyaki-lohi",
+          "nameEn": "Teriyaki Salmon",
+          "descriptionFi": "Paistettua lohta teriyakikastikkeessa ja vihreitä kasviksia.",
+          "descriptionEn": "Pan-seared salmon in teriyaki sauce with seasonal vegetables.",
+          "priceCents": 1790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "teriyaki salmon bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "rice_choice",
+              "nameFi": "Valitse pohja",
+              "nameEn": "Choose base",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "jasmine_rice",
+                  "nameFi": "Jasmiiniriisi",
+                  "nameEn": "Jasmine rice",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "fried_rice",
+                  "nameFi": "Paistettu riisi",
+                  "nameEn": "Fried rice",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:48:28.571433+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

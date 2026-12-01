@@ -1,0 +1,226 @@
+{
+  "id": "osm-26156869",
+  "slug": "bryggman-s-turku",
+  "osmId": "node/26156869",
+  "name": "Bryggman's",
+  "venueType": "restaurant",
+  "descriptionFi": "Bryggman's tarjoaa laadukkaita suomalaisia klassikoita ja moderneja bistroannoksia Turun sydämessä.",
+  "descriptionEn": "Bryggman's offers high-quality Finnish classics and modern bistro dishes in the heart of Turku.",
+  "cuisines": [
+    "Finnish",
+    "Bistro"
+  ],
+  "address": "Yliopistonkatu 29",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4507796,
+    "lng": 22.2618719
+  },
+  "website": "https://www.quandoo.fi/en/place/bryggmans-restaurant-deli-scandic-plaza-turku-63295",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "upscale bistro restaurant interior",
+  "rating": 4.6,
+  "reviewCount": 344,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 06:30-09:30; Tu-Sa 17:00-21:30; Sa-Su 08:00-11:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "brygmans_salmon",
+          "nameFi": "Bryggman's lohi",
+          "nameEn": "Bryggman's Salmon",
+          "descriptionFi": "Paistettua lohta, uunijuustoa, voikastiketta ja paistettuja perunoita.",
+          "descriptionEn": "Pan-seared salmon, oven-baked cheese, butter sauce, and roasted potatoes.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared salmon with butter sauce and potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "classic_beef_tenderloin",
+          "nameFi": "Naudan sisäfilee",
+          "nameEn": "Beef Tenderloin",
+          "descriptionFi": "Mureaa sisäfileetä, kermaviinikastiketta, kasviksia ja perunamuusia.",
+          "descriptionEn": "Tender beef tenderloin, cream sauce, seasonal vegetables, and mashed potatoes.",
+          "priceCents": 3290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef tenderloin with mashed potatoes and vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "forest_mushroom_risotto",
+          "nameFi": "Metsäsienirisotto",
+          "nameEn": "Wild Mushroom Risotto",
+          "descriptionFi": "Samettista risottoa, paistettuja metsäsieniä ja parmesaania.",
+          "descriptionEn": "Creamy risotto with sautéed wild mushrooms and parmesan cheese.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "wild mushroom risotto with parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads_and_starters",
+      "nameFi": "Alkupalat ja salaatit",
+      "nameEn": "Starters and Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "beetroot_salad",
+          "nameFi": "Paahdettu punajuurisalaatti",
+          "nameEn": "Roasted Beetroot Salad",
+          "descriptionFi": "Paahdettua punajuurta, vuohenjuustoa, pähkinöitä ja balsamicoa.",
+          "descriptionEn": "Roasted beetroot, goat cheese, nuts, and balsamic glaze.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "roasted beetroot salad with goat cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "classic_caesar",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "chocolate_lava_cake",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Lava Cake",
+          "descriptionFi": "Lämmin suklaafondant ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate lava cake served with vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate lava cake with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra_topping",
+              "nameFi": "Lisätäytteet",
+              "nameEn": "Extra Toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_cream",
+                  "nameFi": "Lisää vispikermaa",
+                  "nameEn": "Add whipped cream",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra_berries",
+                  "nameFi": "Lisää marjoja",
+                  "nameEn": "Add fresh berries",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:20:04.013117+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

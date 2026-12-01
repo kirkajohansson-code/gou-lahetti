@@ -1,0 +1,241 @@
+{
+  "id": "osm-3447827466",
+  "slug": "leppoisat-tassut-kenka-turku",
+  "osmId": "node/3447827466",
+  "name": "Leppoisat tassut & kenkä",
+  "venueType": "restaurant",
+  "descriptionFi": "Leppoisat Tassut & Kenkä tarjoaa rentoa ja maukasta katuruokaa Turun sydämessä. Meiltä saat täyteläisiä burgereita ja herkullisia ranskalaisia!",
+  "descriptionEn": "Leppoisat Tassut & Kenkä offers relaxed and delicious street food in the heart of Turku. Enjoy our juicy burgers and crispy fries!",
+  "cuisines": [
+    "Burgers",
+    "Street Food"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4558736,
+    "lng": 22.2975481
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "delicious burger and fries street food setup",
+  "rating": 4.3,
+  "reviewCount": 630,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "\"Ajanvaraukset sopimuksen mukaan\"",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "burger_classic",
+          "nameFi": "Tassun Klassikko",
+          "nameEn": "Tassu Classic",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juusto, maustekurkkua ja salaattia briossisämpylässä.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, pickles, and lettuce in a brioche bun.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger with brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "burger_tassu_special",
+          "nameFi": "Leppoisat Tassut -erikoisburger",
+          "nameEn": "Leppoisat Tassut Special",
+          "descriptionFi": "Naudanlihapihvi, pekoni, karamellisoitu sipuli, sinihomejuusto ja vegaaninen majoneesi.",
+          "descriptionEn": "Beef patty, bacon, caramelized onion, blue cheese, and vegan mayo.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet bacon blue cheese burger",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "burger_vege",
+          "nameFi": "Kasvis-Tassu",
+          "nameEn": "Veggie Tassu",
+          "descriptionFi": "Kasvispihvi, avokado, feta-juusto ja tuoretta rucolaa.",
+          "descriptionEn": "Veggie patty, avocado, feta cheese, and fresh arugula.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "veggie burger with avocado and feta",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "fry_size",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "side_onion_rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Leivitettyjä ja rapeita sipulirenkaita.",
+          "descriptionEn": "Breaded and crispy onion rings.",
+          "priceCents": 590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1612487439058-0564e17f761b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwb25pb24lMjByaW5nc3xlbnwwfDB8fHwxNzk2MDc5OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "drink_cola",
+          "nameFi": "Kola",
+          "nameEn": "Cola",
+          "descriptionFi": "0.5l kylmä kola.",
+          "descriptionEn": "0.5l cold cola.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of cola with ice",
+          "imageUrl": "https://images.unsplash.com/photo-1517959105821-eaf2591984ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjBvZiUyMGNvbGElMjB3aXRoJTIwaWNlfGVufDB8MHx8fDE3OTYwNzk5NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "drink_water",
+          "nameFi": "Vesi",
+          "nameEn": "Water",
+          "descriptionFi": "0.5l kivennäisvesi.",
+          "descriptionEn": "0.5l sparkling water.",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of sparkling water",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:46:53.260474+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,202 @@
+{
+  "id": "osm-3225386170",
+  "slug": "restaurant-gustavo-turku",
+  "osmId": "node/3225386170",
+  "name": "Restaurant Gustavo",
+  "venueType": "restaurant",
+  "descriptionFi": "Restaurant Gustavo tarjoaa aitoja välimerellisiä makuja ja käsintehtyjä pizzoja Turun sydämessä.",
+  "descriptionEn": "Restaurant Gustavo offers authentic Mediterranean flavors and handmade pizzas in the heart of Turku.",
+  "cuisines": [
+    "Pizza",
+    "Mediterranean"
+  ],
+  "address": "Linnankatu 1",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4524737,
+    "lng": 22.2742016
+  },
+  "website": "https://www.gustavo.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "authentic mediterranean restaurant interior",
+  "rating": 4.3,
+  "reviewCount": 630,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Th 17:00-23:00; Fr 16:00-23:00; Sa 15:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "piz_margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen pizza tomaattikastikkeella, mozzarellalla ja tuoreella basilialla.",
+          "descriptionEn": "Classic pizza with tomato sauce, mozzarella, and fresh basil.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic margherita pizza basil",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_diavola",
+          "nameFi": "Diavola",
+          "nameEn": "Diavola",
+          "descriptionFi": "Tulinen pizza salamilla, chilillä ja oliivilla.",
+          "descriptionEn": "Spicy pizza with salami, chili, and olives.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "spicy diavola pizza salami chili",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_prosciutto",
+          "nameFi": "Prosciutto e Funghi",
+          "nameEn": "Prosciutto e Funghi",
+          "descriptionFi": "Parmalinkinkku, herkkusienet ja mozzarella.",
+          "descriptionEn": "Parma ham, mushrooms, and mozzarella.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "prosciutto and mushroom pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sal_caprese",
+          "nameFi": "Caprese-salaatti",
+          "nameEn": "Caprese Salad",
+          "descriptionFi": "Tuoretta mozzarellaa, tomaattia, basilikaa ja laadukasta oliiviöljyä.",
+          "descriptionEn": "Fresh mozzarella, tomato, basil, and high-quality olive oil.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "caprese salad mozzarella tomato basil",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sal_greek",
+          "nameFi": "Kreikkalainen salaatti",
+          "nameEn": "Greek Salad",
+          "descriptionFi": "Kurkkua, tomaattia, punasipulia, fetaa ja kapriksia.",
+          "descriptionEn": "Cucumber, tomato, red onion, feta, and capers.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek salad feta cucumber tomato",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "des_tiramisu",
+          "nameFi": "Tiramisu",
+          "nameEn": "Tiramisu",
+          "descriptionFi": "Perinteinen italialainen kahvivaahto ja keksit.",
+          "descriptionEn": "Traditional Italian coffee-flavored dessert with mascarpone.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic italian tiramisu dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:44:40.810666+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

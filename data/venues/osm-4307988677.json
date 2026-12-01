@@ -1,0 +1,225 @@
+{
+  "id": "osm-4307988677",
+  "slug": "ravintola-pyynikki-tampere",
+  "osmId": "node/4307988677",
+  "name": "Ravintola Pyynikki",
+  "venueType": "restaurant",
+  "descriptionFi": "Perinteistä suomalaista kotiruokaa ja paikallisia makuja Pyynikin tunnelmassa.",
+  "descriptionEn": "Traditional Finnish home cooking and local flavors in the atmosphere of Pyynikki.",
+  "cuisines": [
+    "regional"
+  ],
+  "address": "Tampere keskusta",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.49656,
+    "lng": 23.7437962
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "finnish restaurant interior cozy",
+  "rating": 4.8,
+  "reviewCount": 378,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:30-13:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Pyynikin herran laatikko",
+          "nameEn": "Pyynikki Gentleman's Box",
+          "descriptionFi": "Perinteinen suomalainen laatikko: jauhelihaa, perunaa ja paistettua sipulia.",
+          "descriptionEn": "Traditional Finnish meat box: minced meat, potatoes, and fried onions.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish meat dish minced meat potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Paistettu kuha ja uudet perunat",
+          "nameEn": "Pan-fried Pike-perch and New Potatoes",
+          "descriptionFi": "Tuoretta kuhaa voissa paistettuna, tarjoillaan uuden perunan ja voikastikkeen kera.",
+          "descriptionEn": "Pan-fried pike-perch in butter, served with new potatoes and butter sauce.",
+          "priceCents": 2250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan fried pike perch with potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Lohikeitto klassikko",
+          "nameEn": "Classic Salmon Soup",
+          "descriptionFi": "Samettinen lohikeitto kermalla, tillillä ja perunalla.",
+          "descriptionEn": "Creamy salmon soup with dill and potatoes.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy finnish salmon soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Salaatit ja kevyet",
+      "nameEn": "Salads & Light Bites",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Perunasalaatti Pyynikiltä",
+          "nameEn": "Pyynikki Potato Salad",
+          "descriptionFi": "Klassinen suomalainen perunasalaatti sipulilla ja tillillä.",
+          "descriptionEn": "Classic Finnish potato salad with onion and dill.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish potato salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Savuunpietetty siika",
+          "nameEn": "Smoked Whitefish Salad",
+          "descriptionFi": "Savustettua siikaa, tuoreita vihanneksia ja kermaviilikastiketta.",
+          "descriptionEn": "Smoked whitefish, fresh vegetables, and cream sour dressing.",
+          "priceCents": 1690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "smoked whitefish salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisätäytteet",
+      "nameEn": "Sides & Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Annoskoko",
+          "nameEn": "Portion Size",
+          "descriptionFi": "Valitse annoksen koko.",
+          "descriptionEn": "Choose your portion size.",
+          "priceCents": 100,
+          "vatRate": 14.0,
+          "imageSearchQuery": "food portion icon",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Iso annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:53:39.136914+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

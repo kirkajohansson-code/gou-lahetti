@@ -1,0 +1,201 @@
+{
+  "id": "osm-1177307746",
+  "slug": "pieni-panda-tampere",
+  "osmId": "node/1177307746",
+  "name": "Pieni Panda",
+  "venueType": "restaurant",
+  "descriptionFi": "Pieni Panda - Aitoja aasialaisia makuja Tampereen sydämessä.",
+  "descriptionEn": "Pieni Panda - Authentic Asian flavors in the heart of Tampere.",
+  "cuisines": [
+    "asian"
+  ],
+  "address": "Sammonkatu 9",
+  "postalCode": "33540",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4980842,
+    "lng": 23.7943482
+  },
+  "website": "https://pienipanda.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "asian food restaurant interior",
+  "rating": 4.7,
+  "reviewCount": 408,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:30-20:00; Sa,Su 11:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pad_thai_chicken",
+          "nameFi": "Paistettu Pad Thai -kana",
+          "nameEn": "Pad Thai with Chicken",
+          "descriptionFi": "Klassinen thaimaalainen nuudeliruoka, jossa on mausteinen tamarindikastike, maapähkinöitä ja kananmunaa.",
+          "descriptionEn": "Classic Thai stir-fried rice noodles with tamarind sauce, peanuts, and egg.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pad thai chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "red_curry_tofu",
+          "nameFi": "Punainen curry tofu",
+          "nameEn": "Red Curry with Tofu",
+          "descriptionFi": "Kookosmaitoinen punainen curry, tuoreita kasviksia ja rapeaa tofua. Tarjoillaan riisin kanssa.",
+          "descriptionEn": "Creamy red curry with coconut milk, fresh vegetables, and crispy tofu. Served with rice.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai red curry tofu",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kung_pao_chicken",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen ja pähkinäinen kanaruoka, jossa on chiliä ja kastanjoita.",
+          "descriptionEn": "Spicy and nutty chicken dish with chili and peanuts.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kung pao chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spring_rolls",
+          "nameFi": "Kevätrullat",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeita kasvisrullia, tarjoillaan makean chilikastikkeen kanssa.",
+          "descriptionEn": "Crispy vegetable spring rolls served with sweet chili sauce.",
+          "priceCents": 750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwc3ByaW5nJTIwcm9sbHN8ZW58MHwwfHx8MTc5NjA5MDQ5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_satay",
+          "nameFi": "Kana-satay",
+          "nameEn": "Chicken Satay",
+          "descriptionFi": "Grillattuja kanavartaita ja maapähkinäkastiketta.",
+          "descriptionEn": "Grilled chicken skewers served with peanut sauce.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken satay skewers",
+          "imageUrl": "https://images.unsplash.com/photo-1696385793103-71f51f6fd3b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMHNhdGF5JTIwc2tld2Vyc3xlbnwwfDB8fHwxNzk2MDkwNDk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "nameFi": "Lisät",
+      "nameEn": "Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_rice",
+          "nameFi": "Lisäriisi",
+          "nameEn": "Extra Rice",
+          "descriptionFi": "Lisäannos jasmiiniriisiä.",
+          "descriptionEn": "Extra portion of jasmine rice.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "jasmine rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:40:49.887644+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

@@ -1,0 +1,256 @@
+{
+  "id": "osm-779157561",
+  "slug": "pegasus-taiteen-talo-turku",
+  "osmId": "node/779157561",
+  "name": "Pegasus Taiteen Talo",
+  "venueType": "cafe",
+  "descriptionFi": "Pegasus Taiteen Talon viihtyisä kahvila tarjoaa herkullisia suomalaisia leivonnaisia, artesaanileipiä ja laadukkaita kahveja taiteen ympäröimänä.",
+  "descriptionEn": "Pegasus Taiteen Talon cozy cafe offers delicious Finnish pastries, artisanal sandwiches, and high-quality coffees surrounded by art.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Nunnankatu 4",
+  "postalCode": "20700",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4501269,
+    "lng": 22.275364
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior art gallery",
+  "rating": 4.7,
+  "reviewCount": 574,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Leivonnaiset ja herkut",
+      "nameEn": "Pastries & Sweets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Finnish Cinnamon Bun",
+          "descriptionFi": "Perinteinen, pehmeä ja mausteinen korvapuusti.",
+          "descriptionEn": "A traditional, soft and spicy Finnish cinnamon bun.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Mustikkapiirakka",
+          "nameEn": "Blueberry Pie",
+          "descriptionFi": "Kotitekoinen mustikkapiirakka, tarjoillaan vaniljakiisselin kanssa.",
+          "descriptionEn": "Homemade blueberry pie, served with vanilla custard.",
+          "priceCents": 750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish blueberry pie vaniljakastike",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Suolaiset välipalat",
+      "nameEn": "Savory Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Kauraleipä ja savulohi",
+          "nameEn": "Oat Bread with Smoked Salmon",
+          "descriptionFi": "Tuoretta kauraleipää, tuorejuustoa ja laadukasta savulohta.",
+          "descriptionEn": "Fresh oat bread with cream cheese and high-quality smoked salmon.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "smoked salmon oat bread sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Kasvisleipä",
+          "nameEn": "Vegetarian Sandwich",
+          "descriptionFi": "Raikasta kasvisleipää fetajuustolla, avokadolla ja rucolalla.",
+          "descriptionEn": "Fresh vegetarian sandwich with feta cheese, avocado, and arugula.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado feta vegetarian sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Lisää proteiinia",
+              "nameEn": "Add protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Keitetty kananmuna",
+                  "nameEn": "Boiled egg",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Paistettu halloumi",
+                  "nameEn": "Fried halloumi",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milk coffee.",
+          "priceCents": 480,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte coffee art",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Tavallinen",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_3",
+                  "nameFi": "Mantelimaito",
+                  "nameEn": "Almond milk",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Suodatinkahvi",
+          "nameEn": "Filter Coffee",
+          "descriptionFi": "Tuoretta ja aromikasta suodatinkahvia.",
+          "descriptionEn": "Fresh and aromatic filter coffee.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh filter coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:48:28.176737+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

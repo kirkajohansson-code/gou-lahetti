@@ -1,0 +1,202 @@
+{
+  "id": "osm-252608159",
+  "slug": "china-thai-palace-turku",
+  "osmId": "node/252608159",
+  "name": "China & Thai Palace",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja aasialaisia makuja Turun sydämestä.",
+  "descriptionEn": "Authentic Asian flavors from the heart of Turku.",
+  "cuisines": [
+    "chinese",
+    "thai"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4513019,
+    "lng": 22.2652025
+  },
+  "website": "https://chinathai.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "chinese thai restaurant food platter",
+  "rating": 4.5,
+  "reviewCount": 590,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-19:30; Sa 11:00-18:30; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pad_thai_classic",
+          "nameFi": "Pad Thai",
+          "nameEn": "Pad Thai",
+          "descriptionFi": "Paistettua nuudelia, tofu tai kana, maapähkinöitä ja limettiä.",
+          "descriptionEn": "Stir-fried rice noodles with tofu or chicken, peanuts, and lime.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "authentic pad thai noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kung_pao_chicken",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kana-annos chilillä, maapähkinöillä ja vihanneksilla.",
+          "descriptionEn": "Spicy chicken dish with chili, peanuts, and vegetables.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kung pao chicken dish",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "red_curry_vegetable",
+          "nameFi": "Thaimaan punainen curry",
+          "nameEn": "Thai Red Curry",
+          "descriptionFi": "Kermainen punainen curry tuoreilla vihanneksilla ja jasmiiniriisillä.",
+          "descriptionEn": "Creamy red curry with fresh vegetables and jasmine rice.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai red curry vegetable",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spring_rolls",
+          "nameFi": "Kevätrullat",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeita kasvisrullia, tarjoillaan makean chilikastikkeen kanssa.",
+          "descriptionEn": "Crispy vegetable rolls served with sweet chili sauce.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwdmVnZXRhYmxlJTIwc3ByaW5nJTIwcm9sbHN8ZW58MHwwfHx8MTc5NjA4NzE3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "satay_chicken",
+          "nameFi": "Kana-Satay",
+          "nameEn": "Chicken Satay",
+          "descriptionFi": "Grillattuja kanavartaita maapähkinäkastikkeella.",
+          "descriptionEn": "Grilled chicken skewers with peanut sauce.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken satay skewers peanut sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "rice_sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "jasmine_rice_extra",
+          "nameFi": "Lisäriisi",
+          "nameEn": "Extra Rice",
+          "descriptionFi": "Lisäannos höyrytettyä jasmiiniriisiä.",
+          "descriptionEn": "Extra portion of steamed jasmine rice.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "steamed jasmine rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:30:10.418783+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

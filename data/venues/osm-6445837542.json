@@ -1,0 +1,242 @@
+{
+  "id": "osm-6445837542",
+  "slug": "k-market-tampere-14",
+  "osmId": "node/6445837542",
+  "name": "K-Market",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja helposti nautittavia välipaloja.",
+  "descriptionEn": "Fresh groceries and easy-to-eat snacks.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Satamakatu 17",
+  "postalCode": "33200",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4941849,
+    "lng": 23.7483091
+  },
+  "website": "https://www.k-ruoka.fi/kauppa/k-market-pyynikinkulma",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kmarket grocery store interior",
+  "rating": 4.5,
+  "reviewCount": 599,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 09:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_snacks",
+      "nameFi": "Aamupala ja välipalat",
+      "nameEn": "Breakfast & Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Maisterin Puuro -kauraan ja omenaan",
+          "nameEn": "Oatmeal with Apple",
+          "descriptionFi": "Herkullinen ja täyttävä kaurapuuro omenan maulla.",
+          "descriptionEn": "Delicious and filling oatmeal flavored with apple.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oatmeal with apple bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Valio Sulatejuusto",
+          "nameEn": "Valio Sliced Cheese",
+          "descriptionFi": "Pehmeä ja murea juustoviipale leivän päälle.",
+          "descriptionEn": "Soft and creamy cheese slice for your bread.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sliced cheese on plate",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "ready_to_eat",
+      "nameFi": "Valmisateria",
+      "nameEn": "Ready to Eat",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Lohisalaatti",
+          "nameEn": "Salmon Salad",
+          "descriptionFi": "Tuoretta lohta, uunipaprikaa ja kermaviilipohjaista kastiketta.",
+          "descriptionEn": "Fresh salmon, roasted bell pepper, and a creamy dressing.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Kana-riisiboksi",
+          "nameEn": "Chicken Rice Box",
+          "descriptionFi": "Mehevä broilerin suikale ja maustettu riisi.",
+          "descriptionEn": "Juicy chicken strips and seasoned rice.",
+          "priceCents": 749,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken and rice meal box",
+          "imageUrl": "https://images.unsplash.com/photo-1772693471187-6e7d364f99ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMGFuZCUyMHJpY2UlMjBtZWFsJTIwYm94fGVufDB8MHx8fDE3OTYwODMyMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_standard",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Iso annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beverages",
+      "nameFi": "Juomat",
+      "nameEn": "Beverages",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Jalometalli Appelsiinimehu",
+          "nameEn": "Orange Juice",
+          "descriptionFi": "Raikas ja luonnollinen appelsiinimehu.",
+          "descriptionEn": "Fresh and natural orange juice.",
+          "priceCents": 280,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of orange juice",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Klassinen Coca-Cola",
+          "nameEn": "Coca-Cola Classic",
+          "descriptionFi": "0.5l kylmä virvoitusjuoma.",
+          "descriptionEn": "0.5l chilled soft drink.",
+          "priceCents": 220,
+          "vatRate": 14.0,
+          "imageSearchQuery": "coca cola can",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_ice",
+              "nameFi": "Lisäys",
+              "nameEn": "Add-on",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_ice",
+                  "nameFi": "Jääpaloilla",
+                  "nameEn": "With ice cubes",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:06:57.402853+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

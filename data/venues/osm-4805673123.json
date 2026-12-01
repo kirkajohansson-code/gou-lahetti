@@ -1,0 +1,264 @@
+{
+  "id": "osm-4805673123",
+  "slug": "kuparitalon-vohvelikahvila-tampere",
+  "osmId": "node/4805673123",
+  "name": "Kuparitalon Vohvelikahvila",
+  "venueType": "cafe",
+  "descriptionFi": "Kuparitalon Vohvelikahvila tarjoaa herkullisia vohveleita, kahvia ja suolaisia välipaloja tunnelmallisessa ympäristössä Tampereen sydämessä.",
+  "descriptionEn": "Kuparitalon Vohvelikahvila offers delicious waffles, coffee, and savory snacks in a cozy atmosphere in the heart of Tampere.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Tuomiokirkonkatu 34",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.496973,
+    "lng": 23.7702598
+  },
+  "website": "https://kuparitalonvohvelikahvila.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior with waffles and coffee",
+  "rating": 4.7,
+  "reviewCount": 577,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 11:00-19:00; PH,Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "waffles_sweet",
+      "nameFi": "Makeat vohvelit",
+      "nameEn": "Sweet Waffles",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "waffle_classic",
+          "nameFi": "Klassinen mansikka-kermavohveli",
+          "nameEn": "Classic Strawberry Waffle",
+          "descriptionFi": "Tuoreita mansikoita, kermavaahtoa ja tomusokeria.",
+          "descriptionEn": "Fresh strawberries, whipped cream, and powdered sugar.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "strawberry whipped cream waffle",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "waffle_chocolate",
+          "nameFi": "Suklaa-banaani vohveli",
+          "nameEn": "Chocolate Banana Waffle",
+          "descriptionFi": "Suklaakastiketta, tuoretta banaania ja kermavaahtoa.",
+          "descriptionEn": "Chocolate sauce, fresh banana, and whipped cream.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate banana waffle",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "waffle_berry",
+          "nameFi": "Marjaisa metsävohveli",
+          "nameEn": "Forest Berry Waffle",
+          "descriptionFi": "Paistettuja metsämarjoja ja vaniljajäätelöä.",
+          "descriptionEn": "Sautéed forest berries and vanilla ice cream.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "berry waffle with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "savory_snacks",
+      "nameFi": "Suolaiset välipalat",
+      "nameEn": "Savory Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sandwich_ham_cheese",
+          "nameFi": "Kinkku-juustoleipä",
+          "nameEn": "Ham and Cheese Sandwich",
+          "descriptionFi": "Paahdettu leipä, laadukas kinkku ja emmental-juusto.",
+          "descriptionEn": "Toasted bread, premium ham, and Emmental cheese.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "toasted ham and cheese sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "waffle_savory",
+          "nameFi": "Suolainen vohveli",
+          "nameEn": "Savory Waffle",
+          "descriptionFi": "Vohveli täytettynä savulaksilla ja tuoreella tillillä.",
+          "descriptionEn": "Waffle filled with smoked salmon and fresh dill.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "smoked salmon waffle",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra_topping",
+              "nameFi": "Lisää täytteitä",
+              "nameEn": "Extra toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_cream",
+                  "nameFi": "Lisää kermavaahtoa",
+                  "nameEn": "Extra whipped cream",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra_berry",
+                  "nameFi": "Lisää marjoja",
+                  "nameEn": "Extra berries",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "coffee_latte",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milk coffee.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1506372023823-741c83b836fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcHVjY2lubyUyMGxhdHRlJTIwY29mZmVlJTIwY3VwfGVufDB8MHx8fDE3OTYwOTQxMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_type",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Select milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "oat_milk",
+                  "nameFi": "Kauramaito (+0,00 €)",
+                  "nameEn": "Oat milk (+0.00 €)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "soy_milk",
+                  "nameFi": "Soijamaito (+0,50 €)",
+                  "nameEn": "Soy milk (+0.50 €)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hot_chocolate",
+          "nameFi": "Kaakao",
+          "nameEn": "Hot Chocolate",
+          "descriptionFi": "Täyteläinen ja lämmin kaakao.",
+          "descriptionEn": "Rich and warm hot chocolate.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hot chocolate with marshmallows",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:57:03.616372+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-3225386172",
+  "slug": "akvaariopiste-turku",
+  "osmId": "node/3225386172",
+  "name": "Akvaariopiste",
+  "venueType": "pets",
+  "descriptionFi": "Laadukkaita akvaariotarvikkeita, kaloja ja niiden hoitoon liittyviä tuotteita.",
+  "descriptionEn": "High-quality aquarium supplies, fish, and fish care products.",
+  "cuisines": [
+    "Pets"
+  ],
+  "address": "Aninkaistenkatu 6",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4534574,
+    "lng": 22.2726557
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "aquarium fish tank setup",
+  "rating": 4.9,
+  "reviewCount": 563,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-17:00; Sa 11:00-14:00; Su off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "living-animals",
+      "nameFi": "Elävät eläimet",
+      "nameEn": "Live Animals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-001",
+          "nameFi": "Neonsuokala (5 kpl)",
+          "nameEn": "Neon Tetra (5 pcs)",
+          "descriptionFi": "Kirkkaanvärisiä ja aktiivisia pieniä neontetroja.",
+          "descriptionEn": "Brightly colored and active small neon tetras.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "neon tetra fish",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item-002",
+          "nameFi": "Kulta kala",
+          "nameEn": "Goldfish",
+          "descriptionFi": "Perinteinen ja kaunis kultakala.",
+          "descriptionEn": "A traditional and beautiful goldfish.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fancy goldfish",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item-003",
+          "nameFi": "Kuningasliman suodatin",
+          "nameEn": "Snail Filter",
+          "descriptionFi": "Hyödyllinen apulainen levän poistoon.",
+          "descriptionEn": "A useful helper for algae removal.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "aquarium snail",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "supplies",
+      "nameFi": "Tarvikkeet",
+      "nameEn": "Supplies",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-004",
+          "nameFi": "Laadukas kalaruoka (250g)",
+          "nameEn": "Premium Fish Food (250g)",
+          "descriptionFi": "Ravinnepitoinen hiutaleruoka kaikille trooppisille kaloille.",
+          "descriptionEn": "Nutrient-rich flake food for all tropical fish.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fish food flakes",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item-005",
+          "nameFi": "Vedenparannusaine",
+          "nameEn": "Water Conditioner",
+          "descriptionFi": "Poistaa kloorin ja stabiloi veden laadun.",
+          "descriptionEn": "Removes chlorine and stabilizes water quality.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "aquarium water conditioner bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "decor",
+      "nameFi": "Koristeet",
+      "nameEn": "Decorations",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-006",
+          "nameFi": "Luonnonkivikoriste",
+          "nameEn": "Natural Stone Decor",
+          "descriptionFi": "Turvallinen ja luonnollinen koriste akvaarioon.",
+          "descriptionEn": "Safe and natural decoration for the aquarium.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "aquarium dragon stone",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt-size",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt-s",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt-l",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 550,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:44:55.017781+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

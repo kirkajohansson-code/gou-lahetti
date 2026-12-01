@@ -1,0 +1,202 @@
+{
+  "id": "osm-661267750",
+  "slug": "kuori-turku",
+  "osmId": "node/661267750",
+  "name": "Kuori",
+  "venueType": "restaurant",
+  "descriptionFi": "Kuori tarjoaa modernia suomalaista katuruokaa ja laadukkaita raaka-aineita Turun sydämessä.",
+  "descriptionEn": "Kuori offers modern Finnish street food and high-quality ingredients in the heart of Turku.",
+  "cuisines": [
+    "Modern Finnish",
+    "Street Food"
+  ],
+  "address": "Hämeenkatu 8",
+  "postalCode": "20500",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4520817,
+    "lng": 22.2835301
+  },
+  "website": "https://www.ravintolakuori.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern stylish restaurant interior scandinavian design",
+  "rating": 4.6,
+  "reviewCount": 592,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo,Tu 11:00-14:00; We,Th 11:00-22:00; Fr 11:00-23:00; Sa 12:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kuoren Hallitusleipä",
+          "nameEn": "The Kuori Signature Sandwich",
+          "descriptionFi": "Paahdettua hapanjuurileipää, savustettua lohta, tuoretta tilliä, kapriksia ja creme fraichea.",
+          "descriptionEn": "Toasted sourdough bread, smoked salmon, fresh dill, capers, and creme fraiche.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "smoked salmon sourdough sandwich dill",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Karjalanpaisti Modernilla Twistillä",
+          "nameEn": "Modern Karelian Stew",
+          "descriptionFi": "Hitaasti haudutettua naudanlihaa, juureksia ja paahdettua sipulia.",
+          "descriptionEn": "Slow-cooked beef, root vegetables, and roasted onions.",
+          "priceCents": 1690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef stew with root vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Ruisleipäburgeri",
+          "nameEn": "Rye Bun Burger",
+          "descriptionFi": "Naudanlihapihvi, karjalanpiirakan murua, suolakurkkuja ja sinappimajoneesia ruisbunissa.",
+          "descriptionEn": "Beef patty, rye pastry crumbles, pickles, and mustard mayo in a rye bun.",
+          "priceCents": 1550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet beef burger rye bun",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Uunipapa",
+          "nameEn": "Roasted Potatoes",
+          "descriptionFi": "Rosoliperunoita ja rosmariinia.",
+          "descriptionEn": "New potatoes with rosemary.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "roasted rosemary potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Sienet",
+          "nameEn": "Sautéed Mushrooms",
+          "descriptionFi": "Paistettuja metsäsieniä voissa.",
+          "descriptionEn": "Sautéed forest mushrooms in butter.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sautéed forest mushrooms",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Mustikkapiirakka",
+          "nameEn": "Blueberry Pie",
+          "descriptionFi": "Lämmin mustikkapiirakka ja vaniljajäätelö.",
+          "descriptionEn": "Warm blueberry pie with vanilla ice cream.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry pie with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:45:06.026795+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

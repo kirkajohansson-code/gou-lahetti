@@ -1,0 +1,225 @@
+{
+  "id": "osm-3213400449",
+  "slug": "housumies-turku",
+  "osmId": "node/3213400449",
+  "name": "Housumies",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs ja moderni vaatekauppa Turun sydämessä.",
+  "descriptionEn": "A stylish and modern fashion boutique in the heart of Turku.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Hämeenkatu 8",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4519848,
+    "lng": 22.2832278
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern minimalist clothing store interior",
+  "rating": 4.8,
+  "reviewCount": 245,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-18:00; Sa 09:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Yläosat",
+      "nameEn": "Tops",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Oversize-collegepaita",
+          "nameEn": "Oversize Hoodie",
+          "descriptionFi": "Mukava ja laadukas puuvillainen collegepaita.",
+          "descriptionEn": "Comfortable and high-quality cotton hoodie.",
+          "priceCents": 4590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist beige oversized hoodie",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Basic-t-paita",
+          "nameEn": "Basic T-shirt",
+          "descriptionFi": "Ajaton ja monikäyttöinen perust-t-paita.",
+          "descriptionEn": "Timeless and versatile basic t-shirt.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white premium cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Neulepaita",
+          "nameEn": "Knit Sweater",
+          "descriptionFi": "Pehmeä neule kaikkia sesonkeja varten.",
+          "descriptionEn": "Soft knit sweater for all seasons.",
+          "priceCents": 6990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist wool knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Alaosat",
+      "nameEn": "Bottoms",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Loose-fit farkut",
+          "nameEn": "Loose-fit Jeans",
+          "descriptionFi": "Trendikkäät väljät farkut.",
+          "descriptionEn": "Trendy loose-fit denim jeans.",
+          "priceCents": 7990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "light blue loose fit denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Chinos-housut",
+          "nameEn": "Chino Pants",
+          "descriptionFi": "Tyylikkäät ja mukavat chinot.",
+          "descriptionEn": "Stylish and comfortable chino pants.",
+          "priceCents": 5490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "navy blue chino pants",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Beanie-pipo",
+          "nameEn": "Beanie Hat",
+          "descriptionFi": "Pehmeä pipo viimeistelee asun.",
+          "descriptionEn": "Soft beanie to complete your look.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist grey beanie hat",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Väri",
+              "nameEn": "Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Harmaa",
+                  "nameEn": "Grey",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:03:38.369114+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-9034456167",
+  "slug": "golden-india-tampere",
+  "osmId": "node/9034456167",
+  "name": "Golden India",
+  "venueType": "restaurant",
+  "descriptionFi": "Golden India tarjoaa aitoja intialaisia makuja Tampereen sydämessä.",
+  "descriptionEn": "Golden India offers authentic Indian flavors in the heart of Tampere.",
+  "cuisines": [
+    "Indian"
+  ],
+  "address": "Sammonkatu 26",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4965252,
+    "lng": 23.8012844
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1767114915989-c6ab3c8fc42e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aW5kaWFuJTIwcmVzdGF1cmFudCUyMGZvb2QlMjBwbGF0dGVyfGVufDB8MHx8fDE3OTYwOTc3MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "indian restaurant food platter",
+  "rating": 4.3,
+  "reviewCount": 621,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "samosa_veg",
+          "nameFi": "Samosa (Kasvis)",
+          "nameEn": "Samosa (Vegetarian)",
+          "descriptionFi": "Rapea, maustettu hernekastike täytteellä.",
+          "descriptionEn": "Crispy pastry filled with spiced peas.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable samosa",
+          "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwc2Ftb3NhfGVufDB8MHx8fDE3OTYwOTc3MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_tikka",
+          "nameFi": "Chicken Tikka",
+          "nameEn": "Chicken Tikka",
+          "descriptionFi": "Marinoitua kanaa uunissa.",
+          "descriptionEn": "Marinated chicken cooked in a tandoor oven.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken tikka masala",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "butter_chicken",
+          "nameFi": "Butter Chicken",
+          "nameEn": "Butter Chicken",
+          "descriptionFi": "Klassinen kermainen tomaattikastike ja kanaa.",
+          "descriptionEn": "Classic creamy tomato sauce with chicken.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "butter chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "paneer_tikka_masala",
+          "nameFi": "Paneer Tikka Masala",
+          "nameEn": "Paneer Tikka Masala",
+          "descriptionFi": "Paistettua paneer-juustoa mausteisessa kastikkeessa.",
+          "descriptionEn": "Fried paneer cheese in a spicy masala sauce.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "paneer tikka masala",
+          "imageUrl": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFuZWVyJTIwdGlra2ElMjBtYXNhbGF8ZW58MHwwfHx8MTc5NjA5NzcxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "naan_bread",
+          "nameFi": "Naan-leipä",
+          "nameEn": "Naan Bread",
+          "descriptionFi": "Pehmeä intialainen leipä.",
+          "descriptionEn": "Soft Indian flatbread.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "garlic naan bread",
+          "imageUrl": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2FybGljJTIwbmFhbiUyMGJyZWFkfGVufDB8MHx8fDE3OTYwOTc3MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "naan_flavor",
+              "nameFi": "Valitse maku",
+              "nameEn": "Choose flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "plain_naan",
+                  "nameFi": "Perus",
+                  "nameEn": "Plain",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "garlic_naan",
+                  "nameFi": "Valkosipuli",
+                  "nameEn": "Garlic",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "basmati_rice",
+          "nameFi": "Basmati-riisi",
+          "nameEn": "Basmati Rice",
+          "descriptionFi": "Pitkäjyväistä basmati-riisiä.",
+          "descriptionEn": "Long grain basmati rice.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "basmati rice",
+          "imageUrl": "https://images.unsplash.com/photo-1586201375761-83865001e31c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmFzbWF0aSUyMHJpY2V8ZW58MHwwfHx8MTc5NjA5NzcxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:14:53.824331+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

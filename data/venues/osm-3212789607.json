@@ -1,0 +1,243 @@
+{
+  "id": "osm-3212789607",
+  "slug": "selena-turku",
+  "osmId": "node/3212789607",
+  "name": "Selena",
+  "venueType": "restaurant",
+  "descriptionFi": "Selena tarjoaa modernia eurooppalaista lounasta ja illallista Turun sydämessä.",
+  "descriptionEn": "Selena offers modern European lunch and dinner in the heart of Turku.",
+  "cuisines": [
+    "European",
+    "Bistro"
+  ],
+  "address": "Eerikinkatu 29",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4479659,
+    "lng": 22.2582842
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwYmlzdHJvJTIwcmVzdGF1cmFudCUyMGludGVyaW9yJTIwYWVzdGhldGljfGVufDB8MHx8fDE3OTYwOTA0Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern bistro restaurant interior aesthetic",
+  "rating": 4.6,
+  "reviewCount": 443,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistettu lohi ja uusi peruna",
+          "nameEn": "Pan-seared Salmon and New Potatoes",
+          "descriptionFi": "Paistettua lohta, uusia perunoita, voikastetta ja tilliä.",
+          "descriptionEn": "Pan-seared salmon, new potatoes, butter sauce, and dill.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared salmon with new potatoes and dill",
+          "imageUrl": "https://images.unsplash.com/photo-1707576517985-a2e912cca325?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFuJTIwc2VhcmVkJTIwc2FsbW9uJTIwd2l0aCUyMG5ldyUyMHBvdGF0b2VzJTIwYW5kJTIwZGlsbHxlbnwwfDB8fHwxNzk2MDkwNDc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Selena Burger",
+          "nameEn": "Selena Burger",
+          "descriptionFi": "Naudanlihapihvi, cheddar-juustoa, karamellisoitua sipulia ja briossisämpylä.",
+          "descriptionEn": "Beef patty, cheddar cheese, caramelized onion, and brioche bun.",
+          "priceCents": 1550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet beef cheeseburger with brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1549611016-3a70d82b5040?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z291cm1ldCUyMGJlZWYlMjBjaGVlc2VidXJnZXIlMjB3aXRoJTIwYnJpb2NoZSUyMGJ1bnxlbnwwfDB8fHwxNzk2MDkwNDc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Sienirisotto",
+          "nameEn": "Mushroom Risotto",
+          "descriptionFi": "Samettista risottoa metsäsienillä ja parmesaanilla.",
+          "descriptionEn": "Creamy risotto with wild mushrooms and parmesan.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy mushroom risotto with parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1633964913295-ceb43826e7c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3JlYW15JTIwbXVzaHJvb20lMjByaXNvdHRvJTIwd2l0aCUyMHBhcm1lc2FufGVufDB8MHx8fDE3OTYwOTA0Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta. (Lisää kanaa)",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing. (Add chicken)",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic caesar salad with parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNhZXNhciUyMHNhbGFkJTIwd2l0aCUyMHBhcm1lc2FufGVufDB8MHx8fDE3OTYwOTA0ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_chicken",
+              "nameFi": "Lisää proteiinia",
+              "nameEn": "Add protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_chicken_add",
+                  "nameFi": "Grillattu kana",
+                  "nameEn": "Grilled chicken",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Karpalokasalaatti",
+          "nameEn": "Cranberry Salad",
+          "descriptionFi": "Tuoretta salaattia, vuohenjuustoa, pähkinöitä ja karpalokastiketta.",
+          "descriptionEn": "Fresh greens, goat cheese, nuts, and cranberry dressing.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "goat cheese salad with cranberries and nuts",
+          "imageUrl": "https://images.unsplash.com/photo-1561043433-aaf687c4cf04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z29hdCUyMGNoZWVzZSUyMHNhbGFkJTIwd2l0aCUyMGNyYW5iZXJyaWVzJTIwYW5kJTIwbnV0c3xlbnwwfDB8fHwxNzk2MDkwNDgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate fondant with vanilla ice cream.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate fondant with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1673551490812-eaee2e9bf0ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwZm9uZGFudCUyMHdpdGglMjB2YW5pbGxhJTIwaWNlJTIwY3JlYW18ZW58MHwwfHx8MTc5NjA5MDQ4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_standard",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Isompi annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:01:21.416945+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

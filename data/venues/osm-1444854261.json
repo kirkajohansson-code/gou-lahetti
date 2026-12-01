@@ -1,0 +1,201 @@
+{
+  "id": "osm-1444854261",
+  "slug": "cafe-sara-tampere",
+  "osmId": "node/1444854261",
+  "name": "Café Sara",
+  "venueType": "cafe",
+  "descriptionFi": "Café Sara tarjoaa herkullisia kahvihetkiä ja kevyitä lounaita Tampereen sydämessä.",
+  "descriptionEn": "Café Sara offers delicious coffee moments and light lunches in the heart of Tampere.",
+  "cuisines": [
+    "coffee_shop"
+  ],
+  "address": "Särkänniemenraitti 5",
+  "postalCode": "33230",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5052775,
+    "lng": 23.7407249
+  },
+  "website": "https://www.sarahildenintaidemuseo.fi/cafe-sara/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior Tampere",
+  "rating": 4.3,
+  "reviewCount": 207,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Su 11:00-17:30; We 12:00-19:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Aamupala & Leivonnaiset",
+      "nameEn": "Breakfast & Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kaurapuuro ja marjakuorrute",
+          "nameEn": "Oatmeal with berry topping",
+          "descriptionFi": "Täyteläinen kaurapuuro tuoreilla metsämarrjoilla.",
+          "descriptionEn": "Creamy oatmeal topped with fresh forest berries.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oatmeal with berries bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1598259298632-e785684cfa90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0bWVhbCUyMHdpdGglMjBiZXJyaWVzJTIwYm93bHxlbnwwfDB8fHwxNzk2MDk0MTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla.",
+          "descriptionEn": "A traditional Finnish cinnamon bun.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1633785587635-a5c1df91fa90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMGNpbm5hbW9uJTIwYnVufGVufDB8MHx8fDE3OTYwODMyMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Lounas & Suolaiset",
+      "nameEn": "Lunch & Savory",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Klassinen Salaattiannos",
+          "nameEn": "Classic Salad Bowl",
+          "descriptionFi": "Tuoretta sesongin salaattia ja rapeaa leipää.",
+          "descriptionEn": "Fresh seasonal salad served with crispy bread.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh seasonal salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1547496502-affa22d38842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBzZWFzb25hbCUyMHNhbGFkJTIwYm93bHxlbnwwfDB8fHwxNzk2MDg3MTY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Kalonen voileipä",
+          "nameEn": "Hearty Sandwich",
+          "descriptionFi": "Paahdettua hapanjuurileipää ja täyteläistä täytettä.",
+          "descriptionEn": "Toasted sourdough bread with delicious fillings.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet sourdough sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth and creamy milk coffee.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte art coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1760175445000-0e01e193d1cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcHVjY2lubyUyMGxhdHRlJTIwYXJ0JTIwY29mZmVlfGVufDB8MHx8fDE3OTYwODcxNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Tuoremehu",
+          "nameEn": "Fresh Juice",
+          "descriptionFi": "Päivän tuorepuristettu hedelmämehu.",
+          "descriptionEn": "Freshly squeezed juice of the day.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh orange juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:43:08.772548+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

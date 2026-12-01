@@ -1,0 +1,202 @@
+{
+  "id": "osm-3211258129",
+  "slug": "hook-turku",
+  "osmId": "node/3211258129",
+  "name": "Hook",
+  "venueType": "restaurant",
+  "descriptionFi": "Hook tarjoaa modernia ja laadukasta katuruokaa Turun sydämessä.",
+  "descriptionEn": "Hook offers modern and high-quality street food in the heart of Turku.",
+  "cuisines": [
+    "Burger",
+    "Street Food"
+  ],
+  "address": "Linnankatu 17",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4490709,
+    "lng": 22.2659692
+  },
+  "website": "https://www.ravintolahook.fi/hook-turku/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1682778418768-16081e4470a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwYnVyZ2VyJTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDB8MHx8fDE3OTYwOTA0MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern burger restaurant interior",
+  "rating": 4.3,
+  "reviewCount": 247,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Tu 16:00-22:00; We-Th 16:00-23:00; Fr 15:00-24:00; Sa 13:00-24:00; Su 13:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "hook_signature_burger",
+          "nameFi": "Hook Signature Burger",
+          "nameEn": "Hook Signature Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, briossisämpylä, truffelimajoneesi, karamellisoitu sipuli ja cheddar.",
+          "descriptionEn": "Juicy beef patty, brioche bun, truffle mayo, caramelized onion, and cheddar.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet beef cheeseburger with truffle mayo",
+          "imageUrl": "https://images.unsplash.com/photo-1549611016-3a70d82b5040?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z291cm1ldCUyMGJlZWYlMjBjaGVlc2VidXJnZXIlMjB3aXRoJTIwdHJ1ZmZsZSUyMG1heW98ZW58MHwwfHx8MTc5NjA5MDQxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spicy_chicken_burger",
+          "nameFi": "Spicy Chicken Burger",
+          "nameEn": "Spicy Chicken Burger",
+          "descriptionFi": "Rapea kanankoipi, chilikastike, coleslaw ja pikkelöity punasipuli.",
+          "descriptionEn": "Crispy chicken thigh, chili sauce, coleslaw, and pickled red onion.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy spicy chicken burger",
+          "imageUrl": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwc3BpY3klMjBjaGlja2VuJTIwYnVyZ2VyfGVufDB8MHx8fDE3OTYwOTA0MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vege_burger",
+          "nameFi": "Kasvisburgeri",
+          "nameEn": "Veggie Burger",
+          "descriptionFi": "Halloumi-pihvi, avokado, tomaatti ja vegaaninen majoneesi.",
+          "descriptionEn": "Halloumi patty, avocado, tomato, and vegan mayo.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "halloumi veggie burger with avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1662452883375-9226ea22c765?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aGFsbG91bWklMjB2ZWdnaWUlMjBidXJnZXIlMjB3aXRoJTIwYXZvY2Fkb3xlbnwwfDB8fHwxNzk2MDkwNDE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "truffle_fries",
+          "nameFi": "Tryffeliperunat",
+          "nameEn": "Truffle Fries",
+          "descriptionFi": "Rapeat ranskalaiset, tryffeliöljy ja parmesaaniraaste.",
+          "descriptionEn": "Crispy fries with truffle oil and parmesan.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "truffle parmesan fries",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "onion_rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Leivitettyjä rapeita sipulirenkaita dippikastikkeella.",
+          "descriptionEn": "Battered crispy onion rings with dipping sauce.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1612487439058-0564e17f761b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwb25pb24lMjByaW5nc3xlbnwwfDB8fHwxNzk2MDc5OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "craft_soda",
+          "nameFi": "Craft-limu",
+          "nameEn": "Craft Soda",
+          "descriptionFi": "Valikoima laadukkaita artesaanilimun makuja.",
+          "descriptionEn": "Selection of high-quality artisan sodas.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "craft soda glass bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1597822738124-151fb72dcb79?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3JhZnQlMjBzb2RhJTIwZ2xhc3MlMjBib3R0bGV8ZW58MHwwfHx8MTc5NjA5MDQyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:00:21.159259+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/fi/fin/turku/restaurant/hook-turku",
+  "hasOwnOrdering": true
+}

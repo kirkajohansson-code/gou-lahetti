@@ -1,0 +1,225 @@
+{
+  "id": "osm-296304342",
+  "slug": "turun-kirjakahvila-turku",
+  "osmId": "node/296304342",
+  "name": "Turun Kirjakahvila",
+  "venueType": "cafe",
+  "descriptionFi": "Turun Kirjakahvila tarjoaa tunnelmallisia hetkiä ja herkullisia suomalaisia leivonnaisia ja kahvihetkiä keskellä Turun sydäntä.",
+  "descriptionEn": "Turun Kirjakahvila offers cozy moments and delicious Finnish pastries and coffee in the heart of Turku.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Vanha Suurtori 1",
+  "postalCode": "20500",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4503889,
+    "lng": 22.2756098
+  },
+  "website": "https://www.kirjakahvila.org",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior with books and coffee",
+  "rating": 4.8,
+  "reviewCount": 364,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "kahvi_ja_juomat",
+      "nameFi": "Kahvi ja juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_klassikko",
+          "nameFi": "Latte Klassikko",
+          "nameEn": "Classic Latte",
+          "descriptionFi": "Pehmeä ja kermainen maitokahvi.",
+          "descriptionEn": "Smooth and creamy milk coffee.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kaakao_erikois",
+          "nameFi": "Tumma kaakao",
+          "nameEn": "Dark Hot Chocolate",
+          "descriptionFi": "Täyteläinen tumma suklaa ja höyryävä maito.",
+          "descriptionEn": "Rich dark chocolate and steamed milk.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hot chocolate with whipped cream",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "leivonnaiset",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korvapuusti_suuri",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla.",
+          "descriptionEn": "Traditional Finnish cinnamon bun.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mustikkapiirakka",
+          "nameFi": "Mustikkapiirakka",
+          "nameEn": "Blueberry Pie",
+          "descriptionFi": "Kotitekoinen mustikkapiirakka vaniljalla.",
+          "descriptionEn": "Homemade blueberry pie with vanilla.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry pie slice",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "suolaiset",
+      "nameFi": "Suolaiset",
+      "nameEn": "Savory",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "leipä_avokado",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa ja kananmunaa.",
+          "descriptionEn": "Toasted sourdough bread, avocado and egg.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast with egg",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "lisatyyppi",
+              "nameFi": "Valitse lisäys",
+              "nameEn": "Choose extra",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_kananmuna",
+                  "nameFi": "Lisää kananmuna",
+                  "nameEn": "Add egg",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra_lohi",
+                  "nameFi": "Lisää lohi",
+                  "nameEn": "Add salmon",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "salaatti_kirjakahvila",
+          "nameFi": "Kirjakahvila-salaatti",
+          "nameEn": "Cafe Salad",
+          "descriptionFi": "Tuoretta sesongin salaattia ja pehmeää vuohenjuustoa.",
+          "descriptionEn": "Fresh seasonal salad with soft goat cheese.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh salad with goat cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:35:03.416472+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

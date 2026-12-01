@@ -1,0 +1,225 @@
+{
+  "id": "osm-3225547736",
+  "slug": "marilyn-turku",
+  "osmId": "node/3225547736",
+  "name": "Marilyn",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs vaatekauppa Turun sydämessä. Löydät meiltä ajattomia klassikoita ja sesongin kuumimpia trendejä.",
+  "descriptionEn": "A stylish fashion boutique in the heart of Turku. Find timeless classics and the hottest seasonal trends.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Humalistonkatu 13",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4525281,
+    "lng": 22.2568085
+  },
+  "website": "https://muotitalomarilyn.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "boutique clothing store interior aesthetic",
+  "rating": 4.4,
+  "reviewCount": 56,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-17:00; Sa 10:00-14:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "topit_001",
+      "nameFi": "Yläosat",
+      "nameEn": "Tops",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Oversize puuvillapaita",
+          "nameEn": "Oversize Cotton Shirt",
+          "descriptionFi": "Mukava ja laadukas väljä puuvillapaita, joka sopii niin arkeen kuin juhlaan.",
+          "descriptionEn": "A comfortable and high-quality loose cotton shirt, perfect for both casual and formal occasions.",
+          "priceCents": 4590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white oversized cotton shirt aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Silkkinen hihaton toppi",
+          "nameEn": "Silk Sleeveless Top",
+          "descriptionFi": "Hienostunut silkkitoppi erityisesti juhlakäyttöön.",
+          "descriptionEn": "Sophisticated silk top specifically for special occasions.",
+          "priceCents": 5900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beige silk sleeveless blouse",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Neulottu neulepusero",
+          "nameEn": "Knitted Sweater",
+          "descriptionFi": "Pehmeä ja lämmin neule sesongin parhaaseen väriin.",
+          "descriptionEn": "Soft and warm knit sweater in the season's best color.",
+          "priceCents": 7900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cream knitted sweater aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "alaosat_002",
+      "nameFi": "Alaosat",
+      "nameEn": "Bottoms",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "High Waist -farkut",
+          "nameEn": "High Waist Jeans",
+          "descriptionFi": "Klassiset korkeavyötäröiset farkut, joissa on täydellinen istuvuus.",
+          "descriptionEn": "Classic high-waisted jeans with a perfect fit.",
+          "priceCents": 8900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blue high waist denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Midimekko",
+          "nameEn": "Midi Dress",
+          "descriptionFi": "Naisellinen ja kevyt midimekko kesäpäiviin.",
+          "descriptionEn": "Feminine and light midi dress for summer days.",
+          "priceCents": 6500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "floral midi dress aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "asusteet_003",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Minimalistinen ja kestävä nahkalompakko.",
+          "descriptionEn": "Minimalist and durable leather wallet.",
+          "priceCents": 3200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist tan leather wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1624538000860-24716b9050f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMHRhbiUyMGxlYXRoZXIlMjB3YWxsZXR8ZW58MHwwfHx8MTc5NjA5MDQwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_color_001",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_color_black",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_color_brown",
+                  "nameFi": "Ruskea",
+                  "nameEn": "Brown",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:45:11.122821+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

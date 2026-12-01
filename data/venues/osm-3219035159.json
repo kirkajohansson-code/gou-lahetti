@@ -1,0 +1,226 @@
+{
+  "id": "osm-3219035159",
+  "slug": "saigon-sandwich-bakery-turku-2",
+  "osmId": "node/3219035159",
+  "name": "Saigon Sandwich Bakery",
+  "venueType": "fast_food",
+  "descriptionFi": "Aitoja vietnamilaisia makuja Turun sydämessä. Tuoreet raaka-aineet ja autenttiset reseptit.",
+  "descriptionEn": "Authentic Vietnamese flavors in the heart of Turku. Fresh ingredients and authentic recipes.",
+  "cuisines": [
+    "vietnamese",
+    "asian"
+  ],
+  "address": "Aninkaistenkatu 16",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4559357,
+    "lng": 22.2689192
+  },
+  "website": "https://saigon.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "vietnamese banh mi sandwich and pho soup on wooden table",
+  "rating": 4.8,
+  "reviewCount": 173,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Sa 10:30-17:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_banh_mi",
+      "nameFi": "Banh Mi -Sandwichit",
+      "nameEn": "Banh Mi Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_classic_banh_mi",
+          "nameFi": "Klassinen Banh Mi",
+          "nameEn": "Classic Banh Mi",
+          "descriptionFi": "Rapea patonki, marinoitu porsas, pikkelöity porkkana ja retikka, korianteri ja chili.",
+          "descriptionEn": "Crispy baguette, marinated pork, pickled carrot and radish, cilantro and chili.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vietnamese banh mi pork sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_tofu_banh_mi",
+          "nameFi": "Tofu Banh Mi (Vegaaninen)",
+          "nameEn": "Tofu Banh Mi (Vegan)",
+          "descriptionFi": "Paistettua tofua, tuoreita yrttejä, pikkelöityjä vihanneksia ja mausteinen majoneesi (pyydettävä erikseen).",
+          "descriptionEn": "Fried tofu, fresh herbs, pickled vegetables and spicy mayo (on request).",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegan tofu banh mi sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_pho",
+      "nameFi": "Pho-keitot",
+      "nameEn": "Pho Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_beef_pho",
+          "nameFi": "Naudanliha Pho",
+          "nameEn": "Beef Pho",
+          "descriptionFi": "Perinteinen vietnamilainen nuudelikeitto, hitaasti haudutettu liemi, naudanliha ja tuoreet yrtit.",
+          "descriptionEn": "Traditional Vietnamese noodle soup, slow-cooked broth, beef and fresh herbs.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vietnamese beef pho soup",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_chicken_pho",
+          "nameFi": "Kana Pho",
+          "nameEn": "Chicken Pho",
+          "descriptionFi": "Mieto ja aromikas kanaliemi, riisinuudelit, kana ja kevätsipuli.",
+          "descriptionEn": "Mild and aromatic chicken broth, rice noodles, chicken and spring onion.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vietnamese chicken pho soup",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_sides",
+      "nameFi": "Lisukkeet & Juomat",
+      "nameEn": "Sides & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_spring_rolls",
+          "nameFi": "Kevätkääryleet (3 kpl)",
+          "nameEn": "Spring Rolls (3 pcs)",
+          "descriptionFi": "Rapeita kasviskääryleitä hapanimeläkastikkeen kera.",
+          "descriptionEn": "Crispy vegetable spring rolls served with sweet chili sauce.",
+          "priceCents": 750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vietnamese spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_sauce",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Select sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_sweet_chili",
+                  "nameFi": "Hapanimeläkastike",
+                  "nameEn": "Sweet chili sauce",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_soy",
+                  "nameFi": "Soijakastike",
+                  "nameEn": "Soy sauce",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_thai_iced_tea",
+          "nameFi": "Thaimaalainen jääteetä",
+          "nameEn": "Thai Iced Tea",
+          "descriptionFi": "Makea ja kermainen thaimaalainen jäätee.",
+          "descriptionEn": "Sweet and creamy Thai iced tea.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai iced tea",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:16:02.335838+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

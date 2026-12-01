@@ -1,0 +1,202 @@
+{
+  "id": "osm-3440400870",
+  "slug": "di-trevi-turku",
+  "osmId": "node/3440400870",
+  "name": "di Trevi",
+  "venueType": "restaurant",
+  "descriptionFi": "Di Trevi on tyylikäs bistro ja tapas-baari Turun sydämessä, tarjoten laadukkaita pieniä suupaloja ja täyteläisiä bistroannoksia.",
+  "descriptionEn": "Di Trevi is a stylish bistro and tapas bar in the heart of Turku, offering high-quality small plates and hearty bistro dishes.",
+  "cuisines": [
+    "Bistro",
+    "Tapas"
+  ],
+  "address": "Aurakatu 1",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4495815,
+    "lng": 22.2686163
+  },
+  "website": "https://ditrevi.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "elegant restaurant interior bistro lighting",
+  "rating": 4.3,
+  "reviewCount": 398,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 12:00-23:00; Su 15:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "tapas_plates",
+      "nameFi": "Tapas & Pientuotteet",
+      "nameEn": "Tapas & Small Plates",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "tapas_1",
+          "nameFi": "Espanjalainen Tapas-lauta",
+          "nameEn": "Spanish Tapas Platter",
+          "descriptionFi": "Valikoima parhaita espanjalaisia makuja: ilmavaa tortillaa, oliiveja ja suolaista kinkkua.",
+          "descriptionEn": "A selection of the best Spanish flavors: airy tortilla, olives, and salty ham.",
+          "priceCents": 1650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "spanish tapas platter tortilla olives ham",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "tapas_2",
+          "nameFi": "Paistettu Halloumi ja Chilitahna",
+          "nameEn": "Fried Halloumi with Chili Paste",
+          "descriptionFi": "Paistettua halloumi-juustoa ja tulista chilitahnaa.",
+          "descriptionEn": "Fried halloumi cheese served with spicy chili paste.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fried halloumi cheese chili paste",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "tapas_3",
+          "nameFi": "Valkosipulilla maustetut Coctelkatkarit",
+          "nameEn": "Garlic Marinated Cocktail Shrimp",
+          "descriptionFi": "Tuoreita katkarapuja valkosipulivoissa.",
+          "descriptionEn": "Fresh cocktail shrimp in garlic butter.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "garlic butter shrimp appetizer",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bistro_mains",
+      "nameFi": "Bistro-annokset",
+      "nameEn": "Bistro Mains",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "main_1",
+          "nameFi": "Di Trevin Signature Burger",
+          "nameEn": "Di Trevi Signature Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, karamellisoitu sipuli, cheddar ja briossisämpylä.",
+          "descriptionEn": "Juicy beef patty, caramelized onion, cheddar, and brioche bun.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet beef burger brioche cheddar",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "main_2",
+          "nameFi": "Pasta Carbonara",
+          "nameEn": "Pasta Carbonara",
+          "descriptionFi": "Aito italialainen resepti: kananmunaa, pecorinoa ja rapeaa guancialea.",
+          "descriptionEn": "Authentic Italian recipe: egg, pecorino, and crispy guanciale.",
+          "priceCents": 1750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "authentic pasta carbonara guanciale",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "dessert_1",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate fondant served with vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate fondant vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:45:25.856983+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "osm-75115714",
+  "slug": "pippurimylly-turku",
+  "osmId": "node/75115714",
+  "name": "Pippurimylly",
+  "venueType": "restaurant",
+  "descriptionFi": "Pippurimylly tarjoaa laadukkaita pihvejä ja herkullisia lisukkeita Turun sydämessä.",
+  "descriptionEn": "Pippurimylly offers high-quality steaks and delicious sides in the heart of Turku.",
+  "cuisines": [
+    "steaks"
+  ],
+  "address": "Stålarminkatu 2",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4390511,
+    "lng": 22.2593578
+  },
+  "website": "https://www.pippurimylly.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "gourmet steak restaurant interior",
+  "rating": 4.5,
+  "reviewCount": 271,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-23:00; Sa 12:00-23:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_steaks",
+      "nameFi": "Pihvit",
+      "nameEn": "Steaks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Pippurimyllyn Klassikkopihvi",
+          "nameEn": "Pippurimylly Classic Steak",
+          "descriptionFi": "Mehevä naudan sisäfilee, tarjoillaan mustapippurivoin ja paistetun perunaviipaleen kera.",
+          "descriptionEn": "Juicy beef tenderloin served with black pepper butter and roasted potato slices.",
+          "priceCents": 2890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef tenderloin steak with black pepper butter",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Tate's Ribeye",
+          "nameEn": "Ribeye Steak",
+          "descriptionFi": "Rasvainen ja murea entrecôte, joka on täydellinen lihan ystävälle.",
+          "descriptionEn": "Marbled and tender ribeye steak, perfect for meat lovers.",
+          "priceCents": 2450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled ribeye steak",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Pihvin kypsyysaste",
+          "nameEn": "Steak Doneness",
+          "descriptionFi": "Valitse haluamasi kypsyysaste.",
+          "descriptionEn": "Choose your preferred level of doneness.",
+          "priceCents": 100,
+          "vatRate": 14.0,
+          "imageSearchQuery": "steak doneness levels",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Ranskanperunat",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeaksi paistetut ranskalaiset.",
+          "descriptionEn": "Crispy golden french fries.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Voi-perunamuusi",
+          "nameEn": "Mashed Potatoes",
+          "descriptionFi": "Samettista ja täyteläistä perunamuusia.",
+          "descriptionEn": "Velvety and creamy mashed potatoes.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Tuoretta romainesalaattia, krutonkeja ja parmesaania.",
+          "descriptionEn": "Fresh romaine lettuce, croutons, and parmesan cheese.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:25:17.777890+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

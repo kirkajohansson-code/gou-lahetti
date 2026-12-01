@@ -1,0 +1,250 @@
+{
+  "id": "osm-3218216982",
+  "slug": "kosken-leipomo-turku-4",
+  "osmId": "node/3218216982",
+  "name": "Kosken Leipomo",
+  "venueType": "cafe",
+  "descriptionFi": "Kodikas kahvila Turun sydämessä. Tarjoamme tuoreita leivonnaisia, täyteläisiä lounasannoksia ja laadukkaita kahveja.",
+  "descriptionEn": "A cozy cafe in the heart of Turku. We offer fresh pastries, hearty lunch options, and high-quality coffees.",
+  "cuisines": [
+    "Cafe",
+    "Bakery"
+  ],
+  "address": "Yliopistonkatu 15",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4528669,
+    "lng": 22.2679323
+  },
+  "website": "https://koskenleipomo.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.7,
+  "reviewCount": 291,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:30-17:00; Sa 09:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_pastries",
+      "nameFi": "Aamupala & Leivonnaiset",
+      "nameEn": "Breakfast & Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla.",
+          "descriptionEn": "A traditional Finnish cinnamon bun.",
+          "priceCents": 345,
+          "vatRate": 14.0,
+          "imageSearchQuery": "swedish cinnamon bun cardamom",
+          "imageUrl": "https://images.unsplash.com/photo-1593872570782-6c6e7069e67e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3dlZGlzaCUyMGNpbm5hbW9uJTIwYnVuJTIwY2FyZGFtb218ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Kaurapuuro ja marjoja",
+          "nameEn": "Oatmeal with Berries",
+          "descriptionFi": "Pehmeä kaurapuuro ja sesongin marjoja.",
+          "descriptionEn": "Creamy oatmeal served with seasonal berries.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oatmeal bowl with blueberries and raspberries",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_savory",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Leipäjuusto ja uunipapuja",
+          "nameEn": "Leipäjuusto & Baked Beans",
+          "descriptionFi": "Paistettu leipäjuusto ja täyteläiset uunipavut.",
+          "descriptionEn": "Baked squeaky cheese served with hearty baked beans.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish leipäjuusto baked beans",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Kalonen salaatti",
+          "nameEn": "Seasonal Salad",
+          "descriptionFi": "Tuoretta sesongin salaattia ja öljykastikkeella.",
+          "descriptionEn": "Fresh seasonal salad with vinaigrette.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh garden salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_protein",
+              "nameFi": "Lisää proteiinia",
+              "nameEn": "Add protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_chicken",
+                  "nameFi": "Kana",
+                  "nameEn": "Chicken",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_tofu",
+                  "nameFi": "Tofu",
+                  "nameEn": "Tofu",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth and creamy milk coffee.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_milk",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_oat",
+                  "nameFi": "Kauramaito (+0,50 €)",
+                  "nameEn": "Oat milk (+0.50 €)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_soy",
+                  "nameFi": "Soijamaito (+0,50 €)",
+                  "nameEn": "Soy milk (+0.50 €)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Pirtelö",
+          "nameEn": "Smoothie",
+          "descriptionFi": "Marjainen ja raikas pirtelö.",
+          "descriptionEn": "Refreshing berry smoothie.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "berry smoothie glass",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:12:56.424387+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

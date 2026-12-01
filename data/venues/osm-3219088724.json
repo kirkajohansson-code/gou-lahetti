@@ -1,0 +1,202 @@
+{
+  "id": "osm-3219088724",
+  "slug": "ada-kebab-pizzeria-turku",
+  "osmId": "node/3219088724",
+  "name": "Ada kebab pizzeria",
+  "venueType": "fast_food",
+  "descriptionFi": "Ada Kebab Pizzeria tarjoaa herkullisia kebab-annoksia ja klassisia pizzoja Turun sydämessä.",
+  "descriptionEn": "Ada Kebab Pizzeria offers delicious kebab dishes and classic pizzas in the heart of Turku.",
+  "cuisines": [
+    "kebab",
+    "pizza"
+  ],
+  "address": "Kauppiaskatu 5b",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4512938,
+    "lng": 22.2692949
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kebab and pizza platter",
+  "rating": 4.2,
+  "reviewCount": 344,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-23:00, Fr,Sa 11:00-05:00, Su 12:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "kebab_plates",
+      "nameFi": "Kebabannokset",
+      "nameEn": "Kebab Plates",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kebab_plate_classic",
+          "nameFi": "Kebabannos perinteisesti",
+          "nameEn": "Classic Kebab Plate",
+          "descriptionFi": "Herkullista kebablihaa, ranskalaisia, salaattia ja kastikkeita.",
+          "descriptionEn": "Delicious kebab meat, french fries, salad, and sauces.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kebab plate with fries and salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kebab_plate_mixed",
+          "nameFi": "Kebabannos sekoituksella",
+          "nameEn": "Mixed Kebab Plate",
+          "descriptionFi": "Kebablihaa ja kanaa, ranskalaisia, salaattia ja kastikkeita.",
+          "descriptionEn": "Kebab meat and chicken, french fries, salad, and sauces.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mixed kebab and chicken plate",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pizza_margherita",
+          "nameFi": "Pizza Margherita",
+          "nameEn": "Pizza Margherita",
+          "descriptionFi": "Tomaattikastike, mozzarella ja basilika.",
+          "descriptionEn": "Tomato sauce, mozzarella, and basil.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_pepperoni",
+          "nameFi": "Pizza Pepperoni",
+          "nameEn": "Pizza Pepperoni",
+          "descriptionFi": "Tomaattikastike, mozzarella ja mausteinen pepperoni.",
+          "descriptionEn": "Tomato sauce, mozzarella, and spicy pepperoni.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emF8ZW58MHwwfHx8MTc5NjA4MzMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "wraps",
+      "nameFi": "Räreet ja Wrapit",
+      "nameEn": "Wraps",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kebab_wrap",
+          "nameFi": "Kebab Wrap",
+          "nameEn": "Kebab Wrap",
+          "descriptionFi": "Kebablihaa, salaattia ja kastikkeita tortillaan käärittynä.",
+          "descriptionEn": "Kebab meat, salad, and sauces wrapped in a tortilla.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kebab wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_wrap",
+          "nameFi": "Kanawrap",
+          "nameEn": "Chicken Wrap",
+          "descriptionFi": "Paistettua kanaa, salaattia ja valkosipulimajoneesia.",
+          "descriptionEn": "Roasted chicken, salad, and garlic mayonnaise.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:17:21.080785+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

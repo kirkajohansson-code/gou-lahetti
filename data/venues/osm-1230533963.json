@@ -1,0 +1,249 @@
+{
+  "id": "osm-1230533963",
+  "slug": "k-market-tampere-11",
+  "osmId": "node/1230533963",
+  "name": "K-Market",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja helposti valmistettavia aterioita.",
+  "descriptionEn": "Fresh groceries and easy-to-prepare meals.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Käpytie 4",
+  "postalCode": "33180",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5088706,
+    "lng": 23.7782596
+  },
+  "website": "https://www.k-ruoka.fi/kauppa/k-market-lapinniemi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kmarket grocery store interior",
+  "rating": 4.3,
+  "reviewCount": 214,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-23:00; Sa 08:00-23:00; Su 09:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "ready_meals",
+      "nameFi": "Valmisateriat",
+      "nameEn": "Ready Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "lasagne_beef_001",
+          "nameFi": "Naudanlihan lasagne",
+          "nameEn": "Beef Lasagna",
+          "descriptionFi": "Mehevä naudanlihan lasagne ja juustoraaste.",
+          "descriptionEn": "Juicy beef lasagna with cheese topping.",
+          "priceCents": 749,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef lasagna meal",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salmon_salad_002",
+          "nameFi": "Lohi-perunasalaatti",
+          "nameEn": "Salmon Potato Salad",
+          "descriptionFi": "Tuoretta lohta ja perunasalaattia yrtteillä.",
+          "descriptionEn": "Fresh salmon and potato salad with herbs.",
+          "priceCents": 689,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon potato salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "veggie_pasta_003",
+          "nameFi": "Kasvispasta",
+          "nameEn": "Vegetable Pasta",
+          "descriptionFi": "Paistettuja kasviksia ja tomaattikastiketta.",
+          "descriptionEn": "Sautéed vegetables and tomato sauce.",
+          "priceCents": 629,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable pasta dish",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "nameFi": "Leipomo",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_plain_004",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Croissant Sandwich",
+          "descriptionFi": "Pehmeä croissant täytetyllä leikkeellä.",
+          "descriptionEn": "Soft croissant filled with deli meat.",
+          "priceCents": 449,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ham and cheese croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_filling",
+              "nameFi": "Valitse täyte",
+              "nameEn": "Select filling",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_ham",
+                  "nameFi": "Kinkku",
+                  "nameEn": "Ham",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_cheese",
+                  "nameFi": "Juusto",
+                  "nameEn": "Cheese",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "blueberry_muffin_005",
+          "nameFi": "Mustikkamuffin",
+          "nameEn": "Blueberry Muffin",
+          "descriptionFi": "Tuoreita mustikoita ja pehmeä taikina.",
+          "descriptionEn": "Fresh blueberries and soft dough.",
+          "priceCents": 299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry muffin",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "orange_juice_006",
+          "nameFi": "Appelsiinimehu",
+          "nameEn": "Orange Juice",
+          "descriptionFi": "100% puristettua appelsiinimehua.",
+          "descriptionEn": "100% pressed orange juice.",
+          "priceCents": 329,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of orange juice",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_small",
+                  "nameFi": "Pieni (0.2l)",
+                  "nameEn": "Small (0.2l)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Iso (0.5l)",
+                  "nameEn": "Large (0.5l)",
+                  "priceDeltaCents": 120,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:42:04.412131+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

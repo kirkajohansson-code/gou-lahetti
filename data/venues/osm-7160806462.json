@@ -1,0 +1,201 @@
+{
+  "id": "osm-7160806462",
+  "slug": "guru-s-kitchen-tampere",
+  "osmId": "node/7160806462",
+  "name": "Guru's Kitchen",
+  "venueType": "restaurant",
+  "descriptionFi": "Guru's Kitchen tarjoaa herkullisia, kotitekoisia annoksia Tampereen sydämessä.",
+  "descriptionEn": "Guru's Kitchen offers delicious, homemade dishes in the heart of Tampere.",
+  "cuisines": [
+    "Comfort Food"
+  ],
+  "address": "Aleksis Kiven katu 15",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4960093,
+    "lng": 23.7605545
+  },
+  "website": "https://guruskitchen.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy restaurant interior Tampere",
+  "rating": 4.2,
+  "reviewCount": 632,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Guru's Signature Burger",
+          "nameEn": "Guru's Signature Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juustoa, karamellisoitua sipulia ja vegaanista majoneesia.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, caramelized onions, and vegan mayo.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet beef cheeseburger with caramelized onions",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Klassinen Kanapasta",
+          "nameEn": "Classic Chicken Pasta",
+          "descriptionFi": "Kermainen pastaruoka paistetulla kanalla ja tuoreilla yrteillä.",
+          "descriptionEn": "Creamy pasta dish with grilled chicken and fresh herbs.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy chicken pasta with herbs",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvisbowl",
+          "nameEn": "Vegetable Bowl",
+          "descriptionFi": "Paahdettuja juureksia, kvinoaa, avokadoa ja sesamkastiketta.",
+          "descriptionEn": "Roasted root vegetables, quinoa, avocado, and sesame dressing.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "healthy roasted vegetable quinoa bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ranskalaiset suolalla.",
+          "descriptionEn": "Crispy french fries with salt.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Valkosipulipesto",
+          "nameEn": "Garlic Pesto",
+          "descriptionFi": "Lisää dippikastike annoksesi kaveriksi.",
+          "descriptionEn": "Add a dipping sauce to your meal.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "garlic dip sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate fondant with vanilla ice cream.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate lava cake with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:08:14.149708+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/fi/fin/tampere/restaurant/gurus-kitchen-bar-1",
+  "hasOwnOrdering": false
+}

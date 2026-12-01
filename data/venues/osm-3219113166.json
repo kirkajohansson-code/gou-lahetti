@@ -1,0 +1,232 @@
+{
+  "id": "osm-3219113166",
+  "slug": "uff-turku",
+  "osmId": "node/3219113166",
+  "name": "UFF",
+  "venueType": "fashion",
+  "descriptionFi": "UFF Turku - Tyylikkäitä ja laadukkaita second hand -löytöjä suoraan kotiisi.",
+  "descriptionEn": "UFF Turku - Stylish and high-quality second hand finds delivered straight to your door.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4519698,
+    "lng": 22.2699283
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "vintage clothing aesthetic",
+  "rating": 4.8,
+  "reviewCount": 513,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-18:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "topit_001",
+      "nameFi": "Yläosat",
+      "nameEn": "Tops",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Vintage Denim Takki",
+          "nameEn": "Vintage Denim Jacket",
+          "descriptionFi": "Ajaton ja kestävä farkkutakki, joka sopii jokaiseen tyyliin.",
+          "descriptionEn": "Timeless and durable denim jacket that fits any style.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vintage denim jacket",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Neulepusero",
+          "nameEn": "Knit Sweater",
+          "descriptionFi": "Pehmeä ja lämmin neule, täydellinen kerrospukeutumiseen.",
+          "descriptionEn": "Soft and warm knit sweater, perfect for layering.",
+          "priceCents": 2450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vintage knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Silkkiblusi",
+          "nameEn": "Silk Blouse",
+          "descriptionFi": "Tyylikäs silkkiblusi juhlavampiin hetkiin.",
+          "descriptionEn": "Elegant silk blouse for more formal occasions.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vintage silk blouse",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "alaosat_002",
+      "nameFi": "Alaosat",
+      "nameEn": "Bottoms",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Korkeavyötäröiset Farkut",
+          "nameEn": "High-Waisted Jeans",
+          "descriptionFi": "Klassiset korkeavyötäröiset farkut, jossa on täydellinen istuvuus.",
+          "descriptionEn": "Classic high-waisted jeans with a perfect fit.",
+          "priceCents": 2800,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vintage high waisted jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Hame",
+          "nameEn": "Skirt",
+          "descriptionFi": "Trendikäs midimittainen hame.",
+          "descriptionEn": "Trendy midi length skirt.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vintage midi skirt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_group_001",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_s",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_m",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_l",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asusteet_003",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Nahkainen Laukku",
+          "nameEn": "Leather Bag",
+          "descriptionFi": "Laadukas vintage nahkalaukku.",
+          "descriptionEn": "High-quality vintage leather bag.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vintage leather handbag",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:37:14.484294+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

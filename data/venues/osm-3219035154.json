@@ -1,0 +1,225 @@
+{
+  "id": "osm-3219035154",
+  "slug": "wercafe-turku",
+  "osmId": "node/3219035154",
+  "name": "Wercafe",
+  "venueType": "cafe",
+  "descriptionFi": "Wercafe on viihtyisä kahvila Turun Verkatehtaankadulta, tarjoten laadukkaita kahveja, tuoreita leivonnaisia ja täyttä lounasta.",
+  "descriptionEn": "Wercafe is a cozy cafe located in Turku, offering high-quality coffees, fresh pastries, and satisfying lunch options.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Verkatehtaankatu 4",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4576103,
+    "lng": 22.2731167
+  },
+  "website": "https://www.wercafe.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior with coffee and pastries",
+  "rating": 4.7,
+  "reviewCount": 606,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_pastries",
+      "nameFi": "Aamupala & Leivonnaiset",
+      "nameEn": "Breakfast & Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Klassinen korvapuusti",
+          "nameEn": "Classic Cinnamon Bun",
+          "descriptionFi": "Mehevä ja pehmeä kanelipulla.",
+          "descriptionEn": "A soft and delicious traditional cinnamon bun.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa, chiliflaketta ja seesaminsiemeniä.",
+          "descriptionEn": "Toasted sourdough bread topped with avocado, chili flakes, and sesame seeds.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast sourdough",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Päivän keitto ja leipä",
+          "nameEn": "Soup of the Day & Bread",
+          "descriptionFi": "Tuoretta päivän keittoa ja artesaanileipää.",
+          "descriptionEn": "Fresh soup of the day served with artisanal bread.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy vegetable soup with bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Wercafe Hallumi-salaatti",
+          "nameEn": "Wercafe Halloumi Salad",
+          "descriptionFi": "Paistettua halloumi-juustoa, kvinoaa, kurkkua, tomaattia ja fettyä.",
+          "descriptionEn": "Grilled halloumi cheese, quinoa, cucumber, tomato, and feta.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "halloumi salad quinoa",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth and creamy milk coffee.",
+          "priceCents": 520,
+          "vatRate": 14.0,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_type",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_001",
+                  "nameFi": "Täysmaito",
+                  "nameEn": "Whole milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_002",
+                  "nameFi": "Kauramaito (+0,50€)",
+                  "nameEn": "Oat milk (+0.50€)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Tuore mehu",
+          "nameEn": "Fresh Juice",
+          "descriptionFi": "Puristettu appelsiininmehu.",
+          "descriptionEn": "Freshly squeezed orange juice.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh orange juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:15:25.172765+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

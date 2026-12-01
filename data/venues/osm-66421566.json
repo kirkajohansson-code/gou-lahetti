@@ -1,0 +1,225 @@
+{
+  "id": "osm-66421566",
+  "slug": "naantalin-aurinkoinen-turku",
+  "osmId": "node/66421566",
+  "name": "Naantalin Aurinkoinen",
+  "venueType": "cafe",
+  "descriptionFi": "Aurinkoinen Cafe tarjoaa herkullisia kahvihetkiä ja kevyitä lounaita Turun sydämessä.",
+  "descriptionEn": "Aurinkoinen Cafe offers delicious coffee moments and light lunches in the heart of Turku.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4524784,
+    "lng": 22.2561574
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior with sunlight",
+  "rating": 4.8,
+  "reviewCount": 137,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-16:00; Sa 10:00-14:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "kahvi_ja_juomat",
+      "nameFi": "Kahvi ja juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_klassikko",
+          "nameFi": "Latte Klassikko",
+          "nameEn": "Classic Latte",
+          "descriptionFi": "Pehmeä ja kermainen maitokahvi.",
+          "descriptionEn": "Smooth and creamy milk coffee.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kaakao_erikois",
+          "nameFi": "Suklaakaakao",
+          "nameEn": "Hot Chocolate",
+          "descriptionFi": "Täyteläinen ja lämmin kaakao.",
+          "descriptionEn": "Rich and warm hot chocolate.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hot chocolate with whipped cream",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "leivonnaiset",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korvapuusti_tuore",
+          "nameFi": "Tuore Korvapuusti",
+          "nameEn": "Fresh Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla.",
+          "descriptionEn": "Traditional Finnish cinnamon bun.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "blueberry_muffin",
+          "nameFi": "Mustikkamuffinssi",
+          "nameEn": "Blueberry Muffin",
+          "descriptionFi": "Mehevä mustikkamuffinssi.",
+          "descriptionEn": "Juicy blueberry muffin.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry muffin",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lounas_kevyet",
+      "nameFi": "Lounas & Kevyet",
+      "nameEn": "Lunch & Light Bites",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avokado_leipä",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa ja kananmunaa.",
+          "descriptionEn": "Toasted sourdough bread, avocado, and egg.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast with egg",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "lisatyyppi",
+              "nameFi": "Valitse lisäys",
+              "nameEn": "Choose addition",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "lisatyyppi_kananmuna",
+                  "nameFi": "Lisää kananmuna (+1,50 €)",
+                  "nameEn": "Add egg (+1.50 €)",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                },
+                {
+                  "id": "lisatyyppi_lohi",
+                  "nameFi": "Lisää lohi (+3,50 €)",
+                  "nameEn": "Add salmon (+3.50 €)",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "salaatti_kesa",
+          "nameFi": "Kesäsalaatti",
+          "nameEn": "Summer Salad",
+          "descriptionFi": "Raikas salaatti sesongin kasviksilla.",
+          "descriptionEn": "Fresh salad with seasonal vegetables.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh seasonal salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1547496502-affa22d38842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBzZWFzb25hbCUyMHNhbGFkJTIwYm93bHxlbnwwfDB8fHwxNzk2MDg3MTY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:22:28.554832+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,247 @@
+{
+  "id": "osm-3216599229",
+  "slug": "tahtibaari-turku",
+  "osmId": "node/3216599229",
+  "name": "Tähtibaari",
+  "venueType": "restaurant",
+  "descriptionFi": "Tervetuloa Tähtibaariin! Tarjoilemme klassisia annoksia ja rennon tunnelman Turun sydämessä.",
+  "descriptionEn": "Welcome to Tähtibaari! We serve classic dishes and a relaxed atmosphere in the heart of Turku.",
+  "cuisines": [
+    "Restaurant"
+  ],
+  "address": "Puutarhakatu 15",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4507734,
+    "lng": 22.2551888
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy bar restaurant interior",
+  "rating": 4.3,
+  "reviewCount": 534,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-18:00; Sa 11:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "annokset",
+      "nameFi": "Annokset",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "burger_classic",
+          "nameFi": "Tähtibaarin Klassikkoburgeri",
+          "nameEn": "Star Bar Classic Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juustoa, maustekurkkua ja salaattia. Tarjoillaan ranskalaisilla.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, pickles, and lettuce. Served with french fries.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger with french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salmon_pasta",
+          "nameFi": "Lohi-kerma pasta",
+          "nameEn": "Salmon Cream Pasta",
+          "descriptionFi": "Paistettua lohta, kermaviilikastiketta, tuoretta tilliä ja sitruunaa.",
+          "descriptionEn": "Pan-seared salmon, cream sauce, fresh dill, and lemon.",
+          "priceCents": 1690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon cream pasta with dill",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vege_bowl",
+          "nameFi": "Kasviskulho",
+          "nameEn": "Vegetable Bowl",
+          "descriptionFi": "Paahdettuja juureksia, kvinoaa, fetajuustoa ja avokadoa.",
+          "descriptionEn": "Roasted root vegetables, quinoa, feta cheese, and avocado.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "healthy vegetarian quinoa bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pizzat",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pizza_margherita",
+          "nameFi": "Pizza Margherita",
+          "nameEn": "Pizza Margherita",
+          "descriptionFi": "Tomaattikastike, mozzarella, basilika ja oliiviöljy.",
+          "descriptionEn": "Tomato sauce, mozzarella, basil, and olive oil.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_pepperoni",
+          "nameFi": "Pizza Pepperoni",
+          "nameEn": "Pizza Pepperoni",
+          "descriptionFi": "Tomaattikastike, mozzarella ja mausteinen pepperoni.",
+          "descriptionEn": "Tomato sauce, mozzarella, and spicy pepperoni.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emF8ZW58MHwwfHx8MTc5NjA4MzMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "juomat",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "soft_drink",
+          "nameFi": "Virvoitusjuoma",
+          "nameEn": "Soft Drink",
+          "descriptionFi": "Valitse suosikki!",
+          "descriptionEn": "Choose your favorite!",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "assorted soft drinks in glass bottles",
+          "imageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "flavor_selection",
+              "nameFi": "Valitse maku",
+              "nameEn": "Select flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "cola",
+                  "nameFi": "Kola",
+                  "nameEn": "Cola",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "orange",
+                  "nameFi": "Appelsiini",
+                  "nameEn": "Orange",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "lemon",
+                  "nameFi": "Sitruuna",
+                  "nameEn": "Lemon",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "craft_beer",
+          "nameFi": "Lokalisaalinen olut",
+          "nameEn": "Local Craft Beer",
+          "descriptionFi": "Kysy päivän olutta tarjoilijalta.",
+          "descriptionEn": "Ask your server for today's craft beer selection.",
+          "priceCents": 750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of craft beer",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:06:09.897985+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

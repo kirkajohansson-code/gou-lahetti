@@ -1,0 +1,202 @@
+{
+  "id": "osm-471363139",
+  "slug": "kosken-leipomo-turku-2",
+  "osmId": "node/471363139",
+  "name": "Kosken leipomo",
+  "venueType": "cafe",
+  "descriptionFi": "Kosken Leipomo on tunnelmallinen turkulainen kahvila ja leipomo, joka tarjoaa tuoreita leivonnaisia, artesaanileipiä ja laadukkaita kahveja.",
+  "descriptionEn": "Kosken Leipomo is a cozy cafe and bakery in Turku, offering fresh pastries, artisanal breads, and high-quality coffees.",
+  "cuisines": [
+    "Cafe",
+    "Bakery"
+  ],
+  "address": "Verkatehtaankatu 10",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4577242,
+    "lng": 22.2706055
+  },
+  "website": "https://koskenleipomo.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior with pastries and coffee",
+  "rating": 4.8,
+  "reviewCount": 97,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-14:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "leivonnaiset_pastries",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korvapuusti_001",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen, mehevä ja kanelinen korvapuusti.",
+          "descriptionEn": "A traditional, moist and cinnamon-flavored bun.",
+          "priceCents": 345,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kromippu_002",
+          "nameFi": "Kromippu",
+          "nameEn": "Cream Pastry",
+          "descriptionFi": "Rapea lehtitaikinakuppi täytetty täyteläisellä vaniljakiisselillä ja kermalla.",
+          "descriptionEn": "Crispy puff pastry cup filled with rich vanilla custard and cream.",
+          "priceCents": 590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cream pastry vanilla custard",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "suolaiset_savory",
+      "nameFi": "Suolaiset",
+      "nameEn": "Savory",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "leipäsandwich_003",
+          "nameFi": "Kauraleipä-sandwich kinkulla ja juustolla",
+          "nameEn": "Oat Bread Sandwich with Ham and Cheese",
+          "descriptionFi": "Tuoretta artesaanileipää, kinkkua, emmental-juustoa ja salaattia.",
+          "descriptionEn": "Fresh artisanal bread with ham, emmental cheese, and salad.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ham and cheese sandwich on oat bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pulla_004",
+          "nameFi": "Sulatejuusto-pulla",
+          "nameEn": "Cheese Pastry",
+          "descriptionFi": "Suolainen ja pehmeä juustopulla.",
+          "descriptionEn": "A savory and soft cheese pastry.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cheese pastry savory",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "juomat_drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_005",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milk coffee.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "musta_kahvi_006",
+          "nameFi": "Suodatinkahvi",
+          "nameEn": "Filter Coffee",
+          "descriptionFi": "Tuoretta ja laadukasta suodatinkahvia.",
+          "descriptionEn": "Fresh and high-quality filter coffee.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "freshly brewed filter coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:41:44.257075+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-679213286",
+  "slug": "k-market-tampere-5",
+  "osmId": "node/679213286",
+  "name": "K-Market",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja helposti valmistettavia aterioita.",
+  "descriptionEn": "Fresh groceries and easy-to-prepare meals.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Satakunnankatu 50",
+  "postalCode": "33230",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4997377,
+    "lng": 23.7431366
+  },
+  "website": "https://www.k-ruoka.fi/kauppa/k-market-amuri",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kmarket grocery store interior",
+  "rating": 4.6,
+  "reviewCount": 167,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 07:00-23:00; Su 09:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "ready_meals",
+      "nameFi": "Valmisateriat",
+      "nameEn": "Ready Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Lohikeitto (400g)",
+          "nameEn": "Salmon Soup (400g)",
+          "descriptionFi": "Samettinen ja täyteläinen lohikeitto.",
+          "descriptionEn": "Creamy and rich salmon soup.",
+          "priceCents": 749,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy salmon soup bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1678007698628-0c214c4ef18e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3JlYW15JTIwc2FsbW9uJTIwc291cCUyMGJvd2x8ZW58MHwwfHx8MTc5NjA4MzIxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kana-riisiboksi",
+          "nameEn": "Chicken Rice Box",
+          "descriptionFi": "Maustettua kanaa ja höyryävää riisiä.",
+          "descriptionEn": "Seasoned chicken and steaming rice.",
+          "priceCents": 899,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken and rice meal box",
+          "imageUrl": "https://images.unsplash.com/photo-1772693471187-6e7d364f99ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMGFuZCUyMHJpY2UlMjBtZWFsJTIwYm94fGVufDB8MHx8fDE3OTYwODMyMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvislasagne",
+          "nameEn": "Vegetable Lasagna",
+          "descriptionFi": "Kasvispohjainen täyteläinen lasagne.",
+          "descriptionEn": "Hearty vegetable-based lasagna.",
+          "priceCents": 699,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable lasagna slice",
+          "imageUrl": "https://images.unsplash.com/photo-1762631883229-95cfb6a063ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwbGFzYWduYSUyMHNsaWNlfGVufDB8MHx8fDE3OTYwOTQxNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "nameFi": "Leipomotuotteet",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Pehmeä ja mausteinen korvapuusti.",
+          "descriptionEn": "Soft and spicy cinnamon bun.",
+          "priceCents": 299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1633785587635-a5c1df91fa90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMGNpbm5hbW9uJTIwYnVufGVufDB8MHx8fDE3OTYwODMyMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Ruisleipä",
+          "nameEn": "Rye Bread",
+          "descriptionFi": "Perinteistä suomalaista ruisleipää.",
+          "descriptionEn": "Traditional Finnish rye bread.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish rye bread slice",
+          "imageUrl": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMHJ5ZSUyMGJyZWFkJTIwc2xpY2V8ZW58MHwwfHx8MTc5NjA4MzIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_slice",
+              "nameFi": "Viipaleet",
+              "nameEn": "Slices",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1",
+                  "nameFi": "Kokonainen leipä",
+                  "nameEn": "Whole loaf",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2",
+                  "nameFi": "5 viipaletta",
+                  "nameEn": "5 slices",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dairy",
+      "nameFi": "Meijerituotteet",
+      "nameEn": "Dairy",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Aitoluonnon Maito (1L)",
+          "nameEn": "Fresh Milk (1L)",
+          "descriptionFi": "Tuoretta ja täysmaitoista.",
+          "descriptionEn": "Fresh whole milk.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1635436338433-89747d0ca0ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBtaWxrJTIwY2FydG9ufGVufDB8MHx8fDE3OTYwOTQxNDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:02:22.611119+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-3224859403",
+  "slug": "kapteenska-turku",
+  "osmId": "node/3224859403",
+  "name": "Kapteenska",
+  "venueType": "fashion",
+  "descriptionFi": "Kapteenska - Tyylikäs vaatevalikoima Turun sydämessä.",
+  "descriptionEn": "Kapteenska - Stylish fashion selection in the heart of Turku.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4504166,
+    "lng": 22.2616146
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "boutique clothing store interior aesthetic",
+  "rating": 4.6,
+  "reviewCount": 180,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Klassikot",
+      "nameEn": "Classics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kapteensan Premium T-paita",
+          "nameEn": "Kapteenska Premium T-shirt",
+          "descriptionFi": "Pehmeä ja laadukas puuvillainen perustuote.",
+          "descriptionEn": "A soft and high-quality cotton essential.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist premium white cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Linensellinen Kauluspaita",
+          "nameEn": "Linen Button-Down Shirt",
+          "descriptionFi": "Kevyt ja hengittävä pellavapaita kesäiseen tyyliin.",
+          "descriptionEn": "Lightweight and breathable linen shirt for summer style.",
+          "priceCents": 6900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beige linen button down shirt men",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Nahkainen Vyö",
+          "nameEn": "Leather Belt",
+          "descriptionFi": "Tyylikäs ja kestävä nahkavyö mustana.",
+          "descriptionEn": "Stylish and durable leather belt in black.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "black leather belt minimalist",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Villapipo",
+          "nameEn": "Wool Beanie",
+          "descriptionFi": "Lämmin ja pehmeä villapipo.",
+          "descriptionEn": "Warm and soft wool beanie.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist grey wool beanie",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Uutuudet",
+      "nameEn": "New Arrivals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Oversize Huppari",
+          "nameEn": "Oversize Hoodie",
+          "descriptionFi": "Mukava ja moderni oversize-malli.",
+          "descriptionEn": "Comfortable and modern oversize fit.",
+          "priceCents": 5900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist oversized beige hoodie",
+          "imageUrl": "https://images.unsplash.com/photo-1484663548870-2aa675ba38fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMG92ZXJzaXplZCUyMGJlaWdlJTIwaG9vZGllfGVufDB8MHx8fDE3OTYwODE3NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Kangaslaukku",
+          "nameEn": "Canvas Tote Bag",
+          "descriptionFi": "Kestävä kangaskassi jokapäiväiseen käyttöön.",
+          "descriptionEn": "Durable canvas tote bag for everyday use.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist canvas tote bag",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Väri",
+              "nameEn": "Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Luonnonvalkoinen",
+                  "nameEn": "Off-white",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:42:57.418436+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

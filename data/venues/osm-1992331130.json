@@ -1,0 +1,203 @@
+{
+  "id": "osm-1992331130",
+  "slug": "lonestar-turku",
+  "osmId": "node/1992331130",
+  "name": "Lonestar",
+  "venueType": "fast_food",
+  "descriptionFi": "Lonestar tarjoaa meksikolaishenkistä amerikkalaista makuja, laadukkaita pihvejä ja täyteläisiä burgereita Turun sydämessä.",
+  "descriptionEn": "Lonestar offers Mexican-inspired American flavors, high-quality steaks, and juicy burgers in the heart of Turku.",
+  "cuisines": [
+    "burger",
+    "american",
+    "steak_house"
+  ],
+  "address": "Kristiinankatu",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4502107,
+    "lng": 22.2632218
+  },
+  "website": "https://lonestar.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "american steakhouse restaurant interior",
+  "rating": 4.8,
+  "reviewCount": 312,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "We-Th 16:00-23:00; Fr 16:00-00:00; Sa 14:00-00:00; Su 14:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "lonestar_signature_burger",
+          "nameFi": "Lonestar Signature Burger",
+          "nameEn": "Lonestar Signature Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juustoa, karamellisoitua sipulia ja erikoiskastiketta briossisämpylässä.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, caramelized onions, and special sauce in a brioche bun.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "juicy cheeseburger with brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bbq_bacon_burger",
+          "nameFi": "BBQ Bacon Burger",
+          "nameEn": "BBQ Bacon Burger",
+          "descriptionFi": "Naudanlihapihvi, rapeaa pekonia, BBQ-kastiketta ja sipulirenkaita.",
+          "descriptionEn": "Beef patty, crispy bacon, BBQ sauce, and onion rings.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "bbq bacon cheeseburger",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "steaks",
+      "nameFi": "Pihvit",
+      "nameEn": "Steaks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_ribeye",
+          "nameFi": "Classic Ribeye",
+          "nameEn": "Classic Ribeye",
+          "descriptionFi": "Laadukas entrecôte tarjoiltuna paistetun valkosipulivoin kera.",
+          "descriptionEn": "High-quality ribeye steak served with roasted garlic butter.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled ribeye steak with garlic butter",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "texas_strip_loin",
+          "nameFi": "Texas Strip Loin",
+          "nameEn": "Texas Strip Loin",
+          "descriptionFi": "Fučia-tyylinen pihvi, maustettu texasilaisella rubilla.",
+          "descriptionEn": "Strip loin steak seasoned with a Texas-style dry rub.",
+          "priceCents": 2290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled strip loin steak",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "loaded_fries",
+          "nameFi": "Loaded Fries",
+          "nameEn": "Loaded Fries",
+          "descriptionFi": "Ranskanperunoita täytettynä juustolla, pekonilla ja kevätsipulilla.",
+          "descriptionEn": "French fries topped with cheese, bacon, and spring onions.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "loaded cheese and bacon french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "onion_rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Rapeaksi leivitettyjä sipulirenkaita.",
+          "descriptionEn": "Crispy battered onion rings.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy fried onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:51:19.108939+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

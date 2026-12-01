@@ -1,0 +1,249 @@
+{
+  "id": "osm-5281834371",
+  "slug": "bakery-cafe-puusti-tampere",
+  "osmId": "node/5281834371",
+  "name": "Bakery Café Puusti",
+  "venueType": "cafe",
+  "descriptionFi": "Bakery Café Puusti tarjoaa tuoreita leivonnaisia, laadukasta kahvia ja herkullisia lounasvaihtoehtoja Tampereen sydämessä.",
+  "descriptionEn": "Bakery Café Puusti offers fresh pastries, high-quality coffee, and delicious lunch options in the heart of Tampere.",
+  "cuisines": [
+    "coffee_shop"
+  ],
+  "address": "Yliopistonkatu 50",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4965916,
+    "lng": 23.7795494
+  },
+  "website": "https://www.cafepuusti.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior with wooden tables and coffee cups",
+  "rating": 4.3,
+  "reviewCount": 450,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 09:00-18:00; Sa 10:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "kahvi_ja_juomat",
+      "nameFi": "Kahvi ja juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_classic",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi, jossa on täyteläinen maku.",
+          "descriptionEn": "Velvety milk coffee with a rich flavor.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "americano_classic",
+          "nameFi": "Americano",
+          "nameEn": "Americano",
+          "descriptionFi": "Vahva ja aromikas musta kahvi.",
+          "descriptionEn": "Strong and aromatic black coffee.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "black americano coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "leivonnaiset",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korvapuusti_classic",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla.",
+          "descriptionEn": "Traditional Finnish cinnamon bun.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_butter",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Ham & Cheese Croissant",
+          "descriptionFi": "Rapea croissant täytetty kinkulla ja juustolla.",
+          "descriptionEn": "Flaky croissant filled with ham and cheese.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ham and cheese croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lounas",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salaatti_kasvis",
+          "nameFi": "Kasvisbowl",
+          "nameEn": "Vegetable Bowl",
+          "descriptionFi": "Tuoretta sesongnikasvista ja kvinoaa.",
+          "descriptionEn": "Fresh seasonal vegetables and quinoa.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "healthy vegetable quinoa bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "lisat",
+              "nameFi": "Lisää proteiinia",
+              "nameEn": "Add protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "kana_lisat",
+                  "nameFi": "Paistettu kana",
+                  "nameEn": "Grilled chicken",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                },
+                {
+                  "id": "tofu_lisat",
+                  "nameFi": "Paistettu tofu",
+                  "nameEn": "Fried tofu",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paivän_keitto",
+          "nameFi": "Päivän keitto",
+          "nameEn": "Soup of the Day",
+          "descriptionFi": "Tarkista päivän maku! Tarjoillaan leivän kera.",
+          "descriptionEn": "Check today's flavor! Served with bread.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy vegetable soup in bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "koko",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "normaali",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "iso",
+                  "nameFi": "Iso annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:59:59.615715+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

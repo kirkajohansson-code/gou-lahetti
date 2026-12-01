@@ -1,0 +1,202 @@
+{
+  "id": "osm-865581177",
+  "slug": "kotipizza-tampere",
+  "osmId": "node/865581177",
+  "name": "Kotipizza",
+  "venueType": "fast_food",
+  "descriptionFi": "Kotipizza Tampere Kullervonkatu - Tervetuloa nauttimaan aitoja artesaanipizzoja!",
+  "descriptionEn": "Kotipizza Tampere Kullervonkatu - Welcome to enjoy authentic artisan pizzas!",
+  "cuisines": [
+    "pizza",
+    "fast_food"
+  ],
+  "address": "Kullervonkatu 9",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5031999,
+    "lng": 23.7782968
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "italian artisan pizza restaurant interior",
+  "rating": 4.5,
+  "reviewCount": 122,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Su 10:00-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kotipizza Klassikko",
+          "nameEn": "Kotipizza Classic",
+          "descriptionFi": "Aito italialainen tomaattikastike, mozzarella, kinkku ja herkkusienet.",
+          "descriptionEn": "Authentic Italian tomato sauce, mozzarella, ham, and mushrooms.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic italian pizza with ham and mushrooms",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Pepperoni Passion",
+          "nameEn": "Pepperoni Passion",
+          "descriptionFi": "Runsaasti pepperonia, mozzarellaa ja chiliöljyä.",
+          "descriptionEn": "Plenty of pepperoni, mozzarella, and chili oil.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepperoni pizza with melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Vegetarian Deluxe",
+          "nameEn": "Vegetarian Deluxe",
+          "descriptionFi": "Värikkäitä kasviksia, oliiveja ja mozzarellaa.",
+          "descriptionEn": "Colorful vegetables, olives, and mozzarella.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "veggie pizza with olives and vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Mozzarella sticks",
+          "nameEn": "Mozzarella sticks",
+          "descriptionFi": "Rapeaksi paistetut juustotikut dippikastikkeella.",
+          "descriptionEn": "Crispy fried mozzarella sticks with dipping sauce.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fried mozzarella sticks",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ranskalaiset perunat.",
+          "descriptionEn": "Crispy french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Pepsi",
+          "nameEn": "Pepsi",
+          "descriptionFi": "0.5l kylmä Pepsi.",
+          "descriptionEn": "0.5l cold Pepsi.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepsi soda can",
+          "imageUrl": "https://images.unsplash.com/photo-1727846338501-3ffcf4d00f4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwc2klMjBzb2RhJTIwY2FufGVufDB8MHx8fDE3OTYwNzk5NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:36:46.393438+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

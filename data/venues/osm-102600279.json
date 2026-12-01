@@ -1,0 +1,232 @@
+{
+  "id": "osm-102600279",
+  "slug": "varimport-turku",
+  "osmId": "node/102600279",
+  "name": "Varimport",
+  "venueType": "electronics",
+  "descriptionFi": "Varimport Turku - Elektroniikka ja tarvikkeet",
+  "descriptionEn": "Varimport Turku - Electronics and accessories",
+  "cuisines": [
+    "Electronics"
+  ],
+  "address": "Humalistonkatu 17",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4534232,
+    "lng": 22.2555434
+  },
+  "website": "https://varimport.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "electronics store interior",
+  "rating": 4.8,
+  "reviewCount": 581,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Äänentoisto",
+      "nameEn": "Audio",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Langattomat vastamelukuulokkeet",
+          "nameEn": "Wireless Noise Cancelling Headphones",
+          "descriptionFi": "Korkealaatuiset langattomat kuulokkeet tehokkaalla vastamelutoiminnolla.",
+          "descriptionEn": "High-quality wireless headphones with effective noise cancellation.",
+          "priceCents": 18999,
+          "vatRate": 14.0,
+          "imageSearchQuery": "premium wireless noise cancelling headphones",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Bluetooth-kaiutin",
+          "nameEn": "Bluetooth Speaker",
+          "descriptionFi": "Kannettava ja kestävä kaiutin ulkokäyttöön.",
+          "descriptionEn": "Portable and durable speaker for outdoor use.",
+          "priceCents": 5990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "portable bluetooth speaker waterproof",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Tietokoneen lisävarusteet",
+      "nameEn": "Computer Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Optinen hiiri",
+          "nameEn": "Optical Mouse",
+          "descriptionFi": "Ergonominen ja tarkka langaton hiiri.",
+          "descriptionEn": "Ergonomic and precise wireless mouse.",
+          "priceCents": 2450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "modern wireless optical computer mouse",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Mekaaninen näppäimistö",
+          "nameEn": "Mechanical Keyboard",
+          "descriptionFi": "RGB-valaistu mekaaninen näppäimistö pelaajille ja toimistokäyttöön.",
+          "descriptionEn": "RGB-backlit mechanical keyboard for gaming and office use.",
+          "priceCents": 8990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "rgb mechanical gaming keyboard",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lataus ja kaapelit",
+      "nameEn": "Charging & Cables",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "USB-C Fast Charge -kaapeli",
+          "nameEn": "USB-C Fast Charge Cable",
+          "descriptionFi": "2 metrin pituinen kestävä USB-C kaapeli.",
+          "descriptionEn": "2-meter durable USB-C cable.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "braided usb c charging cable",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Pituus",
+              "nameEn": "Length",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "1 metri",
+                  "nameEn": "1 meter",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "2 metriä",
+                  "nameEn": "2 meters",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_3",
+                  "nameFi": "3 metriä",
+                  "nameEn": "3 meters",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Varavirtalähde",
+          "nameEn": "Power Bank",
+          "descriptionFi": "Kevyt ja tehokas 10 000 mAh varavirtalähde.",
+          "descriptionEn": "Lightweight and powerful 10,000 mAh power bank.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "slim portable power bank 10000mah",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:26:31.900598+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

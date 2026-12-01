@@ -1,0 +1,201 @@
+{
+  "id": "osm-1290073324",
+  "slug": "roast-rouhea-ravintola-tampere",
+  "osmId": "node/1290073324",
+  "name": "Roast Rouhea Ravintola",
+  "venueType": "restaurant",
+  "descriptionFi": "Roast Rouhea Ravintola tarjoaa rustiikkista ja täyteläistä kotiruokaa parhaista raaka-aineista.",
+  "descriptionEn": "Roast Rouhea Restaurant offers rustic and hearty comfort food made from the finest ingredients.",
+  "cuisines": [
+    "Restaurant"
+  ],
+  "address": "Tammelan puistokatu 34",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4995356,
+    "lng": 23.7793539
+  },
+  "website": "https://www.roast.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "rustic restaurant interior cozy lighting",
+  "rating": 4.8,
+  "reviewCount": 413,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Th 16:00-22:00; Fr 16:00-23:00; Sa 14:00-23:00; Su 14:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Rouhea Naudanlihapata",
+          "nameEn": "Rustic Beef Stew",
+          "descriptionFi": "Hitaasti haudutettua naudanlihaa, juureksia ja täyteläistä kastiketta.",
+          "descriptionEn": "Slow-cooked beef with root vegetables and a rich gravy.",
+          "priceCents": 1690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hearty beef stew with root vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Paistettu Lohi ja Perunamuusi",
+          "nameEn": "Pan-seared Salmon and Mashed Potatoes",
+          "descriptionFi": "Rapeapintainen lohi, kermainen perunamuusi ja voissa paistetut kasvikset.",
+          "descriptionEn": "Crispy skin salmon, creamy mashed potatoes, and butter-sauteed vegetables.",
+          "priceCents": 1850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared salmon with mashed potatoes and vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kaurapasta ja Sienimuhennos",
+          "nameEn": "Oat Pasta and Mushroom Ragout",
+          "descriptionFi": "Kasvissyöjille sopiva täyteläinen sienimuhennos ja artesaanipastaa.",
+          "descriptionEn": "Hearty mushroom ragout with artisan pasta, perfect for vegetarians.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy mushroom pasta vegetarian",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Rapeat Perunaviipaleet",
+          "nameEn": "Crispy Potato Wedges",
+          "descriptionFi": "Maustetut ja rapeaksi paistetut perunaviipaleet.",
+          "descriptionEn": "Seasoned and crispy roasted potato wedges.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy potato wedges",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Vihreäpalko-salaatti",
+          "nameEn": "Green Bean Salad",
+          "descriptionFi": "Tuoretta vihreää papua ja vinaigrette-kastiketta.",
+          "descriptionEn": "Fresh green beans with vinaigrette dressing.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "green bean salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Lämmin Marjapiirakka",
+          "nameEn": "Warm Berry Pie",
+          "descriptionFi": "Paistettu marjapiirakka ja vaniljajäätelö.",
+          "descriptionEn": "Baked berry pie served with vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "warm berry pie with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:42:38.168294+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

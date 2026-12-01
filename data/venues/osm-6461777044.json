@@ -1,0 +1,203 @@
+{
+  "id": "osm-6461777044",
+  "slug": "zafran-tampere",
+  "osmId": "node/6461777044",
+  "name": "Zafran",
+  "venueType": "restaurant",
+  "descriptionFi": "Zafran tarjoaa herkullisia lebanonilaisia makuja, raikkaita salaatteja ja meheviä burgereita Tampereen sydämessä.",
+  "descriptionEn": "Zafran offers delicious Lebanese flavors, fresh salads, and juicy burgers in the heart of Tampere.",
+  "cuisines": [
+    "lebanese",
+    "salad",
+    "burger"
+  ],
+  "address": "Sammonkatu 26",
+  "postalCode": "33540",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.496979,
+    "lng": 23.7984556
+  },
+  "website": "https://www.zafrantampere.com",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "middle eastern food platter mediterranean salad burger",
+  "rating": 4.7,
+  "reviewCount": 313,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 08:00-21:00; Fr,Sa 08:00-23:00; Su 10:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "lebanese_classics",
+      "nameFi": "Lebanonilaiset klassikot",
+      "nameEn": "Lebanese Classics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Falafel-annos",
+          "nameEn": "Falafel Plate",
+          "descriptionFi": "Rapeita falafel-palloja, hummusia, tuoretta salaattia ja pitaleipää.",
+          "descriptionEn": "Crispy falafel balls, hummus, fresh salad, and pita bread.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "falafel plate with hummus and pita",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Shish Tawook",
+          "nameEn": "Shish Tawook",
+          "descriptionFi": "Marinoituja broilerin grillivartaita, valkosipulikastiketta ja salaattia.",
+          "descriptionEn": "Marinated chicken skewers, garlic sauce, and salad.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken shish tawook skewers",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "burgers_and_salads",
+      "nameFi": "Burgerit ja salaatit",
+      "nameEn": "Burgers & Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Zafran Signature Burger",
+          "nameEn": "Zafran Signature Burger",
+          "descriptionFi": "Mehevä naudanpihvi, erikoiskastike, karamellisoitu sipuli ja salaatti.",
+          "descriptionEn": "Juicy beef patty, special sauce, caramelized onion, and lettuce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet beef burger with caramelized onions",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Tabbouleh-salaatti",
+          "nameEn": "Tabbouleh Salad",
+          "descriptionFi": "Perinteinen libanonilainen salaatti: bulgur, persilja, tomaatti ja sitruuna.",
+          "descriptionEn": "Traditional Lebanese salad: bulgur, parsley, tomato, and lemon.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh tabbouleh salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_and_extras",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Hummus",
+          "nameEn": "Hummus",
+          "descriptionFi": "Samettista kikhernehummusta.",
+          "descriptionEn": "Smooth chickpea hummus.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy hummus bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:07:13.605758+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

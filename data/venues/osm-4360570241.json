@@ -1,0 +1,240 @@
+{
+  "id": "osm-4360570241",
+  "slug": "ravintola-carotiini-tampere",
+  "osmId": "node/4360570241",
+  "name": "Ravintola Carotiini",
+  "venueType": "restaurant",
+  "descriptionFi": "Ravintola Carotiini tarjoaa alueellisia makuja parhaimmillaan.",
+  "descriptionEn": "Restaurant Carotiini offers the best regional flavors.",
+  "cuisines": [
+    "regional"
+  ],
+  "address": "Hatanpään puistokuja 11",
+  "postalCode": "33900",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.484207,
+    "lng": 23.7564277
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy restaurant interior Tampere",
+  "rating": 4.4,
+  "reviewCount": 308,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:45-13:30; Sa-Su 10:45-12:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Alueelliset pääruoat",
+      "nameEn": "Regional Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Piripolun Karjalanpiirakka-annos",
+          "nameEn": "Karelian Pastry Platter",
+          "descriptionFi": "Kolme perinteistä karjalanpiirakkaa ja munavoi.",
+          "descriptionEn": "Three traditional Karelian pastries with egg butter.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "karelian pasty egg butter",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Hatanpään Savulohi",
+          "nameEn": "Hatanpää Smoked Salmon",
+          "descriptionFi": "Paistettua lohta, uusia perunoita ja tilli-dippikastiketta.",
+          "descriptionEn": "Pan-fried salmon, new potatoes, and dill dip.",
+          "priceCents": 1850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan fried salmon new potatoes dill sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Metsän antimia -Lihapullat",
+          "nameEn": "Forest Bounty Meatballs",
+          "descriptionFi": "Sienimuhennos ja perunamuusi.",
+          "descriptionEn": "Meatballs with mushroom gravy and mashed potatoes.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "swedish meatballs mushroom gravy mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Kevyet ja salaatit",
+      "nameEn": "Light Bites & Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Pohjoisen keitto",
+          "nameEn": "Northern Soup",
+          "descriptionFi": "Kermainen sienikeitto ja paahdettu leipä.",
+          "descriptionEn": "Creamy mushroom soup and toasted bread.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy mushroom soup toast",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Paikallinen salaatti",
+          "nameEn": "Local Salad",
+          "descriptionFi": "Sesongin kasviksia ja vuohenjuustoa.",
+          "descriptionEn": "Seasonal vegetables and goat cheese.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "seasonal vegetable salad goat cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Marjapiirakka",
+          "nameEn": "Berry Pie",
+          "descriptionFi": "Lämmin marjapiirakka ja vaniljajäätelö.",
+          "descriptionEn": "Warm berry pie with vanilla ice cream.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "berry pie vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "opt_1",
+      "nameFi": "Valitse annoskoko",
+      "nameEn": "Choose portion size",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_1_1",
+          "nameFi": "Normaali",
+          "nameEn": "Regular",
+          "descriptionFi": "Standard portion",
+          "descriptionEn": "Standard portion",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "standard portion",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "opt_1_2",
+          "nameFi": "Herkuttelija",
+          "nameEn": "Hungry",
+          "descriptionFi": "Larger portion",
+          "descriptionEn": "Larger portion",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "large portion",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:54:16.571819+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

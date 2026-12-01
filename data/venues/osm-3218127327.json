@@ -1,0 +1,249 @@
+{
+  "id": "osm-3218127327",
+  "slug": "i-market-turku",
+  "osmId": "node/3218127327",
+  "name": "i-Market",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja helposti nautittavia välipaloja.",
+  "descriptionEn": "Fresh groceries and easy-to-eat snacks.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4539631,
+    "lng": 22.2711529
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern grocery store interior",
+  "rating": 4.3,
+  "reviewCount": 367,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 11:00-19:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Mejeriat ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Aitola Luomumaito 1L",
+          "nameEn": "Aitola Organic Milk 1L",
+          "descriptionFi": "Tuoretta ja luomulaatuista maitoa.",
+          "descriptionEn": "Fresh and organic quality milk.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "organic milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Maisteri Jugurtti Mansikka 200g",
+          "nameEn": "Maisteri Strawberry Yogurt 200g",
+          "descriptionFi": "Herkullinen mansikkajugurtti.",
+          "descriptionEn": "Delicious strawberry yogurt.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "strawberry yogurt cup",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_and_snacks",
+      "nameFi": "Leipomotuotteet ja välipalat",
+      "nameEn": "Bakery & Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Ruisleipä Viipaleet",
+          "nameEn": "Rye Bread Slices",
+          "descriptionFi": "Perinteistä suomalaista ruisleipää.",
+          "descriptionEn": "Traditional Finnish rye bread.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "rye bread slices",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Pulla - Perinteinen",
+          "nameEn": "Pulla - Traditional",
+          "descriptionFi": "Pehmeä ja makea korvapuusti.",
+          "descriptionEn": "Soft and sweet cardamom bun.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cardamom bun",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_single",
+                  "nameFi": "Yksittäinen",
+                  "nameEn": "Single",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_double",
+                  "nameFi": "Tupla-annos",
+                  "nameEn": "Double portion",
+                  "priceDeltaCents": 1500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fresh_produce",
+      "nameFi": "Tuoretuotteet",
+      "nameEn": "Fresh Produce",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Banaani (kpl)",
+          "nameEn": "Banana (pc)",
+          "descriptionFi": "Makea ja energinen välipala.",
+          "descriptionEn": "Sweet and energetic snack.",
+          "priceCents": 1200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh banana",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Kurkku",
+          "nameEn": "Cucumber",
+          "descriptionFi": "Rapea ja raikas kurkku.",
+          "descriptionEn": "Crunchy and fresh cucumber.",
+          "priceCents": 1850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh cucumber",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_prep",
+              "nameFi": "Valmis pakkaus",
+              "nameEn": "Preparation",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_whole",
+                  "nameFi": "Kokonainen",
+                  "nameEn": "Whole",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_sliced",
+                  "nameFi": "Viipaloitu",
+                  "nameEn": "Sliced",
+                  "priceDeltaCents": 800,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:10:14.804671+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

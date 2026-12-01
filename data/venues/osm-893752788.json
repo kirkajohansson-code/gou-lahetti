@@ -1,0 +1,256 @@
+{
+  "id": "osm-893752788",
+  "slug": "hakasen-leipomo-tampere",
+  "osmId": "node/893752788",
+  "name": "Hakasen leipomo",
+  "venueType": "cafe",
+  "descriptionFi": "Hakasen Leipomo tarjoaa tuoreita leivonnaisia, herkullisia lounasannoksia ja laadukkaita kahveja Tampereen sydämessä.",
+  "descriptionEn": "Hakasen Leipomo offers fresh pastries, delicious lunch options, and high-quality coffees in the heart of Tampere.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Itsenäisyydenkatu 8",
+  "postalCode": "33500",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4988036,
+    "lng": 23.7809809
+  },
+  "website": "https://www.hakasenleipomo.fi/kahvilat-ja-myymalat/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy finnish cafe interior",
+  "rating": 4.4,
+  "reviewCount": 637,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-17:00; Sa 09:00-14:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pastries_drinks",
+      "nameFi": "Leivonnaiset & Juomat",
+      "nameEn": "Pastries & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen korvapuusti runsaalla kanelilla.",
+          "descriptionEn": "A traditional Finnish cinnamon bun with plenty of cinnamon.",
+          "priceCents": 380,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Pehmeä ja kermainen maitokahvi.",
+          "descriptionEn": "A smooth and creamy milk coffee.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1506372023823-741c83b836fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcHVjY2lubyUyMGxhdHRlJTIwY29mZmVlJTIwY3VwfGVufDB8MHx8fDE3OTYwOTQxMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Päivän keitto ja leipä",
+          "nameEn": "Soup of the day & Bread",
+          "descriptionFi": "Tuoretta päivän keittoa ja rapeaa hapanjuurileipää.",
+          "descriptionEn": "Fresh soup of the day served with crispy sourdough bread.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy vegetable soup with bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Kalonen ja perunamuusi",
+          "nameEn": "Salmon and Mashed Potatoes",
+          "descriptionFi": "Paistettua lohta, pehmeää perunamuusia ja tilliä.",
+          "descriptionEn": "Pan-seared salmon, creamy mashed potatoes, and dill.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared salmon with mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sandwiches",
+      "nameFi": "Sandwichit",
+      "nameEn": "Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Kinkku-juustoleipä",
+          "nameEn": "Ham & Cheese Sandwich",
+          "descriptionFi": "Paahdettu patonki kinkulla ja emmental-juustolla.",
+          "descriptionEn": "Toasted baguette with ham and Emmental cheese.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ham and cheese baguette sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_001",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Choose sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_001_1",
+                  "nameFi": "Sinappi",
+                  "nameEn": "Mustard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_001_2",
+                  "nameFi": "Majoneesi",
+                  "nameEn": "Mayonnaise",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_001_3",
+                  "nameFi": "Chili-majoneesi",
+                  "nameEn": "Chili Mayo",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Kasviswrap",
+          "nameEn": "Vegetable Wrap",
+          "descriptionFi": "Tuoretta salaattia, avokadoa ja halloumi-juustoa.",
+          "descriptionEn": "Fresh salad, avocado, and halloumi cheese.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "halloumi vegetable wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_002",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_002_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_002_2",
+                  "nameFi": "Iso annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:39:08.917404+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

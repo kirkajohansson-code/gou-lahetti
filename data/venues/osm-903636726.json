@@ -1,0 +1,216 @@
+{
+  "id": "osm-903636726",
+  "slug": "kotipizza-tampere-3",
+  "osmId": "node/903636726",
+  "name": "Kotipizza",
+  "venueType": "fast_food",
+  "descriptionFi": "Kotipizza - Kotimainen suosikki",
+  "descriptionEn": "Kotipizza - The Finnish favorite",
+  "cuisines": [
+    "pizza"
+  ],
+  "address": "Mustanlahdenkatu 20",
+  "postalCode": "33210",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4993819,
+    "lng": 23.7486049
+  },
+  "website": "https://www.kotipizza.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kotipizza restaurant interior",
+  "rating": 4.6,
+  "reviewCount": 500,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "p1",
+          "nameFi": "Kotipizza Klassikko",
+          "nameEn": "Kotipizza Classic",
+          "descriptionFi": "Perinteinen kinkku-, juusto- ja ananaspizza.",
+          "descriptionEn": "Traditional ham, cheese, and pineapple pizza.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic ham and pineapple pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "p2",
+          "nameFi": "Pepperoni Deluxe",
+          "nameEn": "Pepperoni Deluxe",
+          "descriptionFi": "Runsas pepperoni ja extra juusto.",
+          "descriptionEn": "Loaded pepperoni and extra cheese.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepperoni pizza with melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "p3",
+          "nameFi": "Vegetarian Garden",
+          "nameEn": "Vegetarian Garden",
+          "descriptionFi": "Tuoreita kasviksia ja fetaa.",
+          "descriptionEn": "Fresh vegetables and feta cheese.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "veggie pizza with feta",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "s1",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ranskalaiset perunat.",
+          "descriptionEn": "Crispy french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "s2",
+          "nameFi": "Kanapalat",
+          "nameEn": "Chicken Bites",
+          "descriptionFi": "Maustetut kanapalat kastikkeella.",
+          "descriptionEn": "Seasoned chicken bites with sauce.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fried chicken bites",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "d1",
+          "nameFi": "Pepsi",
+          "nameEn": "Pepsi",
+          "descriptionFi": "0,5 l kylmä Pepsi.",
+          "descriptionEn": "0.5 l cold Pepsi.",
+          "priceCents": 290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepsi can",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "d2",
+          "nameFi": "Klassinen Coca-Cola",
+          "nameEn": "Classic Coca-Cola",
+          "descriptionFi": "0,5 l kylmä Coca-Cola.",
+          "descriptionEn": "0.5 l cold Coca-Cola.",
+          "priceCents": 290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "coca cola bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1690988109029-aa2377d08b12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29jYSUyMGNvbGElMjBib3R0bGV8ZW58MHwwfHx8MTc5NjA4MzMwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:39:43.089782+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

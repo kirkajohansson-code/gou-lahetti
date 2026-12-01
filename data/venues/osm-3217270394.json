@@ -1,0 +1,201 @@
+{
+  "id": "osm-3217270394",
+  "slug": "boneless-turku",
+  "osmId": "node/3217270394",
+  "name": "Boneless",
+  "venueType": "fast_food",
+  "descriptionFi": "Boneless tarjoaa mehevät ja laadukkaat burgerit Turun sydämessä.",
+  "descriptionEn": "Boneless offers juicy and high-quality burgers in the heart of Turku.",
+  "cuisines": [
+    "burger"
+  ],
+  "address": "Maariankatu 1",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4542153,
+    "lng": 22.2671661
+  },
+  "website": "https://boneless.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1651993841930-946a700c1524?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8anVpY3klMjBiZWVmJTIwYnVyZ2VyJTIwd2l0aCUyMG1lbHRpbmclMjBjaGVlc2UlMjBvbiUyMGRhcmslMjBiYWNrZ3JvdW5kfGVufDB8MHx8fDE3OTYwODcxNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "juicy beef burger with melting cheese on dark background",
+  "rating": 4.9,
+  "reviewCount": 478,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa 12:00-22:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_boneless_burger",
+          "nameFi": "Boneless Classic",
+          "nameEn": "Boneless Classic",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juusto, suolakurkku, sipuli ja erikoiskastike.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, pickles, onion, and special sauce.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger with pickles and onion",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNoZWVzZWJ1cmdlciUyMHdpdGglMjBwaWNrbGVzJTIwYW5kJTIwb25pb258ZW58MHwwfHx8MTc5NjA3OTk1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bbq_bacon_burger",
+          "nameFi": "BBQ Bacon Burger",
+          "nameEn": "BBQ Bacon Burger",
+          "descriptionFi": "Naudanlihapihvi, rapea pekoni, BBQ-kastike, sipuli ja cheddar.",
+          "descriptionEn": "Beef patty, crispy bacon, BBQ sauce, onion, and cheddar.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "bbq bacon cheeseburger",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spicy_chicken_burger",
+          "nameFi": "Spicy Chicken",
+          "nameEn": "Spicy Chicken",
+          "descriptionFi": "Mausteinen kanarilli, majoneesi, salaatti ja jalapeno.",
+          "descriptionEn": "Spicy grilled chicken, mayo, lettuce, and jalapeno.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "spicy chicken burger with jalapenos",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries in a basket",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXMlMjBpbiUyMGElMjBiYXNrZXR8ZW58MHwwfHx8MTc5NjA3OTk2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "onion_rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Leivitetyt ja rapeat sipulirenkaat.",
+          "descriptionEn": "Breaded and crispy onion rings.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy golden onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cola",
+          "nameFi": "Cola",
+          "nameEn": "Cola",
+          "descriptionFi": "0,5l kylmä Cola.",
+          "descriptionEn": "0.5l cold Cola.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of cola with ice",
+          "imageUrl": "https://images.unsplash.com/photo-1517959105821-eaf2591984ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjBvZiUyMGNvbGElMjB3aXRoJTIwaWNlfGVufDB8MHx8fDE3OTYwNzk5NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:08:35.267947+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

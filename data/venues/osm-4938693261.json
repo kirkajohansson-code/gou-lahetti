@@ -1,0 +1,249 @@
+{
+  "id": "osm-4938693261",
+  "slug": "lidl-tampere-3",
+  "osmId": "node/4938693261",
+  "name": "Lidl",
+  "venueType": "grocery",
+  "descriptionFi": "Lidl Tampere Finlaysoninkatu - Tuoreita päivittäistavaroita ja ruokakauppatuotteita kotiovellesi.",
+  "descriptionEn": "Lidl Tampere Finlaysoninkatu - Fresh groceries and daily essentials delivered to your door.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Finlaysoninkatu 7",
+  "postalCode": "33210",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5021464,
+    "lng": 23.75837
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "lidl supermarket storefront",
+  "rating": 4.7,
+  "reviewCount": 394,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 08:00-21:00; Su 11:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Meijerituotteet ja aamiainen",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Valio Es злат Kulta Maito 1L",
+          "nameEn": "Valio Es злат Kulta Milk 1L",
+          "descriptionFi": "Täysmaito, täyteläinen ja raikas.",
+          "descriptionEn": "Whole milk, rich and fresh.",
+          "priceCents": 159,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh whole milk bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Sallinen Voita 200g",
+          "nameEn": "Sallinen Butter 200g",
+          "descriptionFi": "Aitoa ja pehmeää voita leivän päälle.",
+          "descriptionEn": "Authentic and soft butter for your bread.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "butter block on table",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_and_bread",
+      "nameFi": "Leipä ja leivonnaiset",
+      "nameEn": "Bakery & Bread",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Ruisleipä Viipaleet",
+          "nameEn": "Rye Bread Slices",
+          "descriptionFi": "Perinteistä suomalaista ruisleipää.",
+          "descriptionEn": "Traditional Finnish rye bread.",
+          "priceCents": 289,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish rye bread slices",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Croissant-leivonnainen",
+          "nameEn": "Croissant Pastry",
+          "descriptionFi": "Lehtevä ja voinen croissant.",
+          "descriptionEn": "Flaky and buttery croissant.",
+          "priceCents": 129,
+          "vatRate": 14.0,
+          "imageSearchQuery": "golden croissant pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_single",
+                  "nameFi": "Yksittäinen",
+                  "nameEn": "Single",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_triple",
+                  "nameFi": "3 kpl pakkaus",
+                  "nameEn": "Pack of 3",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fresh_produce",
+      "nameFi": "Hedelmät ja vihannekset",
+      "nameEn": "Fruits & Vegetables",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Banaani (kpl)",
+          "nameEn": "Banana (pcs)",
+          "descriptionFi": "Makea ja energinen välipala.",
+          "descriptionEn": "Sweet and energetic snack.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh yellow bananas",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Kurkku",
+          "nameEn": "Cucumber",
+          "descriptionFi": "Rapea ja raikas kurkku.",
+          "descriptionEn": "Crunchy and fresh cucumber.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh green cucumber",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_type",
+              "nameFi": "Tyyppi",
+              "nameEn": "Type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_standard",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_organic",
+                  "nameFi": "Luomu",
+                  "nameEn": "Organic",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:59:26.256618+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

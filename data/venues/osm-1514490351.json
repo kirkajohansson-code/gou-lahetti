@@ -1,0 +1,249 @@
+{
+  "id": "osm-1514490351",
+  "slug": "k-market-vapriikki-tampere",
+  "osmId": "node/1514490351",
+  "name": "K-Market Vapriikki",
+  "venueType": "grocery",
+  "descriptionFi": "K-Market Vapriikki - Tuoreita päivittäistavaroita ja herkkuja.",
+  "descriptionEn": "K-Market Vapriikki - Fresh groceries and delicious treats.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Verstaankatu 1",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5039843,
+    "lng": 23.7618019
+  },
+  "website": "https://www.k-ruoka.fi/kauppa/k-market-vapriikki",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "k grocery store storefront",
+  "rating": 4.5,
+  "reviewCount": 222,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-22:00; Sa 09:00-22:00; Su 10:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Meijerituotteet ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Valio Saimaa Juustotarjotin",
+          "nameEn": "Valio Saimaa Cheese Platter",
+          "descriptionFi": "Herkullinen valikoima suomalaisia juustoja.",
+          "descriptionEn": "A delicious selection of Finnish cheeses.",
+          "priceCents": 649,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cheese platter",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Aamupalan jogurttipakkaus",
+          "nameEn": "Breakfast Yogurt Pack",
+          "descriptionFi": "Marjainen ja raikas jogurtti.",
+          "descriptionEn": "Berry-flavored and refreshing yogurt.",
+          "priceCents": 329,
+          "vatRate": 14.0,
+          "imageSearchQuery": "berry yogurt bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_and_snacks",
+      "nameFi": "Leipomo ja herkut",
+      "nameEn": "Bakery & Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Tuore Korvapuusti",
+          "nameEn": "Fresh Cinnamon Bun",
+          "descriptionFi": "Pehmeä ja mausteinen suomalainen klassikko.",
+          "descriptionEn": "Soft and spicy Finnish classic.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1633785587635-a5c1df91fa90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMGNpbm5hbW9uJTIwYnVufGVufDB8MHx8fDE3OTYwODMyMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Ruisleipäviipaleet",
+          "nameEn": "Rye Bread Slices",
+          "descriptionFi": "Perinteistä suomalaista tummaa ruisleipää.",
+          "descriptionEn": "Traditional Finnish dark rye bread.",
+          "priceCents": 389,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish rye bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Pakkauskoko",
+              "nameEn": "Package Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "Pieni pakkaus",
+                  "nameEn": "Small pack",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Iso pakkaus",
+                  "nameEn": "Large pack",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ready_to_eat",
+      "nameFi": "Valmisruoat",
+      "nameEn": "Ready to Eat",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Lohisalaatti",
+          "nameEn": "Salmon Salad",
+          "descriptionFi": "Tuoretta lohta ja sesongin kasviksia.",
+          "descriptionEn": "Fresh salmon and seasonal vegetables.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Kana-riisiboksi",
+          "nameEn": "Chicken & Rice Box",
+          "descriptionFi": "Nopea ja täyttävä lounas.",
+          "descriptionEn": "A quick and filling lunch.",
+          "priceCents": 749,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken and rice meal prep",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_sauce",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Choose sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_curry",
+                  "nameFi": "Curry",
+                  "nameEn": "Curry",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_garlic",
+                  "nameFi": "Valkosipuli",
+                  "nameEn": "Garlic",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:43:28.348547+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

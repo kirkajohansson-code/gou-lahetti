@@ -1,0 +1,250 @@
+{
+  "id": "osm-3140963607",
+  "slug": "e-ekblom-turku",
+  "osmId": "node/3140963607",
+  "name": "E.Ekblom",
+  "venueType": "restaurant",
+  "descriptionFi": "E.Ekblom tarjoaa laadukkaita, kotimaisia makuja Turun sydämessä.",
+  "descriptionEn": "E.Ekblom offers high-quality, local flavors in the heart of Turku.",
+  "cuisines": [
+    "Suomalainen",
+    "Finnish"
+  ],
+  "address": "Kauppiaskatu 1",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4497464,
+    "lng": 22.2716178
+  },
+  "website": "https://eekblom.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern finnish restaurant interior cozy lighting",
+  "rating": 4.9,
+  "reviewCount": 289,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Th 17:00-23:00; Fr 16:00-23:00; Sa 14:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistettu lohi ja perunamuusi",
+          "nameEn": "Pan-seared Salmon and Mashed Potatoes",
+          "descriptionFi": "Mehevä lohifilee, kermainen perunamuusi ja voissa paistetut kasvikset.",
+          "descriptionEn": "Juicy salmon fillet, creamy mashed potatoes, and butter-sauteed vegetables.",
+          "priceCents": 2290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pan seared salmon with mashed potatoes and vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Lohikeitto",
+          "nameEn": "Finnish Salmon Soup",
+          "descriptionFi": "Perinteinen kermainen lohikeitto tuoreilla yrteillä.",
+          "descriptionEn": "Traditional creamy salmon soup with fresh herbs.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy finnish salmon soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Jauhelihapihvi ja paistetut perunat",
+          "nameEn": "Beef Patty and Fried Potatoes",
+          "descriptionFi": "Kotimainen naudan jauhelihapihvi, paistetut perunat ja maustekurkku.",
+          "descriptionEn": "Local beef patty, fried potatoes, and pickled cucumber.",
+          "priceCents": 1690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef patty with fried potatoes and pickles",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_2",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Caesar-salaatti kanalla",
+          "nameEn": "Chicken Caesar Salad",
+          "descriptionFi": "Rapeaa romaines-salaattia, grillattua kanaa, parmesaania ja krutonkeja.",
+          "descriptionEn": "Crispy romaine lettuce, grilled chicken, parmesan, and croutons.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Sesonkisalaatti",
+          "nameEn": "Seasonal Salad",
+          "descriptionFi": "Tuoreita sesongin kasviksia ja kevyttä vinaigrette-kastiketta.",
+          "descriptionEn": "Fresh seasonal vegetables with a light vinaigrette dressing.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh seasonal garden salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse proteiini",
+              "nameEn": "Choose protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Kana",
+                  "nameEn": "Chicken",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Halloumi",
+                  "nameEn": "Halloumi",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "category_3",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Leipäjuusto ja laklakastike",
+          "nameEn": "Leipäjuusto with Cloudberry Sauce",
+          "descriptionFi": "Paistettu leipäjuusto ja aito pohjoinen lakkakastike.",
+          "descriptionEn": "Baked squeaky cheese with authentic northern cloudberry sauce.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish leipäjuusto with cloudberry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Isompi annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 390,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:56:39.965497+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

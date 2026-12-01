@@ -1,0 +1,231 @@
+{
+  "id": "osm-9151174962",
+  "slug": "gina-tricot-tampere",
+  "osmId": "node/9151174962",
+  "name": "Gina Tricot",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikkäitä asusteita ja vaatteita suoraan kotiisi.",
+  "descriptionEn": "Stylish accessories and clothing delivered straight to your door.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Tampere keskusta",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4924793,
+    "lng": 23.7673223
+  },
+  "website": "https://www.ginatricot.com/fi/start",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fashion boutique clothing display",
+  "rating": 4.9,
+  "reviewCount": 203,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00, Sa 10:00-18:00, Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "clothing_essentials",
+      "nameFi": "Vaateperus",
+      "nameEn": "Clothing Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Basic Cotton T-Shirt",
+          "nameEn": "Basic Cotton T-Shirt",
+          "descriptionFi": "Pehmeä ja laadukas puuvillapaita eri väreissä.",
+          "descriptionEn": "Soft and high-quality cotton t-shirt available in various colors.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist white cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "High Waist Jeans",
+          "nameEn": "High Waist Jeans",
+          "descriptionFi": "Tyylikkäät korkeavyötäröiset farkut, jotka istuvat täydellisesti.",
+          "descriptionEn": "Stylish high-waisted jeans that fit perfectly.",
+          "priceCents": 5990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blue high waist denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Oversized Knit Sweater",
+          "nameEn": "Oversized Knit Sweater",
+          "descriptionFi": "Mukava ja lämmin neulesesonkiin.",
+          "descriptionEn": "Comfortable and warm knit sweater for the season.",
+          "priceCents": 4490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beige oversized knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Leather Crossbody Bag",
+          "nameEn": "Leather Crossbody Bag",
+          "descriptionFi": "Tyylikäs nahkainen olkalaukku asun täydentäjäksi.",
+          "descriptionEn": "Stylish leather crossbody bag to complete your outfit.",
+          "priceCents": 7990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "black leather crossbody bag",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Gold Hoop Earrings",
+          "nameEn": "Gold Hoop Earrings",
+          "descriptionFi": "Klassiset kultaiset korvakorut.",
+          "descriptionEn": "Classic gold hoop earrings.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gold hoop earrings jewelry",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Silk Scarf",
+          "nameEn": "Silk Scarf",
+          "descriptionFi": "Elegantein silkkihuivi eri kuvioissa.",
+          "descriptionEn": "Elegant silk scarf in various patterns.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "colorful silk scarf pattern",
+          "imageUrl": "https://images.unsplash.com/photo-1768744326593-50f2c9ad0d53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29sb3JmdWwlMjBzaWxrJTIwc2NhcmYlMjBwYXR0ZXJufGVufDB8MHx8fDE3OTYwODMyNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisävalinnat",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "addon_001",
+          "nameFi": "Valitse väri",
+          "nameEn": "Select Color",
+          "descriptionFi": "Valitse haluamasi väri tuotteelle.",
+          "descriptionEn": "Choose your preferred color for the item.",
+          "priceCents": 100,
+          "vatRate": 14.0,
+          "imageSearchQuery": "color palette swatch",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "addon_002",
+          "nameFi": "Lahjapakkaus",
+          "nameEn": "Gift Wrapping",
+          "descriptionFi": "Tyylikäs lahjapakkaus ja kortti.",
+          "descriptionEn": "Stylish gift wrapping and a card.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "elegant gift box wrapping",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:24:09.562943+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

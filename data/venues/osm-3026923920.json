@@ -1,0 +1,240 @@
+{
+  "id": "osm-3026923920",
+  "slug": "taco-nito-turku",
+  "osmId": "node/3026923920",
+  "name": "Taco Nito",
+  "venueType": "restaurant",
+  "descriptionFi": "Tervetuloa Taco Nitolle! Tarjoamme aitoja meksikolaisia makuja Turun sydämessä.",
+  "descriptionEn": "Welcome to Taco Nito! We serve authentic Mexican flavors in the heart of Turku.",
+  "cuisines": [
+    "mexican"
+  ],
+  "address": "Aurakatu 3",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4501742,
+    "lng": 22.2677618
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "mexican street food tacos and nachos",
+  "rating": 4.8,
+  "reviewCount": 568,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-20:00; Fr 11:00-21:00; Sa 12:00-21:00; Su off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "tacos",
+      "nameFi": "Tacot",
+      "nameEn": "Tacos",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "taco_beef_classic",
+          "nameFi": "Classic Beef Taco",
+          "nameEn": "Classic Beef Taco",
+          "descriptionFi": "Maustettua naudanlihaa, tuoretta salsaa, juustoa ja kermaviiliä.",
+          "descriptionEn": "Seasoned beef, fresh salsa, cheese, and sour cream.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef taco with salsa and cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "taco_chicken_lime",
+          "nameFi": "Lime Chicken Taco",
+          "nameEn": "Lime Chicken Taco",
+          "descriptionFi": "Limonipitoista kanaa, avokadoa ja korianteria.",
+          "descriptionEn": "Lime-marinated chicken, avocado, and cilantro.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "lime chicken taco avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "taco_veggie_sweetpotato",
+          "nameFi": "Bataattitaco",
+          "nameEn": "Sweet Potato Taco",
+          "descriptionFi": "Paahdettua bataattia, mustapapuja ja fetaa.",
+          "descriptionEn": "Roasted sweet potato, black beans, and feta cheese.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sweet potato vegetarian taco",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "nachos",
+      "nameFi": "Nachot",
+      "nameEn": "Nachos",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "nachos_supreme",
+          "nameFi": "Nachos Supreme",
+          "nameEn": "Nachos Supreme",
+          "descriptionFi": "Rapeita nachoja, juustokastiketta, salsaa, jalapenoja ja guacamolea.",
+          "descriptionEn": "Crispy nachos, cheese sauce, salsa, jalapeños, and guacamole.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "loaded nachos supreme",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "nachos_cheese",
+          "nameFi": "Juustonachot",
+          "nameEn": "Cheese Nachos",
+          "descriptionFi": "Rapeita nachoja runsaalla juustokastikkeella.",
+          "descriptionEn": "Crispy nachos with plenty of cheese sauce.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cheese nachos",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_guacamole",
+          "nameFi": "Guacamole",
+          "nameEn": "Guacamole",
+          "descriptionFi": "Tuoretta avokadotäytettä.",
+          "descriptionEn": "Fresh avocado dip.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh guacamole bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier_taco_protein",
+      "nameFi": "Valitse proteiini",
+      "nameEn": "Choose protein",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mod_beef",
+          "nameFi": "Naudanliha",
+          "nameEn": "Beef",
+          "descriptionFi": "Perusvalinta",
+          "descriptionEn": "Standard choice",
+          "priceCents": 1400,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cooked ground beef",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mod_extra_cheese",
+          "nameFi": "Lisää juustoa",
+          "nameEn": "Extra cheese",
+          "descriptionFi": "Lisää sulatettua juustoa",
+          "descriptionEn": "Add melted cheese",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "melted cheddar cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:56:07.452586+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

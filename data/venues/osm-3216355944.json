@@ -1,0 +1,116 @@
+{
+  "id": "osm-3216355944",
+  "slug": "mikaelin-kukka-turku",
+  "osmId": "node/3216355944",
+  "name": "Mikaelin kukka",
+  "venueType": "flowers",
+  "descriptionFi": "Kaunis ja tunnelmallinen kukkakauppa Turun sydämessä. Tarjoamme tuoreita sesongin kukkia, upeita sidontakimpun ja lahjakortteja.",
+  "descriptionEn": "A beautiful and atmospheric flower shop in the heart of Turku. We offer fresh seasonal flowers, stunning bouquets, and gift cards.",
+  "cuisines": [
+    "flowers"
+  ],
+  "address": "Puutarhakatu 28",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4480558,
+    "lng": 22.2484201
+  },
+  "website": "https://www.mikaelinkukka.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "beautiful flower shop interior",
+  "rating": 4.8,
+  "reviewCount": 385,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Su 10:30-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquets",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Flower Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    },
+    {
+      "id": "potted-plants",
+      "nameFi": "Huonekasvit & Lahjat",
+      "nameEn": "Potted Plants & Gifts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    },
+    {
+      "id": "add-ons",
+      "nameFi": "Lisäpalvelut",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    },
+    {
+      "id": "seasonal",
+      "nameFi": "Sesongin kukat",
+      "nameEn": "Seasonal Flowers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:04:48.544935+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

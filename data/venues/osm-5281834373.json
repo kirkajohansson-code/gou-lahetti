@@ -1,0 +1,216 @@
+{
+  "id": "osm-5281834373",
+  "slug": "dabbal-tampere",
+  "osmId": "node/5281834373",
+  "name": "Dabbal",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitojen lapin makujen juhlaa Tampereen sydämessä. Dabbal tarjoaa pohjoista lämpöä ja laadukkaita raaka-aineita.",
+  "descriptionEn": "Authentic flavors of Lapland in the heart of Tampere. Dabbal offers northern warmth and high-quality ingredients.",
+  "cuisines": [
+    "laplandish"
+  ],
+  "address": "Yliopistonkatu 44",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4977867,
+    "lng": 23.7794314
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "lapland food aesthetic reindeer meat",
+  "rating": 4.4,
+  "reviewCount": 509,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "reindeer_stew",
+          "nameFi": "Poronkäristys perinteisellä muusilla",
+          "nameEn": "Reindeer Stew with Traditional Mashed Potatoes",
+          "descriptionFi": "Haudutettua poronlihaa, paistettua sipulia ja kermaperunaa.",
+          "descriptionEn": "Slow-cooked reindeer meat with sautéed onions and creamy mashed potatoes.",
+          "priceCents": 2290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "lapland reindeer stew mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1707616954324-99c89a78a20d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGFwbGFuZCUyMHJlaW5kZWVyJTIwc3RldyUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDB8MHx8fDE3OTYwOTc2MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salmon_soup",
+          "nameFi": "Lohikeitto pohjoisella twistillä",
+          "nameEn": "Salmon Soup with a Northern Twist",
+          "descriptionFi": "Samettista lohikeittoa, tilliä ja paahdettua sipulia.",
+          "descriptionEn": "Creamy salmon soup with dill and roasted onions.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy salmon soup dill",
+          "imageUrl": "https://images.unsplash.com/photo-1616501268013-9a0ed08d2cbb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3JlYW15JTIwc2FsbW9uJTIwc291cCUyMGRpbGx8ZW58MHwwfHx8MTc5NjA5NzYzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "arctic_platter",
+          "nameFi": "Arktinen lammastäyte",
+          "nameEn": "Arctic Lamb Platter",
+          "descriptionFi": "Paistettua lammasta, juureksia ja puolukkasose.",
+          "descriptionEn": "Roasted lamb with seasonal root vegetables and lingonberry jam.",
+          "priceCents": 2690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "roasted lamb vegetables lingonberry",
+          "imageUrl": "https://images.unsplash.com/photo-1635897411141-7bd2b9c6ab16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cm9hc3RlZCUyMGxhbWIlMjB2ZWdldGFibGVzJTIwbGluZ29uYmVycnl8ZW58MHwwfHx8MTc5NjA5NzYzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_and_extras",
+      "nameFi": "Lisätäytteet",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_lingonberry",
+          "nameFi": "Lisää puolukkasose",
+          "nameEn": "Extra Lingonberry Jam",
+          "descriptionFi": "Lisää aitoa pohjoista puolukkaa.",
+          "descriptionEn": "Extra authentic northern lingonberry jam.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "lingonberry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1632848129232-f816b590e5e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGluZ29uYmVycnklMjBqYW18ZW58MHwwfHx8MTc5NjA5NzYzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "extra_butter",
+          "nameFi": "Paistettu voitiikari",
+          "nameEn": "Roasted Garlic Butter",
+          "descriptionFi": "Täyteläinen valkosipulivoi lisukkeeksi.",
+          "descriptionEn": "Rich garlic butter as a side.",
+          "priceCents": 250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "garlic butter",
+          "imageUrl": "https://images.unsplash.com/photo-1589985269102-ff38adf6f00d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2FybGljJTIwYnV0dGVyfGVufDB8MHx8fDE3OTYwOTc2Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cloudberry_pudding",
+          "nameFi": "Lakkapudding",
+          "nameEn": "Cloudberry Pudding",
+          "descriptionFi": "Klassinen pohjoinen jälkiruoka vaniljalla.",
+          "descriptionEn": "Classic northern dessert served with vanilla cream.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cloudberry dessert pudding",
+          "imageUrl": "https://images.unsplash.com/photo-1452968011964-24f8831c43c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xvdWRiZXJyeSUyMGRlc3NlcnQlMjBwdWRkaW5nfGVufDB8MHx8fDE3OTYwOTc2Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "berry_tart",
+          "nameFi": "Marjatorttu",
+          "nameEn": "Wild Berry Tart",
+          "descriptionFi": "Tuoreita metsämarjoja ja rapea pohja.",
+          "descriptionEn": "Fresh wild berries on a crispy pastry base.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "wild berry tart",
+          "imageUrl": "https://images.unsplash.com/photo-1646321155195-44f0a4f91d1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8d2lsZCUyMGJlcnJ5JTIwdGFydHxlbnwwfDB8fHwxNzk2MDk3NjM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:00:38.982767+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

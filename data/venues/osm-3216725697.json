@@ -1,0 +1,249 @@
+{
+  "id": "osm-3216725697",
+  "slug": "rvb-wellness-beauty-turku",
+  "osmId": "node/3216725697",
+  "name": "RVB Wellness&beauty",
+  "venueType": "beauty",
+  "descriptionFi": "RVB Wellness&beauty tarjoaa ylellisiä kauneudenhoitopalveluita ja rentouttavia hyvinvointikokemuksia Turun sydämessä.",
+  "descriptionEn": "RVB Wellness&beauty offers luxurious beauty treatments and relaxing wellness experiences in the heart of Turku.",
+  "cuisines": [
+    "Beauty & Wellness"
+  ],
+  "address": "Humalistonkatu 13",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.452714,
+    "lng": 22.256467
+  },
+  "website": "https://www.rvbturku.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "luxury spa wellness beauty salon interior",
+  "rating": 4.7,
+  "reviewCount": 568,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "face_treatments",
+      "nameFi": "Kasvohoito",
+      "nameEn": "Facial Treatments",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "facial_hydra_glow",
+          "nameFi": "HydraGlow-kasvohoito",
+          "nameEn": "HydraGlow Facial",
+          "descriptionFi": "Syväpuhdistava ja kosteuttava hoito, joka antaa kasvoille välittömän hehkun.",
+          "descriptionEn": "Deep cleansing and hydrating treatment that gives your skin an instant glow.",
+          "priceCents": 6900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "luxury facial skin care treatment",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "anti_aging_premium",
+          "nameFi": "Premium Anti-Aging -hoito",
+          "nameEn": "Premium Anti-Aging Treatment",
+          "descriptionFi": "Ikääntymisen merkkejä ehkäisevä luksushoito korkeatehoisilla aktiiviaineilla.",
+          "descriptionEn": "Luxury anti-aging treatment with high-performance active ingredients.",
+          "priceCents": 8900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "anti aging facial skin care",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "body_treatments",
+      "nameFi": "Vartalohoidot",
+      "nameEn": "Body Treatments",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "relaxing_massage",
+          "nameFi": "Rentouttava aromaterapiak massage",
+          "nameEn": "Relaxing Aromatherapy Massage",
+          "descriptionFi": "Löydä sisäinen rauha hieronnalla, joka yhdistää eteeriset öljyt ja pehmeät otteet.",
+          "descriptionEn": "Find your inner peace with a massage combining essential oils and gentle strokes.",
+          "priceCents": 5500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "aromatherapy body massage",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "body_scrub_glow",
+          "nameFi": "Kuoriva vartalokuorinta",
+          "nameEn": "Exfoliating Body Scrub",
+          "descriptionFi": "Kuoriva ja ravitseva hoito, joka jättää ihon silkkisen pehmeäksi.",
+          "descriptionEn": "Exfoliating and nourishing treatment that leaves your skin silky smooth.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "body scrub spa treatment",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisäpalvelut",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "massage_oil_upgrade",
+          "nameFi": "Erikoisöljy-lisä",
+          "nameEn": "Special Oil Upgrade",
+          "descriptionFi": "Valitse luksusöljy hierontasi tehostamiseksi.",
+          "descriptionEn": "Choose a luxury oil to enhance your massage.",
+          "priceCents": 1200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "essential oils bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "oil_type",
+              "nameFi": "Valitse öljy",
+              "nameEn": "Select Oil",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "lavender",
+                  "nameFi": "Laventeli",
+                  "nameEn": "Lavender",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "eucalyptus",
+                  "nameFi": "Eukalyptus",
+                  "nameEn": "Eucalyptus",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "rose",
+                  "nameFi": "Ruusu",
+                  "nameEn": "Rose",
+                  "priceDeltaCents": 500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "treatment_duration",
+          "nameFi": "Hoidon kesto",
+          "nameEn": "Treatment Duration",
+          "descriptionFi": "Pidentä rentoutumisaikaasi.",
+          "descriptionEn": "Extend your relaxation time.",
+          "priceCents": 2500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hourglass sand timer",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "duration_choice",
+              "nameFi": "Valitse kesto",
+              "nameEn": "Select Duration",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_30min",
+                  "nameFi": "+30 minuuttia",
+                  "nameEn": "+30 minutes",
+                  "priceDeltaCents": 2500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:06:28.453113+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

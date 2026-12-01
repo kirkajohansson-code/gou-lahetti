@@ -1,0 +1,249 @@
+{
+  "id": "osm-1204317979",
+  "slug": "k-market-tampere-10",
+  "osmId": "node/1204317979",
+  "name": "K-Market",
+  "venueType": "grocery",
+  "descriptionFi": "K-Market Ilmarinkatu tarjoaa tuoreita päivittäistavaroita ja helposti nautittavia välipaloja.",
+  "descriptionEn": "K-Market Ilmarinkatu offers fresh groceries and easy-to-eat snacks.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Ilmarinkatu 44",
+  "postalCode": "33500",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.501817,
+    "lng": 23.7950594
+  },
+  "website": "https://www.k-ruoka.fi/kauppa/k-market-ilmarinkatu",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "k supermarket storefront",
+  "rating": 4.5,
+  "reviewCount": 445,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-23:00; Sa 08:00-23:00; Su 09:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Meijerituotteet & Aamiainen",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Valio Oddo Täysmaito 1L",
+          "nameEn": "Valio Oddo Whole Milk 1L",
+          "descriptionFi": "Tuoretta ja täyteläistä täysmaitoa.",
+          "descriptionEn": "Fresh and creamy whole milk.",
+          "priceCents": 179,
+          "vatRate": 14.0,
+          "imageSearchQuery": "milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Arla Luomu Kananmuna 10 kpl",
+          "nameEn": "Arla Organic Eggs 10 pcs",
+          "descriptionFi": "Luomukananmunia, 10 kappaleen pakkaus.",
+          "descriptionEn": "Organic eggs, 10 piece pack.",
+          "priceCents": 429,
+          "vatRate": 14.0,
+          "imageSearchQuery": "organic eggs pack",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "snacks_and_drinks",
+      "nameFi": "Välipalat & Juomat",
+      "nameEn": "Snacks & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Pepsi Cola 0,5L",
+          "nameEn": "Pepsi Cola 0.5L",
+          "descriptionFi": "Virkistävä virvoitusjuoma.",
+          "descriptionEn": "Refreshing soft drink.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pepsi cola bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Fazerin Sininen Suklaa 100g",
+          "nameEn": "Fazer Blue Chocolate 100g",
+          "descriptionFi": "Suomalainen klassikkosuklaa.",
+          "descriptionEn": "Finnish classic chocolate.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fazer blue chocolate bar",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "ready_to_eat",
+      "nameFi": "Valmisruoat",
+      "nameEn": "Ready to Eat",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Salaattipurkillinen: Caesar",
+          "nameEn": "Salad Bowl: Caesar",
+          "descriptionFi": "Tuoretta salaattia kana-pekonikastikkeella.",
+          "descriptionEn": "Fresh salad with chicken and bacon dressing.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "caesar salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Bagetti ja kinkku",
+          "nameEn": "Baguette with Ham",
+          "descriptionFi": "Herkullinen välipala.",
+          "descriptionEn": "Delicious snack.",
+          "priceCents": 549,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ham baguette sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_extra",
+              "nameFi": "Lisää",
+              "nameEn": "Add extra",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_cheese",
+                  "nameFi": "Juusto",
+                  "nameEn": "Cheese",
+                  "priceDeltaCents": 80,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_none",
+                  "nameFi": "Ei lisätä",
+                  "nameEn": "No extra",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:41:27.440331+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

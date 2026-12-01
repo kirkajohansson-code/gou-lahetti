@@ -1,0 +1,201 @@
+{
+  "id": "osm-5113112262",
+  "slug": "seoul-good-turku",
+  "osmId": "node/5113112262",
+  "name": "Seoul Good",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja korealaisia makuja Turun sydämessä. Tuoreita raaka-aineita ja perinteisiä reseptejä.",
+  "descriptionEn": "Authentic Korean flavors in the heart of Turku. Fresh ingredients and traditional recipes.",
+  "cuisines": [
+    "korean"
+  ],
+  "address": "Aurakatu 12",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4514203,
+    "lng": 22.2653255
+  },
+  "website": "https://www.seoulgood.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "korean street food bowl aesthetic",
+  "rating": 4.8,
+  "reviewCount": 59,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-21:00; Sa 11:30-21:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main-dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bibimbap-beef",
+          "nameFi": "Bibimbap naudanlihalla",
+          "nameEn": "Beef Bibimbap",
+          "descriptionFi": "Klassinen korealainen riisikulho, jossa on paistettua naudanlihaa, vihanneksia, kananmuna ja mausteinen gochujang-kastike.",
+          "descriptionEn": "Classic Korean rice bowl with stir-fried beef, seasonal vegetables, fried egg, and spicy gochujang sauce.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beef bibimbap bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bulgogi-bowl",
+          "nameFi": "Bulgogi-kulho",
+          "nameEn": "Bulgogi Bowl",
+          "descriptionFi": "Makean ja suolaisen marinoitua naudanlihaa, tarjoillaan riisin ja tuoreiden kasvisten kera.",
+          "descriptionEn": "Sweet and savory marinated beef served with steamed rice and fresh vegetables.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "korean bulgogi beef rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kimchi-fried-rice",
+          "nameFi": "Kimchi-paistettu riisi",
+          "nameEn": "Kimchi Fried Rice",
+          "descriptionFi": "Mausteista kimchiä ja paistettua riisiä, tarjoillaan paistetun kananmunan kera.",
+          "descriptionEn": "Spicy kimchi fried rice topped with a fried egg.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kimchi fried rice with egg",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "snacks",
+      "nameFi": "Snacks & Lisukkeet",
+      "nameEn": "Snacks & Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korean-fried-chicken",
+          "nameFi": "Korealainen friteerattu kana",
+          "nameEn": "Korean Fried Chicken",
+          "descriptionFi": "Rapeaksi friteerattuja kanansiipiä, maustettu kevyesti valkosipulilla ja inkiväärillä.",
+          "descriptionEn": "Crispy fried chicken wings seasoned with garlic and ginger.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "korean fried chicken wings",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mandu",
+          "nameFi": "Mandu-nyytit",
+          "nameEn": "Mandu Dumplings",
+          "descriptionFi": "Höyrytetyt korealaiset nyytit, joiden täytteenä on mausteista lihaa ja kasviksia.",
+          "descriptionEn": "Steamed Korean dumplings filled with savory meat and vegetable mixture.",
+          "priceCents": 950,
+          "vatRate": 14.0,
+          "imageSearchQuery": "korean steamed mandu dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "barley-tea",
+          "nameFi": "Oktari-tee",
+          "nameEn": "Barley Tea",
+          "descriptionFi": "Kylmänä tarjoiltava perinteinen korealainen ohrajuoma.",
+          "descriptionEn": "Traditional Korean roasted barley tea served cold.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "korean barley tea glass",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:53:43.653979+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

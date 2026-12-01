@@ -1,0 +1,202 @@
+{
+  "id": "osm-1854294475",
+  "slug": "ming-zhu-tampere",
+  "osmId": "node/1854294475",
+  "name": "Ming Zhu",
+  "venueType": "restaurant",
+  "descriptionFi": "Ming Zhu tarjoaa herkullisia ja tuoreita aasialaisia makuja Tampereen sydämessä.",
+  "descriptionEn": "Ming Zhu offers delicious and fresh Asian flavors in the heart of Tampere.",
+  "cuisines": [
+    "Asian",
+    "Chinese"
+  ],
+  "address": "Tampere keskusta",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4970833,
+    "lng": 23.7768656
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "asian food bowl chopsticks",
+  "rating": 4.9,
+  "reviewCount": 256,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kung_pao_chicken",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kana-annos, jossa on paahdettuja cashew-pähkinöitä, chiliä ja vihanneksia.",
+          "descriptionEn": "Spicy chicken dish with roasted cashew nuts, chili, and vegetables.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kung pao chicken with cashews",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sweet_and_sour_pork",
+          "nameFi": "Makea ja hapan -porsas",
+          "nameEn": "Sweet and Sour Pork",
+          "descriptionFi": "Rapeaa porsaanlihaa ananaksella, paprikalla ja klassisella kastikkeella.",
+          "descriptionEn": "Crispy pork with pineapple, bell peppers, and classic sauce.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sweet and sour pork with pineapple",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vegetable_stir_fry",
+          "nameFi": "Kasviswokki",
+          "nameEn": "Vegetable Stir-fry",
+          "descriptionFi": "Tuoreita kauden vihanneksia soijakastikkeessa ja seesamiöljyssä.",
+          "descriptionEn": "Fresh seasonal vegetables in soy sauce and sesame oil.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable stir fry asian",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "rice_and_noodles",
+      "nameFi": "Riisi ja nuudelit",
+      "nameEn": "Rice and Noodles",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "fried_rice_special",
+          "nameFi": "Erikoispaistettu riisi",
+          "nameEn": "Special Fried Rice",
+          "descriptionFi": "Paistettua riisiä kananmunalla, vihanneksilla ja kevyellä mausteella.",
+          "descriptionEn": "Fried rice with egg, vegetables, and light seasoning.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chinese fried rice with egg and vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pad_thai_style",
+          "nameFi": "Aasialaiset nuudelit",
+          "nameEn": "Asian Style Noodles",
+          "descriptionFi": "Mausteisia nuudeleita, jotka on valmistettu tuoreiden yrttien ja kastikkeen kera.",
+          "descriptionEn": "Spicy noodles prepared with fresh herbs and sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "asian stir fried noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_and_extras",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Sides and Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spring_rolls",
+          "nameFi": "Kevätrullat (3 kpl)",
+          "nameEn": "Spring Rolls (3 pcs)",
+          "descriptionFi": "Rapeita kasviskevätrulleja dippikastikkeella.",
+          "descriptionEn": "Crispy vegetable spring rolls with dipping sauce.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwc3ByaW5nJTIwcm9sbHN8ZW58MHwwfHx8MTc5NjA5MDQ5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:45:17.197309+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

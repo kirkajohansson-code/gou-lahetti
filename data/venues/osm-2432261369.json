@@ -1,0 +1,249 @@
+{
+  "id": "osm-2432261369",
+  "slug": "poppy-cafe-tampere",
+  "osmId": "node/2432261369",
+  "name": "Poppy Cafe",
+  "venueType": "cafe",
+  "descriptionFi": "Poppy Cafe on viihtyisä ja tunnelmallinen kahvila Tampereen sydämessä. Tarjoamme laadukkaita kahveja, tuoreita leivonnaisia ja herkullisia lounasannoksia.",
+  "descriptionEn": "Poppy Cafe is a cozy and atmospheric cafe in the heart of Tampere. We offer high-quality coffees, fresh pastries, and delicious lunch options.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Tammelan puistokatu 30-32",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5002113,
+    "lng": 23.7793195
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior Tampere",
+  "rating": 4.9,
+  "reviewCount": 558,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Su 09:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_pastries",
+      "nameFi": "Aamupala & Leivonnaiset",
+      "nameEn": "Breakfast & Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_almond",
+          "nameFi": "Mantelimunkki",
+          "nameEn": "Almond Croissant",
+          "descriptionFi": "Rapea ja täyteläinen mantelileivonnainen.",
+          "descriptionEn": "Flaky and rich almond pastry.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "almond croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa, chilihiutaleita ja kananmunaa.",
+          "descriptionEn": "Toasted sourdough bread, avocado, chili flakes, and egg.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast with egg",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "add_egg",
+              "nameFi": "Lisää proteiinia",
+              "nameEn": "Add protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_egg",
+                  "nameFi": "Lisää kananmuna",
+                  "nameEn": "Extra egg",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                },
+                {
+                  "id": "salmon",
+                  "nameFi": "Lisää lohta",
+                  "nameEn": "Add salmon",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon_soup",
+          "nameFi": "Lohikeitto",
+          "nameEn": "Salmon Soup",
+          "descriptionFi": "Kermainen lohikeitto tuoreilla yrteillä ja ruisleivällä.",
+          "descriptionEn": "Creamy salmon soup with fresh herbs and rye bread.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy salmon soup",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "club_sandwich",
+          "nameFi": "Club Sandwich",
+          "nameEn": "Club Sandwich",
+          "descriptionFi": "Kolmikerroksinen täyteläinen sandwich kanaa, pekonia ja salaattia.",
+          "descriptionEn": "Triple-decker sandwich with chicken, bacon, and salad.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "club sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "regular",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Isompi annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 300,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "oat_latte",
+          "nameFi": "Kauramaito Latte",
+          "nameEn": "Oat Milk Latte",
+          "descriptionFi": "Pehmeä ja kermainen kauramaito latte.",
+          "descriptionEn": "Smooth and creamy oat milk latte.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk latte art",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "hot_chocolate",
+          "nameFi": "Tumma kaakao",
+          "nameEn": "Dark Hot Chocolate",
+          "descriptionFi": "Laadukas tumma suklaa ja höyryävä maito.",
+          "descriptionEn": "High-quality dark chocolate and steamed milk.",
+          "priceCents": 590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hot chocolate with marshmallows",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:45:41.065216+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

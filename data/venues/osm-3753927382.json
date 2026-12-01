@@ -1,0 +1,225 @@
+{
+  "id": "osm-3753927382",
+  "slug": "lounaskahvila-porriaiset-tampere",
+  "osmId": "node/3753927382",
+  "name": "Lounaskahvila Pörriäiset",
+  "venueType": "cafe",
+  "descriptionFi": "Lounaskahvila Pörriäiset - Kodikas kahvila Tampereen Teiskontien laidalla.",
+  "descriptionEn": "Lounaskahvila Pörriäiset - A cozy cafe located on Teiskontie, Tampere.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Teiskontie 23",
+  "postalCode": "33540",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5012264,
+    "lng": 23.797272
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.7,
+  "reviewCount": 319,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Lounasannokset",
+      "nameEn": "Lunch Specials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Pörriäisen Päivän Keitto & Salaatti",
+          "nameEn": "Daily Soup & Salad",
+          "descriptionFi": "Päivän tuore keitto ja raikas salaattiannos.",
+          "descriptionEn": "Fresh soup of the day served with a crisp side salad.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy vegetable soup and fresh salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Klassinen Lounaslautanen",
+          "nameEn": "Classic Lunch Plate",
+          "descriptionFi": "Paistettua kanaa, uusia perunoita, paistettuja kasviksia ja dippikastiketta.",
+          "descriptionEn": "Pan-fried chicken, new potatoes, sautéed vegetables and a dipping sauce.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "roasted chicken with potatoes and vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvisleipä & Proteiini",
+          "nameEn": "Veggie Sandwich & Protein",
+          "descriptionFi": "Tuoretta hapanjuurileipää, avokadoa, fetaa ja valitsemasi proteiini.",
+          "descriptionEn": "Fresh sourdough bread, avocado, feta cheese and your choice of protein.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado feta sourdough sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse proteiini",
+              "nameEn": "Choose protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Kananrinta",
+                  "nameEn": "Chicken breast",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Halloumi",
+                  "nameEn": "Halloumi cheese",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Välipalat & Leivonnaiset",
+      "nameEn": "Snacks & Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Itsetehtyä ja pehmeää korvapuustia.",
+          "descriptionEn": "Homemade and soft cinnamon bun.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "swedish cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kaurapannukakku",
+          "nameEn": "Oat Pancake",
+          "descriptionFi": "Gluteeniton kaurapannukakku marjahunajalla.",
+          "descriptionEn": "Gluten-free oat pancake with berry honey.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat pancake with berries",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suodatinkahvi",
+          "nameEn": "Filter Coffee",
+          "descriptionFi": "Tuoretta ja laadukasta suodatinkahvia.",
+          "descriptionEn": "Fresh and high-quality filter coffee.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cup of black filter coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:49:35.772672+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "osm-297986296",
+  "slug": "maneerat-turku",
+  "osmId": "node/297986296",
+  "name": "Maneerat",
+  "venueType": "restaurant",
+  "descriptionFi": "Maneerat tarjoaa aitoja ja maukkaita thaimaalaisia makuja Turun sydämessä.",
+  "descriptionEn": "Maneerat offers authentic and delicious Thai flavors in the heart of Turku.",
+  "cuisines": [
+    "thai"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4486662,
+    "lng": 22.2594446
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "thai restaurant interior cozy",
+  "rating": 4.8,
+  "reviewCount": 574,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "thai_spring_rolls",
+          "nameFi": "Thaimaalaiset kevätrullit",
+          "nameEn": "Thai Spring Rolls",
+          "descriptionFi": "Rapeita kasvisrullia, tarjoillaan makean chilikastikkeen kera.",
+          "descriptionEn": "Crispy vegetable spring rolls served with sweet chili sauce.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_satay",
+          "nameFi": "Kana Satay",
+          "nameEn": "Chicken Satay",
+          "descriptionFi": "Grillattua kanaa maapähkinäkastikkeessa.",
+          "descriptionEn": "Grilled chicken skewers served with peanut sauce.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken satay skewers",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pad_thai",
+          "nameFi": "Pad Thai",
+          "nameEn": "Pad Thai",
+          "descriptionFi": "Paistettua nuudelia, kananmunaa, tofuja ja maapähkinöitä.",
+          "descriptionEn": "Stir-fried rice noodles with egg, tofu, and peanuts.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pad thai noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "green_curry",
+          "nameFi": "Vihreä curry",
+          "nameEn": "Green Curry",
+          "descriptionFi": "Tulinen vihreä curry kanaa, bambua ja kookosmaitoa.",
+          "descriptionEn": "Spicy green curry with chicken, bamboo shoots, and coconut milk.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai green curry chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "red_curry_veg",
+          "nameFi": "Punainen curry (vege)",
+          "nameEn": "Red Curry (Vegetarian)",
+          "descriptionFi": "Tulinen punainen curry kauden kasviksilla.",
+          "descriptionEn": "Spicy red curry with seasonal vegetables.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai red vegetable curry",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "nameFi": "Lisätietoja",
+      "nameEn": "Options",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spice_level",
+          "nameFi": "Tulisuusaste",
+          "nameEn": "Spice Level",
+          "descriptionFi": "Valitse haluamasi tulisuus.",
+          "descriptionEn": "Choose your preferred spice level.",
+          "priceCents": 100,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chili pepper icon",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:35:48.546302+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

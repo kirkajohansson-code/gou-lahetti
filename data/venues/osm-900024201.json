@@ -1,0 +1,233 @@
+{
+  "id": "osm-900024201",
+  "slug": "marco-boulangerie-tampere",
+  "osmId": "node/900024201",
+  "name": "Marco boulangerie",
+  "venueType": "cafe",
+  "descriptionFi": "Marco Boulangerie on tunnelmallinen artesaanileipomo ja kahvila Tampereen sydämessä. Tarjoamme tuoreita leivonnaisia, laadukkaita kahveja ja herkullisia lounasannoksia.",
+  "descriptionEn": "Marco Boulangerie is a cozy artisanal bakery and cafe in the heart of Tampere. We offer fresh pastries, high-quality coffees, and delicious lunch options.",
+  "cuisines": [
+    "Cafe",
+    "Bakery"
+  ],
+  "address": "Tullikatu 6",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4977575,
+    "lng": 23.7772766
+  },
+  "website": "https://www.boulangeriemarco.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior bakery",
+  "rating": 4.5,
+  "reviewCount": 109,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:30-17:00; Sa 09:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bakery_pastries",
+      "nameFi": "Leivonnaiset & Aamiainen",
+      "nameEn": "Pastries & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_classic",
+          "nameFi": "Ranskalainen voileipäcroissant",
+          "nameEn": "Classic French Croissant",
+          "descriptionFi": "Klassinen, voinen ja rapea ranskalainen croissant.",
+          "descriptionEn": "A classic, buttery and flaky French croissant.",
+          "priceCents": 380,
+          "vatRate": 14.0,
+          "imageSearchQuery": "golden crispy french croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pain_au_chocolat",
+          "nameFi": "Suklaaleivonnainen",
+          "nameEn": "Pain au Chocolat",
+          "descriptionFi": "Täyteläinen suklaa täytettynä rapeassa taikinassa.",
+          "descriptionEn": "Rich chocolate filled in flaky pastry.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pain au chocolat pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_savory",
+      "nameFi": "Lounas & Suolaiset",
+      "nameEn": "Lunch & Savory",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa, kananmunaa ja chiliä.",
+          "descriptionEn": "Toasted sourdough bread, avocado, egg, and chili.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast with egg",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "quiche_lorraine",
+          "nameFi": "Quiche Lorraine",
+          "nameEn": "Quiche Lorraine",
+          "descriptionFi": "Ranskalainen suolainen piirakka pekonilla ja juustolla.",
+          "descriptionEn": "Traditional French savory tart with bacon and cheese.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "quiche lorraine slice",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cappuccino_special",
+          "nameFi": "Cappuccino",
+          "nameEn": "Cappuccino",
+          "descriptionFi": "Erikoiskahvi ja pehmeä maitovaahto.",
+          "descriptionEn": "Specialty coffee with smooth milk foam.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino coffee art",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_type",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "oat_milk",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "soy_milk",
+                  "nameFi": "Soijamaito",
+                  "nameEn": "Soy milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "almond_milk",
+                  "nameFi": "Mantelimaito",
+                  "nameEn": "Almond milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "orange_juice_fresh",
+          "nameFi": "Tuoremehu",
+          "nameEn": "Fresh Orange Juice",
+          "descriptionFi": "Puristettu tuore appelsiinimehu.",
+          "descriptionEn": "Freshly squeezed orange juice.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh orange juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:39:27.926880+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

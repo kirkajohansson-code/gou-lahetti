@@ -1,0 +1,239 @@
+{
+  "id": "osm-266298150",
+  "slug": "husso-turku",
+  "osmId": "node/266298150",
+  "name": "Husso",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs ja moderni vaatekauppa Turun sydämessä.",
+  "descriptionEn": "A stylish and modern fashion boutique in the heart of Turku.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4503278,
+    "lng": 22.2624394
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern fashion boutique interior",
+  "rating": 4.8,
+  "reviewCount": 244,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:00-18:00; Fr 10:00-17:00; Sa 10:00-14:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Klassikot",
+      "nameEn": "Classics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Valkoinen puuvillapaita",
+          "nameEn": "White Cotton Shirt",
+          "descriptionFi": "Ajaton ja laadukas valkoinen puuvillapaita, sopii niin juhlaan kuin arkikäyttöön.",
+          "descriptionEn": "Timeless and high-quality white cotton shirt, perfect for both formal and casual occasions.",
+          "priceCents": 4590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white premium cotton shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Denim-farkut (Slim Fit)",
+          "nameEn": "Denim Jeans (Slim Fit)",
+          "descriptionFi": "Kestävä ja tyylikäs denim-farkku, jossa on mukava istuvuus.",
+          "descriptionEn": "Durable and stylish denim jeans with a comfortable fit.",
+          "priceCents": 7990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "slim fit blue denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Neulepusero",
+          "nameEn": "Knit Sweater",
+          "descriptionFi": "Pehmeä ja lämmin neule, joka on välttämätön osa syysvaatekaappia.",
+          "descriptionEn": "Soft and warm knit sweater, an essential part of your autumn wardrobe.",
+          "priceCents": 5990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist beige knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Nahkavyö",
+          "nameEn": "Leather Belt",
+          "descriptionFi": "Korkealaatuinen musta nahkavyö.",
+          "descriptionEn": "High-quality black leather belt.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "black leather belt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Silkkihuivi",
+          "nameEn": "Silk Scarf",
+          "descriptionFi": "Elegantti silkkihuivi kauniilla kuviolla.",
+          "descriptionEn": "Elegant silk scarf with a beautiful pattern.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "colorful silk scarf",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Erikoistuotteet",
+      "nameEn": "Special Items",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Yliarkki-takki",
+          "nameEn": "Overcoat",
+          "descriptionFi": "Tyylikäs ja lämmin villakangastakki.",
+          "descriptionEn": "Stylish and warm wool blend overcoat.",
+          "priceCents": 12990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist wool overcoat",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_3",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_4",
+                  "nameFi": "XL",
+                  "nameEn": "XL",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:33:47.602708+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,247 @@
+{
+  "id": "osm-4448890292",
+  "slug": "ocean-spirit-turku",
+  "osmId": "node/4448890292",
+  "name": "Ocean Spirit",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs ja moderni vaatekauppa, joka tarjoaa kuratoituja muotikokoelmia.",
+  "descriptionEn": "A stylish and modern fashion boutique offering curated fashion collections.",
+  "cuisines": [],
+  "address": "Linnankatu 37b",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4452462,
+    "lng": 22.2547251
+  },
+  "website": "https://www.oceanspirit.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern minimalist fashion boutique interior",
+  "rating": 4.3,
+  "reviewCount": 438,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-18:00; Sa 10:00-14:00; Su off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Klassiset vaatteet",
+      "nameEn": "Classic Apparel",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Valkoinen puuvillapaita",
+          "nameEn": "White Cotton Shirt",
+          "descriptionFi": "Ajaton ja laadukas valkoinen puuvillapaita, joka sopii joka tilanteeseen.",
+          "descriptionEn": "Timeless and high-quality white cotton shirt, perfect for any occasion.",
+          "priceCents": 4590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white premium cotton button down shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Merinovillainen neule",
+          "nameEn": "Merino Wool Sweater",
+          "descriptionFi": "Pehmeä ja lämmin merinovillaneule tyylikkääseen pukeutumiseen.",
+          "descriptionEn": "Soft and warm merino wool sweater for stylish dressing.",
+          "priceCents": 8900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist merino wool sweater beige",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Denim-farkut",
+          "nameEn": "Denim Jeans",
+          "descriptionFi": "Kestävä ja tyylikäs denim-farkku suoralla lahkeella.",
+          "descriptionEn": "Durable and stylish denim jeans with a straight leg.",
+          "priceCents": 6990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic straight leg blue denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Käsintehty laadukas nahkalompakko.",
+          "descriptionEn": "Handcrafted high-quality leather wallet.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist brown leather wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1614330316567-11d8e572db16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMGJyb3duJTIwbGVhdGhlciUyMHdhbGxldHxlbnwwfDB8fHwxNzk2MDkwNDM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Aurinkolasit",
+          "nameEn": "Sunglasses",
+          "descriptionFi": "Modernit aurinkolasit UV-suojalla.",
+          "descriptionEn": "Modern sunglasses with UV protection.",
+          "priceCents": 5500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "stylish black wayfarer sunglasses",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Kehyksen väri",
+              "nameEn": "Frame Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Ruskea",
+                  "nameEn": "Brown",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Laukut",
+      "nameEn": "Bags",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Canvas-laukku",
+          "nameEn": "Canvas Tote Bag",
+          "descriptionFi": "Kestävä ja tyylikäs kangaskassi arkikäyttöön.",
+          "descriptionEn": "Durable and stylish canvas tote bag for everyday use.",
+          "priceCents": 2200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist cream canvas tote bag",
+          "imageUrl": "https://images.unsplash.com/photo-1574365569389-a10d488ca3fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMGNyZWFtJTIwY2FudmFzJTIwdG90ZSUyMGJhZ3xlbnwwfDB8fHwxNzk2MDkwNDQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Standardi",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "XL",
+                  "nameEn": "XL",
+                  "priceDeltaCents": 500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:48:55.129881+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

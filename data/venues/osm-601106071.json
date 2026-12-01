@@ -1,0 +1,232 @@
+{
+  "id": "osm-601106071",
+  "slug": "pitkan-paivan-ilta-tampere",
+  "osmId": "node/601106071",
+  "name": "Pitkän Päivän ilta",
+  "venueType": "cafe",
+  "descriptionFi": "Pitkän Päivän ilta - viihtyisä kahvila Tammelan sydämessä.",
+  "descriptionEn": "Pitkän Päivän ilta - a cozy cafe in the heart of Tammela.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Tammelan puistokatu 37",
+  "postalCode": "33500",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4992912,
+    "lng": 23.7800344
+  },
+  "website": "https://pitkanpaivanilta.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.4,
+  "reviewCount": 226,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 12:00-18:00, Tu-Th 12:00-01:00, Fr,Sa 12:00-02:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Aamupala & Leivonnaiset",
+      "nameEn": "Breakfast & Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kaurapuuro ja marjaviili",
+          "nameEn": "Oatmeal with berry yogurt",
+          "descriptionFi": "Pehmeä kaurapuuro, marjaviili ja tuoreet marjat.",
+          "descriptionEn": "Soft oatmeal served with berry yogurt and fresh berries.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oatmeal with berries and yogurt",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon bun",
+          "descriptionFi": "Tuore, uunista tullut kanelipulla.",
+          "descriptionEn": "Freshly baked cinnamon bun.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "swedish cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Lounas & Suolaiset",
+      "nameEn": "Lunch & Savory",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Paistettu halloumi-salaatti",
+          "nameEn": "Grilled Halloumi Salad",
+          "descriptionFi": "Paistettua halloumia, kvinoaa, avokadoa ja sesamkastiketta.",
+          "descriptionEn": "Grilled halloumi, quinoa, avocado, and sesame dressing.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled halloumi quinoa salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Klassinen leipäsandwich",
+          "nameEn": "Classic Sandwich",
+          "descriptionFi": "Hapanjuurileipää, kinkkua, juustoa ja rucolaa.",
+          "descriptionEn": "Sourdough bread, ham, cheese, and arugula.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ham and cheese sourdough sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse proteiini",
+              "nameEn": "Choose protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Kinkku",
+                  "nameEn": "Ham",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Kana",
+                  "nameEn": "Chicken",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_3",
+                  "nameFi": "Kasvis (Halloumi)",
+                  "nameEn": "Vegetarian (Halloumi)",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milk coffee.",
+          "priceCents": 520,
+          "vatRate": 14.0,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Tuorepuristettu appelsiinimehu",
+          "nameEn": "Freshly squeezed orange juice",
+          "descriptionFi": "Kokonainen appelsiini puristettuna.",
+          "descriptionEn": "Freshly squeezed whole oranges.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh orange juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:59:27.820992+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

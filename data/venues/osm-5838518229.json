@@ -1,0 +1,249 @@
+{
+  "id": "osm-5838518229",
+  "slug": "k-supermarket-tampere-2",
+  "osmId": "node/5838518229",
+  "name": "K-Supermarket",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja herkkuja suoraan K-Supermarketista.",
+  "descriptionEn": "Fresh groceries and delicacies delivered directly from K-Supermarket.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Vuolteenkatu 1",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4933393,
+    "lng": 23.7679551
+  },
+  "website": "https://www.k-ruoka.fi/kauppa/k-supermarket-ratina",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "k supermarket storefront",
+  "rating": 4.4,
+  "reviewCount": 157,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 08:00-21:00; Su 10:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Mejeriat ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_oat_oatley",
+          "nameFi": "Oatley kaurajuoma 1L",
+          "nameEn": "Oatley oat drink 1L",
+          "descriptionFi": "Kermainen ja täydellinen kahvin kanssa.",
+          "descriptionEn": "Creamy and perfect with coffee.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1553301803-768cd4a59b9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGNhcnRvbnxlbnwwfDB8fHwxNzk2MDk0MTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "arla_yogurt_blueberry",
+          "nameFi": "Arla mustikkajogurtti 2 kpl",
+          "nameEn": "Arla blueberry yogurt 2 pack",
+          "descriptionFi": "Luonnollinen mustikan maku.",
+          "descriptionEn": "Natural blueberry flavor.",
+          "priceCents": 289,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry yogurt pack",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_and_bread",
+      "nameFi": "Leipä ja leivonnaiset",
+      "nameEn": "Bakery & Bread",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "finnish_rye_bread",
+          "nameFi": "Perinteinen ruisleipä",
+          "nameEn": "Traditional rye bread",
+          "descriptionFi": "Aidon suomalaista ruista.",
+          "descriptionEn": "Authentic Finnish rye.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish rye bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_butter",
+          "nameFi": "Voitaikinaleivos",
+          "nameEn": "Butter croissant",
+          "descriptionFi": "Leivottu tuoreena.",
+          "descriptionEn": "Freshly baked.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh butter croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fresh_produce",
+      "nameFi": "Hedelmät ja vihannekset",
+      "nameEn": "Fruits & Vegetables",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_ripe",
+          "nameFi": "Kypsä avokado kpl",
+          "nameEn": "Ripe avocado pc",
+          "descriptionFi": "Valmis nautittavaksi heti.",
+          "descriptionEn": "Ready to eat immediately.",
+          "priceCents": 149,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ripe avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "strawberries_pack",
+          "nameFi": "Mansikka 500g",
+          "nameEn": "Strawberry 500g",
+          "descriptionFi": "Makeita ja mehukkaita mansikoita.",
+          "descriptionEn": "Sweet and juicy strawberries.",
+          "priceCents": 599,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh strawberries pack",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "topping_selection",
+              "nameFi": "Valitse lisä",
+              "nameEn": "Choose topping",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "none",
+                  "nameFi": "Ei lisuketta",
+                  "nameEn": "No topping",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "whipped_cream",
+                  "nameFi": "Kermavaahto",
+                  "nameEn": "Whipped cream",
+                  "priceDeltaCents": 89,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:04:04.194620+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

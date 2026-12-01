@@ -1,0 +1,263 @@
+{
+  "id": "osm-4857499222",
+  "slug": "h-m-turku",
+  "osmId": "node/4857499222",
+  "name": "H&M",
+  "venueType": "fashion",
+  "descriptionFi": "H&M Turku - Tyylikästä muotia ja asusteita suoraan kotiisi.",
+  "descriptionEn": "H&M Turku - Stylish fashion and accessories delivered to your door.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.451018,
+    "lng": 22.2642426
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "hm fashion store interior",
+  "rating": 4.9,
+  "reviewCount": 368,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "clothing_essentials",
+      "nameFi": "Vaatteet",
+      "nameEn": "Clothing",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Basic Cotton T-Shirt",
+          "nameEn": "Basic Cotton T-Shirt",
+          "descriptionFi": "Pehmeä ja laadukas puuvillapaita eri väreissä.",
+          "descriptionEn": "Soft and high-quality cotton t-shirt available in various colors.",
+          "priceCents": 1499,
+          "vatRate": 14.0,
+          "imageSearchQuery": "plain white cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Slim Fit Jeans",
+          "nameEn": "Slim Fit Jeans",
+          "descriptionFi": "Tyylikkäät ja mukavat farkut jokapäiväiseen käyttöön.",
+          "descriptionEn": "Stylish and comfortable jeans for everyday use.",
+          "priceCents": 3999,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blue slim fit denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Oversized Hoodie",
+          "nameEn": "Oversized Hoodie",
+          "descriptionFi": "Trendikäs ja lämmin huppari rennon tyylin luomiseksi.",
+          "descriptionEn": "Trendy and warm hoodie for a relaxed look.",
+          "priceCents": 2999,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beige oversized hoodie",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Canvas Tote Bag",
+          "nameEn": "Canvas Tote Bag",
+          "descriptionFi": "Kestävä kangaskassi ostoskasseiksi tai päivittäiseen käyttöön.",
+          "descriptionEn": "Durable canvas bag for shopping or daily use.",
+          "priceCents": 999,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist canvas tote bag",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Woolen Beanie",
+          "nameEn": "Woolen Beanie",
+          "descriptionFi": "Lämmin villapipo kylmiin päiviin.",
+          "descriptionEn": "Warm woolen beanie for cold days.",
+          "priceCents": 1299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grey knitted wool beanie",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "color_selection",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_black",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_grey",
+                  "nameFi": "Harmaa",
+                  "nameEn": "Grey",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footwear",
+      "nameFi": "Kengät",
+      "nameEn": "Footwear",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Classic Sneakers",
+          "nameEn": "Classic Sneakers",
+          "descriptionFi": "Ajattomat tennarit, jotka sopivat mihin tahansa asuun.",
+          "descriptionEn": "Timeless sneakers that match any outfit.",
+          "priceCents": 4999,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white minimalist sneakers",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_38",
+                  "nameFi": "38",
+                  "nameEn": "38",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_39",
+                  "nameFi": "39",
+                  "nameEn": "39",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_40",
+                  "nameFi": "40",
+                  "nameEn": "40",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_41",
+                  "nameFi": "41",
+                  "nameEn": "41",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:50:07.014132+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-3218127340",
+  "slug": "flealux-turku",
+  "osmId": "node/3218127340",
+  "name": "Flealux",
+  "venueType": "fashion",
+  "descriptionFi": "Flealux - Tyylikkäitä vaatteita ja asusteita Turun sydämestä.",
+  "descriptionEn": "Flealux - Stylish clothing and accessories from the heart of Turku.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.453606,
+    "lng": 22.2699781
+  },
+  "website": "https://flealux.com",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "boutique clothing store interior aesthetic",
+  "rating": 4.8,
+  "reviewCount": 373,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 13:00-18:00; Sa 13:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Yläosat",
+      "nameEn": "Tops",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Oversize puuvillapaita",
+          "nameEn": "Oversize Cotton Shirt",
+          "descriptionFi": "Rennot ja laadukkaat puuvillapaidat jokapäiväiseen tyyliin.",
+          "descriptionEn": "Relaxed and high-quality cotton shirts for everyday style.",
+          "priceCents": 3990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist oversized white cotton shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Neulottu neule",
+          "nameEn": "Knitted Sweater",
+          "descriptionFi": "Pehmeä ja lämmin neule laadukkaasta villasekoitteesta.",
+          "descriptionEn": "Soft and warm knit sweater made from a high-quality wool blend.",
+          "priceCents": 5990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beige aesthetic knitted sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Klassinen ja kestävä nahkalompakko.",
+          "descriptionEn": "Classic and durable leather wallet.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist brown leather wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1614330316567-11d8e572db16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMGJyb3duJTIwbGVhdGhlciUyMHdhbGxldHxlbnwwfDB8fHwxNzk2MDkwNDM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Silkkihuivi",
+          "nameEn": "Silk Scarf",
+          "descriptionFi": "Elegantein kuviollinen silkkihuivi asun viimeistelyyn.",
+          "descriptionEn": "Elegant patterned silk scarf to complete your outfit.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "colorful patterned silk scarf",
+          "imageUrl": "https://images.unsplash.com/photo-1768744326593-50f2c9ad0d53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29sb3JmdWwlMjBwYXR0ZXJuZWQlMjBzaWxrJTIwc2NhcmZ8ZW58MHwwfHx8MTc5NjA5MDQwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Erikoistuotteet",
+      "nameEn": "Special Items",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Vintage-laukku",
+          "nameEn": "Vintage Bag",
+          "descriptionFi": "Uniikki löytö suoraan vintage-kokoelmastamme.",
+          "descriptionEn": "A unique find directly from our vintage collection.",
+          "priceCents": 8900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vintage leather handbag aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Design-koru",
+          "nameEn": "Design Jewelry",
+          "descriptionFi": "Minimalistinen ja ajaton koru.",
+          "descriptionEn": "Minimalist and timeless piece of jewelry.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist gold necklace",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse materiaali",
+              "nameEn": "Select Material",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Kulta",
+                  "nameEn": "Gold",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Hopea",
+                  "nameEn": "Silver",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:10:43.003390+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

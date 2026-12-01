@@ -1,0 +1,216 @@
+{
+  "id": "osm-3210833341",
+  "slug": "pasadena-turku",
+  "osmId": "node/3210833341",
+  "name": "Pasadena",
+  "venueType": "flowers",
+  "descriptionFi": "Kauniita ja tuoreita kukkia suoraan kukkakaupastamme.",
+  "descriptionEn": "Beautiful and fresh flowers directly from our flower shop.",
+  "cuisines": [
+    "Flowers"
+  ],
+  "address": "Linnankatu 21",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.44838,
+    "lng": 22.2637046
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "flower shop interior aesthetic",
+  "rating": 4.8,
+  "reviewCount": 94,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:45-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquets",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bouquet_001",
+          "nameFi": "Päivän kukkatervehdys",
+          "nameEn": "Daily Flower Greeting",
+          "descriptionFi": "Kaunis ja värikäs sesongin kukkakimppu.",
+          "descriptionEn": "A beautiful and colorful seasonal flower bouquet.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "colorful seasonal flower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bouquet_002",
+          "nameFi": "Valkoinen eleganssi",
+          "nameEn": "White Elegance",
+          "descriptionFi": "Tyylikäs valkoisten kukkien ja eukalyptuksen yhdistelmä.",
+          "descriptionEn": "A stylish combination of white flowers and eucalyptus.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white lily and eucalyptus bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bouquet_003",
+          "nameFi": "Ruusun rakkaus",
+          "nameEn": "Rose Love",
+          "descriptionFi": "Klassinen punainen ruusukimppu erikoistilaisuuksiin.",
+          "descriptionEn": "A classic red rose bouquet for special occasions.",
+          "priceCents": 3990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "red rose bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "plants",
+      "nameFi": "Huonekasvit",
+      "nameEn": "Houseplants",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "plant_001",
+          "nameFi": "Viherkasvi: Monstera",
+          "nameEn": "Houseplant: Monstera",
+          "descriptionFi": "Tyylikäs ja kestävä Monstera deliciosa.",
+          "descriptionEn": "A stylish and hardy Monstera deliciosa.",
+          "priceCents": 2450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "monstera deliciosa plant in pot",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "plant_002",
+          "nameFi": "Pieni kaktus",
+          "nameEn": "Small Cactus",
+          "descriptionFi": "Söpö ja helppohoitoinen kaktus kauniissa ruukussa.",
+          "descriptionEn": "A cute and easy-to-care-for cactus in a beautiful pot.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "small cactus in ceramic pot",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisävalinnat",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "addon_001",
+          "nameFi": "Lisää kortti",
+          "nameEn": "Add a card",
+          "descriptionFi": "Kirjoitamme viestisi kauniille kortille.",
+          "descriptionEn": "We will write your message on a beautiful card.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blank greeting card",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "addon_002",
+          "nameFi": "Kukkamaljakko",
+          "nameEn": "Flower Vase",
+          "descriptionFi": "Tyylikäs lasimaljakko kukkia varten.",
+          "descriptionEn": "A stylish glass vase for your flowers.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist glass flower vase",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:57:29.568746+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-3536462730",
+  "slug": "osuuskunta-lansi-maidon-tehtaanmyymala-tampere",
+  "osmId": "node/3536462730",
+  "name": "Osuuskunta Länsi-Maidon tehtaanmyymälä",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita ja laadukkaita maitotuotteita suoraan Länsi-Maidon tehtaalta.",
+  "descriptionEn": "Fresh and high-quality dairy products directly from the Länsi-Maito factory.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Tampere keskusta",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4766409,
+    "lng": 23.7886235
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "dairy products milk cheese yogurt farm",
+  "rating": 4.6,
+  "reviewCount": 235,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-We 09:00-16:00; Th,Fr 09:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_classics",
+      "nameFi": "Maitotuotteet",
+      "nameEn": "Dairy Classics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_whole_1l",
+          "nameFi": "Länsi-Maidon Täysmaito 1l",
+          "nameEn": "Länsi-Maito Whole Milk 1l",
+          "descriptionFi": "Tuoretta ja täyteläistä täysmaitoa.",
+          "descriptionEn": "Fresh and creamy whole milk.",
+          "priceCents": 1850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh whole milk bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "yogurt_natural_500g",
+          "nameFi": "Maustamaton Jogurtti 500g",
+          "nameEn": "Unsweetened Yogurt 500g",
+          "descriptionFi": "Luonnollinen ja paksu jogurtti.",
+          "descriptionEn": "Natural and thick yogurt.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "plain greek yogurt tub",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cheese_selection",
+      "nameFi": "Juustot",
+      "nameEn": "Cheese Selection",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cheese_gouda_200g",
+          "nameFi": "Gouda-juusto 200g",
+          "nameEn": "Gouda Cheese 200g",
+          "descriptionFi": "Mieto ja pehmeä juusto.",
+          "descriptionEn": "Mild and soft cheese.",
+          "priceCents": 4200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gouda cheese wedge",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cheese_parmesan_100g",
+          "nameFi": "Parmesan-juusto 100g",
+          "nameEn": "Parmesan Cheese 100g",
+          "descriptionFi": "Kypsytettyä ja aromikasta parmesaania.",
+          "descriptionEn": "Aged and aromatic parmesan.",
+          "priceCents": 5900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "parmesan cheese block",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "butter_specialties",
+      "nameFi": "Voi ja levitteet",
+      "nameEn": "Butter & Spreads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "butter_salted_200g",
+          "nameFi": "Suolattu Voimaito 200g",
+          "nameEn": "Salted Butter 200g",
+          "descriptionFi": "Perinteinen suolattu voimaito.",
+          "descriptionEn": "Traditional salted butter.",
+          "priceCents": 5200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salted butter block",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_200g",
+                  "nameFi": "200g",
+                  "nameEn": "200g",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_500g",
+                  "nameFi": "500g",
+                  "nameEn": "500g",
+                  "priceDeltaCents": 7500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cream_cooking_2dl",
+          "nameFi": "Ruokakerma 2dl",
+          "nameEn": "Cooking Cream 2dl",
+          "descriptionFi": "Rasvainen kerma ruoanlaittoon.",
+          "descriptionEn": "Fatty cream for cooking.",
+          "priceCents": 2100,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cooking cream carton",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:48:33.052617+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

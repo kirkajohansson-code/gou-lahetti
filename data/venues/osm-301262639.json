@@ -1,0 +1,225 @@
+{
+  "id": "osm-301262639",
+  "slug": "clas-ohlson-turku",
+  "osmId": "node/301262639",
+  "name": "Clas Ohlson",
+  "venueType": "home",
+  "descriptionFi": "Clas Ohlsonin kotiinkuljetuspalvelu - Valikoimamme sisältää kodin tarvikkeita ja pientavaraa.",
+  "descriptionEn": "Clas Ohlson home delivery service - Our selection includes home supplies and small goods.",
+  "cuisines": [
+    "Home Supplies"
+  ],
+  "address": "Eerikinkatu 15",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4504968,
+    "lng": 22.2646208
+  },
+  "website": "https://www.clasohlson.com/fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "clas ohlson store front",
+  "rating": 4.7,
+  "reviewCount": 495,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Sähkötyökalut ja tarvikkeet",
+      "nameEn": "Power Tools & Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Akku porakone - Perusmalli",
+          "nameEn": "Cordless Drill - Basic Model",
+          "descriptionFi": "Luotettava ja kevyt akku porakone pieniin kotiprojekteihin.",
+          "descriptionEn": "Reliable and lightweight cordless drill for small home projects.",
+          "priceCents": 5990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cordless power drill",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Ruuvisarja (50 kpl)",
+          "nameEn": "Screw Set (50 pcs)",
+          "descriptionFi": "Monipuolinen ruuvipaketti eri materiaaleille.",
+          "descriptionEn": "Versatile screw set for various materials.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "assorted screws set",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Valaisimet ja sähkö",
+      "nameEn": "Lighting & Electrical",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "LED-polttimo E27",
+          "nameEn": "LED Bulb E27",
+          "descriptionFi": "Energiatehokas ja pitkäikäinen LED-lamppu.",
+          "descriptionEn": "Energy-efficient and long-lasting LED bulb.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "led light bulb e27",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Tunnelmavalaisin",
+          "nameEn": "Ambient Lamp",
+          "descriptionFi": "Tyylikäs pieni valaisin olohuoneeseen.",
+          "descriptionEn": "Stylish small lamp for the living room.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "small decorative table lamp",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Väri",
+              "nameEn": "Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Valkoinen",
+                  "nameEn": "White",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Kodintarvikkeet",
+      "nameEn": "Home Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Paristopaketti AA (10 kpl)",
+          "nameEn": "Battery Pack AA (10 pcs)",
+          "descriptionFi": "Korkealaatuiset alkaali-paristot kaukosäätimiin ja leluihin.",
+          "descriptionEn": "High-quality alkaline batteries for remotes and toys.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "aa alkaline batteries pack",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Teippirulla",
+          "nameEn": "Adhesive Tape Roll",
+          "descriptionFi": "Vahva ja kestävä pakkausteippi.",
+          "descriptionEn": "Strong and durable packaging tape.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "clear adhesive packing tape",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:37:28.298407+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

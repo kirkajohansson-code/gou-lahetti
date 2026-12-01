@@ -1,0 +1,201 @@
+{
+  "id": "osm-3219091811",
+  "slug": "ruusu-aula-turku",
+  "osmId": "node/3219091811",
+  "name": "Ruusu-Aula",
+  "venueType": "flowers",
+  "descriptionFi": "Kaunis ja tunnelmallinen kukkakauppa, josta löydät upeat kimput ja kukkaset jokaiseen tilaisuuteen.",
+  "descriptionEn": "A beautiful and atmospheric flower shop offering stunning bouquets and floral arrangements for every occasion.",
+  "cuisines": [
+    "flowers"
+  ],
+  "address": "Martinkatu 1",
+  "postalCode": "20810",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4436543,
+    "lng": 22.2562248
+  },
+  "website": "https://www.ruusuaula.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "beautiful flower shop interior",
+  "rating": 4.6,
+  "reviewCount": 316,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-17:30; Sa 08:30-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquets",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bouquet_classic_rose",
+          "nameFi": "Klassinen Ruusu-kimppu",
+          "nameEn": "Classic Rose Bouquet",
+          "descriptionFi": "Tyylikäs valikoima punaisia ruusuja kauniissa paketissa.",
+          "descriptionEn": "A stylish selection of red roses in a beautiful package.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "red rose bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bouquet_wildflower",
+          "nameFi": "Niittykukkakimppu",
+          "nameEn": "Wildflower Bouquet",
+          "descriptionFi": "Luonnonläheinen ja värikäs kimppu sesongin kukista.",
+          "descriptionEn": "A natural and colorful bouquet of seasonal wildflowers.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "colorful wildflower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bouquet_white_lily",
+          "nameFi": "Valkoinen Liljakimppu",
+          "nameEn": "White Lily Bouquet",
+          "descriptionFi": "Elegantti ja raikas valkoinen liljakimppu.",
+          "descriptionEn": "An elegant and fresh white lily bouquet.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white lily bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "single_flowers",
+      "nameFi": "Yksittäiset kukat",
+      "nameEn": "Single Flowers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "single_tulip",
+          "nameFi": "Yksittäinen Tulppaani",
+          "nameEn": "Single Tulip",
+          "descriptionFi": "Kaunis yksittäinen tulppaani pieneksi yllätykseksi.",
+          "descriptionEn": "A beautiful single tulip as a small surprise.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "single pink tulip",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "single_sunflower",
+          "nameFi": "Yksittäinen Auringonkukka",
+          "nameEn": "Single Sunflower",
+          "descriptionFi": "Kirkas ja iloinen auringonkukka.",
+          "descriptionEn": "A bright and cheerful sunflower.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "single sunflower",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "gift_card",
+          "nameFi": "Lahjakortti",
+          "nameEn": "Gift Card",
+          "descriptionFi": "Lisää mukaan pieni lahjakortti.",
+          "descriptionEn": "Add a small gift card.",
+          "priceCents": 500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist gift card",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:17:33.337468+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,247 @@
+{
+  "id": "osm-3219194044",
+  "slug": "classic-man-turku",
+  "osmId": "node/3219194044",
+  "name": "Classic Man",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs vaatekauppa Turun sydämessä. Valikoimamme keskittyy ajattomaan muotiin ja laadukkaisiin asusteisiin.",
+  "descriptionEn": "A stylish fashion boutique in the heart of Turku. Our selection focuses on timeless fashion and high-quality accessories.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4498189,
+    "lng": 22.2607342
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "stylish boutique storefront fashion",
+  "rating": 4.7,
+  "reviewCount": 588,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 11:00-17:00; Tu-Fr 10:00-17:00; Sa 10:00-14:00; Su off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "clothing_essentials",
+      "nameFi": "Vaateperusvalikoima",
+      "nameEn": "Clothing Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Klassinen valkoinen t-paita",
+          "nameEn": "Classic White T-Shirt",
+          "descriptionFi": "Puuvillainen, laadukas peruspaita, joka sopii joka tilanteeseen.",
+          "descriptionEn": "High-quality cotton basic tee, perfect for any occasion.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist white cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Denim-farkut (Slim Fit)",
+          "nameEn": "Denim Jeans (Slim Fit)",
+          "descriptionFi": "Tyylikkäät ja kestävämmät farkut, joissa on mukava istuvuus.",
+          "descriptionEn": "Stylish and durable jeans with a comfortable slim fit.",
+          "priceCents": 7990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "slim fit blue denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Neulepusero",
+          "nameEn": "Knit Sweater",
+          "descriptionFi": "Pehmeä neule, joka tuo tyyliä viileneviin päiviin.",
+          "descriptionEn": "Soft knit sweater, perfect for cooler days.",
+          "priceCents": 5990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Nahkainen vyö",
+          "nameEn": "Leather Belt",
+          "descriptionFi": "Aito nahkavyö klassisella soljella.",
+          "descriptionEn": "Genuine leather belt with a classic buckle.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "brown leather belt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Designer-huivi",
+          "nameEn": "Designer Scarf",
+          "descriptionFi": "Tyylikäs asuste, joka viimeistelee kokonaisuuden.",
+          "descriptionEn": "A stylish accessory to complete your look.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "elegant patterned scarf",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Päähine",
+          "nameEn": "Headwear",
+          "descriptionFi": "Moderni lippis tai pipo.",
+          "descriptionEn": "Modern cap or beanie.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist baseball cap",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_s",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_m",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_l",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sale_items",
+      "nameFi": "Aletuotteet",
+      "nameEn": "Sale Items",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_007",
+          "nameFi": "Kausituote - Erikoistarjous",
+          "nameEn": "Seasonal Item - Special Offer",
+          "descriptionFi": "Löydä kauden parhaat tarjoukset.",
+          "descriptionEn": "Find the best deals of the season.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fashion sale concept",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:39:38.208379+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "osm-2963342650",
+  "slug": "yangtze-turku",
+  "osmId": "node/2963342650",
+  "name": "Yangtze",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja kiinalaisia makuja Turun sydämessä.",
+  "descriptionEn": "Authentic Chinese flavors in the heart of Turku.",
+  "cuisines": [
+    "chinese"
+  ],
+  "address": "Hämeenkatu 9",
+  "postalCode": "20500",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4517049,
+    "lng": 22.2811246
+  },
+  "website": "https://yangtze.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "chinese food restaurant interior",
+  "rating": 4.3,
+  "reviewCount": 623,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-21:00; Fr 11:00-21:00; Sa 12:00-22:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kana-annos, jossa mausteista kastiketta, cashew-pähkinöitä ja vihanneksia.",
+          "descriptionEn": "Spicy chicken dish with savory sauce, cashew nuts, and vegetables.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kung pao chicken with cashews",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Paistettu nuudeli ja katkarapu",
+          "nameEn": "Fried Noodles with Prawns",
+          "descriptionFi": "Paistettuja nuudeleita, mehukkaita katkarapuja ja tuoreita kasviksia.",
+          "descriptionEn": "Fried noodles with juicy prawns and fresh vegetables.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chinese fried noodles with prawns",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Sweet and Sour -kana",
+          "nameEn": "Sweet and Sour Chicken",
+          "descriptionFi": "Klassinen kiinalainen annos: rapeaa kanaa ja makean happama kastike.",
+          "descriptionEn": "Classic Chinese dish: crispy chicken with sweet and sour sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sweet and sour chicken chinese style",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kevätrullat (3 kpl)",
+          "nameEn": "Spring Rolls (3 pcs)",
+          "descriptionFi": "Rapeita kevätrulleja täytettynä kasviksilla.",
+          "descriptionEn": "Crispy spring rolls filled with vegetables.",
+          "priceCents": 690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chinese vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Wonton-keitto",
+          "nameEn": "Wonton Soup",
+          "descriptionFi": "Lämmin ja aromaattinen keitto täytetyillä wonton-nyyteillä.",
+          "descriptionEn": "Warm and aromatic soup with filled wonton dumplings.",
+          "priceCents": 850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chinese wonton soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "nameFi": "Lisät",
+      "nameEn": "Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Lisää riisiä",
+          "nameEn": "Extra Rice",
+          "descriptionFi": "Pieni annos höyrytettyä jasmiiniriisiä.",
+          "descriptionEn": "A small portion of steamed jasmine rice.",
+          "priceCents": 300,
+          "vatRate": 14.0,
+          "imageSearchQuery": "steamed jasmine rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:55:30.232979+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

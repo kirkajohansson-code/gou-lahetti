@@ -1,0 +1,202 @@
+{
+  "id": "osm-5285375989",
+  "slug": "baba-s-kitchen-tampere",
+  "osmId": "node/5285375989",
+  "name": "Baba's Kitchen",
+  "venueType": "restaurant",
+  "descriptionFi": "Baba's Kitchen tarjoaa herkullisia, käsintehtyjä annoksia Tampereen sydämessä.",
+  "descriptionEn": "Baba's Kitchen offers delicious, handmade dishes in the heart of Tampere.",
+  "cuisines": [
+    "Middle Eastern",
+    "Mediterranean"
+  ],
+  "address": "Tullikatu 6",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4972753,
+    "lng": 23.7768432
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1786174045055-1eb50942e273?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWlkZGxlJTIwZWFzdGVybiUyMGZvb2QlMjBwbGF0dGVyJTIwbWVkaXRlcnJhbmVhbiUyMHJlc3RhdXJhbnR8ZW58MHwwfHx8MTc5NjA5NzY1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "middle eastern food platter mediterranean restaurant",
+  "rating": 4.9,
+  "reviewCount": 227,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 10:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Baba's Signature Falafel Plate",
+          "nameEn": "Baba's Signature Falafel Plate",
+          "descriptionFi": "Rapeita falafel-palloja, hummusta, taboulehia ja tuoretta pitaleipää.",
+          "descriptionEn": "Crispy falafel balls, hummus, tabbouleh, and fresh pita bread.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "falafel platter with hummus and tabbouleh",
+          "imageUrl": "https://images.unsplash.com/photo-1786174045057-89e6449f47d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmFsYWZlbCUyMHBsYXR0ZXIlMjB3aXRoJTIwaHVtbXVzJTIwYW5kJTIwdGFiYm91bGVofGVufDB8MHx8fDE3OTYwOTc2NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Shakshuka",
+          "nameEn": "Shakshuka",
+          "descriptionFi": "Mausteinen tomaatti-paprikakastike ja kananmunia, tarjoillaan leivän kanssa.",
+          "descriptionEn": "Spicy tomato and bell pepper sauce with poached eggs, served with bread.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "shakshuka eggs in tomato sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1793691240569-530fdba5e74a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2hha3NodWthJTIwZWdncyUyMGluJTIwdG9tYXRvJTIwc2F1Y2V8ZW58MHwwfHx8MTc5NjA5NzY1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Lamb Kofta",
+          "nameEn": "Lamb Kofta",
+          "descriptionFi": "Mausteisia lammasta grillattuja lihapullia ja riisillä.",
+          "descriptionEn": "Spiced grilled lamb meatballs served with rice.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "lamb kofta with rice",
+          "imageUrl": "https://images.unsplash.com/photo-1728414862776-9c96320e5762?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGFtYiUyMGtvZnRhJTIwd2l0aCUyMHJpY2V8ZW58MHwwfHx8MTc5NjA5NzY1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Hummus & Pita",
+          "nameEn": "Hummus & Pita",
+          "descriptionFi": "Täyteläistä hummusdippiä ja lämmintä pitaleipää.",
+          "descriptionEn": "Creamy hummus dip and warm pita bread.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hummus and pita bread",
+          "imageUrl": "https://images.unsplash.com/photo-1591299177061-2151e53fcaea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aHVtbXVzJTIwYW5kJTIwcGl0YSUyMGJyZWFkfGVufDB8MHx8fDE3OTYwOTc2NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Meze Plate",
+          "nameEn": "Meze Plate",
+          "descriptionFi": "Valikoima erilaisia välimerellisiä dippejä ja oliiveja.",
+          "descriptionEn": "A selection of various Mediterranean dips and olives.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mediterranean meze platter",
+          "imageUrl": "https://images.unsplash.com/photo-1777716003985-68fed08d0c7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWVkaXRlcnJhbmVhbiUyMG1lemUlMjBwbGF0dGVyfGVufDB8MHx8fDE3OTYwOTc2NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Baklava",
+          "nameEn": "Baklava",
+          "descriptionFi": "Makea ja siirappinen leivonnainen pähkinöillä.",
+          "descriptionEn": "Sweet and syrupy pastry with nuts.",
+          "priceCents": 750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "baklava pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1598110750624-207050c4f28c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmFrbGF2YSUyMHBhc3RyeXxlbnwwfDB8fHwxNzk2MDk3NjU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:00:58.029849+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

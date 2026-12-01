@@ -1,0 +1,256 @@
+{
+  "id": "osm-8959641320",
+  "slug": "miela-tampere",
+  "osmId": "node/8959641320",
+  "name": "Miela",
+  "venueType": "fashion",
+  "descriptionFi": "Miela on tyylikäs muotiliike ja lifestyle-boutique Tampereen sydämessä. Valikoimamme koostuu kuratoiduista asusteista ja ajattomista asusteista.",
+  "descriptionEn": "Miela is a stylish fashion boutique and lifestyle store in the heart of Tampere. Our selection consists of curated accessories and timeless pieces.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Hämeenkatu 20",
+  "postalCode": "33200",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4976469,
+    "lng": 23.757612
+  },
+  "website": "https://www.mieladesignroom.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "minimalist boutique interior aesthetic",
+  "rating": 4.3,
+  "reviewCount": 191,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-19:00, Sa 11:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "accessories_001",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Minimalistinen nahkalaukku",
+          "nameEn": "Minimalist Leather Bag",
+          "descriptionFi": "Tyylikäs ja kestävä nahkalaukku, joka sopii jokapäiväiseen käyttöön.",
+          "descriptionEn": "A stylish and durable leather bag perfect for everyday use.",
+          "priceCents": 8900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist tan leather handbag",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Silkkihuivi",
+          "nameEn": "Silk Scarf",
+          "descriptionFi": "Pehmeä silkkihuivi kauniilla kuviolla.",
+          "descriptionEn": "Soft silk scarf with a beautiful pattern.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "elegant patterned silk scarf",
+          "imageUrl": "https://images.unsplash.com/photo-1776127839720-c0ab710d9d37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZWxlZ2FudCUyMHBhdHRlcm5lZCUyMHNpbGslMjBzY2FyZnxlbnwwfDB8fHwxNzk2MDkwNTE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Kultainen korusetti",
+          "nameEn": "Gold Jewelry Set",
+          "descriptionFi": "Minimalistinen kaulakoru ja korvakorut setti.",
+          "descriptionEn": "Minimalist necklace and earring set.",
+          "priceCents": 5900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist gold jewelry set",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "clothing_002",
+      "nameFi": "Vaatteet",
+      "nameEn": "Clothing",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Vapaa-ajan pellavapaita",
+          "nameEn": "Linen Casual Shirt",
+          "descriptionFi": "Kevyt ja hengittävä pellavapaita kesäkäyttöön.",
+          "descriptionEn": "Lightweight and breathable linen shirt for summer.",
+          "priceCents": 5500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beige linen shirt lifestyle",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_001",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_s",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_m",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_l",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Neulottu villapaita",
+          "nameEn": "Knitted Sweater",
+          "descriptionFi": "Pehmeä villapaita laadukkaasta materiaalista.",
+          "descriptionEn": "Soft sweater made from high-quality material.",
+          "priceCents": 7900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cream knitted oversized sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lifestyle_003",
+      "nameFi": "Lifestyle",
+      "nameEn": "Lifestyle",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Tuoksukynttilä",
+          "nameEn": "Scented Candle",
+          "descriptionFi": "Luonnollinen soijakynttilä rauhoittavalla tuoksulla.",
+          "descriptionEn": "Natural soy candle with a relaxing scent.",
+          "priceCents": 2200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "aesthetic soy scented candle",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "scent_001",
+              "nameFi": "Tuoksu",
+              "nameEn": "Scent",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "scent_lavender",
+                  "nameFi": "Laventeli",
+                  "nameEn": "Lavender",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "scent_vanilla",
+                  "nameFi": "Vanilja",
+                  "nameEn": "Vanilla",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:14:37.573419+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

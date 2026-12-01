@@ -1,0 +1,201 @@
+{
+  "id": "osm-1726192699",
+  "slug": "kukka-vanamo-tampere",
+  "osmId": "node/1726192699",
+  "name": "Kukka Vanamo",
+  "venueType": "flowers",
+  "descriptionFi": "Kukka Vanamo - kaunis ja raikas kukkakauppa Tampereella. Tarjoamme upeita kukkakimppuja ja lahjoja.",
+  "descriptionEn": "Kukka Vanamo - a beautiful and fresh flower shop in Tampere. We offer stunning flower bouquets and gifts.",
+  "cuisines": [
+    "flowers"
+  ],
+  "address": "Jokipohjantie 16",
+  "postalCode": "33800",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4820736,
+    "lng": 23.7975057
+  },
+  "website": "https://www.kukkavanamo.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "beautiful flower shop interior",
+  "rating": 4.7,
+  "reviewCount": 48,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-18:00, Sa 08:00-16:00, Su 09:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquets",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Vanamo-klassikko",
+          "nameEn": "Vanamo Classic",
+          "descriptionFi": "Söpö ja raikas sesongin kukkakimppu.",
+          "descriptionEn": "A cute and fresh seasonal flower bouquet.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "seasonal flower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Romanttinen ruusu",
+          "nameEn": "Romantic Rose",
+          "descriptionFi": "Tyylikäs kimppu punaisia ja vaaleanpunaisia ruusuja.",
+          "descriptionEn": "An elegant bouquet of red and pink roses.",
+          "priceCents": 3990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "red and pink rose bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Minimalistinen kukkamaljakko",
+          "nameEn": "Minimalist Vase Bouquet",
+          "descriptionFi": "Yksinkertainen ja tyylikäs valikoima kausikukkia maljakossa.",
+          "descriptionEn": "A simple and stylish selection of seasonal flowers in a vase.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "flowers in a minimalist vase",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "gifts",
+      "nameFi": "Lahjat",
+      "nameEn": "Gifts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kukkalaatikko",
+          "nameEn": "Flower Box",
+          "descriptionFi": "Tyylikäs lahjalaatikko, jossa kauniit kukat valmiiksi aseteltuna.",
+          "descriptionEn": "A stylish gift box with beautiful flowers pre-arranged.",
+          "priceCents": 4490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "luxury flower gift box",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Suklaalahja",
+          "nameEn": "Chocolate Gift",
+          "descriptionFi": "Premium-suklaakonvehti kukkien pariksi.",
+          "descriptionEn": "Premium chocolate confectionery to accompany the flowers.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "luxury chocolate box",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisävalinnat",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Kortti",
+          "nameEn": "Greeting Card",
+          "descriptionFi": "Lisää mukaan pieni onnittelukortti.",
+          "descriptionEn": "Add a small greeting card.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blank greeting card",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:44:04.918636+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

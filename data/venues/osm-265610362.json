@@ -1,0 +1,225 @@
+{
+  "id": "osm-265610362",
+  "slug": "vasaramaen-sivuapteekki-turku",
+  "osmId": "node/265610362",
+  "name": "Vasaramäen sivuapteekki",
+  "venueType": "pharmacy",
+  "descriptionFi": "Vasaramäen sivuapteekki tarjoaa nopean toimituksen päivittäisiin tarpeisiisi ja ensiaputuotteisiin.",
+  "descriptionEn": "Vasaramäen sivuapteekki provides fast delivery for your daily needs and first aid supplies.",
+  "cuisines": [
+    "pharmacy"
+  ],
+  "address": "Kivikartiontie 1",
+  "postalCode": "20720",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4377473,
+    "lng": 22.2870542
+  },
+  "website": "https://www.pyhahenrik.fi/yhteystiedot",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1788487638290-b93e4e9333a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGhhcm1hY3klMjBpbnRlcmlvciUyMHNoZWx2ZXN8ZW58MHwwfHx8MTc5NjA4Nzk2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "pharmacy interior shelves",
+  "rating": 4.8,
+  "reviewCount": 371,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "first_aid",
+      "nameFi": "Ensiapu ja haavanhoito",
+      "nameEn": "First Aid & Wound Care",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "plaster_pack",
+          "nameFi": "Laastipaketti (erikokoiset)",
+          "nameEn": "Plaster Pack (Assorted)",
+          "descriptionFi": "Monipuolinen laastipaketti erilaisiin haavoihin.",
+          "descriptionEn": "Versatile plaster pack for various wounds.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "assorted adhesive bandages",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "disinfectant_spray",
+          "nameFi": "Desinfiointiaine spray",
+          "nameEn": "Disinfectant Spray",
+          "descriptionFi": "Tehokas desinfiointiaine ihon ja pintojen puhdistukseen.",
+          "descriptionEn": "Effective disinfectant for skin and surfaces.",
+          "priceCents": 690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hand sanitizer spray bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sterile_gauze",
+          "nameFi": "Steriilit taitokset",
+          "nameEn": "Sterile Gauze Pads",
+          "descriptionFi": "Pakkaus steriilejä taitoksia haavanhoitoon.",
+          "descriptionEn": "Pack of sterile gauze pads for wound care.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sterile gauze pads",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pain_relief",
+      "nameFi": "Kivunlievitys",
+      "nameEn": "Pain Relief",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "ibuprofen_tablets",
+          "nameFi": "Ibuprofeeni 400mg",
+          "nameEn": "Ibuprofen 400mg",
+          "descriptionFi": "Tehokas kipuun ja kuumeeseen.",
+          "descriptionEn": "Effective for pain and fever.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ibuprofen tablets blister pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "paracetamol_tablets",
+          "nameFi": "Parasetamoli 500mg",
+          "nameEn": "Paracetamol 500mg",
+          "descriptionFi": "Klassinen kipuun ja kuumeen lievitykseen.",
+          "descriptionEn": "Classic relief for pain and fever.",
+          "priceCents": 750,
+          "vatRate": 14.0,
+          "imageSearchQuery": "paracetamol tablets",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "nameFi": "Hygienia",
+      "nameEn": "Hygiene",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "wet_wipes",
+          "nameFi": "Desinfioivat kostotipat",
+          "nameEn": "Disinfectant Wet Wipes",
+          "descriptionFi": "Puhdistavat kostotipat käsille ja pinnoille.",
+          "descriptionEn": "Cleansing wipes for hands and surfaces.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "disinfectant wet wipes pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:33:16.782806+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,256 @@
+{
+  "id": "osm-9081775234",
+  "slug": "kappahl-tampere",
+  "osmId": "node/9081775234",
+  "name": "Kappahl",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs vaatevalikoima Kappahlilta. Löydät meiltä sesongin trendikkäimmät asusteet ja vaatteet.",
+  "descriptionEn": "Stylish clothing selection from Kappahl. Find the season's trendiest accessories and apparel.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Hämeenkatu 20",
+  "postalCode": "33200",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4978577,
+    "lng": 23.7574062
+  },
+  "website": "https://www.kappahl.com",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fashion clothing store interior",
+  "rating": 4.9,
+  "reviewCount": 633,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-19:00; Sa 10:00-18:00; Su 12:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Naisten vaatteet",
+      "nameEn": "Women's Clothing",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Klassinen puuvillapusero",
+          "nameEn": "Classic Cotton Blouse",
+          "descriptionFi": "Ajaton ja monikäyttöinen pusero laadukkaasta puuvillasta.",
+          "descriptionEn": "Timeless and versatile blouse made from high-quality cotton.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "women's white cotton blouse",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "High Waist -farkut",
+          "nameEn": "High Waist Jeans",
+          "descriptionFi": "Tyylikkäät korkeavyötäröiset farkut, jotka istuvat täydellisesti.",
+          "descriptionEn": "Stylish high-waisted jeans that offer a perfect fit.",
+          "priceCents": 4990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "women's high waist blue jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Neulepusero",
+          "nameEn": "Knit Sweater",
+          "descriptionFi": "Pehmeä ja lämmin neule sesongin väreissä.",
+          "descriptionEn": "Soft and warm knit sweater in seasonal colors.",
+          "priceCents": 2990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "women's knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Kestävä ja tyylikäs lompakko pienille tavaroille.",
+          "descriptionEn": "Durable and stylish wallet for your essentials.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist leather wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kultainen kaulakoru",
+          "nameEn": "Gold Necklace",
+          "descriptionFi": "Hienostunut koru täydentämään asuasi.",
+          "descriptionEn": "Sophisticated necklace to complete your look.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist gold necklace",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Pituus",
+              "nameEn": "Length",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "40 cm",
+                  "nameEn": "40 cm",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "45 cm",
+                  "nameEn": "45 cm",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Uutuudet",
+      "nameEn": "New Arrivals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Oversize T-paita",
+          "nameEn": "Oversize T-shirt",
+          "descriptionFi": "Rentous ja mukavuus kohtaavat tässä trendikkäässä paidassa.",
+          "descriptionEn": "Relaxed comfort meets trend in this oversized T-shirt.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oversized cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Väri",
+              "nameEn": "Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Valkoinen",
+                  "nameEn": "White",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_3",
+                  "nameFi": "Beige",
+                  "nameEn": "Beige",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:17:07.452540+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

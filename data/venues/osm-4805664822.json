@@ -1,0 +1,225 @@
+{
+  "id": "osm-4805664822",
+  "slug": "kahvisalonki-tampere",
+  "osmId": "node/4805664822",
+  "name": "Kahvisalonki",
+  "venueType": "cafe",
+  "descriptionFi": "Tunnelmallinen kahvisalonki Tampereen sydämessä. Tarjoamme laadukkaita kahveja, tuoreita leivonnaisia ja herkullisia lounasannoksia.",
+  "descriptionEn": "A cozy cafe in the heart of Tampere. We serve high-quality coffees, fresh pastries, and delicious lunch options.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Tuomiokirkonkatu 34",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4970678,
+    "lng": 23.7702215
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior Tampere",
+  "rating": 4.9,
+  "reviewCount": 553,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-18:00; Sa 10:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "kahvit_and_juomat",
+      "nameFi": "Kahvit & Juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_classic",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi, jossa on täyteläinen maito ja pehmeä espresso.",
+          "descriptionEn": "Velvety milk coffee with rich milk and smooth espresso.",
+          "priceCents": 540,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1506372023823-741c83b836fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcHVjY2lubyUyMGxhdHRlJTIwY29mZmVlJTIwY3VwfGVufDB8MHx8fDE3OTYwOTQxMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "iced_latte",
+          "nameFi": "Iced Latte",
+          "nameEn": "Iced Latte",
+          "descriptionFi": "Virkistävä kylmä maitokahvi jääpaloilla.",
+          "descriptionEn": "Refreshing iced milk coffee with ice cubes.",
+          "priceCents": 590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "iced latte glass",
+          "imageUrl": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aWNlZCUyMGxhdHRlJTIwZ2xhc3N8ZW58MHwwfHx8MTc5NjA4MzI5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "leivonnaiset",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korvapuusti_classic",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Finnish Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla, jossa on runsaasti kardemumua ja sokeria.",
+          "descriptionEn": "Traditional Finnish cinnamon bun with cardamom and sugar.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_almond",
+          "nameFi": "Mantelicroissant",
+          "nameEn": "Almond Croissant",
+          "descriptionFi": "Rapea ja voinen croissant täytettyellä mantelimassalla.",
+          "descriptionEn": "Flaky and buttery croissant filled with almond paste.",
+          "priceCents": 480,
+          "vatRate": 14.0,
+          "imageSearchQuery": "almond croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lounas",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa, kananmunaa ja chilihiutaleita.",
+          "descriptionEn": "Toasted sourdough bread, avocado, egg, and chili flakes.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "avocado toast with egg",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "lisatäytteet",
+              "nameFi": "Valitse lisätäytteet",
+              "nameEn": "Select toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_egg",
+                  "nameFi": "Lisää kananmuna",
+                  "nameEn": "Add egg",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra_salmon",
+                  "nameFi": "Lisää lohi",
+                  "nameEn": "Add salmon",
+                  "priceDeltaCents": 390,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "soup_of_the_day",
+          "nameFi": "Päivän keitto",
+          "nameEn": "Soup of the Day",
+          "descriptionFi": "Tarkista päivän tuore keitto ja lounasannos.",
+          "descriptionEn": "Check today's fresh soup and lunch special.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy vegetable soup bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:56:22.105705+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

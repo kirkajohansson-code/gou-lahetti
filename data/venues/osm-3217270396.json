@@ -1,0 +1,201 @@
+{
+  "id": "osm-3217270396",
+  "slug": "thai-deli-turku",
+  "osmId": "node/3217270396",
+  "name": "Thai Deli",
+  "venueType": "grocery",
+  "descriptionFi": "Aitoja thaimaalaisia makuja Turun sydämestä. Tuoreita raaka-aineita ja perinteisiä reseptejä.",
+  "descriptionEn": "Authentic Thai flavors from the heart of Turku. Fresh ingredients and traditional recipes.",
+  "cuisines": [
+    "thai"
+  ],
+  "address": "Maariankatu 3a",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4538773,
+    "lng": 22.2661957
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "thai food spread colorful",
+  "rating": 4.8,
+  "reviewCount": 476,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "curry_classics",
+      "nameFi": "Curryt ja pääruoat",
+      "nameEn": "Curries & Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "thai_green_curry",
+          "nameFi": "Thaimaalainen vihreä curry",
+          "nameEn": "Thai Green Curry",
+          "descriptionFi": "Tulinen vihreä curry, kanaa, bambunversoja ja kookosmaitoa. Tarjoillaan jasmiiniriisin kanssa.",
+          "descriptionEn": "Spicy green curry with chicken, bamboo shoots, and coconut milk. Served with jasmine rice.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai green curry chicken jasmine rice",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pad_thai_shrimp",
+          "nameFi": "Pad Thai -nuudelit katkaravulla",
+          "nameEn": "Pad Thai with Shrimp",
+          "descriptionFi": "Paistettuja riisinuudeleita, katkarapuja, kananmunaa, tofuja ja maapähkinärouhetta.",
+          "descriptionEn": "Stir-fried rice noodles with shrimp, egg, tofu, and crushed peanuts.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pad thai shrimp noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "red_curry_tofu",
+          "nameFi": "Punainen curry (vegaaninen)",
+          "nameEn": "Red Curry (Vegan)",
+          "descriptionFi": "Mausteinen punainen curry, tofua, vihanneksia ja kookosmaitoa.",
+          "descriptionEn": "Spicy red curry with tofu, vegetables, and coconut milk.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "thai red curry tofu vegan",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spring_rolls",
+          "nameFi": "Kevennetty kevätkääryle",
+          "nameEn": "Vegetable Spring Rolls",
+          "descriptionFi": "Rapeita kasviskääryleitä, tarjoillaan makean chilikastikkeen kanssa.",
+          "descriptionEn": "Crispy vegetable spring rolls served with sweet chili sauce.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable spring rolls sweet chili sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_satay",
+          "nameFi": "Kana-satay",
+          "nameEn": "Chicken Satay",
+          "descriptionFi": "Grillattuja kanavartaita ja mausteista pähkinäkastiketta.",
+          "descriptionEn": "Grilled chicken skewers with delicious peanut sauce.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken satay peanut sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "customization",
+      "nameFi": "Lisävalinnat",
+      "nameEn": "Customizations",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_rice",
+          "nameFi": "Lisää riisiä",
+          "nameEn": "Extra Rice",
+          "descriptionFi": "Lisäannos jasmiiniriisiä.",
+          "descriptionEn": "Extra portion of jasmine rice.",
+          "priceCents": 300,
+          "vatRate": 14.0,
+          "imageSearchQuery": "jasmine rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:08:50.944341+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

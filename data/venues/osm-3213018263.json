@@ -1,0 +1,264 @@
+{
+  "id": "osm-3213018263",
+  "slug": "manschett-turku",
+  "osmId": "node/3213018263",
+  "name": "Manschett",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs ja moderni vaatekauppa Turun sydämessä.",
+  "descriptionEn": "A stylish and modern fashion boutique in the heart of Turku.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4482739,
+    "lng": 22.263374
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwYm91dGlxdWUlMjBpbnRlcmlvciUyMGFlc3RoZXRpY3xlbnwwfDB8fHwxNzk2MDkwNTE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern boutique interior aesthetic",
+  "rating": 4.6,
+  "reviewCount": 226,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "clothing_essentials",
+      "nameFi": "Vaateperuspaletti",
+      "nameEn": "Clothing Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Minimalistinen puuvillapaita",
+          "nameEn": "Minimalist Cotton Shirt",
+          "descriptionFi": "Korkealaatuinen ja ajaton valkoinen puuvillapaita.",
+          "descriptionEn": "High-quality and timeless white cotton shirt.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist white cotton shirt aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1651761179569-4ba2aa054997?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMHdoaXRlJTIwY290dG9uJTIwc2hpcnQlMjBhZXN0aGV0aWN8ZW58MHwwfHx8MTc5NjA5MDUxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Oversize-neule",
+          "nameEn": "Oversize Knit Sweater",
+          "descriptionFi": "Mukava ja pehmeä neule sesongin vaihtumiseen.",
+          "descriptionEn": "Comfortable and soft knit sweater for the season change.",
+          "priceCents": 6900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oversized knit sweater beige",
+          "imageUrl": "https://images.unsplash.com/photo-1773747310819-ae0ca63f5385?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b3ZlcnNpemVkJTIwa25pdCUyMHN3ZWF0ZXIlMjBiZWlnZXxlbnwwfDB8fHwxNzk2MDkwNTE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Denim-farkut",
+          "nameEn": "Denim Jeans",
+          "descriptionFi": "Suora malli, klassinen sininen sävy.",
+          "descriptionEn": "Straight leg fit, classic blue shade.",
+          "priceCents": 8900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic blue straight leg denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1546635834-78554e816d55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGJsdWUlMjBzdHJhaWdodCUyMGxlZyUyMGRlbmltJTIwamVhbnN8ZW58MHwwfHx8MTc5NjA4MTc3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Nahkainen vyö",
+          "nameEn": "Leather Belt",
+          "descriptionFi": "Tyylikäs musta nahkavyö kultaisella soljella.",
+          "descriptionEn": "Stylish black leather belt with a gold buckle.",
+          "priceCents": 3500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "black leather belt gold buckle",
+          "imageUrl": "https://images.unsplash.com/photo-1590508340390-ea4ba24fca36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmxhY2slMjBsZWF0aGVyJTIwYmVsdCUyMGdvbGQlMjBidWNrbGV8ZW58MHwwfHx8MTc5NjA5MDUxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Silkkihuivi",
+          "nameEn": "Silk Scarf",
+          "descriptionFi": "Eleganteilla kuoseilla varustettu silkkihuivi.",
+          "descriptionEn": "Silk scarf with elegant patterns.",
+          "priceCents": 2900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "elegant patterned silk scarf",
+          "imageUrl": "https://images.unsplash.com/photo-1776127839720-c0ab710d9d37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZWxlZ2FudCUyMHBhdHRlcm5lZCUyMHNpbGslMjBzY2FyZnxlbnwwfDB8fHwxNzk2MDkwNTE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Aurinkolasit",
+          "nameEn": "Sunglasses",
+          "descriptionFi": "Modernit aurinkolasit kesäpäiviin.",
+          "descriptionEn": "Modern sunglasses for summer days.",
+          "priceCents": 12000,
+          "vatRate": 14.0,
+          "imageSearchQuery": "modern designer sunglasses",
+          "imageUrl": "https://images.unsplash.com/photo-1610136649349-0f646f318053?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwZGVzaWduZXIlMjBzdW5nbGFzc2VzfGVufDB8MHx8fDE3OTYwOTA1MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_color",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_black",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_tortoise",
+                  "nameFi": "Kilpikonna",
+                  "nameEn": "Tortoise",
+                  "priceDeltaCents": 500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gift_ideas",
+      "nameFi": "Lahjaideat",
+      "nameEn": "Gift Ideas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_007",
+          "nameFi": "Tuoksukynttilä",
+          "nameEn": "Scented Candle",
+          "descriptionFi": "Luksustuoksuinen kynttilä kotiin.",
+          "descriptionEn": "Luxury scented candle for your home.",
+          "priceCents": 2400,
+          "vatRate": 14.0,
+          "imageSearchQuery": "luxury scented candle aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1643716991951-285e23e35961?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bHV4dXJ5JTIwc2NlbnRlZCUyMGNhbmRsZSUyMGFlc3RoZXRpY3xlbnwwfDB8fHwxNzk2MDkwNTE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 1200,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:02:00.179527+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

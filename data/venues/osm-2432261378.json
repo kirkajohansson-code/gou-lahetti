@@ -1,0 +1,226 @@
+{
+  "id": "osm-2432261378",
+  "slug": "subway-tampere-2",
+  "osmId": "node/2432261378",
+  "name": "Subway",
+  "venueType": "fast_food",
+  "descriptionFi": "Tuoreet ja täyteläiset Subway-sandwichit ja lisukkeet.",
+  "descriptionEn": "Fresh and flavorful Subway sandwiches and sides.",
+  "cuisines": [
+    "fast_food",
+    "sandwich"
+  ],
+  "address": "Tammelan puistokatu 35",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4995582,
+    "lng": 23.7800278
+  },
+  "website": "https://www.subway.fi/fi/ravintolat/tampere/tampere-tammela",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "subway sandwich shop storefront",
+  "rating": 4.3,
+  "reviewCount": 373,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-22:00; Sa 11:00-21:00; Su 11:30-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_sandwiches",
+      "nameFi": "Sandwichit",
+      "nameEn": "Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_sub_turkey",
+          "nameFi": "Kalkkuna-juustosub",
+          "nameEn": "Turkey & Cheese Sub",
+          "descriptionFi": "Mehevä kalkkuna ja sulatettu juusto tuoreilla kasviksilla.",
+          "descriptionEn": "Juicy turkey and melted cheese with fresh vegetables.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "turkey and cheese sub sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_sub_tuna",
+          "nameFi": "Tuna Melt Sub",
+          "nameEn": "Tuna Melt Sub",
+          "descriptionFi": "Klassinen tonnikala-majoneesitäyte sulatetulla juustolla.",
+          "descriptionEn": "Classic tuna mayo filling with melted cheese.",
+          "priceCents": 940,
+          "vatRate": 14.0,
+          "imageSearchQuery": "tuna melt sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_sub_chicken",
+          "nameFi": "Chicken Teriyaki Sub",
+          "nameEn": "Chicken Teriyaki Sub",
+          "descriptionFi": "Kanaa teriyakikastikkeessa ja rapeaa salaattia.",
+          "descriptionEn": "Chicken in teriyaki sauce with crisp lettuce.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken teriyaki sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_cookies",
+          "nameFi": "Suklaakeksi",
+          "nameEn": "Chocolate Chip Cookie",
+          "descriptionFi": "Pehmeä ja uunista tullut suklaakeksi.",
+          "descriptionEn": "Soft and freshly baked chocolate chip cookie.",
+          "priceCents": 290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate chip cookie",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_chips",
+          "nameFi": "Sipsit",
+          "nameEn": "Chips",
+          "descriptionFi": "Rapeat suolaiset sipsit.",
+          "descriptionEn": "Crispy salted chips.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "potato chips",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_coke",
+          "nameFi": "Coca-Cola",
+          "nameEn": "Coca-Cola",
+          "descriptionFi": "Kylmä Coca-Cola.",
+          "descriptionEn": "Chilled Coca-Cola.",
+          "priceCents": 280,
+          "vatRate": 14.0,
+          "imageSearchQuery": "coca cola glass bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_options",
+      "nameFi": "Valinnat",
+      "nameEn": "Options",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_size",
+          "nameFi": "Annoskoko",
+          "nameEn": "Size",
+          "descriptionFi": "Valitse sandwichin koko.",
+          "descriptionEn": "Choose your sandwich size.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sandwich size selection",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:47:23.552562+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

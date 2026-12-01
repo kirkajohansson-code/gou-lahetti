@@ -1,0 +1,223 @@
+{
+  "id": "osm-9583865409",
+  "slug": "kicks-tampere",
+  "osmId": "node/9583865409",
+  "name": "Kicks",
+  "venueType": "beauty",
+  "descriptionFi": "Kicks - Kauneuden ja hyvinvoinnin suosikit kotiinkuljetettuna.",
+  "descriptionEn": "Kicks - Your favorite beauty and wellness essentials delivered to your door.",
+  "cuisines": [],
+  "address": "Tampere keskusta",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4960095,
+    "lng": 23.767555
+  },
+  "website": "https://www.kicks.fi/myymalat/tampere-koskikeskus",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "beauty cosmetics luxury products",
+  "rating": 4.8,
+  "reviewCount": 625,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00, Sa 10:00-18:00, Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_skincare",
+      "nameFi": "Inonhoito",
+      "nameEn": "Skincare",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Kosteuttava kasvoseerumi",
+          "nameEn": "Hydrating Face Serum",
+          "descriptionFi": "Rauhoittava ja syväkosteuttava seerumi päivittäiseen käyttöön.",
+          "descriptionEn": "Soothing and deeply hydrating serum for daily use.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "luxury hydrating face serum bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Päivävoide SPF 30",
+          "nameEn": "Day Cream SPF 30",
+          "descriptionFi": "Suojaava ja pehmentävä päivävoide aurinkosuojalla.",
+          "descriptionEn": "Protective and softening day cream with sun protection.",
+          "priceCents": 1850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "face moisturizer jar spf",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_makeup",
+      "nameFi": "Meikit",
+      "nameEn": "Makeup",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Pitkäkestoinen ripsiväri",
+          "nameEn": "Long-lasting Mascara",
+          "descriptionFi": "Antaa tuuheat ja pitkät ripset koko päiväksi.",
+          "descriptionEn": "Provides voluminous and long lashes all day long.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "black mascara wand and tube",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Matta huulipuna",
+          "nameEn": "Matte Lipstick",
+          "descriptionFi": "Tyylikäs ja intensiivinen väri ilman kuivumista.",
+          "descriptionEn": "Stylish and intense color without drying.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "red matte lipstick",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_fragrance",
+      "nameFi": "Tuoksut",
+      "nameEn": "Fragrance",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Luksustuoksu EDT",
+          "nameEn": "Luxury Eau de Toilette",
+          "descriptionFi": "Hienostunut ja raikas tuoksu.",
+          "descriptionEn": "Sophisticated and fresh fragrance.",
+          "priceCents": 5990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "luxury perfume bottle glass",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_50ml",
+                  "nameFi": "50 ml",
+                  "nameEn": "50 ml",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_100ml",
+                  "nameFi": "100 ml",
+                  "nameEn": "100 ml",
+                  "priceDeltaCents": 1500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Parfyymitesti",
+          "nameEn": "Fragrance Sample",
+          "descriptionFi": "Pieni näyte suosituista tuoksuista.",
+          "descriptionEn": "Small sample of popular fragrances.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "perfume sample vial",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:26:10.840033+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

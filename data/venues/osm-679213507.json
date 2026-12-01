@@ -1,0 +1,242 @@
+{
+  "id": "osm-679213507",
+  "slug": "sale-tampere-2",
+  "osmId": "node/679213507",
+  "name": "Sale",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja helposti nautittavia välipaloja.",
+  "descriptionEn": "Fresh groceries and easy-to-eat snacks.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Satakunnankatu 36",
+  "postalCode": "33210",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5001081,
+    "lng": 23.7485093
+  },
+  "website": "https://www.s-kaupat.fi/myymala/sale-amuri/684154107",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1770392171407-28f7de0aa258?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2FsZSUyMGdyb2NlcnklMjBzdG9yZSUyMGludGVyaW9yfGVufDB8MHx8fDE3OTYwOTQxNjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "sale grocery store interior",
+  "rating": 4.4,
+  "reviewCount": 283,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 06:00-23:00; Sa 07:00-23:00; Su 08:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Meijerituotteet ja aamiainen",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_oat_drink",
+          "nameFi": "Kaurajuoma 1L",
+          "nameEn": "Oat Drink 1L",
+          "descriptionFi": "Herkullinen ja kuitupitoinen kaurajuoma.",
+          "descriptionEn": "Delicious and high-fiber oat drink.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1553301803-768cd4a59b9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGNhcnRvbnxlbnwwfDB8fHwxNzk2MDk0MTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "greek_yogurt",
+          "nameFi": "Kreikkalainen jogurtti 2% 500g",
+          "nameEn": "Greek Yogurt 2% 500g",
+          "descriptionFi": "Paksua ja täyteläistä jogurttia.",
+          "descriptionEn": "Thick and creamy yogurt.",
+          "priceCents": 389,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek yogurt tub",
+          "imageUrl": "https://images.unsplash.com/photo-1604095853918-1a1823a63dd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JlZWslMjB5b2d1cnQlMjB0dWJ8ZW58MHwwfHx8MTc5NjA5NDE2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "ready_to_eat",
+      "nameFi": "Valmisruoat ja välipalat",
+      "nameEn": "Ready-to-eat & Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sandwich_ham_cheese",
+          "nameFi": "Kinkku-juustoleipä",
+          "nameEn": "Ham & Cheese Sandwich",
+          "descriptionFi": "Tuore täytetty leipä lounaalle.",
+          "descriptionEn": "Fresh filled sandwich for lunch.",
+          "priceCents": 449,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ham and cheese sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1553909489-cd47e0907980?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aGFtJTIwYW5kJTIwY2hlZXNlJTIwc2FuZHdpY2h8ZW58MHwwfHx8MTc5NjA5NDE2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra_cheese",
+              "nameFi": "Lisää juustoa",
+              "nameEn": "Extra cheese",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_cheese_option",
+                  "nameFi": "Lisää juustoviipale",
+                  "nameEn": "Add cheese slice",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fruit_salad",
+          "nameFi": "Hedelmäsalaatti",
+          "nameEn": "Fruit Salad",
+          "descriptionFi": "Valikoima tuoreita sesongin hedelmiä.",
+          "descriptionEn": "Selection of fresh seasonal fruits.",
+          "priceCents": 599,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh fruit salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "nameFi": "Leipomo",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_plain",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Croissant",
+          "descriptionFi": "Leivonnainen, joka on täynnä voin makua.",
+          "descriptionEn": "Pastry full of buttery flavor.",
+          "priceCents": 299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "butter croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1623334044303-241021148842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YnV0dGVyJTIwY3JvaXNzYW50fGVufDB8MHx8fDE3OTYwODMyOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small_size",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large_size",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 80,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rye_bread",
+          "nameFi": "Ruisleipä",
+          "nameEn": "Rye Bread",
+          "descriptionFi": "Perinteistä suomalaista ruisleipää.",
+          "descriptionEn": "Traditional Finnish rye bread.",
+          "priceCents": 329,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish rye bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:02:42.675291+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

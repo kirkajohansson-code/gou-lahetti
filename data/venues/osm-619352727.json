@@ -1,0 +1,264 @@
+{
+  "id": "osm-619352727",
+  "slug": "leipomo-rosten-tehtaanmyymala-turku",
+  "osmId": "node/619352727",
+  "name": "Leipomo Rosten tehtaanmyymälä",
+  "venueType": "bakery",
+  "descriptionFi": "Aitoja leipomotuotteita suoraan tehtaalta.",
+  "descriptionEn": "Authentic bakery products straight from the factory.",
+  "cuisines": [
+    "Bakery"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4480744,
+    "lng": 22.3092652
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "artisan bakery bread and pastries",
+  "rating": 4.7,
+  "reviewCount": 577,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "leivonnat",
+      "nameFi": "Leivonnat",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korvapuusti_01",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Mehevä ja mausteinen perinteinen korvapuusti.",
+          "descriptionEn": "A moist and spicy traditional Finnish cinnamon bun.",
+          "priceCents": 345,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "karjalanpaistinen_01",
+          "nameFi": "Karjalanpiirakka ja munavoi",
+          "nameEn": "Karelian Pastry with Egg Butter",
+          "descriptionFi": "Perinteinen karjalanpiirakka täyteläisellä munavoinilla.",
+          "descriptionEn": "Traditional Karelian pastry with rich egg butter.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "karelian pastry egg butter",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_01",
+          "nameFi": "Voicroissant",
+          "nameEn": "Butter Croissant",
+          "descriptionFi": "Lehtevä ja voinen ranskalainen croissant.",
+          "descriptionEn": "Flaky and buttery French croissant.",
+          "priceCents": 295,
+          "vatRate": 14.0,
+          "imageSearchQuery": "buttery croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "leivät",
+      "nameFi": "Leivät",
+      "nameEn": "Breads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "ruisleipä_01",
+          "nameFi": "Ruisleipäviipale",
+          "nameEn": "Rye Bread Slice",
+          "descriptionFi": "Tuoretta ja täyteläistä hapanjuurista ruisleipää.",
+          "descriptionEn": "Fresh and rich sourdough rye bread.",
+          "priceCents": 220,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sourdough rye bread slice",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "hapanjuurileipä_01",
+          "nameFi": "Hapanjuurileipä",
+          "nameEn": "Sourdough Loaf",
+          "descriptionFi": "Kokonainen artesaanileipä hapanjuurella.",
+          "descriptionEn": "A whole artisan sourdough loaf.",
+          "priceCents": 550,
+          "vatRate": 14.0,
+          "imageSearchQuery": "artisan sourdough loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "juomat",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kahvi_01",
+          "nameFi": "Suodatinkahvi",
+          "nameEn": "Filter Coffee",
+          "descriptionFi": "Tuoretta ja laadukasta suodatinkahvia.",
+          "descriptionEn": "Fresh and high-quality filter coffee.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh filter coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "koko",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "pieni",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "iso",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "maito_01",
+          "nameFi": "Maito",
+          "nameEn": "Milk",
+          "descriptionFi": "Kylmä ja raikas maito.",
+          "descriptionEn": "Cold and fresh milk.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "glass of milk",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "tyyppi",
+              "nameFi": "Tyypit",
+              "nameEn": "Types",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "täysrasvainen",
+                  "nameFi": "Täysrasvainen",
+                  "nameEn": "Full Fat",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "laktoositon",
+                  "nameFi": "Laktoositon",
+                  "nameEn": "Lactose Free",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:44:15.470828+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

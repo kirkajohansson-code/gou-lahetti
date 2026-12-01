@@ -1,0 +1,232 @@
+{
+  "id": "osm-1744754228",
+  "slug": "rajaportin-saunakahvila-tampere",
+  "osmId": "node/1744754228",
+  "name": "Rajaportin saunakahvila",
+  "venueType": "cafe",
+  "descriptionFi": "Rajaportin saunakahvila tarjoaa rentoa lounasta ja herkullisia välipaloja suoraan saunailmapiirin tuntua.",
+  "descriptionEn": "Rajaportin saunakahvila offers relaxed lunch and delicious snacks with a cozy sauna vibe.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Pispalan valtatie 9",
+  "postalCode": "33250",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5021914,
+    "lng": 23.7198558
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior with wooden elements",
+  "rating": 4.5,
+  "reviewCount": 463,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Lounaat & Annokset",
+      "nameEn": "Lunches & Mains",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Saunakahvilan Lihapullakeitto",
+          "nameEn": "Sauna Cafe Meatball Soup",
+          "descriptionFi": "Perinteinen täyteläinen lihapullakeitto ja tuoretta leipää.",
+          "descriptionEn": "Traditional hearty meatball soup served with fresh bread.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "swedish meatball soup with bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Pispalan Halloumi-salaatti",
+          "nameEn": "Pispala Halloumi Salad",
+          "descriptionFi": "Paistettua halloumia, kvinoaa, avokadoa ja sesamkastiketta.",
+          "descriptionEn": "Grilled halloumi, quinoa, avocado, and sesame dressing.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled halloumi salad with avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Klassinen Leipäjuustolounas",
+          "nameEn": "Classic Leipäjuusto Lunch",
+          "descriptionFi": "Paistettua leipäjuustoa, puolukkaa ja uunipapuja.",
+          "descriptionEn": "Fried squeaky cheese (leipäjuusto), lingonberry jam, and baked beans.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish leipäjuusto with lingonberry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Välipalat & Leivonnaiset",
+      "nameEn": "Snacks & Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Tuore, pehmeä ja mausteinen korvapuusti.",
+          "descriptionEn": "Fresh, soft, and spicy cinnamon bun.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kaurapuuro ja marjoja",
+          "nameEn": "Oatmeal with Berries",
+          "descriptionFi": "Lämmin kaurapuuro ja sesongin marjat.",
+          "descriptionEn": "Warm oatmeal topped with seasonal berries.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oatmeal porridge with berries",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suodatinkahvi",
+          "nameEn": "Filter Coffee",
+          "descriptionFi": "Tuoretta ja laadukasta suodatinkahvia.",
+          "descriptionEn": "Fresh and high-quality filter coffee.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh filter coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Lisätä maito",
+              "nameEn": "Add milk",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Ei maitoa",
+                  "nameEn": "No milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Kauramaito (+0,50€)",
+                  "nameEn": "Oat milk (+0.50€)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_3",
+                  "nameFi": "Lehmänmaito (+0,00€)",
+                  "nameEn": "Cow milk (+0.00€)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:44:42.447418+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

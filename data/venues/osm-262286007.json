@@ -1,0 +1,187 @@
+{
+  "id": "osm-262286007",
+  "slug": "kuningas-kebab-turku",
+  "osmId": "node/262286007",
+  "name": "Kuningas Kebab",
+  "venueType": "fast_food",
+  "descriptionFi": "Kuningas Kebab - Turun parhaat kebabit ja hampurilaiset!",
+  "descriptionEn": "Kuningas Kebab - Turku's best kebabs and burgers!",
+  "cuisines": [
+    "kebab",
+    "hampurilainen"
+  ],
+  "address": "Itäinen Pitkäkatu 90",
+  "postalCode": "20810",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4388837,
+    "lng": 22.2610577
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kebab shop storefront",
+  "rating": 4.7,
+  "reviewCount": 228,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:30-22:00; Sa 11:00-22:00; Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "kebab_rolls",
+      "nameFi": "Kebabit",
+      "nameEn": "Kebabs",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kebab_classic",
+          "nameFi": "Klassinen Kebab",
+          "nameEn": "Classic Kebab",
+          "descriptionFi": "Mehevää kebablihaa, salaattia, tomaattia, kurkkua ja valkosipulimajoneesia.",
+          "descriptionEn": "Juicy kebab meat, lettuce, tomato, cucumber, and garlic mayo.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "doner kebab wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kebab_plate",
+          "nameFi": "Kebab-lautasannos",
+          "nameEn": "Kebab Plate",
+          "descriptionFi": "Kebablihaa, ranskalaisia, salaattia ja kastikkeita.",
+          "descriptionEn": "Kebab meat, french fries, salad, and sauces.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "kebab plate with fries and salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "nameFi": "Hampurilaiset",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "king_burger",
+          "nameFi": "Kuningas-hampurilainen",
+          "nameEn": "King Burger",
+          "descriptionFi": "Naudanpihvi, juusto, salaatti, tomaatti, sipuli ja erikoiskastike.",
+          "descriptionEn": "Beef patty, cheese, lettuce, tomato, onion, and special sauce.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cheeseburger with lettuce and tomato",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_burger",
+          "nameFi": "Kana-hampurilainen",
+          "nameEn": "Chicken Burger",
+          "descriptionFi": "Rapea kanaleike, majoneesi ja salaatti.",
+          "descriptionEn": "Crispy chicken patty, mayo, and lettuce.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy chicken burger",
+          "imageUrl": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwY2hpY2tlbiUyMGJ1cmdlcnxlbnwwfDB8fHwxNzk2MDc5OTQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:32:49.627725+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

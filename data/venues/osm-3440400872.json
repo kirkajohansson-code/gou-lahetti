@@ -1,0 +1,202 @@
+{
+  "id": "osm-3440400872",
+  "slug": "dust-fry-turku",
+  "osmId": "node/3440400872",
+  "name": "Dust & Fry",
+  "venueType": "fast_food",
+  "descriptionFi": "Crunchy chicken & fries specialist in the heart of Turku.",
+  "descriptionEn": "Crunchy chicken & fries specialist in the heart of Turku.",
+  "cuisines": [
+    "fast_food",
+    "chicken"
+  ],
+  "address": "Aurakatu 6",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4498985,
+    "lng": 22.2675208
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "crispy fried chicken bucket and french fries",
+  "rating": 4.4,
+  "reviewCount": 184,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "chicken_main",
+      "nameFi": "Kana-annokset",
+      "nameEn": "Chicken Mains",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Dust & Fry -kanaboksi",
+          "nameEn": "Dust & Fry Chicken Box",
+          "descriptionFi": "5 kpl rapeaa kanaa, ranskalaiset ja dippikastike.",
+          "descriptionEn": "5 pcs of crispy chicken, french fries and a dipping sauce.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy fried chicken box with french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Spicy Buffalo Wings",
+          "nameEn": "Spicy Buffalo Wings",
+          "descriptionFi": "6 kpl tulisia siipiä ja ranch-dippi.",
+          "descriptionEn": "6 pcs of spicy wings and ranch dip.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "buffalo chicken wings with ranch dressing",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Chicken Strips",
+          "nameEn": "Chicken Strips",
+          "descriptionFi": "3 kpl mehevää kanaa kermaviilikastikkeella.",
+          "descriptionEn": "3 pcs of juicy chicken strips with sour cream sauce.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy chicken strips",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_category",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Klassiset rapeat ranskalaiset.",
+          "descriptionEn": "Classic crispy french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Mozzarella Sticks",
+          "nameEn": "Mozzarella Sticks",
+          "descriptionFi": "3 kpl juustotikkuja marinadissa.",
+          "descriptionEn": "3 pcs of mozzarella sticks in marinade.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fried mozzarella sticks",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "options_category",
+      "nameFi": "Valinnat",
+      "nameEn": "Options",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_1",
+          "nameFi": "Annoskoko",
+          "nameEn": "Portion Size",
+          "descriptionFi": "Valitse haluamasi koko.",
+          "descriptionEn": "Choose your preferred size.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "french fries portion sizes",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:45:53.163898+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

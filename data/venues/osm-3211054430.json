@@ -1,0 +1,225 @@
+{
+  "id": "osm-3211054430",
+  "slug": "televisio-turku",
+  "osmId": "node/3211054430",
+  "name": "Televisio",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs elektroniikkaliike, joka tarjoaa laadukkaita televisioita ja oheislaitteita Turun keskustassa.",
+  "descriptionEn": "A stylish electronics store offering high-quality televisions and accessories in the center of Turku.",
+  "cuisines": [
+    "Electronics"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4481851,
+    "lng": 22.2712536
+  },
+  "website": "https://televisioon.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern living room with large high-end television",
+  "rating": 4.4,
+  "reviewCount": 584,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 10:00-18:00; Sa 11:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "tv-category",
+      "nameFi": "Televisiot",
+      "nameEn": "Televisions",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-1",
+          "nameFi": "Smart TV 55\" 4K Ultra HD",
+          "nameEn": "Smart TV 55\" 4K Ultra HD",
+          "descriptionFi": "Koe elokuvateatterin tunnelma kotona. Älykäs käyttöliittymä ja upea kuvanlaatu.",
+          "descriptionEn": "Experience the cinema feeling at home. Smart interface and stunning picture quality.",
+          "priceCents": 54990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "55 inch smart tv 4k ultra hd",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item-2",
+          "nameFi": "OLED TV 65\" Premium Series",
+          "nameEn": "OLED TV 65\" Premium Series",
+          "descriptionFi": "Huippuluokan kontrasti ja syvimmät mustan sävyt parhaalle katselukokemukselle.",
+          "descriptionEn": "Top-tier contrast and deepest black tones for the best viewing experience.",
+          "priceCents": 129900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "65 inch oled premium television",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item-3",
+          "nameFi": "Budget LED TV 43\"",
+          "nameEn": "Budget LED TV 43\"",
+          "descriptionFi": "Kompakti ja edullinen vaihtoehto makuuhuoneeseen tai keittiöön.",
+          "descriptionEn": "Compact and affordable option for bedrooms or kitchens.",
+          "priceCents": 28900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "43 inch led television",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "audio-category",
+      "nameFi": "Äänentoisto",
+      "nameEn": "Audio",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-4",
+          "nameFi": "Soundbar 2.1 Kanavaa",
+          "nameEn": "Soundbar 2.1 Channels",
+          "descriptionFi": "Paranna television äänenlaatua tyylikkäällä soundbarilla.",
+          "descriptionEn": "Enhance your TV sound quality with a stylish soundbar.",
+          "priceCents": 18900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "modern soundbar bluetooth",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item-5",
+          "nameFi": "Bluetooth Kaiutin",
+          "nameEn": "Bluetooth Speaker",
+          "descriptionFi": "Kannettava ja kestävä kaiutin musiikin kuunteluun missä vain.",
+          "descriptionEn": "Portable and durable speaker for listening to music anywhere.",
+          "priceCents": 7900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "portable bluetooth speaker",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories-category",
+      "nameFi": "Lisävarusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-6",
+          "nameFi": "HDMI 2.1 Kaapeli (2m)",
+          "nameEn": "HDMI 2.1 Cable (2m)",
+          "descriptionFi": "Korkealaatuinen kaapeli pelaamiseen ja 4K-sisällön toistoon.",
+          "descriptionEn": "High-quality cable for gaming and 4K content playback.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hdmi 2.1 cable 2 meters",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "cable-length",
+              "nameFi": "Valitse pituus",
+              "nameEn": "Select length",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt-1",
+                  "nameFi": "1 metri",
+                  "nameEn": "1 meter",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt-2",
+                  "nameFi": "3 metriä",
+                  "nameEn": "3 meters",
+                  "priceDeltaCents": 500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:57:47.083199+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

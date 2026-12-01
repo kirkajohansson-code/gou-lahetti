@@ -1,0 +1,249 @@
+{
+  "id": "osm-3219088720",
+  "slug": "saarni-turku",
+  "osmId": "node/3219088720",
+  "name": "Saarni",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs vaatevalikoima suoraan Turun sydämestä. Saarni tarjoaa ajatonta muotia ja laadukkaita asusteita.",
+  "descriptionEn": "Stylish fashion selection directly from the heart of Turku. Saarni offers timeless fashion and high-quality accessories.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Kauppiaskatu 4",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4506474,
+    "lng": 22.2696952
+  },
+  "website": "https://saarnigb.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "minimalist boutique storefront aesthetic",
+  "rating": 4.6,
+  "reviewCount": 73,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-18:00; Sa 11:00-15:00; Su off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Yläosat",
+      "nameEn": "Tops",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Linapaita - Luonnonvalkoinen",
+          "nameEn": "Linen Shirt - Off-white",
+          "descriptionFi": "Korkealaatuinen ja hengittävä pellavapaita, joka sopii niin juhlaan kuin arkikäyttöön.",
+          "descriptionEn": "High-quality and breathable linen shirt, perfect for both celebrations and everyday wear.",
+          "priceCents": 5900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist off-white linen shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Neulepusero - Meripihka",
+          "nameEn": "Knit Sweater - Amber",
+          "descriptionFi": "Pehmeä villasekoitepusero tyylikkäässä sävyssä.",
+          "descriptionEn": "Soft wool-blend sweater in a stylish amber shade.",
+          "priceCents": 8900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "amber knit sweater aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Alaosat",
+      "nameEn": "Bottoms",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "High Waist - Hame",
+          "nameEn": "High Waist Skirt",
+          "descriptionFi": "Tyylikäs korkeavyötäröinen hame, joka korostaa vyötäröä.",
+          "descriptionEn": "Stylish high-waisted skirt that accentuates the waist.",
+          "priceCents": 7500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist high waist midi skirt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Classic Chinos",
+          "nameEn": "Classic Chinos",
+          "descriptionFi": "Ajaton ja monikäyttöinen chinokangas.",
+          "descriptionEn": "Timeless and versatile chino fabric.",
+          "priceCents": 6500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "beige classic chinos pants",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Nahkainen vyö",
+          "nameEn": "Leather Belt",
+          "descriptionFi": "Kestävä ja tyylikäs nahkavyö.",
+          "descriptionEn": "Durable and stylish leather belt.",
+          "priceCents": 3900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "brown leather belt minimalist",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Väri",
+              "nameEn": "Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Ruskea",
+                  "nameEn": "Brown",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Silkkihuivi",
+          "nameEn": "Silk Scarf",
+          "descriptionFi": "Ylellinen silkkihuivi asun viimeistelyyn.",
+          "descriptionEn": "Luxurious silk scarf to complete your outfit.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "elegant silk scarf pattern",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Standard",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Large",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 1000,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:16:50.739359+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

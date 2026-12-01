@@ -1,0 +1,241 @@
+{
+  "id": "osm-7276457591",
+  "slug": "zarillo-tampere-2",
+  "osmId": "node/7276457591",
+  "name": "Zarillo",
+  "venueType": "restaurant",
+  "descriptionFi": "Zarillo tarjoaa meheviä burgereita ja rapeaa kanaa parhaista raaka-aineista.",
+  "descriptionEn": "Zarillo offers juicy burgers and crispy chicken made from the finest ingredients.",
+  "cuisines": [
+    "burger",
+    "chicken"
+  ],
+  "address": "Puutarhakatu 8",
+  "postalCode": "33210",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4993237,
+    "lng": 23.757195
+  },
+  "website": "https://www.zarillo.fi/ravintolat/zarillo-puutarhakatu",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "gourmet burger and fried chicken platter",
+  "rating": 4.8,
+  "reviewCount": 385,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 11:00-21:00; Tu 10:30-23:00; We 11:00-21:00; Th 11:00-21:00; Fr 11:00-23:00; Sa 12:30-23:00; Su 14:00-19:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_zarillo_burger",
+          "nameFi": "Zarillo Signature Burger",
+          "nameEn": "Zarillo Signature Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juustoa, salaattia, tomaattia ja erikoiskastiketta.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, lettuce, tomato, and special sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet cheeseburger with lettuce and tomato",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "crispy_chicken_burger",
+          "nameFi": "Rapea Kanaburgeri",
+          "nameEn": "Crispy Chicken Burger",
+          "descriptionFi": "Leivitetty kananrintapala, majoneesia ja pikkelöityä kurkkua.",
+          "descriptionEn": "Breaded chicken breast, mayo, and pickled cucumber.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy fried chicken burger",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "veggie_burger",
+          "nameFi": "Kasvisburgeri",
+          "nameEn": "Veggie Burger",
+          "descriptionFi": "Kasvispihvi, avokadoa ja vegaanista majoneesia.",
+          "descriptionEn": "Veggie patty, avocado, and vegan mayo.",
+          "priceCents": 1190,
+          "vatRate": 14.0,
+          "imageSearchQuery": "veggie burger with avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "chicken_specialties",
+      "nameFi": "Kanaerikoisuudet",
+      "nameEn": "Chicken Specialties",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "chicken_wings_6pc",
+          "nameFi": "Kanansiivet (6 kpl)",
+          "nameEn": "Chicken Wings (6 pcs)",
+          "descriptionFi": "Rapeaksi paistetut siivet suosikkikastikkeellasi.",
+          "descriptionEn": "Crispy fried wings with your favorite sauce.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "buffalo chicken wings",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_strips",
+          "nameFi": "Kanatikutut",
+          "nameEn": "Chicken Strips",
+          "descriptionFi": "Neljä kpl rapeaa ja mehukasta kanatikuttua.",
+          "descriptionEn": "Four pieces of crispy and juicy chicken strips.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fried chicken strips",
+          "imageUrl": "https://images.unsplash.com/photo-1562967914-608f82629710?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJpZWQlMjBjaGlja2VuJTIwc3RyaXBzfGVufDB8MHx8fDE3OTYwNzk5NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Kultaisen keltaiset ja rapeat ranskalaiset.",
+          "descriptionEn": "Golden and crispy french fries.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "french fries in a basket",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier_burger_size",
+      "nameFi": "Valitse annoskoko",
+      "nameEn": "Select size",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "size_regular",
+          "nameFi": "Normaali",
+          "nameEn": "Regular",
+          "descriptionFi": "Standard annoskoko.",
+          "descriptionEn": "Standard size.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "burger icon",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "size_double",
+          "nameFi": "Tuplapihvi",
+          "nameEn": "Double Patty",
+          "descriptionFi": "Lisää toinen mehevä naudanlihapihvi.",
+          "descriptionEn": "Add a second juicy beef patty.",
+          "priceCents": 1790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "double cheeseburger",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:08:49.661529+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

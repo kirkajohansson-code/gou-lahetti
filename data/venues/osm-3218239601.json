@@ -1,0 +1,201 @@
+{
+  "id": "osm-3218239601",
+  "slug": "himalayan-kitchen-turku",
+  "osmId": "node/3218239601",
+  "name": "Himalayan Kitchen",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja nepalalaisia makuja Turun sydämessä.",
+  "descriptionEn": "Authentic Nepalese flavors in the heart of Turku.",
+  "cuisines": [
+    "nepalese"
+  ],
+  "address": "Eerikinkatu 5",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4529661,
+    "lng": 22.2728549
+  },
+  "website": "http://himalayankitchen.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "nepalese restaurant interior",
+  "rating": 4.3,
+  "reviewCount": 401,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-22:00; Fr,Su 11:00-23:00; Sa 12:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "nepalese_momo",
+      "nameFi": "Momo - Dumplings",
+      "nameEn": "Momo - Dumplings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "momo_veg",
+          "nameFi": "Kasvismomo",
+          "nameEn": "Vegetable Momo",
+          "descriptionFi": "Höyrytettyjä tai paistettuja täyteläisiä kasvisdumplingeja.",
+          "descriptionEn": "Steamed or fried dumplings filled with delicious vegetables.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nepalese vegetable momo dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "momo_chicken",
+          "nameFi": "Kanamomo",
+          "nameEn": "Chicken Momo",
+          "descriptionFi": "Mausteinen kanatäyte, tarjoillaan tulisen chutney-kastikkeen kanssa.",
+          "descriptionEn": "Spicy chicken filling, served with spicy chutney sauce.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nepalese chicken momo dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "dal_bhat",
+          "nameFi": "Dal Bhat",
+          "nameEn": "Dal Bhat",
+          "descriptionFi": "Nepalin kansallisruoka: linssimuhennos, riisi ja erilaisia curryja.",
+          "descriptionEn": "Nepal's national dish: lentil soup, rice, and various curry vegetables.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nepalese dal bhat set",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lamb_curry",
+          "nameFi": "Lampacurry",
+          "nameEn": "Lamb Curry",
+          "descriptionFi": "Hitaasti haudutettua lampaanlihaa mausteisessa kastikkeessa.",
+          "descriptionEn": "Slow-cooked lamb in a rich, spicy sauce.",
+          "priceCents": 1850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "nepalese lamb curry",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "naan_bread",
+          "nameFi": "Naan-leipä",
+          "nameEn": "Naan Bread",
+          "descriptionFi": "Tuoretta ja pehmeää naan-leipää.",
+          "descriptionEn": "Fresh and soft naan bread.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh naan bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "rice_extra",
+          "nameFi": "Lisäriisi",
+          "nameEn": "Extra Rice",
+          "descriptionFi": "Lisäannos höyrytettyä basmatiriisiä.",
+          "descriptionEn": "Extra portion of steamed basmati rice.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "steamed basmati rice",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:14:35.298501+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/fi/fin/turku/restaurant/himalayan-kitchen",
+  "hasOwnOrdering": false
+}

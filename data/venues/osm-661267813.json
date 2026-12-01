@@ -1,0 +1,241 @@
+{
+  "id": "osm-661267813",
+  "slug": "subway-turku-2",
+  "osmId": "node/661267813",
+  "name": "Subway",
+  "venueType": "fast_food",
+  "descriptionFi": "Tuoreita ja maukkaita voileipiä ja salaatteja.",
+  "descriptionEn": "Fresh and tasty sandwiches and salads.",
+  "cuisines": [
+    "sandwich",
+    "fast_food"
+  ],
+  "address": "Hämeenkatu 7",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4522546,
+    "lng": 22.2828039
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "subway sandwich shop storefront",
+  "rating": 4.3,
+  "reviewCount": 495,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "24/7",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sub_sandwiches",
+      "nameFi": "Sub Sandwiches",
+      "nameEn": "Sub Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sub_tuna_melt",
+          "nameFi": "Tuna Melt",
+          "nameEn": "Tuna Melt",
+          "descriptionFi": "Mehevä tonnikalitäyte sulatetulla juustolla.",
+          "descriptionEn": "Savory tuna filling with melted cheese.",
+          "priceCents": 845,
+          "vatRate": 14.0,
+          "imageSearchQuery": "tuna melt sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sub_chicken_teriyaki",
+          "nameFi": "Chicken Teriyaki",
+          "nameEn": "Chicken Teriyaki",
+          "descriptionFi": "Kanaa teriyakikastikkeella ja tuoreilla kasviksilla.",
+          "descriptionEn": "Chicken with teriyaki sauce and fresh vegetables.",
+          "priceCents": 920,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken teriyaki sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sub_italian_bmt",
+          "nameFi": "Italian B.M.T.",
+          "nameEn": "Italian B.M.T.",
+          "descriptionFi": "Pepperonit, salamit ja mausteinen juusto.",
+          "descriptionEn": "Pepperoni, salami and spicy cheese.",
+          "priceCents": 980,
+          "vatRate": 14.0,
+          "imageSearchQuery": "italian salami sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sub_salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salad_chicken",
+          "nameFi": "Kana salaatti",
+          "nameEn": "Chicken Salad",
+          "descriptionFi": "Tuoretta salaattia ja kanaa kastikkeella.",
+          "descriptionEn": "Fresh salad with chicken and dressing.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salad_veggie",
+          "nameFi": "Kasvis salaatti",
+          "nameEn": "Veggie Salad",
+          "descriptionFi": "Runsaasti tuoreita kasviksia ja kastiketta.",
+          "descriptionEn": "Plenty of fresh vegetables and dressing.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh vegetable salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sub_sides",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_cookies",
+          "nameFi": "🍪 Valitse leivonnainen",
+          "nameEn": "🍪 Choose a cookie",
+          "descriptionFi": "Valitse suosikkileivonnainen.",
+          "descriptionEn": "Choose your favorite cookie.",
+          "priceCents": 245,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate chip cookie",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "cookie_flavor",
+              "nameFi": "Maku",
+              "nameEn": "Flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "cookie_choc",
+                  "nameFi": "Suklaa",
+                  "nameEn": "Chocolate",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "cookie_oat",
+                  "nameFi": "Kaurakeksi",
+                  "nameEn": "Oat Cookie",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "side_chips",
+          "nameFi": "Sipsit",
+          "nameEn": "Chips",
+          "descriptionFi": "Rapeat sipsit.",
+          "descriptionEn": "Crunchy chips.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "potato chips",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:45:21.761217+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

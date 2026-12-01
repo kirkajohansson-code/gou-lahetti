@@ -1,0 +1,201 @@
+{
+  "id": "osm-6003270956",
+  "slug": "burger-king-tampere-2",
+  "osmId": "node/6003270956",
+  "name": "Burger King",
+  "venueType": "fast_food",
+  "descriptionFi": "Burger King Tampere Vuolteenkatu",
+  "descriptionEn": "Burger King Tampere Vuolteenkatu",
+  "cuisines": [
+    "burger"
+  ],
+  "address": "Vuolteenkatu 1",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4933946,
+    "lng": 23.7672059
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1716825340664-d52a315a0011?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YnVyZ2VyJTIwa2luZyUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MDg3MTY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "burger king restaurant interior",
+  "rating": 4.3,
+  "reviewCount": 268,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 10:00-21:00; Su 10:00-19:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bk_whopper",
+          "nameFi": "Whopper®",
+          "nameEn": "Whopper®",
+          "descriptionFi": "Klassinen naudanlihapihvi, majoneesia, salaattia, tomaattia ja sipulia.",
+          "descriptionEn": "Classic beef patty, mayonnaise, lettuce, tomato, and onion.",
+          "priceCents": 849,
+          "vatRate": 14.0,
+          "imageSearchQuery": "burger king whopper burger",
+          "imageUrl": "https://images.unsplash.com/photo-1716825340664-d52a315a0011?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YnVyZ2VyJTIwa2luZyUyMHdob3BwZXIlMjBidXJnZXJ8ZW58MHwwfHx8MTc5NjA3OTk1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bk_cheeseburger",
+          "nameFi": "Juustohampurilainen",
+          "nameEn": "Cheeseburger",
+          "descriptionFi": "Mehevä naudanlihapihvi ja sulatettu juusto.",
+          "descriptionEn": "Juicy beef patty and melted cheese.",
+          "priceCents": 549,
+          "vatRate": 14.0,
+          "imageSearchQuery": "classic cheeseburger",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bk_chicken_burger",
+          "nameFi": "Chicken Royale®",
+          "nameEn": "Chicken Royale®",
+          "descriptionFi": "Rapea kananleike, majoneesia ja salaattia.",
+          "descriptionEn": "Crispy chicken fillet, mayonnaise, and lettuce.",
+          "priceCents": 679,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy chicken burger",
+          "imageUrl": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwY2hpY2tlbiUyMGJ1cmdlcnxlbnwwfDB8fHwxNzk2MDc5OTQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bk_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 399,
+          "vatRate": 14.0,
+          "imageSearchQuery": "french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bk_onion_rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Leivitettyjä sipulirenkaita.",
+          "descriptionEn": "Battered onion rings.",
+          "priceCents": 449,
+          "vatRate": 14.0,
+          "imageSearchQuery": "onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1612487439058-0564e17f761b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b25pb24lMjByaW5nc3xlbnwwfDB8fHwxNzk2MDc5OTUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bk_coke",
+          "nameFi": "Coca-Cola",
+          "nameEn": "Coca-Cola",
+          "descriptionFi": "0,5 l kylmä Coca-Cola.",
+          "descriptionEn": "0.5l cold Coca-Cola.",
+          "priceCents": 299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "coca cola glass",
+          "imageUrl": "https://images.unsplash.com/photo-1627260110809-df22a915242b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29jYSUyMGNvbGElMjBnbGFzc3xlbnwwfDB8fHwxNzk2MDc5OTU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:04:33.839748+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

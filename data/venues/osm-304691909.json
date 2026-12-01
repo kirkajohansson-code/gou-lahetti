@@ -1,0 +1,249 @@
+{
+  "id": "osm-304691909",
+  "slug": "k-market-maisteri-turku",
+  "osmId": "node/304691909",
+  "name": "K-Market Maisteri",
+  "venueType": "grocery",
+  "descriptionFi": "K-Market Maisteri - Tuoreita elintarvikkeita ja päivittäistavaroita.",
+  "descriptionEn": "K-Market Maisteri - Fresh groceries and daily essentials.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Kirkkotie 15",
+  "postalCode": "20540",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4579487,
+    "lng": 22.2931489
+  },
+  "website": "https://www.k-market.fi/kaupat/kirkkotie/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "k grocery store storefront",
+  "rating": 4.5,
+  "reviewCount": 418,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-23:00; Sa 08:00-23:00; Su 09:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Mejeriasta ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_oat_oatley",
+          "nameFi": "Oatley kaurajuoma 1L",
+          "nameEn": "Oatley oat drink 1L",
+          "descriptionFi": "Herkullinen ja kermainen kaurajuoma.",
+          "descriptionEn": "Delicious and creamy oat drink.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "butter_valio",
+          "nameFi": "Valio Voita 200g",
+          "nameEn": "Valio Butter 200g",
+          "descriptionFi": "Aitoa suomalaista voita.",
+          "descriptionEn": "Authentic Finnish butter.",
+          "priceCents": 489,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salted butter block",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_fresh",
+      "nameFi": "Leipomotuotteet",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sourdough_bread",
+          "nameFi": "Hapanjuurileipä",
+          "nameEn": "Sourdough bread",
+          "descriptionFi": "Rapea kuori ja mehevä sisus.",
+          "descriptionEn": "Crispy crust and soft interior.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh sourdough bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "slice_option",
+              "nameFi": "Viipalointi",
+              "nameEn": "Slicing",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "slice_yes",
+                  "nameFi": "Viipaloi",
+                  "nameEn": "Slice it",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "slice_no",
+                  "nameFi": "Kokonaisena",
+                  "nameEn": "Whole loaf",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "croissant_fresh",
+          "nameFi": "Voi-croissant",
+          "nameEn": "Butter croissant",
+          "descriptionFi": "Leivottu tuoreena joka aamu.",
+          "descriptionEn": "Baked fresh every morning.",
+          "priceCents": 245,
+          "vatRate": 14.0,
+          "imageSearchQuery": "golden butter croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "produce_fresh",
+      "nameFi": "Hedelmät ja vihannekset",
+      "nameEn": "Produce",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_ripe",
+          "nameFi": "Kypsä Avokado (kpl)",
+          "nameEn": "Ripe Avocado (pc)",
+          "descriptionFi": "Pehmeä ja täyteläinen.",
+          "descriptionEn": "Soft and creamy.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ripe avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "ripeness_option",
+              "nameFi": "Kypsyysaste",
+              "nameEn": "Ripeness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "ready_now",
+                  "nameFi": "Valmis syötäväksi",
+                  "nameEn": "Ready to eat",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "harder",
+                  "nameFi": "Hieman kovempi",
+                  "nameEn": "Slightly firmer",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "banana_bunch",
+          "nameFi": "Banaani (kpl)",
+          "nameEn": "Banana (pc)",
+          "descriptionFi": "Makea ja energinen välipala.",
+          "descriptionEn": "Sweet and energetic snack.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh yellow banana",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:37:46.228340+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

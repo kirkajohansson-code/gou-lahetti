@@ -1,0 +1,257 @@
+{
+  "id": "osm-32928876",
+  "slug": "mcdonald-s-turku",
+  "osmId": "node/32928876",
+  "name": "McDonald's",
+  "venueType": "fast_food",
+  "descriptionFi": "McDonald's Turku Aninkaistenkatu - nauti klassikoistamme!",
+  "descriptionEn": "McDonald's Turku Aninkaistenkatu - enjoy our classics!",
+  "cuisines": [
+    "fast_food",
+    "burger"
+  ],
+  "address": "Aninkaistenkatu 15",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4573621,
+    "lng": 22.2699325
+  },
+  "website": "https://www.mcdonalds.com/fi/fi-fi/location/turku/turku-satashell/86.html",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1552895638-f7fe08d2f7d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWNkb25hbGRzJTIwYnVyZ2VyJTIwbWVhbHxlbnwwfDB8fHwxNzk2MDg3MTY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "mcdonalds burger meal",
+  "rating": 4.6,
+  "reviewCount": 614,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Su 07:00-05:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "big_mac",
+          "nameFi": "Big Mac",
+          "nameEn": "Big Mac",
+          "descriptionFi": "Klassinen McDonald's Big Mac -hampurilainen.",
+          "descriptionEn": "The classic McDonald's Big Mac burger.",
+          "priceCents": 589,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mcdonalds big mac burger",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "quarter_pounder",
+          "nameFi": "Quarter Pounder with Cheese",
+          "nameEn": "Quarter Pounder with Cheese",
+          "descriptionFi": "Mehevä naudanlihapihvi ja sulatettu juusto.",
+          "descriptionEn": "Juicy beef patty and melted cheese.",
+          "priceCents": 549,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mcdonalds quarter pounder with cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cheeseburger",
+          "nameFi": "Juustohampurilainen",
+          "nameEn": "Cheeseburger",
+          "descriptionFi": "Yksinkertainen ja herkullinen juustohampurilainen.",
+          "descriptionEn": "Simple and delicious cheeseburger.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mcdonalds cheeseburger",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "meals",
+      "nameFi": "Ateriat",
+      "nameEn": "Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "big_mac_meal",
+          "nameFi": "Big Mac -ateria",
+          "nameEn": "Big Mac Meal",
+          "descriptionFi": "Big Mac, ranskalaiset ja juoma.",
+          "descriptionEn": "Big Mac, fries and a drink.",
+          "priceCents": 1049,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mcdonalds big mac meal combo",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "drink_selection",
+              "nameFi": "Valitse juoma",
+              "nameEn": "Select drink",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "coke",
+                  "nameFi": "Coca-Cola",
+                  "nameEn": "Coca-Cola",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "sprite",
+                  "nameFi": "Sprite",
+                  "nameEn": "Sprite",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "fanta",
+                  "nameFi": "Fanta",
+                  "nameEn": "Fanta",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chicken_nuggets_meal",
+          "nameFi": "Chicken McNuggets -ateria",
+          "nameEn": "Chicken McNuggets Meal",
+          "descriptionFi": "6 kpl McNuggetseja, ranskalaiset ja juoma.",
+          "descriptionEn": "6 pcs McNuggets, fries and a drink.",
+          "priceCents": 899,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mcdonalds chicken nuggets meal",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Annoskoko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "medium",
+                  "nameFi": "Keskikokoinen",
+                  "nameEn": "Medium",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Isokokoinen",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Kultaiset ja rapeat ranskalaiset.",
+          "descriptionEn": "Golden and crispy french fries.",
+          "priceCents": 329,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mcdonalds french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1552895638-f7fe08d2f7d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWNkb25hbGRzJTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:21:57.588025+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

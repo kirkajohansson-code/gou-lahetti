@@ -1,0 +1,201 @@
+{
+  "id": "osm-9156187252",
+  "slug": "rioni-tampere",
+  "osmId": "node/9156187252",
+  "name": "Rioni",
+  "venueType": "restaurant",
+  "descriptionFi": "Rioni tarjoaa aitoja ja maukkaita georgialaisia makuja Tampereen sydämessä.",
+  "descriptionEn": "Rioni offers authentic and delicious Georgian flavors in the heart of Tampere.",
+  "cuisines": [
+    "georgian"
+  ],
+  "address": "Rautatienkatu 12",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4992661,
+    "lng": 23.7712834
+  },
+  "website": "https://www.rioni.fi/tampere",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "georgian restaurant interior food",
+  "rating": 4.5,
+  "reviewCount": 225,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 16:30-22:00; Fr 16:30-23:00; Sa 12:00-23:00; Su 13:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "khachapuri_category",
+      "nameFi": "Khachapuri & Leivät",
+      "nameEn": "Khachapuri & Breads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "adjarian_khachapuri",
+          "nameFi": "Adjaruli Khachapuri",
+          "nameEn": "Adjaruli Khachapuri",
+          "descriptionFi": "Perinteinen georgialainen kananmunalla viimeistelty juustoleipä.",
+          "descriptionEn": "Traditional Georgian cheese-filled bread topped with a fresh egg.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "adjarian khachapuri cheese bread egg",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cheese_khachapuri",
+          "nameFi": "Imeruli Khachapuri",
+          "nameEn": "Imeruli Khachapuri",
+          "descriptionFi": "Yksinkertainen ja täyteläinen juustoleipä.",
+          "descriptionEn": "Simple and rich cheese-filled bread.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "imeruli khachapuri cheese bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_dishes_category",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "khinkali_pork",
+          "nameFi": "Khinkali (Sianliha)",
+          "nameEn": "Khinkali (Pork)",
+          "descriptionFi": "Perinteisiä georgialaisia höyrytettyjä nyyttejä mehevällä lihan täytteellä.",
+          "descriptionEn": "Traditional Georgian steamed dumplings with a juicy meat filling.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "khinkali dumplings meat",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "badrijani_nigari",
+          "nameFi": "Badrijani Nigari",
+          "nameEn": "Badrijani Nigari",
+          "descriptionFi": "Paahdettua munakoisoa pähkinätahnan ja granaattiomenan kera.",
+          "descriptionEn": "Roasted eggplant rolls with walnut paste and pomegranate seeds.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "badrijani nigari eggplant walnut",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mtsvadi_lamb",
+          "nameFi": "Mtsvadi (Lammas)",
+          "nameEn": "Mtsvadi (Lamb)",
+          "descriptionFi": "Grillattu lampaanliha perinteisellä mausteseoksella.",
+          "descriptionEn": "Grilled lamb skewers with traditional spice blend.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mtsvadi grilled lamb skewers",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_category",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "georgian_salad",
+          "nameFi": "Georgialainen salaatti",
+          "nameEn": "Georgian Salad",
+          "descriptionFi": "Tuoreita vihanneksia ja yrttisekoitusta.",
+          "descriptionEn": "Fresh vegetables and herb mix.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh georgian vegetable salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:24:25.375991+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

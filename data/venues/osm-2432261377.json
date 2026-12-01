@@ -1,0 +1,202 @@
+{
+  "id": "osm-2432261377",
+  "slug": "star-moonlight-tampere",
+  "osmId": "node/2432261377",
+  "name": "Star & Moonlight",
+  "venueType": "restaurant",
+  "descriptionFi": "Star & Moonlight tarjoaa tunnelmallisia makuja Tampereen sydämessä.",
+  "descriptionEn": "Star & Moonlight offers atmospheric flavors in the heart of Tampere.",
+  "cuisines": [
+    "International",
+    "Comfort Food"
+  ],
+  "address": "Tammelan puistokatu 30-32",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.5000844,
+    "lng": 23.7793242
+  },
+  "website": "https://starandmoonlight.net/starmenu/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy restaurant interior lighting",
+  "rating": 4.5,
+  "reviewCount": 403,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Moonlight Burger",
+          "nameEn": "Moonlight Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juusto, karamellisoitu sipuli ja erikoiskastike briossisämpylässä.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, caramelized onion, and special sauce in a brioche bun.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "gourmet beef cheeseburger brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Starry Night Pasta",
+          "nameEn": "Starry Night Pasta",
+          "descriptionFi": "Kermainen pastaruoka, jaloja sieniä, valkosipulia ja parmesaania.",
+          "descriptionEn": "Creamy pasta with wild mushrooms, garlic, and parmesan.",
+          "priceCents": 1690,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy mushroom pasta parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Crispy Chicken Salad",
+          "nameEn": "Crispy Chicken Salad",
+          "descriptionFi": "Rapeaksi paistettua kanaa, tuoretta salaattia, kirsikkatomaatteja ja balsamico-kastiketta.",
+          "descriptionEn": "Crispy fried chicken, fresh salad, cherry tomatoes, and balsamic dressing.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy chicken salad balsamic",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Kultaiset ja rapeat ranskalaiset.",
+          "descriptionEn": "Golden and crispy french fries.",
+          "priceCents": 490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Valkosipulidippi",
+          "nameEn": "Garlic Dip",
+          "descriptionFi": "Itsetehty täyteläinen valkosipulidippi.",
+          "descriptionEn": "Homemade rich garlic dip.",
+          "priceCents": 150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "garlic dip bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Chocolate Lava Cake",
+          "nameEn": "Chocolate Lava Cake",
+          "descriptionFi": "Lämmin suklaakakku, jonka sisältä valuu sulatettua suklaata. Tarjoillaan vaniljajäätelöllä.",
+          "descriptionEn": "Warm chocolate cake with a molten center, served with vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chocolate lava cake vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:47:06.567754+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

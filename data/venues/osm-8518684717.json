@@ -1,0 +1,202 @@
+{
+  "id": "osm-8518684717",
+  "slug": "subway-tampere-5",
+  "osmId": "node/8518684717",
+  "name": "Subway",
+  "venueType": "fast_food",
+  "descriptionFi": "Tuoreet Subway-sandwichit ja lisukkeet Tampereen keskustassa.",
+  "descriptionEn": "Fresh Subway sandwiches and sides in Tampere city center.",
+  "cuisines": [
+    "fast_food",
+    "sandwich"
+  ],
+  "address": "Tampere keskusta",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4979471,
+    "lng": 23.7950524
+  },
+  "website": "https://www.subway.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "subway sandwich shop storefront",
+  "rating": 4.3,
+  "reviewCount": 395,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sandwiches",
+      "nameFi": "Sandwichit",
+      "nameEn": "Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sub_tuna_melt",
+          "nameFi": "Tuna Melt",
+          "nameEn": "Tuna Melt",
+          "descriptionFi": "Mehevä tonnikalitäyte sulatetulla juustolla.",
+          "descriptionEn": "Savory tuna filling with melted cheese.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "subway tuna melt sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sub_chicken_teriyaki",
+          "nameFi": "Chicken Teriyaki",
+          "nameEn": "Chicken Teriyaki",
+          "descriptionFi": "Kanaa teriyakikastikkeella ja tuoreilla kasviksilla.",
+          "descriptionEn": "Chicken with teriyaki sauce and fresh vegetables.",
+          "priceCents": 940,
+          "vatRate": 14.0,
+          "imageSearchQuery": "subway chicken teriyaki sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sub_italian_bmt",
+          "nameFi": "Italian B.M.T.",
+          "nameEn": "Italian B.M.T.",
+          "descriptionFi": "Pepperonit, salamit ja kinkku täyteläisellä maulla.",
+          "descriptionEn": "Pepperoni, salami and ham with bold flavors.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "subway italian bmt sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salad_chicken",
+          "nameFi": "Kana Salaatti",
+          "nameEn": "Chicken Salad",
+          "descriptionFi": "Tuoretta salaattia ja kanaa kastikkeella.",
+          "descriptionEn": "Fresh salad greens and chicken with dressing.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "subway chicken salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salad_veggie",
+          "nameFi": "Kasvis Salaatti",
+          "nameEn": "Veggie Salad",
+          "descriptionFi": "Runsaasti tuoreita kasviksia ja valitsemasi kastike.",
+          "descriptionEn": "Plenty of fresh vegetables and your choice of dressing.",
+          "priceCents": 920,
+          "vatRate": 14.0,
+          "imageSearchQuery": "subway veggie salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_cookies",
+          "nameFi": "Chocolate Chip Cookie",
+          "nameEn": "Chocolate Chip Cookie",
+          "descriptionFi": "Pehmeä suklaakeksi.",
+          "descriptionEn": "Soft chocolate chip cookie.",
+          "priceCents": 290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "subway chocolate chip cookie",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:12:37.713251+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

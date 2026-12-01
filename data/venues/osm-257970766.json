@@ -1,0 +1,201 @@
+{
+  "id": "osm-257970766",
+  "slug": "senta-vege-turku",
+  "osmId": "node/257970766",
+  "name": "Senta VeGe",
+  "venueType": "restaurant",
+  "descriptionFi": "Senta VeGe tarjoaa tuoreita, maukkaita ja kasvispainotteisia vietnamilaisia makuja Turun sydämessä.",
+  "descriptionEn": "Senta VeGe offers fresh, flavorful, and veggie-focused Vietnamese tastes in the heart of Turku.",
+  "cuisines": [
+    "vietnamese"
+  ],
+  "address": "Hämeenkatu 1",
+  "postalCode": "20500",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4533792,
+    "lng": 22.2862293
+  },
+  "website": "https://www.facebook.com/p/Senta-Vegan-61584546290796/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "vietnamese pho soup bowl aesthetic",
+  "rating": 4.2,
+  "reviewCount": 437,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Tu 11:00-19:00; We-Fr 11:00-21:00; Sa-Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Käsinkirjoitetut Keitot & Nuudelit",
+      "nameEn": "Soups & Noodles",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Senta VeGe Pho",
+          "nameEn": "Senta VeGe Pho",
+          "descriptionFi": "Aito vietnamilainen nuudelikeitto, jossa on täyteläinen kasvisliemi, tofu, riisinuudelit ja tuoreet yrtit.",
+          "descriptionEn": "Authentic Vietnamese noodle soup with rich vegetable broth, tofu, rice noodles, and fresh herbs.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vietnamese vegetable pho tofu",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Ruohoiset Pad Thai",
+          "nameEn": "Vegetable Pad Thai",
+          "descriptionFi": "Paistettuja riisinuudeleita, tofu, maapähkinä, chukka-nuudelit ja limen mehu.",
+          "descriptionEn": "Stir-fried rice noodles, tofu, peanuts, bean sprouts, and lime juice.",
+          "priceCents": 1390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "vegetable pad thai tofu",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Rapeat Bánh Mì -leivät",
+      "nameEn": "Crispy Bánh Mì",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Tofu Bánh Mì",
+          "nameEn": "Tofu Bánh Mì",
+          "descriptionFi": "Rapea vietnamilainen patonki täytettynä marinoidulla tofulla, pikkelöidyillä vihanneksilla ja korianterilla.",
+          "descriptionEn": "Crispy Vietnamese baguette filled with marinated tofu, pickled vegetables, and cilantro.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "tofu banh mi sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Sienibánh Mì",
+          "nameEn": "Mushroom Bánh Mì",
+          "descriptionFi": "Paistettuja metsäsieniä, chiliä ja tuoretta korianteria rapeassa patongissa.",
+          "descriptionEn": "Sautéed forest mushrooms, chili, and fresh cilantro in a crispy baguette.",
+          "priceCents": 1250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "mushroom banh mi sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisätäytteet",
+      "nameEn": "Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Lisää Tofua",
+          "nameEn": "Extra Tofu",
+          "descriptionFi": "Lisää proteiinia annokseesi.",
+          "descriptionEn": "Add more protein to your dish.",
+          "priceCents": 300,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cubed tofu",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Extra Chilikastike",
+          "nameEn": "Extra Chili Sauce",
+          "descriptionFi": "Senta VeGen oma tulinen kastike.",
+          "descriptionEn": "Senta VeGe's own spicy sauce.",
+          "priceCents": 50,
+          "vatRate": 14.0,
+          "imageSearchQuery": "red chili sauce bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:30:26.556919+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

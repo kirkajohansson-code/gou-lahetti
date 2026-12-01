@@ -1,0 +1,247 @@
+{
+  "id": "osm-8412631724",
+  "slug": "prisma-tampere",
+  "osmId": "node/8412631724",
+  "name": "Prisma",
+  "venueType": "grocery",
+  "descriptionFi": "Prisma Tampere - Hämeenkatu",
+  "descriptionEn": "Prisma Tampere - Hämeenkatu",
+  "cuisines": [],
+  "address": "Hämeenkatu 21",
+  "postalCode": "33200",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4973174,
+    "lng": 23.7580555
+  },
+  "website": "https://www.s-kaupat.fi/myymala/prisma-hameenkatu-tampere/726413330",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "supermarket grocery aisle",
+  "rating": 4.7,
+  "reviewCount": 229,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 06:00-24:00; Sa 07:00-24:00; Su 09:00-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_dairy_001",
+      "nameFi": "Maitotuotteet",
+      "nameEn": "Dairy Products",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_milk_001",
+          "nameFi": "Valio Kulta Täysmaito 1L",
+          "nameEn": "Valio Kulta Whole Milk 1L",
+          "descriptionFi": "Tuoretta ja täyteläistä täysmaitoa.",
+          "descriptionEn": "Fresh and creamy whole milk.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh whole milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_butter_001",
+          "nameFi": "Aito Voita 200g",
+          "nameEn": "Pure Butter 200g",
+          "descriptionFi": "Luonnollista ja maukasta voita leivän päälle.",
+          "descriptionEn": "Natural and tasty butter for your bread.",
+          "priceCents": 429,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salted butter block",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_bakery_002",
+      "nameFi": "Leipä ja leivonnaiset",
+      "nameEn": "Bakery & Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_bread_001",
+          "nameFi": "Ruisleipä Viipale 500g",
+          "nameEn": "Rye Bread Sliced 500g",
+          "descriptionFi": "Perinteistä suomalaista ruisleipää.",
+          "descriptionEn": "Traditional Finnish rye bread.",
+          "priceCents": 349,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sliced rye bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_bun_001",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Herkullinen ja pehmeä korvapuusti.",
+          "descriptionEn": "Delicious and soft cinnamon bun.",
+          "priceCents": 199,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1633785587635-a5c1df91fa90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMGNpbm5hbW9uJTIwYnVufGVufDB8MHx8fDE3OTYwODMyMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size_001",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_single_001",
+                  "nameFi": "Yksittäinen",
+                  "nameEn": "Single",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_pack_001",
+                  "nameFi": "3 kpl pakkaus",
+                  "nameEn": "Pack of 3",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_produce_003",
+      "nameFi": "Hedelmät ja vihannekset",
+      "nameEn": "Fruits & Vegetables",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_apple_001",
+          "nameFi": "Omenat (kg)",
+          "nameEn": "Apples (kg)",
+          "descriptionFi": "Makeita ja mehukkaita omenoita.",
+          "descriptionEn": "Sweet and juicy apples.",
+          "priceCents": 299,
+          "vatRate": 14.0,
+          "imageSearchQuery": "red apples",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_weight_001",
+              "nameFi": "Paino",
+              "nameEn": "Weight",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_500g_001",
+                  "nameFi": "500g",
+                  "nameEn": "500g",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1kg_001",
+                  "nameFi": "1kg",
+                  "nameEn": "1kg",
+                  "priceDeltaCents": 299,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prod_banana_001",
+          "nameFi": "Banaani (kg)",
+          "nameEn": "Banana (kg)",
+          "descriptionFi": "Makeita banaaneja.",
+          "descriptionEn": "Sweet bananas.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh bananas",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T04:11:47.184458+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

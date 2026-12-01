@@ -1,0 +1,249 @@
+{
+  "id": "osm-309552667",
+  "slug": "k-market-ylioppilaskyla-turku",
+  "osmId": "node/309552667",
+  "name": "K-Market Ylioppilaskylä",
+  "venueType": "grocery",
+  "descriptionFi": "K-Market Ylioppilaskylä - Tuoreita päivittäistavaroita ja nopeita välipaloja.",
+  "descriptionEn": "K-Market Ylioppilaskylä - Fresh groceries and quick snacks.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Inspehtorinkatu 12",
+  "postalCode": "20540",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4624286,
+    "lng": 22.2883347
+  },
+  "website": "https://www.k-ruoka.fi/kauppa/k-market-ylioppilaskyla",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "k market grocery store interior",
+  "rating": 4.8,
+  "reviewCount": 138,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Sa,Su 09:00-22:00; Mo-Fr 07:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Päivittäistavarat",
+      "nameEn": "Groceries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistettu kana & perunamuusi",
+          "nameEn": "Roasted chicken & mashed potatoes",
+          "descriptionFi": "Mehevä kanapala ja pehmeä perunamuusi.",
+          "descriptionEn": "Juicy chicken piece with creamy mashed potatoes.",
+          "priceCents": 890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "roasted chicken and mashed potatoes meal",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Parmalainen juustohautaus",
+          "nameEn": "Parmela Cheese Salad",
+          "descriptionFi": "Tuoretta salaattia ja laadukasta parmesaania.",
+          "descriptionEn": "Fresh salad with high-quality parmesan.",
+          "priceCents": 650,
+          "vatRate": 14.0,
+          "imageSearchQuery": "parmesan salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Sämpylä & kinkku",
+          "nameEn": "Ham & Bun",
+          "descriptionFi": "Nopea ja täyttävä välipala.",
+          "descriptionEn": "A quick and filling snack.",
+          "priceCents": 450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ham sandwich bun",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Klassinen virvoitusjuoma 0,5l",
+          "nameEn": "Classic soft drink 0.5l",
+          "descriptionFi": "Kylmä ja raikas virvoitusjuoma.",
+          "descriptionEn": "Cold and refreshing soft drink.",
+          "priceCents": 240,
+          "vatRate": 14.0,
+          "imageSearchQuery": "soda can 0.5l",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse maku",
+              "nameEn": "Select flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Cola",
+                  "nameEn": "Cola",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Appelsiini",
+                  "nameEn": "Orange",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Pirtelö",
+          "nameEn": "Milkshake",
+          "descriptionFi": "Samettinen ja makea pirtelö.",
+          "descriptionEn": "Velvety and sweet milkshake.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "strawberry milkshake",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Leivonnainen",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon bun",
+          "descriptionFi": "Tuoretta ja mausteista korvapuustia.",
+          "descriptionEn": "Fresh and spicy cinnamon bun.",
+          "priceCents": 320,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1633785587635-a5c1df91fa90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMGNpbm5hbW9uJTIwYnVufGVufDB8MHx8fDE3OTYwODMyMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:38:19.356781+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

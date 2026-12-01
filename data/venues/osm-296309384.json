@@ -1,0 +1,225 @@
+{
+  "id": "osm-296309384",
+  "slug": "sale-turku-3",
+  "osmId": "node/296309384",
+  "name": "Sale",
+  "venueType": "grocery",
+  "descriptionFi": "Sale Humalistonkatu -tuoreita päivittäistavaroita ja nopeita välipaloja.",
+  "descriptionEn": "Sale Humalistonkatu - fresh groceries and quick snacks.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Humalistonkatu 9",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4519282,
+    "lng": 22.2577083
+  },
+  "website": "https://www.s-kaupat.fi/myymala/sale-humalistonkatu/660918582",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "sale grocery store storefront",
+  "rating": 4.8,
+  "reviewCount": 398,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "06:00-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_1",
+      "nameFi": "Päivittäistavarat",
+      "nameEn": "Groceries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Sulatejuusto (200g)",
+          "nameEn": "Processed cheese (200g)",
+          "descriptionFi": "Pehmeä ja täyteläinen juusto leivän päälle.",
+          "descriptionEn": "Soft and creamy cheese for your bread.",
+          "priceCents": 289,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sliced processed cheese pack",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Täysmaito (1l)",
+          "nameEn": "Whole milk (1l)",
+          "descriptionFi": "Tuoretta ja täysmaustettua maitoa.",
+          "descriptionEn": "Fresh and creamy whole milk.",
+          "priceCents": 159,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh whole milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_2",
+      "nameFi": "Valmisruoat ja välipalat",
+      "nameEn": "Ready meals & Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Lihapulla-perunamuusipurkki",
+          "nameEn": "Meatball and mashed potato bowl",
+          "descriptionFi": "Nopea ja täyttävä lämmin ateria.",
+          "descriptionEn": "A quick and filling warm meal.",
+          "priceCents": 649,
+          "vatRate": 14.0,
+          "imageSearchQuery": "meatballs and mashed potatoes meal prep",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Kasvisleipä",
+          "nameEn": "Vegetable sandwich",
+          "descriptionFi": "Tuoretta kasvista ja salaattia.",
+          "descriptionEn": "Fresh vegetables and salad.",
+          "priceCents": 429,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh vegetable sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_3",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Appelsiinimehu (1l)",
+          "nameEn": "Orange juice (1l)",
+          "descriptionFi": "Puristettua ja raikasta appelsiinimehua.",
+          "descriptionEn": "Freshly squeezed orange juice.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "orange juice carton",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Virvoitusjuoma (500ml)",
+          "nameEn": "Soft drink (500ml)",
+          "descriptionFi": "Kylmä ja kupliva juoma.",
+          "descriptionEn": "Cold and bubbly soft drink.",
+          "priceCents": 199,
+          "vatRate": 14.0,
+          "imageSearchQuery": "soda can bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_group_1",
+              "nameFi": "Valitse maku",
+              "nameEn": "Select flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_1",
+                  "nameFi": "Cola",
+                  "nameEn": "Cola",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_2",
+                  "nameFi": "Lemon-Lime",
+                  "nameEn": "Lemon-Lime",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T01:35:35.009986+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

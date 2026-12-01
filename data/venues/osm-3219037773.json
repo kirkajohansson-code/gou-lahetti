@@ -1,0 +1,225 @@
+{
+  "id": "osm-3219037773",
+  "slug": "ompelupalvelu-hannele-metsamaki-turku",
+  "osmId": "node/3219037773",
+  "name": "Ompelupalvelu Hannele Metsämäki",
+  "venueType": "fashion",
+  "descriptionFi": "Laadukasta ompelua ja vaatehuoltoa. Korjaamme, muokkaamme ja huollamme vaatteesi ammattitaidolla.",
+  "descriptionEn": "High-quality sewing and garment care services. We repair, alter, and maintain your clothes with professional skill.",
+  "cuisines": [
+    "Fashion & Tailoring"
+  ],
+  "address": "Sibeliuksenkatu 3",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4553463,
+    "lng": 22.268395
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "sewing machine and colorful threads professional studio",
+  "rating": 4.3,
+  "reviewCount": 146,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_alterations",
+      "nameFi": "Muokkaukset ja sovitus",
+      "nameEn": "Alterations & Fitting",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_hem_adjustment",
+          "nameFi": "Lahkeen lyhennys",
+          "nameEn": "Hemming Service",
+          "descriptionFi": "Lahkeen lyhennys suoralle tai kapealle lahkeelle.",
+          "descriptionEn": "Shortening of straight or tapered trouser hems.",
+          "priceCents": 1800,
+          "vatRate": 14.0,
+          "imageSearchQuery": "folded denim jeans hem",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_waist_adjustment",
+          "nameFi": "Vyötärön kavennus",
+          "nameEn": "Waist Adjustment",
+          "descriptionFi": "Vyötärön koon muuttaminen sopivammaksi.",
+          "descriptionEn": "Adjusting the waist size for a better fit.",
+          "priceCents": 2500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "tailor measuring waist of trousers",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_zipper_replacement",
+          "nameFi": "Vetoketjun vaihto",
+          "nameEn": "Zipper Replacement",
+          "descriptionFi": "Rikkentuneen vetoketjun vaihto uuteen.",
+          "descriptionEn": "Replacement of a broken zipper with a new one.",
+          "priceCents": 1500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "close up of a sewing zipper",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_repairs",
+      "nameFi": "Korjaukset",
+      "nameEn": "Repairs",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_button_sewing",
+          "nameFi": "Napin ompelu",
+          "nameEn": "Button Sewing",
+          "descriptionFi": "Irronneen tai puuttuvan napin kiinnitys.",
+          "descriptionEn": "Attaching a loose or missing button.",
+          "priceCents": 500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sewing a button on fabric",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_seam_repair",
+          "nameFi": "Sauman vahvistus",
+          "nameEn": "Seam Reinforcement",
+          "descriptionFi": "Halkeilevan tai heikon sauman vahvistaminen.",
+          "descriptionEn": "Reinforcing a splitting or weak seam.",
+          "priceCents": 1200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sewing machine stitching seam",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_special_services",
+      "nameFi": "Erikoispalvelut",
+      "nameEn": "Special Services",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_custom_alteration",
+          "nameFi": "Yksilöllinen muokkaus",
+          "nameEn": "Custom Alteration",
+          "descriptionFi": "Erityisvaatimukset tai monimutkaiset muokkaukset.",
+          "descriptionEn": "Special requirements or complex alterations.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fashion designer sketching garment",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_urgency",
+              "nameFi": "Toimitusaika",
+              "nameEn": "Turnaround Time",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_standard",
+                  "nameFi": "Normaali (1 viikko)",
+                  "nameEn": "Standard (1 week)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_express",
+                  "nameFi": "Pikakorjaus (2 päivää)",
+                  "nameEn": "Express (2 days)",
+                  "priceDeltaCents": 2000,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:16:17.881592+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

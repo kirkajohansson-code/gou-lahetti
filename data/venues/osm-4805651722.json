@@ -1,0 +1,249 @@
+{
+  "id": "osm-4805651722",
+  "slug": "kosmetiikka-32-tampere",
+  "osmId": "node/4805651722",
+  "name": "Kosmetiikka 32",
+  "venueType": "beauty",
+  "descriptionFi": "Laadukkaita kosmetiikka- ja ihonhoitotuotteita suoraan kotiovellesi.",
+  "descriptionEn": "High-quality cosmetics and skincare products delivered straight to your door.",
+  "cuisines": [
+    "beauty"
+  ],
+  "address": "Tuomiokirkonkatu 32",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4977384,
+    "lng": 23.7699434
+  },
+  "website": "https://www.kosmetiikka32.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "luxury cosmetics skincare products display",
+  "rating": 4.5,
+  "reviewCount": 209,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-17:00; Sa \"by appointment\"",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "skincare_essentials",
+      "nameFi": "Ihonhoito",
+      "nameEn": "Skincare",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "hydrating_serum_01",
+          "nameFi": "Hydratoitu seerumi 30ml",
+          "nameEn": "Hydrating Serum 30ml",
+          "descriptionFi": "Kosteuttava hyaluronihapposeerumi hehkeälle iholle.",
+          "descriptionEn": "Hydrating hyaluronic acid serum for a glowing complexion.",
+          "priceCents": 2490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "hyaluronic acid facial serum bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "night_cream_02",
+          "nameFi": "Yövoide",
+          "nameEn": "Night Cream",
+          "descriptionFi": "Rikas ja ravitseva yövoide ihon uudistumiseen.",
+          "descriptionEn": "Rich and nourishing night cream for skin regeneration.",
+          "priceCents": 3250,
+          "vatRate": 14.0,
+          "imageSearchQuery": "luxury night cream jar",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_50ml",
+                  "nameFi": "50 ml",
+                  "nameEn": "50 ml",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_100ml",
+                  "nameFi": "100 ml",
+                  "nameEn": "100 ml",
+                  "priceDeltaCents": 1500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "makeup_favorites",
+      "nameFi": "Meikit",
+      "nameEn": "Makeup",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "lip_gloss_03",
+          "nameFi": "Kiiltävä huulikiilto",
+          "nameEn": "Glossy Lip Gloss",
+          "descriptionFi": "Pehmeä ja kiiltävä huulikiilto luonnollisella sävyllä.",
+          "descriptionEn": "Soft and shiny lip gloss in a natural shade.",
+          "priceCents": 1490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "pink lip gloss tube",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mascara_04",
+          "nameFi": "Volyymimaskara",
+          "nameEn": "Volume Mascara",
+          "descriptionFi": "Antaa tuuheat ja pitkät ripset.",
+          "descriptionEn": "Provides thick and long lashes.",
+          "priceCents": 1890,
+          "vatRate": 14.0,
+          "imageSearchQuery": "black mascara wand and tube",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "body_care",
+      "nameFi": "Vartalonhoito",
+      "nameEn": "Body Care",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "body_lotion_05",
+          "nameFi": "Vartalovoide",
+          "nameEn": "Body Lotion",
+          "descriptionFi": "Päivittäinen kosteutus koko vartalolle.",
+          "descriptionEn": "Daily hydration for the entire body.",
+          "priceCents": 1990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white body lotion pump bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bath_bomb_06",
+          "nameFi": "Kylpypallo",
+          "nameEn": "Bath Bomb",
+          "descriptionFi": "Rentouttava kylpykokemus laventelin tuoksulla.",
+          "descriptionEn": "Relaxing bath experience with lavender scent.",
+          "priceCents": 850,
+          "vatRate": 14.0,
+          "imageSearchQuery": "lavender bath bomb",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "scent_selection",
+              "nameFi": "Valitse tuoksu",
+              "nameEn": "Select scent",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "scent_lavender",
+                  "nameFi": "Laventeli",
+                  "nameEn": "Lavender",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "scent_rose",
+                  "nameFi": "Ruusu",
+                  "nameEn": "Rose",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:55:29.631658+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

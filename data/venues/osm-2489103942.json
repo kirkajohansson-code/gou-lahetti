@@ -1,0 +1,201 @@
+{
+  "id": "osm-2489103942",
+  "slug": "lounaskahvila-pinnin-helmi-tampere",
+  "osmId": "node/2489103942",
+  "name": "Lounaskahvila Pinnin Helmi",
+  "venueType": "cafe",
+  "descriptionFi": "Pinnin Helmi tarjoaa raikkaita, laadukkaita salaatteja ja kevyitä lounasvaihtoehtoja Tampereen sydämessä.",
+  "descriptionEn": "Pinnin Helmi offers fresh, high-quality salads and light lunch options in the heart of Tampere.",
+  "cuisines": [
+    "salad"
+  ],
+  "address": "Pinninkatu 59",
+  "postalCode": "33100",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4950892,
+    "lng": 23.7785474
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior Tampere",
+  "rating": 4.7,
+  "reviewCount": 243,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "salads_main",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salad_001",
+          "nameFi": "Pinnin Klassikko",
+          "nameEn": "Pinnin Classic",
+          "descriptionFi": "Tuoretta jäävuorisalaattia, kirsikkatomaattia, kurkkua, fetaa ja rapeaa siemensekoitusta.",
+          "descriptionEn": "Fresh iceberg lettuce, cherry tomatoes, cucumber, feta cheese, and a crunchy seed mix.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "greek salad with feta cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salad_002",
+          "nameFi": "Paahdettu Kana & Avocado",
+          "nameEn": "Roasted Chicken & Avocado",
+          "descriptionFi": "Mehevää kanaa, kypsää avokadoa, rucolaa ja balsamico-kastiketta.",
+          "descriptionEn": "Juicy chicken, ripe avocado, arugula, and balsamic dressing.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "chicken avocado salad",
+          "imageUrl": "https://images.unsplash.com/photo-1543339308-43e59d6b73a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMGF2b2NhZG8lMjBzYWxhZHxlbnwwfDB8fHwxNzk2MDk0MDY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salad_003",
+          "nameFi": "Kasvisbowl",
+          "nameEn": "Veggie Bowl",
+          "descriptionFi": "Kaurapohjainen bowl, jossa on paahdettua bataattia, edamamea, kvinoaa ja seesaminkastiketta.",
+          "descriptionEn": "Oat-based bowl with roasted sweet potato, edamame, quinoa, and sesame dressing.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "sweet potato quinoa veggie bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "soups_lunch",
+      "nameFi": "Lounaskeitot",
+      "nameEn": "Lunch Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "soup_001",
+          "nameFi": "Kermainen Kurpitsa",
+          "nameEn": "Creamy Pumpkin Soup",
+          "descriptionFi": "Samettinen kurpitsakeitto ja paahdetut siemenet.",
+          "descriptionEn": "Velvety pumpkin soup with roasted seeds.",
+          "priceCents": 1090,
+          "vatRate": 14.0,
+          "imageSearchQuery": "creamy pumpkin soup",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "soup_002",
+          "nameFi": "Päivän keitto",
+          "nameEn": "Soup of the Day",
+          "descriptionFi": "Tarkista päivän tuore keitto ja täydellinen lisuke.",
+          "descriptionEn": "Check today's fresh soup and perfect side.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "homemade vegetable soup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisätäytteet",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "addon_001",
+          "nameFi": "Lisää proteiinia",
+          "nameEn": "Extra protein",
+          "descriptionFi": "Lisää annokseen kanaa, tofua tai kananmunaa.",
+          "descriptionEn": "Add chicken, tofu, or egg to your dish.",
+          "priceCents": 350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "grilled chicken breast and tofu",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:47:39.653770+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

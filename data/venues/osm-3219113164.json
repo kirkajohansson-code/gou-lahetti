@@ -1,0 +1,264 @@
+{
+  "id": "osm-3219113164",
+  "slug": "rioni-turku-2",
+  "osmId": "node/3219113164",
+  "name": "Rioni",
+  "venueType": "restaurant",
+  "descriptionFi": "Rioni tarjoaa aitoja georgialaisia makuja Turun sydämessä. Tervetuloa nauttimaan Kaukasuksen herkkuja!",
+  "descriptionEn": "Rioni offers authentic Georgian flavors in the heart of Turku. Welcome to enjoy the delicacies of the Caucasus!",
+  "cuisines": [
+    "georgian"
+  ],
+  "address": "Eerikinkatu 8",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4516704,
+    "lng": 22.269891
+  },
+  "website": "https://www.rioni.fi/turku",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "georgian restaurant interior food",
+  "rating": 4.9,
+  "reviewCount": 546,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo, We-Th 16:00-22:00; Fr 16:00-23:00; Sa 12:00-23:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "khachapuri_category",
+      "nameFi": "Khachapuri & Leivät",
+      "nameEn": "Khachapuri & Breads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "adjarian_khachapuri",
+          "nameFi": "Adjaruli Khachapuri",
+          "nameEn": "Adjaruli Khachapuri",
+          "descriptionFi": "Perinteinen venemallinen juustoleipä, jonka päällä on kananmuna ja voita.",
+          "descriptionEn": "Traditional boat-shaped cheese bread topped with an egg and butter.",
+          "priceCents": 1350,
+          "vatRate": 14.0,
+          "imageSearchQuery": "adjarian khachapuri egg cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "iberian_khachapuri",
+          "nameFi": "Iberian Khachapuri",
+          "nameEn": "Iberian Khachapuri",
+          "descriptionFi": "Paistettu juustoleipä täyteläisellä sulatetulla juustolla.",
+          "descriptionEn": "Baked bread filled with rich melted cheese.",
+          "priceCents": 990,
+          "vatRate": 14.0,
+          "imageSearchQuery": "georgian cheese bread khachapuri",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_dishes_category",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "khinkali_meat",
+          "nameFi": "Khinkali (Liha)",
+          "nameEn": "Khinkali (Meat)",
+          "descriptionFi": "Perinteisiä georgialaisia höyrytettyjä nyyttejä lihatäytteellä ja mausteilla.",
+          "descriptionEn": "Traditional Georgian steamed dumplings filled with spiced meat.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "georgian khinkali dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "badrijani_nigari",
+          "nameFi": "Badrijani Nigari",
+          "nameEn": "Badrijani Nigari",
+          "descriptionFi": "Paistettua munakoisoa pähkinätahnan ja granaattiomenan kanssa.",
+          "descriptionEn": "Fried eggplant rolls with walnut paste and pomegranate seeds.",
+          "priceCents": 1150,
+          "vatRate": 14.0,
+          "imageSearchQuery": "badrijani nigari eggplant walnut",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "shkmeruli_chicken",
+          "nameFi": "Shkmeruli",
+          "nameEn": "Shkmeruli",
+          "descriptionFi": "Valkosipulilla ja voilla marinoitu paistettu kana.",
+          "descriptionEn": "Roasted chicken marinated in garlic and butter sauce.",
+          "priceCents": 1590,
+          "vatRate": 14.0,
+          "imageSearchQuery": "georgian shkmeruli garlic chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_category",
+      "nameFi": "Lisukkeet & Salaatit",
+      "nameEn": "Sides & Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "georgian_salad",
+          "nameFi": "Georgialainen salaatti",
+          "nameEn": "Georgian Salad",
+          "descriptionFi": "Tuoreita vihanneksia, sipulia ja yrttinen kastike.",
+          "descriptionEn": "Fresh vegetables, onions, and a herby dressing.",
+          "priceCents": 790,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh georgian vegetable salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "salad_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small_size",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large_size",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mtsvadi_skewer",
+          "nameFi": "Mtsvadi (Vartaat)",
+          "nameEn": "Mtsvadi (Skewers)",
+          "descriptionFi": "Grillattu liha vartaissa.",
+          "descriptionEn": "Grilled meat skewers.",
+          "priceCents": 1450,
+          "vatRate": 14.0,
+          "imageSearchQuery": "georgian mtsvadi meat skewers",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "meat_type",
+              "nameFi": "Valitse liha",
+              "nameEn": "Choose meat",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "pork_meat",
+                  "nameFi": "Possu",
+                  "nameEn": "Pork",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "lamb_meat",
+                  "nameFi": "Lammas",
+                  "nameEn": "Lamb",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:36:56.657946+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

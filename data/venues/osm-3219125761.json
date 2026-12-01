@@ -1,0 +1,249 @@
+{
+  "id": "osm-3219125761",
+  "slug": "prisma-wiklund-turku",
+  "osmId": "node/3219125761",
+  "name": "Prisma Wiklund",
+  "venueType": "grocery",
+  "descriptionFi": "Prisma Wiklund -ruokakauppa tarjoaa tuoreimmat päivittäistavarat suoraan kotiisi.",
+  "descriptionEn": "Prisma Wiklund grocery store delivers the freshest daily essentials directly to your home.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Eerikinkatu 11",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4520107,
+    "lng": 22.2683658
+  },
+  "website": "https://www.prisma.fi/myymalat/726783796",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "supermarket grocery aisle",
+  "rating": 4.4,
+  "reviewCount": 250,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 07:00-23:00; Su 09:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Mejeriat ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_oat_oatley",
+          "nameFi": "Oatley kaurajuoma 1L",
+          "nameEn": "Oatley oat drink 1L",
+          "descriptionFi": "Kermainen ja täydellinen kahvin kanssa.",
+          "descriptionEn": "Creamy and perfect with coffee.",
+          "priceCents": 249,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "butter_valio",
+          "nameFi": "Valio Voita 500g",
+          "nameEn": "Valio Butter 500g",
+          "descriptionFi": "Aitoa suomalaista voita leivän päälle.",
+          "descriptionEn": "Authentic Finnish butter for your bread.",
+          "priceCents": 589,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salted butter block",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_fresh",
+      "nameFi": "Leipomo",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sourdough_bread",
+          "nameFi": "Hapanjuurileipä",
+          "nameEn": "Sourdough Bread",
+          "descriptionFi": "Rapea kuori ja pehmeä sisus.",
+          "descriptionEn": "Crusty outside and soft inside.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh sourdough bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "slice_selection",
+              "nameFi": "Valitse pakkauskoko",
+              "nameEn": "Select pack size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "whole_loaf",
+                  "nameFi": "Kokonainen leipä",
+                  "nameEn": "Whole loaf",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "sliced",
+                  "nameFi": "Viipaloitu",
+                  "nameEn": "Sliced",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "croissant_classic",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Croissant Sandwich",
+          "descriptionFi": "Tuore croissant täytetyllä leikkeellä.",
+          "descriptionEn": "Fresh croissant filled with deli meat.",
+          "priceCents": 549,
+          "vatRate": 14.0,
+          "imageSearchQuery": "croissant sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "produce_fresh",
+      "nameFi": "Hedelmät ja vihannekset",
+      "nameEn": "Produce",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_ripe",
+          "nameFi": "Kypsä Avokado (kpl)",
+          "nameEn": "Ripe Avocado (pc)",
+          "descriptionFi": "Täydellisen pehmeä ja valmis käyttöön.",
+          "descriptionEn": "Perfectly soft and ready to use.",
+          "priceCents": 189,
+          "vatRate": 14.0,
+          "imageSearchQuery": "ripe avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "strawberries_pack",
+          "nameFi": "Mansikka 500g",
+          "nameEn": "Strawberries 500g",
+          "descriptionFi": "Suomalaisia makeita mansikoita.",
+          "descriptionEn": "Sweet Finnish strawberries.",
+          "priceCents": 599,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh strawberries in punnet",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "ripeness",
+              "nameFi": "Valitse kypsyysaste",
+              "nameEn": "Select ripeness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "ready_now",
+                  "nameFi": "Valmis syötäväksi",
+                  "nameEn": "Ready to eat",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "slightly_green",
+                  "nameFi": "Hieman kovat",
+                  "nameEn": "Slightly firm",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:37:57.134873+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

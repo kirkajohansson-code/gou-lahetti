@@ -1,0 +1,225 @@
+{
+  "id": "osm-3224859407",
+  "slug": "fiini-frookyna-turku",
+  "osmId": "node/3224859407",
+  "name": "Fiini Fröökynä",
+  "venueType": "fashion",
+  "descriptionFi": "Fiini Fröökynä tarjoaa huoliteltua ja trendikästä muotia Turun sydämen tuntumassa.",
+  "descriptionEn": "Fiini Fröökynä offers curated and trendy fashion in the heart of Turku.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Turku keskusta",
+  "postalCode": "20100",
+  "city": "Turku",
+  "coordinates": {
+    "lat": 60.4504933,
+    "lng": 22.2618151
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "boutique clothing store interior aesthetic",
+  "rating": 4.2,
+  "reviewCount": 143,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-18:00; Sa 11:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Minimalistinen kultainen koru",
+          "nameEn": "Minimalist Gold Jewelry",
+          "descriptionFi": "Tyylikäs ja ajaton kultainen kaulakoru.",
+          "descriptionEn": "Elegant and timeless gold necklace.",
+          "priceCents": 3490,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist gold necklace aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Silkkihuivi",
+          "nameEn": "Silk Scarf",
+          "descriptionFi": "Pehmeä ja laadukas silkkihuivi asun viimeistelyyn.",
+          "descriptionEn": "Soft and high-quality silk scarf to complete your look.",
+          "priceCents": 4500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "luxury silk scarf pattern",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Vaatteet",
+      "nameEn": "Clothing",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Oversize-neule",
+          "nameEn": "Oversize Knit Sweater",
+          "descriptionFi": "Mukava ja tyylikäs neule jokaiselle vuodenajalle.",
+          "descriptionEn": "Comfortable and stylish knit sweater for any season.",
+          "priceCents": 7900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "oversized knit sweater aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Klassinen puuvillapaita",
+          "nameEn": "Classic Cotton Shirt",
+          "descriptionFi": "Laadukas puuvillapaita, joka sopii niin juhlaan kuin arkeen.",
+          "descriptionEn": "High-quality cotton shirt perfect for both formal and casual occasions.",
+          "priceCents": 5500,
+          "vatRate": 14.0,
+          "imageSearchQuery": "white classic cotton shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Laukut",
+      "nameEn": "Bags",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Nahkainen olkalaukku",
+          "nameEn": "Leather Shoulder Bag",
+          "descriptionFi": "Tyylikäs nahkalaukku, jossa on tilaa tärkeimmille tavaroille.",
+          "descriptionEn": "Stylish leather bag with space for your essentials.",
+          "priceCents": 12900,
+          "vatRate": 14.0,
+          "imageSearchQuery": "minimalist leather shoulder bag",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Väri",
+              "nameEn": "Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Kamelia",
+                  "nameEn": "Camel",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Canvas-kassi",
+          "nameEn": "Canvas Tote Bag",
+          "descriptionFi": "Kestävä ja trendikäs kangaskassi.",
+          "descriptionEn": "Durable and trendy canvas tote bag.",
+          "priceCents": 2200,
+          "vatRate": 14.0,
+          "imageSearchQuery": "aesthetic canvas tote bag",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T02:43:38.061350+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

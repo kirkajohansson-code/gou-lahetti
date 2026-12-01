@@ -1,0 +1,249 @@
+{
+  "id": "osm-610920410",
+  "slug": "kahvila-konditoria-mari-tampere",
+  "osmId": "node/610920410",
+  "name": "Kahvila-Konditoria Mari",
+  "venueType": "cafe",
+  "descriptionFi": "Kahvila-Konditoria Mari tarjoaa tuoreita leivonnaisia, herkullisia lounasannoksia ja laadukkaita kahveja Tampereella.",
+  "descriptionEn": "Kahvila-Konditoria Mari offers fresh pastries, delicious lunch options, and high-quality coffees in Tampere.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Ahotie 34",
+  "postalCode": "33800",
+  "city": "Tampere",
+  "coordinates": {
+    "lat": 61.4831215,
+    "lng": 23.7944522
+  },
+  "website": "https://www.konditoriamari.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1780815227186-9adce46d69f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGNhZmUlMjBpbnRlcmlvciUyMHdpdGglMjBwYXN0cmllcyUyMGFuZCUyMGNvZmZlZXxlbnwwfDB8fHwxNzk2MDk0MDE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy cafe interior with pastries and coffee",
+  "rating": 4.8,
+  "reviewCount": 620,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "leivonnaiset_pastries",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korvapuusti_001",
+          "nameFi": "Klassinen korvapuusti",
+          "nameEn": "Classic Cinnamon Bun",
+          "descriptionFi": "Mehevä ja mausteinen perinteinen korvapuusti.",
+          "descriptionEn": "A moist and spicy traditional Finnish cinnamon bun.",
+          "priceCents": 345,
+          "vatRate": 14.0,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mustikkapiirakka_002",
+          "nameFi": "Mustikkapiirakka",
+          "nameEn": "Blueberry Pie",
+          "descriptionFi": "Kotitekoinen mustikkapiirakka, joka sulaa suuhun.",
+          "descriptionEn": "Homemade blueberry pie that melts in your mouth.",
+          "priceCents": 420,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry pie slice",
+          "imageUrl": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Ymx1ZWJlcnJ5JTIwcGllJTIwc2xpY2V8ZW58MHwwfHx8MTc5NjA5NDAxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lounas_lunch",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salaatti_003",
+          "nameFi": "Kauden salaatti",
+          "nameEn": "Seasonal Salad",
+          "descriptionFi": "Tuoretta sesongin salaattia ja rapeaa leipää.",
+          "descriptionEn": "Fresh seasonal salad served with crispy bread.",
+          "priceCents": 1290,
+          "vatRate": 14.0,
+          "imageSearchQuery": "fresh seasonal salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1547496502-affa22d38842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBzZWFzb25hbCUyMHNhbGFkJTIwYm93bHxlbnwwfDB8fHwxNzk2MDg3MTY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "proteiini_protein",
+              "nameFi": "Lisää proteiinia",
+              "nameEn": "Add protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "kana_chicken",
+                  "nameFi": "Kana",
+                  "nameEn": "Chicken",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                },
+                {
+                  "id": "halloumi_halloumi",
+                  "nameFi": "Halloumi",
+                  "nameEn": "Halloumi",
+                  "priceDeltaCents": 390,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leipälounas_004",
+          "nameFi": "Kala-leipä",
+          "nameEn": "Fish Sandwich",
+          "descriptionFi": "Tuoretta lohta, tilliä ja remouladea artesaanileivällä.",
+          "descriptionEn": "Fresh salmon, dill, and remoulade on artisan bread.",
+          "priceCents": 1050,
+          "vatRate": 14.0,
+          "imageSearchQuery": "salmon sandwich dill",
+          "imageUrl": "https://images.unsplash.com/photo-1746376344743-748f24e70157?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2FsbW9uJTIwc2FuZHdpY2glMjBkaWxsfGVufDB8MHx8fDE3OTYwOTQwMjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "juomat_drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_005",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milky coffee.",
+          "priceCents": 480,
+          "vatRate": 14.0,
+          "imageSearchQuery": "cappuccino latte coffee art",
+          "imageUrl": "https://images.unsplash.com/photo-1506372023823-741c83b836fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcHVjY2lubyUyMGxhdHRlJTIwY29mZmVlJTIwYXJ0fGVufDB8MHx8fDE3OTYwOTQwMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "maito_milk",
+              "nameFi": "Valitse maito",
+              "nameEn": "Choose milk",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "kaura_oat",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                },
+                {
+                  "id": "täysrasvainen_whole",
+                  "nameFi": "Täysrasvainen",
+                  "nameEn": "Whole milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mustikka_mehu_006",
+          "nameFi": "Mustikkamehu",
+          "nameEn": "Blueberry Juice",
+          "descriptionFi": "Luonnollinen ja raikas mustikkamehu.",
+          "descriptionEn": "Natural and refreshing blueberry juice.",
+          "priceCents": 390,
+          "vatRate": 14.0,
+          "imageSearchQuery": "blueberry juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1528873981-36c6afde7b9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Ymx1ZWJlcnJ5JTIwanVpY2UlMjBnbGFzc3xlbnwwfDB8fHwxNzk2MDk0MDIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T03:00:21.774524+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}
