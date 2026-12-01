@@ -456,11 +456,13 @@ export default function HomePage() {
                           className={`flex h-36 w-full items-center justify-center p-4 ${brand.bg} ${brand.text}`}
                         >
                           {brand.domain ? (
-                            <img
-                              src={`https://www.google.com/s2/favicons?domain=${brand.domain}&sz=128`}
-                              alt={venue.name}
-                              className="h-20 w-20 rounded-2xl object-contain transition duration-300 group-hover:scale-105"
-                            />
+                            <div className="flex h-22 w-22 items-center justify-center rounded-2xl bg-white p-3 shadow-sm transition duration-300 group-hover:scale-105">
+                              <img
+                                src={`https://www.google.com/s2/favicons?domain=${brand.domain}&sz=128`}
+                                alt={venue.name}
+                                className="h-full w-full object-contain"
+                              />
+                            </div>
                           ) : (
                             <span className="text-3xl font-black">{brand.shortLabel}</span>
                           )}
