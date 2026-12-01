@@ -56,6 +56,13 @@ export function Navbar({ searchQuery = "", onSearchChange }: NavbarProps) {
           </Link>
 
           <Link
+            href="/merchant"
+            className="hidden rounded-full px-3 py-1.5 text-sm font-semibold text-gray-700 transition hover:bg-gray-100 hover:text-[#009de0] lg:inline-block"
+          >
+            Kauppiaalle
+          </Link>
+
+          <Link
             href="/admin"
             className="hidden rounded-full px-3 py-1.5 text-sm font-semibold text-gray-500 transition hover:bg-gray-100 hover:text-gray-900 md:inline-block"
           >
