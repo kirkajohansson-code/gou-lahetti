@@ -4,6 +4,7 @@ import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { Star, Tag, Truck } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { BrandArtwork, hasBrandArtwork } from "@/components/BrandArtwork";
 import {
   fetchVenues,
   formatEur,
@@ -37,42 +38,12 @@ const VENUE_TYPE_TABS: {
 
 const CITIES = ["Kaikki", "Helsinki", "Espoo", "Vantaa", "Turku", "Tampere"] as const;
 
-interface BrandLogoStyle {
-  match: string;
-  bg: string;
-  text: string;
-  shortLabel: string;
-  domain?: string;
-}
-
-const BRAND_LOGOS: BrandLogoStyle[] = [
-  { match: "mcdonald", bg: "bg-[#1b4d2e]", text: "text-[#ffbc0d]", shortLabel: "M", domain: "mcdonalds.com" },
-  { match: "burger king", bg: "bg-[#f5ebdc]", text: "text-[#d62300]", shortLabel: "BK", domain: "burgerking.fi" },
-  { match: "hesburger", bg: "bg-[#e31837]", text: "text-white", shortLabel: "★ H ★", domain: "hesburger.fi" },
-  { match: "bastard burgers", bg: "bg-[#111111]", text: "text-[#facc15]", shortLabel: "BB", domain: "bastardburgers.com" },
-  { match: "naughty brgr", bg: "bg-[#1f2937]", text: "text-[#fb7185]", shortLabel: "NB", domain: "naughtybrgr.com" },
-  { match: "robert's coffee", bg: "bg-[#3b2314]", text: "text-[#f3e5d8]", shortLabel: "RC", domain: "robertscoffee.com" },
-  { match: "k-market", bg: "bg-[#ff6600]", text: "text-white", shortLabel: "K", domain: "k-ruoka.fi" },
-  { match: "alepa", bg: "bg-[#facc15]", text: "text-[#111827]", shortLabel: "Alepa", domain: "s-kaupat.fi" },
-  { match: "siipiweikot", bg: "bg-[#b91c1c]", text: "text-white", shortLabel: "SW", domain: "siipiweikot.fi" },
-  { match: "cafe ekberg", bg: "bg-[#1e3a5f]", text: "text-[#fde68a]", shortLabel: "1852", domain: "ekberg.fi" },
-];
-
-function getBrandStyle(venue: Venue): BrandLogoStyle {
-  const n = venue.name.toLowerCase();
-  const found = BRAND_LOGOS.find((b) => n.includes(b.match));
-  if (found) return found;
-  const initials = venue.name
-    .split(/\s+/)
-    .slice(0, 2)
-    .map((w) => w[0]?.toUpperCase() ?? "")
-    .join("");
-  return { match: "", bg: "bg-[#003da5]", text: "text-white", shortLabel: initials || "G" };
-}
-
 function DiscoveryCard({ venue }: { venue: Venue }) {
   const primaryCuisine = venue.cuisines[0] || "Ravintola";
   const isFree = venue.deliveryFeeCents === 0;
+  const useBrandBanner =
+    (venue.venueType === "grocery" || venue.venueType === "pharmacy") &&
+    hasBrandArtwork(venue.name);
 
   return (
     <Link
@@ -80,13 +51,19 @@ function DiscoveryCard({ venue }: { venue: Venue }) {
       className="group flex flex-col overflow-hidden rounded-2xl bg-white transition"
     >
       <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-gray-200/70 bg-gray-100 shadow-xs">
-        {venue.coverImageUrl && (
-          <img
-            src={venue.coverImageUrl}
-            alt={venue.name}
-            loading="lazy"
-            className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-          />
+        {useBrandBanner ? (
+          <div className="h-full w-full transition duration-300 group-hover:scale-105">
+            <BrandArtwork name={venue.name} />
+          </div>
+        ) : (
+          venue.coverImageUrl && (
+            <img
+              src={venue.coverImageUrl}
+              alt={venue.name}
+              loading="lazy"
+              className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+            />
+          )
         )}
         {!venue.isOpen && (
           <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/50 p-3 text-center">
@@ -246,14 +223,14 @@ export default function HomePage() {
   const featuredBrands = useMemo(
     () =>
       cityVenues
-        .filter((v) => BRAND_LOGOS.some((b) => v.name.toLowerCase().includes(b.match)))
+        .filter((v) => hasBrandArtwork(v.name))
         .filter(
           (v, idx, arr) =>
             arr.findIndex(
               (x) => x.name.toLowerCase().split(" ")[0] === v.name.toLowerCase().split(" ")[0]
             ) === idx
         )
-        .slice(0, 8),
+        .slice(0, 10),
     [cityVenues]
   );
 
@@ -499,35 +476,20 @@ export default function HomePage() {
                   </button>
                 </div>
                 <div className="no-scrollbar flex gap-4 overflow-x-auto pb-2">
-                  {featuredBrands.map((venue) => {
-                    const brand = getBrandStyle(venue);
-                    return (
-                      <Link
-                        key={venue.id}
-                        href={`/venue/${venue.slug}`}
-                        className="group flex w-44 shrink-0 flex-col overflow-hidden rounded-2xl border border-gray-200/70 bg-white shadow-xs transition hover:-translate-y-0.5 hover:shadow-md"
-                      >
-                        <div
-                          className={`flex h-36 w-full items-center justify-center p-4 ${brand.bg} ${brand.text}`}
-                        >
-                          {brand.domain ? (
-                            <div className="flex h-22 w-22 items-center justify-center rounded-2xl bg-white p-3 shadow-sm transition duration-300 group-hover:scale-105">
-                              <img
-                                src={`https://www.google.com/s2/favicons?domain=${brand.domain}&sz=128`}
-                                alt={venue.name}
-                                className="h-full w-full object-contain"
-                              />
-                            </div>
-                          ) : (
-                            <span className="text-3xl font-black">{brand.shortLabel}</span>
-                          )}
-                        </div>
-                        <div className="truncate bg-white px-3.5 py-2.5 text-xs font-bold text-gray-900">
-                          {venue.name}
-                        </div>
-                      </Link>
-                    );
-                  })}
+                  {featuredBrands.map((venue) => (
+                    <Link
+                      key={venue.id}
+                      href={`/venue/${venue.slug}`}
+                      className="group flex w-44 shrink-0 flex-col overflow-hidden rounded-2xl border border-gray-200/80 bg-white shadow-xs transition hover:-translate-y-1 hover:shadow-lg"
+                    >
+                      <div className="h-40 w-full overflow-hidden transition duration-300 group-hover:scale-105">
+                        <BrandArtwork name={venue.name} compact />
+                      </div>
+                      <div className="truncate border-t border-gray-100 bg-white px-3.5 py-2.5 text-xs font-extrabold text-gray-900">
+                        {venue.name}
+                      </div>
+                    </Link>
+                  ))}
                 </div>
               </section>
             )}
