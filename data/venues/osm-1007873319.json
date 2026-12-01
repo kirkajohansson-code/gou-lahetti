@@ -1,0 +1,201 @@
+{
+  "id": "osm-1007873319",
+  "slug": "sardough",
+  "osmId": "node/1007873319",
+  "name": "Särdough",
+  "venueType": "restaurant",
+  "descriptionFi": "Särdough tarjoaa aitoja artesaanipizzoja Helsingin sydämessä. Käytämme vain parhaita raaka-aineita ja hapanjuuripohjaista taikinaa.",
+  "descriptionEn": "Särdough offers authentic artisan pizzas in the heart of Helsinki. We use only the finest ingredients and sourdough base.",
+  "cuisines": [
+    "pizza"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1628893,
+    "lng": 24.9290814
+  },
+  "website": "https://sardough.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "artisan sourdough pizza restaurant interior",
+  "rating": 4.4,
+  "reviewCount": 611,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "We-Th 11:00-22:00; Fr-Sa 11:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "artisan_pizzas",
+      "nameFi": "Artisaanipizzat",
+      "nameEn": "Artisan Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "piz_margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen valinta: tomaattikastike, mozzarella, tuore basilika ja laadukas oliiviöljy.",
+          "descriptionEn": "The classic choice: tomato sauce, mozzarella, fresh basil, and high-quality olive oil.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic margherita pizza basil",
+          "imageUrl": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMG1hcmdoZXJpdGElMjBwaXp6YSUyMGJhc2lsfGVufDB8MHx8fDE3OTYwOTc3NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_diavola",
+          "nameFi": "Diavola",
+          "nameEn": "Diavola",
+          "descriptionFi": "Tulinen pizza: tomaattikastike, mozzarella, salamia ja chiliä.",
+          "descriptionEn": "Spicy pizza: tomato sauce, mozzarella, salami, and chili.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy pepperoni salami pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_prosciutto",
+          "nameFi": "Prosciutto e Funghi",
+          "nameEn": "Prosciutto e Funghi",
+          "descriptionFi": "Mozzarella, metsäsienet ja ilmakuivattu ilmakuivattu kinkku.",
+          "descriptionEn": "Mozzarella, wild mushrooms, and air-dried prosciutto.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "prosciutto and mushroom pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1717883235373-ef10b2a745a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cHJvc2NpdXR0byUyMGFuZCUyMG11c2hyb29tJTIwcGl6emF8ZW58MHwwfHx8MTc5NjEzMjQwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads_sides",
+      "nameFi": "Salaatit ja lisukkeet",
+      "nameEn": "Salads & Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_caprese",
+          "nameFi": "Caprese-salaatti",
+          "nameEn": "Caprese Salad",
+          "descriptionFi": "Mozzarellaa, tomaattia, basilikaa ja balsamicoa.",
+          "descriptionEn": "Mozzarella, tomato, basil, and balsamic glaze.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "caprese salad tomato mozzarella",
+          "imageUrl": "https://images.unsplash.com/photo-1595587870672-c79b47875c6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcmVzZSUyMHNhbGFkJTIwdG9tYXRvJTIwbW96emFyZWxsYXxlbnwwfDB8fHwxNzk2MDk3NzcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "side_garlic_bread",
+          "nameFi": "Valkosipulileipä",
+          "nameEn": "Garlic Bread",
+          "descriptionFi": "Paahdettua leipää valkosipulivoilla ja yrtteillä.",
+          "descriptionEn": "Toasted bread with garlic butter and herbs.",
+          "priceCents": 690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "garlic bread toasted",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "dessert_tiramisu",
+          "nameFi": "Tiramisu",
+          "nameEn": "Tiramisu",
+          "descriptionFi": "Aito italialainen jälkiruoka mascarponejuustolla ja kahvilla.",
+          "descriptionEn": "Authentic Italian dessert with mascarpone cheese and coffee.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic tiramisu dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:06:01.065080+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

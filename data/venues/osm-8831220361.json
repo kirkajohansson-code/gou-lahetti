@@ -1,0 +1,201 @@
+{
+  "id": "osm-8831220361",
+  "slug": "pocha",
+  "osmId": "node/8831220361",
+  "name": "Pocha",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja korealaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic Korean flavors in the heart of Helsinki.",
+  "cuisines": [
+    "korean"
+  ],
+  "address": "Kulmavuorenkatu 7",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1880826,
+    "lng": 24.9653068
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "korean street food bowls aesthetic",
+  "rating": 4.9,
+  "reviewCount": 472,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-15:00, Tu-Fr 17:00-23:00, Sa 12:00-23:00, Su 15:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bibimbap_beef",
+          "nameFi": "Bibimbap naudanlihalla",
+          "nameEn": "Bibimbap with Beef",
+          "descriptionFi": "Klassinen korealainen riisikulho, jossa on paistettua naudanlihaa, vihanneksia, kananmuna ja mausteinen gochujang-kastike.",
+          "descriptionEn": "Classic Korean rice bowl with stir-fried beef, seasonal vegetables, fried egg, and spicy gochujang sauce.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef bibimbap bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bulgogi_bowl",
+          "nameFi": "Bulgogi-kulho",
+          "nameEn": "Bulgogi Bowl",
+          "descriptionFi": "Makean ja suolaisen marinoitua naudanlihaa, tarjoiltuna riisin ja tuoreiden kasvisten kera.",
+          "descriptionEn": "Sweet and savory marinated beef served with steamed rice and fresh vegetables.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean bulgogi beef bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kimchi_fried_rice",
+          "nameFi": "Kimchi-paistettu riisi",
+          "nameEn": "Kimchi Fried Rice",
+          "descriptionFi": "Mausteista kimchiä ja paistettua riisiä, tarjoiltuna paistetun kananmunan kera.",
+          "descriptionEn": "Spicy kimchi fried rice topped with a fried egg.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kimchi fried rice with egg",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "small_plates",
+      "nameFi": "Alkupalat & Lisukkeet",
+      "nameEn": "Small Plates & Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korean_fried_chicken",
+          "nameFi": "Korealainen paistettu kana",
+          "nameEn": "Korean Fried Chicken",
+          "descriptionFi": "Rapeaksi paistettua kanaa, joka on kuorrutettu makean tulisella kastikkeella.",
+          "descriptionEn": "Crispy fried chicken glazed in a sweet and spicy sauce.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean fried chicken wings",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mandu_dumplings",
+          "nameFi": "Mandu-nyytit",
+          "nameEn": "Mandu Dumplings",
+          "descriptionFi": "Korealaisia höyrytettyjä nyyttejä, joiden täytteenä on mausteista lihaa ja kasviksia.",
+          "descriptionEn": "Steamed Korean dumplings filled with savory meat and vegetable mixture.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean mandu dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "barley_tea",
+          "nameFi": "Okteyatee",
+          "nameEn": "Barley Tea",
+          "descriptionFi": "Perinteinen, paahteinen ja virkistävä korealainen tee.",
+          "descriptionEn": "Traditional, roasted and refreshing Korean barley tea.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean barley tea glass",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:11:59.101413+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

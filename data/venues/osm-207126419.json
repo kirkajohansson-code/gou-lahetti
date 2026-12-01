@@ -209,8 +209,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T13:58:39.108145+00:00",
-  "woltStatus": "not_on_wolt",
+  "woltStatus": "wolt_only",
   "woltCheckMethod": "website_check",
-  "woltUrl": null,
+  "woltUrl": "https://wolt.com/en/fin/helsinki/restaurant/ravintola-pumpui",
   "hasOwnOrdering": false
 }

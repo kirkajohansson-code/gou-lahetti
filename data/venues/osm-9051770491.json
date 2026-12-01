@@ -1,0 +1,249 @@
+{
+  "id": "osm-9051770491",
+  "slug": "alepa-3",
+  "osmId": "node/9051770491",
+  "name": "Alepa",
+  "venueType": "grocery",
+  "descriptionFi": "Alepa Capellanranta -tuoreet päivittäistavarat kotiovellesi.",
+  "descriptionEn": "Fresh daily groceries from Alepa Capellanranta delivered to your door.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Capellanranta 2",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1878155,
+    "lng": 24.9823509
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "alepa grocery store storefront",
+  "rating": 4.7,
+  "reviewCount": 313,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-23:00; Sa 08:00-23:00; Su 10:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Mejeriat ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_2l",
+          "nameFi": "Maitoa 2l",
+          "nameEn": "Milk 2l",
+          "descriptionFi": "Tuoretta täysmaitoa.",
+          "descriptionEn": "Fresh whole milk.",
+          "priceCents": 289,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh milk bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1635436338433-89747d0ca0ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBtaWxrJTIwYm90dGxlfGVufDB8MHx8fDE3OTYxNTg5MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "oat_milk_1l",
+          "nameFi": "Kaurajuoma 1l",
+          "nameEn": "Oat drink 1l",
+          "descriptionFi": "Herkullinen ja kestävä kaurajuoma.",
+          "descriptionEn": "Delicious and sustainable oat drink.",
+          "priceCents": 199,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1553301803-768cd4a59b9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGNhcnRvbnxlbnwwfDB8fHwxNzk2MDk0MTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_and_bread",
+      "nameFi": "Leipä ja leivonnaiset",
+      "nameEn": "Bakery & Bread",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "rye_bread_loaf",
+          "nameFi": "Ruisleipä",
+          "nameEn": "Rye Bread",
+          "descriptionFi": "Perinteistä suomalaista ruisleipää.",
+          "descriptionEn": "Traditional Finnish rye bread.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish rye bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMHJ5ZSUyMGJyZWFkJTIwbG9hZnxlbnwwfDB8fHwxNzk2MTMzNjczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_fresh",
+          "nameFi": "Tuore croissant",
+          "nameEn": "Fresh Croissant",
+          "descriptionFi": "Voiista ja rapeaa leivonnaista.",
+          "descriptionEn": "Buttery and crispy pastry.",
+          "priceCents": 189,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh golden croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1763207291761-e27bb059d851?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBnb2xkZW4lMjBjcm9pc3NhbnR8ZW58MHwwfHx8MTc5NjEyMzE5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "single",
+                  "nameFi": "Yksittäinen",
+                  "nameEn": "Single",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "double",
+                  "nameFi": "Tupla-setti",
+                  "nameEn": "Double pack",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snacks_and_drinks",
+      "nameFi": "Snacks ja juomat",
+      "nameEn": "Snacks & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "potato_chips_classic",
+          "nameFi": "Perunalastut",
+          "nameEn": "Potato Chips",
+          "descriptionFi": "Rapeita klassisia perunalastuja.",
+          "descriptionEn": "Crispy classic potato chips.",
+          "priceCents": 249,
+          "vatRate": 13.5,
+          "imageSearchQuery": "potato chips bag",
+          "imageUrl": "https://images.unsplash.com/photo-1613919113640-25732ec5e61f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cG90YXRvJTIwY2hpcHMlMjBiYWd8ZW58MHwwfHx8MTc5NjE0MTg0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "flavor_selection",
+              "nameFi": "Maku",
+              "nameEn": "Flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "salt",
+                  "nameFi": "Suola",
+                  "nameEn": "Salt",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "sour_cream",
+                  "nameFi": "Hapankerma",
+                  "nameEn": "Sour Cream",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cola_can",
+          "nameFi": "Koolaus 330ml",
+          "nameEn": "Cola 330ml",
+          "descriptionFi": "Kylmä ja virkistävä virvoitusjuoma.",
+          "descriptionEn": "Cold and refreshing soft drink.",
+          "priceCents": 179,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cola soda can",
+          "imageUrl": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29sYSUyMHNvZGElMjBjYW58ZW58MHwwfHx8MTc5NjEzMzY3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:02:00.521874+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

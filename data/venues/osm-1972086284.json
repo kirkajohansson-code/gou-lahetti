@@ -1,0 +1,225 @@
+{
+  "id": "osm-1972086284",
+  "slug": "alepa-5",
+  "osmId": "node/1972086284",
+  "name": "Alepa",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja herkkuja suoraan Alepan hyllystä.",
+  "descriptionEn": "Fresh groceries and daily essentials directly from Alepa's shelves.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Ruoholahdenkatu 23",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1641245,
+    "lng": 24.9228409
+  },
+  "website": "https://www.s-kanava.fi/toimipaikka/alepa-ruoholahdenkatu/708270699",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "alepa grocery store storefront",
+  "rating": 4.8,
+  "reviewCount": 538,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 07:00-23:00; Su 09:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_bakery",
+      "nameFi": "Mejeriat ja leipomo",
+      "nameEn": "Dairy & Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_whole_1l",
+          "nameFi": "Valio Täysmaito 1l",
+          "nameEn": "Valio Whole Milk 1l",
+          "descriptionFi": "Tuoretta ja täyteläistä täysmaitoa.",
+          "descriptionEn": "Fresh and creamy whole milk.",
+          "priceCents": 169,
+          "vatRate": 13.5,
+          "imageSearchQuery": "whole milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "butter_salted_200g",
+          "nameFi": "Valio Voita 200g",
+          "nameEn": "Valio Butter 200g",
+          "descriptionFi": "Aitoa suolattua voita.",
+          "descriptionEn": "Authentic salted butter.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salted butter block",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "snacks_drinks",
+      "nameFi": "Snacks ja juomat",
+      "nameEn": "Snacks & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cola_classic_500ml",
+          "nameFi": "Coca-Cola 500ml",
+          "nameEn": "Coca-Cola 500ml",
+          "descriptionFi": "Klassinen virvoitusjuoma.",
+          "descriptionEn": "Classic soft drink.",
+          "priceCents": 219,
+          "vatRate": 13.5,
+          "imageSearchQuery": "coca cola bottle 500ml",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "potato_chips_salt",
+          "nameFi": "Lays Perunalastut Suola",
+          "nameEn": "Lay's Potato Chips Salt",
+          "descriptionFi": "Rapeita perunalastuja.",
+          "descriptionEn": "Crispy potato chips.",
+          "priceCents": 289,
+          "vatRate": 13.5,
+          "imageSearchQuery": "potato chips bag",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "fresh_produce",
+      "nameFi": "Tuoreita hedelmiä",
+      "nameEn": "Fresh Produce",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "banana_single",
+          "nameFi": "Banaani (kpl)",
+          "nameEn": "Banana (pc)",
+          "descriptionFi": "Makea ja energinen välipala.",
+          "descriptionEn": "Sweet and energetic snack.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "single banana",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "ripeness",
+              "nameFi": "Kypsyysaste",
+              "nameEn": "Ripeness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "green",
+                  "nameFi": "Vihreä (kiinteä)",
+                  "nameEn": "Green (firm)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "yellow",
+                  "nameFi": "Keltainen (kypsä)",
+                  "nameEn": "Yellow (ripe)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "apple_fuji_single",
+          "nameFi": "Fuji-omena (kpl)",
+          "nameEn": "Fuji Apple (pc)",
+          "descriptionFi": "Makea ja mehukas omena.",
+          "descriptionEn": "Sweet and juicy apple.",
+          "priceCents": 85,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fuji apple",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T17:27:30.459740+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

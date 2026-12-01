@@ -1,0 +1,225 @@
+{
+  "id": "osm-11730141145",
+  "slug": "noodle-story",
+  "osmId": "node/11730141145",
+  "name": "Noodle Story",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja aasialaisia makuja Helsingin sydämessä. Tuoreet raaka-aineet ja autenttiset reseptit.",
+  "descriptionEn": "Authentic Asian flavors in the heart of Helsinki. Fresh ingredients and authentic recipes.",
+  "cuisines": [
+    "asian"
+  ],
+  "address": "Itäkatu 1-5",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2121962,
+    "lng": 25.0824894
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1591814468924-caf88d1232e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXNpYW4lMjBub29kbGUlMjBib3dsJTIwcmFtZW4lMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2MTU4OTYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "asian noodle bowl ramen photography",
+  "rating": 4.7,
+  "reviewCount": 183,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "noodles_ramen",
+      "nameFi": "Nuudelit & Ramen",
+      "nameEn": "Noodles & Ramen",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Spicy Miso Ramen",
+          "nameEn": "Spicy Miso Ramen",
+          "descriptionFi": "Mausteinen misokeitto, paistettu tofu, kevätsipuli ja kananmuna.",
+          "descriptionEn": "Spicy miso broth, fried tofu, spring onion, and soft boiled egg.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy miso ramen tofu egg",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Pad Thai",
+          "nameEn": "Pad Thai",
+          "descriptionFi": "Paistettuja riisinuudeleita, katkarapuja, maapähkinöitä ja limeä.",
+          "descriptionEn": "Stir-fried rice noodles, prawns, peanuts, and lime.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "authentic pad thai prawns",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Vegetarian Udon",
+          "nameEn": "Vegetarian Udon",
+          "descriptionFi": "Paksuja vehnänuudeleita, sesamöljyä, parsakaalia ja edamamea.",
+          "descriptionEn": "Thick wheat noodles, sesame oil, broccoli, and edamame.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable udon noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "small_plates",
+      "nameFi": "Pienet annokset",
+      "nameEn": "Small Plates",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Gyoza-nyytit",
+          "nameEn": "Gyoza Dumplings",
+          "descriptionFi": "Kuusi höyrytettyä nyytriä, joiden täytteenä on porkkanaa ja kaalia.",
+          "descriptionEn": "Six steamed dumplings filled with carrot and cabbage.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "steamed vegetable gyoza",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Edamame-papu",
+          "nameEn": "Edamame Beans",
+          "descriptionFi": "Suolattuja soijapapuja.",
+          "descriptionEn": "Salted edamame beans.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salted edamame beans",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Mango Lassi",
+          "nameEn": "Mango Lassi",
+          "descriptionFi": "Kermainen mango-jogurttijuoma.",
+          "descriptionEn": "Creamy mango yogurt drink.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mango lassi drink",
+          "imageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_reg",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:24:18.399582+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

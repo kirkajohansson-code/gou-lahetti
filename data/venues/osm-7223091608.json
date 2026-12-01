@@ -1,0 +1,248 @@
+{
+  "id": "osm-7223091608",
+  "slug": "victoria-patisserie-jatkasaari",
+  "osmId": "node/7223091608",
+  "name": "Victoria Patisserie Jätkäsaari",
+  "venueType": "cafe",
+  "descriptionFi": "Victoria Patisserie Jätkäsaari tarjoaa laadukkaita leivonnaisia, erikoiskahveja ja herkullisia lounasvaihtoehtoja.",
+  "descriptionEn": "Victoria Patisserie Jätkäsaari offers high-quality pastries, specialty coffees, and delicious lunch options.",
+  "cuisines": [
+    "coffee_shop",
+    "cake"
+  ],
+  "address": "Välimerenkatu 14",
+  "postalCode": "00220",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1587094,
+    "lng": 24.915383
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "aesthetic cafe interior pastry shop",
+  "rating": 4.5,
+  "reviewCount": 554,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pastries_coffee",
+      "nameFi": "Leivonnaiset & Kahvi",
+      "nameEn": "Pastries & Coffee",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Klassinen Korvapuusti",
+          "nameEn": "Classic Cinnamon Bun",
+          "descriptionFi": "Mehevä ja pehmeä kanelipulla, jossa on reilusti kuorrutetta.",
+          "descriptionEn": "A soft and moist cinnamon bun with generous icing.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "swedish cinnamon bun cardamom",
+          "imageUrl": "https://images.unsplash.com/photo-1593872570782-6c6e7069e67e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3dlZGlzaCUyMGNpbm5hbW9uJTIwYnVuJTIwY2FyZGFtb218ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Ranskalainen Macaron-setti (3 kpl)",
+          "nameEn": "French Macaron Set (3 pcs)",
+          "descriptionFi": "Kolme värikästä ja rapeapintaista macaronia.",
+          "descriptionEn": "Three colorful and crispy macarons.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "colorful french macarons",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milk coffee.",
+          "priceCents": 490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1760175445000-0e01e193d1cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGF0dGUlMjBhcnQlMjBjb2ZmZWUlMjBjdXB8ZW58MHwwfHx8MTc5NjEyMzE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_type",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Select milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_oat",
+                  "nameFi": "Kauramaito (+0,00 €)",
+                  "nameEn": "Oat milk (+0.00 €)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_soy",
+                  "nameFi": "Soijamaito (+0,00 €)",
+                  "nameEn": "Soy milk (+0.00 €)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_almond",
+                  "nameFi": "Mantelimaito (+0,50 €)",
+                  "nameEn": "Almond milk (+0.50 €)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lunch_selection",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa, chilihiutaleita ja kananmunaa.",
+          "descriptionEn": "Toasted sourdough bread, avocado, chili flakes, and egg.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast with egg",
+          "imageUrl": "https://images.unsplash.com/photo-1613769049987-b31b641f25b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXZvY2FkbyUyMHRvYXN0JTIwd2l0aCUyMGVnZ3xlbnwwfDB8fHwxNzk2MTIzMTk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Klassinen Croissant",
+          "nameEn": "Classic Croissant",
+          "descriptionFi": "Rapea ja voinen ranskalainen leivonnainen.",
+          "descriptionEn": "Crispy and buttery French pastry.",
+          "priceCents": 380,
+          "vatRate": 13.5,
+          "imageSearchQuery": "golden crispy croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1623334044303-241021148842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwY3Jpc3B5JTIwY3JvaXNzYW50fGVufDB8MHx8fDE3OTYwNzk5NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "topping_choice",
+              "nameFi": "Lisää täytteitä",
+              "nameEn": "Add toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_jam",
+                  "nameFi": "Marjahillo (+0,80 €)",
+                  "nameEn": "Berry jam (+0.80 €)",
+                  "priceDeltaCents": 80,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_honey",
+                  "nameFi": "Hunaja (+0,50 €)",
+                  "nameEn": "Honey (+0.50 €)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Salaattikulho",
+          "nameEn": "Seasonal Salad Bowl",
+          "descriptionFi": "Tuoretta sesongin salaattia ja öljykastiketta.",
+          "descriptionEn": "Fresh seasonal salad with vinaigrette.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh seasonal salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1547496502-affa22d38842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBzZWFzb25hbCUyMHNhbGFkJTIwYm93bHxlbnwwfDB8fHwxNzk2MDg3MTY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:25:12.398061+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

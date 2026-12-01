@@ -1,0 +1,233 @@
+{
+  "id": "osm-1684979370",
+  "slug": "laituri",
+  "osmId": "node/1684979370",
+  "name": "Laituri",
+  "venueType": "restaurant",
+  "descriptionFi": "Laituri - Modernia suomalaista katuruokaa ja laadukkaita raaka-aineita.",
+  "descriptionEn": "Laituri - Modern Finnish street food and high-quality ingredients.",
+  "cuisines": [
+    "Finnish",
+    "Street Food"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1657698,
+    "lng": 24.91317
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern nordic street food restaurant interior",
+  "rating": 4.7,
+  "reviewCount": 188,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Laiturin Burger",
+          "nameEn": "Laituri Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, karmelisoitu sipuli, cheddar ja lajiteltu kastike briossisämpylässä.",
+          "descriptionEn": "Juicy beef patty, caramelized onion, cheddar, and signature sauce in a brioche bun.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "gourmet beef cheeseburger brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Jauheliha-perunamuusi klassikko",
+          "nameEn": "Classic Minced Meat & Mash",
+          "descriptionFi": "Perinteinen suomalainen maku: laadukas jauheliha, kermainen perunamuusi ja paistetut sipulit.",
+          "descriptionEn": "Traditional Finnish classic: high-quality minced meat, creamy mashed potatoes, and fried onions.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish minced meat and mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Paistettu lohi ja uudet perunat",
+          "nameEn": "Pan-seared Salmon & New Potatoes",
+          "descriptionFi": "Rapeapintainen lohifilee, uudet perunat ja tillikastike.",
+          "descriptionEn": "Crispy skin salmon fillet, new potatoes, and dill sauce.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared salmon with new potatoes and dill sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1707576517985-a2e912cca325?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFuJTIwc2VhcmVkJTIwc2FsbW9uJTIwd2l0aCUyMG5ldyUyMHBvdGF0b2VzJTIwYW5kJTIwZGlsbCUyMHNhdWNlfGVufDB8MHx8fDE3OTYxMzcyMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ranskalaiset suolalla.",
+          "descriptionEn": "Crispy french fries with salt.",
+          "priceCents": 490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kaudesta riippuva salaatti",
+          "nameEn": "Seasonal Salad",
+          "descriptionFi": "Tuoretta sesongin salaattia ja vinaigrette.",
+          "descriptionEn": "Fresh seasonal salad with vinaigrette.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh seasonal garden salad",
+          "imageUrl": "https://images.unsplash.com/photo-1605291535126-2d71fea483c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBzZWFzb25hbCUyMGdhcmRlbiUyMHNhbGFkfGVufDB8MHx8fDE3OTYwOTQwODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Virvoke",
+          "nameEn": "Soft Drink",
+          "descriptionFi": "Valitse suosikkisi.",
+          "descriptionEn": "Choose your favorite.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "assorted soft drinks cans",
+          "imageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse maku",
+              "nameEn": "Choose flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Cola",
+                  "nameEn": "Cola",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Appelsiini",
+                  "nameEn": "Orange",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_3",
+                  "nameFi": "Sitruuna-lime",
+                  "nameEn": "Lemon-Lime",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:18:20.382017+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

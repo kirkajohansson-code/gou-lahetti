@@ -218,8 +218,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T00:19:07.338840+00:00",
-  "woltStatus": "not_on_wolt",
+  "woltStatus": "wolt_and_own_site",
   "woltCheckMethod": "website_check",
-  "woltUrl": null,
-  "hasOwnOrdering": false
+  "woltUrl": "https://wolt.com/fi/fin/tampere/restaurant/pancho-villa-hmeenkatu-7?srsltid=afmbooo9qvbftabywo3v5uhyeel-lmmqfjqowiuykgr-94hsbsm2_suy",
+  "hasOwnOrdering": true
 }

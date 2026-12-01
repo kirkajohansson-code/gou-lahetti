@@ -1,0 +1,201 @@
+{
+  "id": "osm-11257652312",
+  "slug": "palapizzeria-izza-by-sardough",
+  "osmId": "node/11257652312",
+  "name": "Palapizzeria Izza by Särdough",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja artesaanipizzoja ja laadukkaita raaka-aineita Helsingin sydämessä.",
+  "descriptionEn": "Authentic artisan pizzas and high-quality ingredients in the heart of Helsinki.",
+  "cuisines": [
+    "pizza"
+  ],
+  "address": "Porthaninkatu 7",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1823492,
+    "lng": 24.9520361
+  },
+  "website": "https://izza.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "neapolitan pizza sourdough crust",
+  "rating": 4.4,
+  "reviewCount": 495,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-23:00; Fr 11:00-24:00; Sa 12:00-24:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pizza_margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen valinta: tomaattikastike, mozzarella, tuore basilika ja oliiviöljy.",
+          "descriptionEn": "The classic choice: tomato sauce, mozzarella, fresh basil, and olive oil.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "neapolitan margherita pizza basil",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_diavola",
+          "nameFi": "Diavola",
+          "nameEn": "Diavola",
+          "descriptionFi": "Tulinen pizza: tomaattikastike, mozzarella, salamia ja chiliä.",
+          "descriptionEn": "Spicy pizza: tomato sauce, mozzarella, salami, and chili.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "neapolitan diavola pizza salami chili",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_prosciutto",
+          "nameFi": "Prosciutto e Funghi",
+          "nameEn": "Prosciutto e Funghi",
+          "descriptionFi": "Mozzarella, parmakinkinkku ja tuoreet herkkusienet.",
+          "descriptionEn": "Mozzarella, prosciutto, and fresh mushrooms.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "neapolitan pizza prosciutto mushrooms",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salad_caprese",
+          "nameFi": "Caprese-salaatti",
+          "nameEn": "Caprese Salad",
+          "descriptionFi": "Mozzarellaa, tomaattia, basilikaa ja balsamicoa.",
+          "descriptionEn": "Mozzarella, tomato, basil, and balsamic glaze.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "caprese salad mozzarella tomato basil",
+          "imageUrl": "https://images.unsplash.com/photo-1595587870672-c79b47875c6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcmVzZSUyMHNhbGFkJTIwbW96emFyZWxsYSUyMHRvbWF0byUyMGJhc2lsfGVufDB8MHx8fDE3OTYxMzI0MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salad_rucola",
+          "nameFi": "Rucola-parmassaali",
+          "nameEn": "Arugula & Parmesan",
+          "descriptionFi": "Tuoretta rucolaa, parmesaanilastuja ja sitruunaöljyä.",
+          "descriptionEn": "Fresh arugula, parmesan shavings, and lemon olive oil.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "arugula parmesan salad",
+          "imageUrl": "https://images.unsplash.com/photo-1511994714008-b6d68a8b32a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXJ1Z3VsYSUyMHBhcm1lc2FuJTIwc2FsYWR8ZW58MHwwfHx8MTc5NjEwMTU3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_garlic_bread",
+          "nameFi": "Valkosipulileipä",
+          "nameEn": "Garlic Bread",
+          "descriptionFi": "Paahdettua leipää valkosipulivoilla ja yrtteillä.",
+          "descriptionEn": "Toasted bread with garlic butter and herbs.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "garlic bread herbs",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:52:15.004573+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

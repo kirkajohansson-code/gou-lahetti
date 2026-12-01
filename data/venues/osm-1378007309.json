@@ -1,0 +1,202 @@
+{
+  "id": "osm-1378007309",
+  "slug": "sky-express",
+  "osmId": "node/1378007309",
+  "name": "Sky Express",
+  "venueType": "fast_food",
+  "descriptionFi": "Sky Express tarjoaa herkullisia, vastaleivottuja pizzoja ja klassisia pikaruokatyylisiä annoksia Helsingin sydämessä.",
+  "descriptionEn": "Sky Express offers delicious, freshly baked pizzas and classic fast-food favorites in the heart of Helsinki.",
+  "cuisines": [
+    "pizza",
+    "fast_food"
+  ],
+  "address": "Annankatu 31-33",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1682043,
+    "lng": 24.9353103
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1767713362918-d6db856570ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aXRhbGlhbiUyMHBpenphJTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDB8MHx8fDE3OTYwODMzMDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "italian pizza restaurant interior",
+  "rating": 4.3,
+  "reviewCount": 424,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-22:00; Fr 11:00-05:00; Sa 12:00-05:00; Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "piz_margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen tomaattikastike, mozzarella ja basilika.",
+          "descriptionEn": "Classic tomato sauce, mozzarella, and basil.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "margherita pizza basil",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWFyZ2hlcml0YSUyMHBpenphJTIwYmFzaWx8ZW58MHwwfHx8MTc5NjE0MTU4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_pepperoni",
+          "nameFi": "Pepperoni",
+          "nameEn": "Pepperoni",
+          "descriptionFi": "Runsas pepperoni, mozzarella ja tomaattikastike.",
+          "descriptionEn": "Generous pepperoni, mozzarella, and tomato sauce.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emF8ZW58MHwwfHx8MTc5NjA4MzMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_special",
+          "nameFi": "Sky Special",
+          "nameEn": "Sky Special",
+          "descriptionFi": "Kinkku, ananas, herkkusieni ja mozzarella.",
+          "descriptionEn": "Ham, pineapple, mushroom, and mozzarella.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "hawaiian style pizza ham pineapple",
+          "imageUrl": "https://images.unsplash.com/photo-1671572579989-fa11cbd86eef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aGF3YWlpYW4lMjBzdHlsZSUyMHBpenphJTIwaGFtJTIwcGluZWFwcGxlfGVufDB8MHx8fDE3OTYxNDE1ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_chicken_wings",
+          "nameFi": "Kanansiivet",
+          "nameEn": "Chicken Wings",
+          "descriptionFi": "6 kpl rapeita kanansiipiä mausteisella kastikkeella.",
+          "descriptionEn": "6 pieces of crispy chicken wings with spicy sauce.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy chicken wings",
+          "imageUrl": "https://images.unsplash.com/photo-1585703900468-13c7a978ad86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwY2hpY2tlbiUyMHdpbmdzfGVufDB8MHx8fDE3OTYxNDE1ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "side_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ranskalaiset perunat.",
+          "descriptionEn": "Crispy french fries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "drk_cola",
+          "nameFi": "Cola",
+          "nameEn": "Cola",
+          "descriptionFi": "0,5 l kylmä Coca-Cola.",
+          "descriptionEn": "0.5l chilled Coca-Cola.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cola glass bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1594971475674-6a97f8fe8c2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29sYSUyMGdsYXNzJTIwYm90dGxlfGVufDB8MHx8fDE3OTYxMDE1NjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T16:13:06.964799+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

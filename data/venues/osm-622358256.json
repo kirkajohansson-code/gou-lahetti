@@ -1,0 +1,225 @@
+{
+  "id": "osm-622358256",
+  "slug": "gigantti",
+  "osmId": "node/622358256",
+  "name": "Gigantti",
+  "venueType": "electronics",
+  "descriptionFi": "Gigantti Itis - nouto ja toimitus. Valikoimamme sisältää suosituimpia elektroniikkatuotteita.",
+  "descriptionEn": "Gigantti Itis - pickup and delivery. Our selection includes the most popular electronics.",
+  "cuisines": [
+    "Electronics"
+  ],
+  "address": "Itäkatu 1-5",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.211746,
+    "lng": 25.0840778
+  },
+  "website": "https://www.gigantti.fi/store/gigantti-itakeskus",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "gigantti electronics store interior",
+  "rating": 4.8,
+  "reviewCount": 86,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-21:00; Sa 10:00-20:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Äänentoisto & Kuulokkeet",
+      "nameEn": "Audio & Headphones",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_1",
+          "nameFi": "Langattomat vastamelukuulokkeet",
+          "nameEn": "Wireless Noise Cancelling Headphones",
+          "descriptionFi": "Laadukkaat langattomat kuulokkeet erinomaisella vastamelutoiminnolla.",
+          "descriptionEn": "High-quality wireless headphones with excellent noise cancelling features.",
+          "priceCents": 24990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "premium wireless noise cancelling headphones",
+          "imageUrl": "https://images.unsplash.com/photo-1599669454699-248893623440?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cHJlbWl1bSUyMHdpcmVsZXNzJTIwbm9pc2UlMjBjYW5jZWxsaW5nJTIwaGVhZHBob25lc3xlbnwwfDB8fHwxNzk2MTA1MTY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_2",
+          "nameFi": "Bluetooth-kaiutin",
+          "nameEn": "Bluetooth Speaker",
+          "descriptionFi": "Kannettava ja kestävä kaiutin ulkokäyttöön.",
+          "descriptionEn": "Portable and durable speaker for outdoor use.",
+          "priceCents": 8990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "portable bluetooth speaker",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Tietokone & Tarvikkeet",
+      "nameEn": "Computing & Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_3",
+          "nameFi": "Pelitietokone",
+          "nameEn": "Gaming Laptop",
+          "descriptionFi": "Tehokas pelikone vaativaan käyttöön.",
+          "descriptionEn": "Powerful gaming laptop for demanding tasks.",
+          "priceCents": 129900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "high end gaming laptop",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_4",
+          "nameFi": "Optinen hiiri",
+          "nameEn": "Optical Mouse",
+          "descriptionFi": "Ergonominen langaton hiiri.",
+          "descriptionEn": "Ergonomic wireless mouse.",
+          "priceCents": 3490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wireless ergonomic computer mouse",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Puhelimet & Tabletit",
+      "nameEn": "Phones & Tablets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_5",
+          "nameFi": "Älypuhelin",
+          "nameEn": "Smartphone",
+          "descriptionFi": "Uusin älypuhelin huippukameralla.",
+          "descriptionEn": "Latest smartphone with a high-end camera.",
+          "priceCents": 74900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "modern flagship smartphone",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_6",
+          "nameFi": "Tabletti",
+          "nameEn": "Tablet",
+          "descriptionFi": "Kevyt ja tehokas tabletti työhön ja viihteeseen.",
+          "descriptionEn": "Lightweight and powerful tablet for work and entertainment.",
+          "priceCents": 42900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "slim high tech tablet",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Tallennustila",
+              "nameEn": "Storage Capacity",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "128 GB",
+                  "nameEn": "128 GB",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "256 GB",
+                  "nameEn": "256 GB",
+                  "priceDeltaCents": 8000,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:59:18.521358+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,202 @@
+{
+  "id": "osm-12218139659",
+  "slug": "my-doner",
+  "osmId": "node/12218139659",
+  "name": "My Döner",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja turkkilaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Turkish flavors from the heart of Helsinki.",
+  "cuisines": [
+    "kebab",
+    "turkish"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.210725,
+    "lng": 25.0817289
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "turkish kebab platter with pita and salad",
+  "rating": 4.8,
+  "reviewCount": 339,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Döner Kebab Rulla",
+          "nameEn": "Döner Kebab Roll",
+          "descriptionFi": "Mehevä kebabliha, tuoreet kasvikset ja kastike tortillaan käärittynä.",
+          "descriptionEn": "Juicy kebab meat, fresh vegetables and sauce wrapped in a tortilla.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "doner kebab wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1770065918246-1e0fb62ef24c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZG9uZXIlMjBrZWJhYiUyMHdyYXB8ZW58MHwwfHx8MTc5NjE2MjQ3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Kebab Lautanen",
+          "nameEn": "Kebab Plate",
+          "descriptionFi": "Kebablihaa, riisiä, salaattia ja valitsemasi kastikkeen.",
+          "descriptionEn": "Kebab meat, rice, salad and your choice of sauce.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kebab plate with rice and salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Adana Kebab",
+          "nameEn": "Adana Kebab",
+          "descriptionFi": "Mausteinen jauhelihakebab grillattuna.",
+          "descriptionEn": "Spicy minced meat kebab grilled to perfection.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "adana kebab skewer",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Turkkilainen Salaatti",
+          "nameEn": "Turkish Salad",
+          "descriptionFi": "Raikas salaatti tomaatista, kurkusta ja sipulista.",
+          "descriptionEn": "Fresh salad made of tomato, cucumber and onion.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "turkish shepherd salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Ayran",
+          "nameEn": "Ayran",
+          "descriptionFi": "Perinteinen suolainen jogurttijuoma.",
+          "descriptionEn": "Traditional salty yogurt drink.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ayran yogurt drink",
+          "imageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:27:51.356998+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

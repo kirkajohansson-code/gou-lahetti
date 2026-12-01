@@ -1,0 +1,249 @@
+{
+  "id": "osm-7826323244",
+  "slug": "musti-ja-mirri-2",
+  "osmId": "node/7826323244",
+  "name": "Musti ja Mirri",
+  "venueType": "pets",
+  "descriptionFi": "Musti ja Mirri - Insinöörinkatu 2. Kaikki lemmikkisi parhaat palat!",
+  "descriptionEn": "Musti ja Mirri - Insinöörinkatu 2. Everything your pet loves!",
+  "cuisines": [
+    "Pets"
+  ],
+  "address": "Insinöörinkatu 2",
+  "postalCode": "00810",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.19474,
+    "lng": 25.0333364
+  },
+  "website": "https://www.mustijamirri.fi/helsinki-herttoniemi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1733451629760-d5fc1c818698?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGV0JTIwc2hvcCUyMGludGVyaW9yJTIwc3VwcGxpZXN8ZW58MHwwfHx8MTc5NjE1ODgzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "pet shop interior supplies",
+  "rating": 4.7,
+  "reviewCount": 353,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-18:00; Su 12:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_food",
+      "nameFi": "Kissan herkut ja ravinto",
+      "nameEn": "Cat treats and food",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cat_wet_food_premium",
+          "nameFi": "Premium Lohi-kana muna -mousse",
+          "nameEn": "Premium Salmon-Chicken-Egg Mousse",
+          "descriptionFi": "Mehevä ja proteiinipitoinen mousse herkkusuulle.",
+          "descriptionEn": "A delicious and protein-rich mousse for picky eaters.",
+          "priceCents": 449,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wet cat food salmon chicken mousse",
+          "imageUrl": "https://images.unsplash.com/photo-1766852217075-0e48f46a0767?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8d2V0JTIwY2F0JTIwZm9vZCUyMHNhbG1vbiUyMGNoaWNrZW4lMjBtb3Vzc2V8ZW58MHwwfHx8MTc5NjE1ODgzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cat_dry_food_grainfree",
+          "nameFi": "Viljaton Kanaruokavalio 2kg",
+          "nameEn": "Grain-free Chicken Diet 2kg",
+          "descriptionFi": "Huippulaadukas viljaton kuivaruoka kissan päivittäiseen käyttöön.",
+          "descriptionEn": "High-quality grain-free dry food for daily feeding.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dry cat food bag",
+          "imageUrl": "https://images.unsplash.com/photo-1764249453850-faace6e57444?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZHJ5JTIwY2F0JTIwZm9vZCUyMGJhZ3xlbnwwfDB8fHwxNzk2MTU4ODM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dog_treats",
+      "nameFi": "Koiran herkut",
+      "nameEn": "Dog treats",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "dog_chew_bone",
+          "nameFi": "Herkullinen Naudan nahkapala",
+          "nameEn": "Delicious Beef Hide Chew",
+          "descriptionFi": "Pitkäkestoinen ja purutable herkkupala koiralle.",
+          "descriptionEn": "A long-lasting and engaging chew for your dog.",
+          "priceCents": 690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef hide dog chew",
+          "imageUrl": "https://images.unsplash.com/photo-1741230081551-bc93d6094c43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmVlZiUyMGhpZGUlMjBkb2clMjBjaGV3fGVufDB8MHx8fDE3OTYxNTg4MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "dog_treat_biscuits",
+          "nameFi": "Porkanmakuinen koirankeksi",
+          "nameEn": "Pork Flavor Dog Biscuit",
+          "descriptionFi": "Pehmeä ja tuoksuva herkkupala koulutukseen.",
+          "descriptionEn": "Soft and aromatic treat perfect for training.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dog biscuits pork flavor",
+          "imageUrl": "https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZG9nJTIwYmlzY3VpdHMlMjBwb3JrJTIwZmxhdm9yfGVufDB8MHx8fDE3OTYxNTg4MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small_pack",
+                  "nameFi": "Pieni pakkaus",
+                  "nameEn": "Small pack",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large_pack",
+                  "nameFi": "Iso pakkaus",
+                  "nameEn": "Large pack",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Tarvikkeet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pet_toy_ball",
+          "nameFi": "Interaktiivinen lelu",
+          "nameEn": "Interactive Pet Toy",
+          "descriptionFi": "Viihdyttävä pallo, joka aktivoi lemmikkiäsi.",
+          "descriptionEn": "An engaging ball that keeps your pet active.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "interactive pet toy ball",
+          "imageUrl": "https://images.unsplash.com/photo-1722257401181-a04cc4df36f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aW50ZXJhY3RpdmUlMjBwZXQlMjB0b3klMjBiYWxsfGVufDB8MHx8fDE3OTYxNTg4Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pet_bowl_ceramic",
+          "nameFi": "Keraaminen ruokakuppi",
+          "nameEn": "Ceramic Food Bowl",
+          "descriptionFi": "Tyylikäs ja helppo puhdistaa keraaminen kuppi.",
+          "descriptionEn": "Stylish and easy-to-clean ceramic bowl.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ceramic pet food bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1734654901149-02a9a5f7993b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2VyYW1pYyUyMHBldCUyMGZvb2QlMjBib3dsfGVufDB8MHx8fDE3OTYxNTg4Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "color_selection",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "blue",
+                  "nameFi": "Sininen",
+                  "nameEn": "Blue",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "pink",
+                  "nameFi": "Vaaleanpunainen",
+                  "nameEn": "Pink",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:00:38.340095+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

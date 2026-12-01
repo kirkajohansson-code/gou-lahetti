@@ -1,0 +1,201 @@
+{
+  "id": "osm-12791294145",
+  "slug": "faro-channelside-bar-restaurant",
+  "osmId": "node/12791294145",
+  "name": "Faro Channelside Bar & Restaurant",
+  "venueType": "restaurant",
+  "descriptionFi": "Faro Channelside Bar & Restaurant tarjoaa rennon tunnelman ja laadukkaat annokset Helsingin sydämessä.",
+  "descriptionEn": "Faro Channelside Bar & Restaurant offers a relaxed atmosphere and high-quality dishes in the heart of Helsinki.",
+  "cuisines": [
+    "Restaurant"
+  ],
+  "address": "Kellosaarenranta 2",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1616836,
+    "lng": 24.912733
+  },
+  "website": "https://www.faroravintola.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern restaurant interior bar",
+  "rating": 4.8,
+  "reviewCount": 244,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 13:00-22:00; Su 13:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "burger_classic",
+          "nameFi": "Channelside Signature Burger",
+          "nameEn": "Channelside Signature Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juustoa, karamellisoitua sipulia ja briossisämpylässä.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, caramelized onions, and brioche bun.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "gourmet beef cheeseburger with brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1549611016-3a70d82b5040?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z291cm1ldCUyMGJlZWYlMjBjaGVlc2VidXJnZXIlMjB3aXRoJTIwYnJpb2NoZSUyMGJ1bnxlbnwwfDB8fHwxNzk2MDkwNDc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salmon_bowl",
+          "nameFi": "Paistettu lohi ja kvinoa",
+          "nameEn": "Pan-seared Salmon & Quinoa",
+          "descriptionFi": "Paistettua lohta, kvinoapohja, avokadoa ja tuoretta tilliä.",
+          "descriptionEn": "Pan-seared salmon, quinoa base, avocado, and fresh dill.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared salmon with quinoa and avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pasta_pesto",
+          "nameFi": "Pesto Pasta",
+          "nameEn": "Pesto Pasta",
+          "descriptionFi": "Tuoretta basilika-pestoa, pinjansiemeniä ja parmesaania.",
+          "descriptionEn": "Fresh basil pesto, pine nuts, and parmesan.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pasta with basil pesto and parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "small_plates",
+      "nameFi": "Pientuotteet",
+      "nameEn": "Small Plates",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "truffle_fries",
+          "nameFi": "Tryffeliranskalaiset",
+          "nameEn": "Truffle Fries",
+          "descriptionFi": "Rapeita ranskalaisia tryffeliöljyllä ja parmesaanilla.",
+          "descriptionEn": "Crispy fries with truffle oil and parmesan.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "truffle parmesan fries",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_wings",
+          "nameFi": "Kanansiivet",
+          "nameEn": "Chicken Wings",
+          "descriptionFi": "Mausteiset kanansiivet BBQ-kastikkeella.",
+          "descriptionEn": "Spicy chicken wings with BBQ sauce.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "buffalo chicken wings bbq sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "chocolate_lava",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Lava Cake",
+          "descriptionFi": "Lämmin suklaafondant ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate lava cake and vanilla ice cream.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate lava cake with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1673551490812-eaee2e9bf0ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwbGF2YSUyMGNha2UlMjB3aXRoJTIwdmFuaWxsYSUyMGljZSUyMGNyZWFtfGVufDB8MHx8fDE3OTYxMjMxOTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:31:24.838370+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,256 @@
+{
+  "id": "osm-8852655363",
+  "slug": "gem",
+  "osmId": "node/8852655363",
+  "name": "Gem.",
+  "venueType": "fashion",
+  "descriptionFi": "Gem on tyylikäs muotiliike, joka tarjoaa kuratoituja vaatekappaleita ja asusteita.",
+  "descriptionEn": "Gem is a stylish fashion boutique offering curated apparel and accessories.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Fleminginkatu 14",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1863156,
+    "lng": 24.9529952
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMGJvdXRpcXVlJTIwaW50ZXJpb3IlMjBhZXN0aGV0aWN8ZW58MHwwfHx8MTc5NjExNTk2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "minimalist boutique interior aesthetic",
+  "rating": 4.6,
+  "reviewCount": 339,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 13:00-19:00; Sa 13:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Yläosat",
+      "nameEn": "Tops",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Oversize puuvillapaita",
+          "nameEn": "Oversize Cotton Shirt",
+          "descriptionFi": "Laadukas ja ilmava puuvillapaita, joka sopii niin juhlaan kuin arkeen.",
+          "descriptionEn": "High-quality and breathable cotton shirt, perfect for both formal and casual occasions.",
+          "priceCents": 4500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist white oversized cotton shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Neulottu neule",
+          "nameEn": "Knitted Sweater",
+          "descriptionFi": "Pehmeä ja tyylikäs neule sesongin väreissä.",
+          "descriptionEn": "Soft and stylish knitted sweater in seasonal colors.",
+          "priceCents": 5900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beige aesthetic knitted sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Kestävä ja ajaton nahkainen lompakko.",
+          "descriptionEn": "Durable and timeless leather wallet.",
+          "priceCents": 3500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist brown leather wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1614330316567-11d8e572db16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMGJyb3duJTIwbGVhdGhlciUyMHdhbGxldHxlbnwwfDB8fHwxNzk2MDkwNDM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Silkkihuivi",
+          "nameEn": "Silk Scarf",
+          "descriptionFi": "Yksityiskohtainen silkkihuivi asun viimeistelyyn.",
+          "descriptionEn": "Detailed silk scarf to complete your outfit.",
+          "priceCents": 2800,
+          "vatRate": 13.5,
+          "imageSearchQuery": "patterned silk scarf aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Alaosat",
+      "nameEn": "Bottoms",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "High Waist -farkut",
+          "nameEn": "High Waist Jeans",
+          "descriptionFi": "Klassiset korkeavyötäröiset farkut, joissa on täydellinen istuvuus.",
+          "descriptionEn": "Classic high-waisted jeans with a perfect fit.",
+          "priceCents": 7900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blue high waist denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_s",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_m",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_l",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Kevyt pellavahame",
+          "nameEn": "Linen Skirt",
+          "descriptionFi": "Rento ja tyylikäs pellavahame kesäpäiviin.",
+          "descriptionEn": "Relaxed and stylish linen skirt for summer days.",
+          "priceCents": 5200,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beige linen midi skirt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Väri",
+              "nameEn": "Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "col_sand",
+                  "nameFi": "Hiekka",
+                  "nameEn": "Sand",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "col_sage",
+                  "nameFi": "Salvia",
+                  "nameEn": "Sage",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:15:28.000822+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,256 @@
+{
+  "id": "osm-59952436",
+  "slug": "k-raudan-kahvio",
+  "osmId": "node/59952436",
+  "name": "K-Raudan kahvio",
+  "venueType": "cafe",
+  "descriptionFi": "K-Raudan kahvio tarjoaa herkullisia välipaloja, tuoreita leivonnaisia ja laadukkaita kahveja keskellä Helsinkiä.",
+  "descriptionEn": "K-Raudan cafe offers delicious snacks, fresh pastries, and high-quality coffees in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2103597,
+    "lng": 25.061278
+  },
+  "website": "https://www.k-rauta.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1689037676470-b72230d5236e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGNhZmUlMjBpbnRlcmlvciUyMHdpdGglMjBjb2ZmZWUlMjBhbmQlMjBwYXN0cmllc3xlbnwwfDB8fHwxNzk2MTU4OTQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy cafe interior with coffee and pastries",
+  "rating": 4.5,
+  "reviewCount": 324,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Lounas & Suolaiset",
+      "nameEn": "Lunch & Savory",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kaurapuuroruisen leivän täytetty patonki",
+          "nameEn": "Filled Rye Bread Baguette",
+          "descriptionFi": "Tuoretta patonkia täytettynä kinkulla, juustolla ja salaatilla.",
+          "descriptionEn": "Fresh baguette filled with ham, cheese, and salad.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ham and cheese baguette sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Klassinen Tornadopasta",
+          "nameEn": "Classic Creamy Pasta",
+          "descriptionFi": "Kermainen pastaruoka paistetulla kanalla ja herneillä.",
+          "descriptionEn": "Creamy pasta dish with grilled chicken and peas.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy chicken pasta",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvisleipä",
+          "nameEn": "Vegetarian Sandwich",
+          "descriptionFi": "Kasvisleipä fetajuustolla, avokadolla ja tomaatilla.",
+          "descriptionEn": "Vegetarian sandwich with feta cheese, avocado, and tomato.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado and feta sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse proteiini",
+              "nameEn": "Choose protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Kasvis (sisältyy)",
+                  "nameEn": "Vegetarian (included)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Lisää kana (+2,50 €)",
+                  "nameEn": "Add chicken (+2.50 €)",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen korvapuusti.",
+          "descriptionEn": "Traditional Finnish cinnamon bun.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1633785587635-a5c1df91fa90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMGNpbm5hbW9uJTIwYnVufGVufDB8MHx8fDE3OTYwODMyMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Mustikkapiirakka",
+          "nameEn": "Blueberry Pie",
+          "descriptionFi": "Kotitekoinen mustikkapiirakka.",
+          "descriptionEn": "Homemade blueberry pie.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blueberry pie slice",
+          "imageUrl": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Ymx1ZWJlcnJ5JTIwcGllJTIwc2xpY2V8ZW58MHwwfHx8MTc5NjA5NDAxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Pehmeä ja kermainen maitolatte.",
+          "descriptionEn": "Smooth and creamy milk latte.",
+          "priceCents": 480,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cappuccino latte coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Lehmänmaito",
+                  "nameEn": "Cow milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Kauramaito (+0,50 €)",
+                  "nameEn": "Oat milk (+0.50 €)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_3",
+                  "nameFi": "Mantelimaito (+0,50 €)",
+                  "nameEn": "Almond milk (+0.50 €)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:54:06.138401+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

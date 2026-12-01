@@ -1,0 +1,188 @@
+{
+  "id": "osm-11716782890",
+  "slug": "soup-more",
+  "osmId": "node/11716782890",
+  "name": "SOUP+MORE",
+  "venueType": "restaurant",
+  "descriptionFi": "SOUP+MORE tarjoaa täyteläisiä keittoja ja tuoreita voileipiä keskustan kiireiseen lounaaseen.",
+  "descriptionEn": "SOUP+MORE offers hearty soups and fresh sandwiches for a quick lunch in the city center.",
+  "cuisines": [
+    "Soup",
+    "Sandwich",
+    "Lunch"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1800196,
+    "lng": 24.9510782
+  },
+  "website": "https://soupandmore.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior soup and sandwich",
+  "rating": 4.3,
+  "reviewCount": 581,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_soups",
+      "nameFi": "Keitot",
+      "nameEn": "Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_soup_1",
+          "nameFi": "Kermainen tomaatti-basilika",
+          "nameEn": "Creamy Tomato Basil",
+          "descriptionFi": "Samettinen tomaattikeitto tuoreella basilikalta.",
+          "descriptionEn": "Velvety tomato soup with fresh basil.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy tomato basil soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_soup_2",
+          "nameFi": "Pavut ja kasvikset",
+          "nameEn": "Vegetable & Bean Soup",
+          "descriptionFi": "Ravitseva kasviskeitto täyteläisillä pavuilla.",
+          "descriptionEn": "Hearty vegetable soup with nutritious beans.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "hearty vegetable bean soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_sandwiches",
+      "nameFi": "Leivät ja täytetyt",
+      "nameEn": "Sandwiches & Melts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_sandwich_1",
+          "nameFi": "Kana & Avokado Baguette",
+          "nameEn": "Chicken & Avocado Baguette",
+          "descriptionFi": "Paahdettua kanaa, kypsää avokadoa ja rucolaa.",
+          "descriptionEn": "Roasted chicken, ripe avocado, and arugula.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken avocado baguette sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_sandwich_2",
+          "nameFi": "Kasvis-Halloumi Toast",
+          "nameEn": "Vegetable & Halloumi Toast",
+          "descriptionFi": "Paistettua halloumia, paahdettua paprikaa ja pestoa.",
+          "descriptionEn": "Grilled halloumi, roasted peppers, and pesto.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "halloumi vegetable sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_sides",
+      "nameFi": "Lisät",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_side_1",
+          "nameFi": "Ruisleipäviipale",
+          "nameEn": "Rye Bread Slice",
+          "descriptionFi": "Lisää rapeaa ruisleipää keiton kaveriksi.",
+          "descriptionEn": "Extra crispy rye bread for your soup.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "slice of dark rye bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:54:18.516469+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/fi/fin/espoo/restaurant/soupmore-kamppi",
+  "hasOwnOrdering": true
+}

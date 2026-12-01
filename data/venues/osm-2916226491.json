@@ -194,8 +194,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T14:27:18.928505+00:00",
-  "woltStatus": "not_on_wolt",
+  "woltStatus": "wolt_only",
   "woltCheckMethod": "website_check",
-  "woltUrl": null,
+  "woltUrl": "https://wolt.com/en/fin/helsinki/restaurant/yemeni-ravintola-herttoniemi",
   "hasOwnOrdering": false
 }

@@ -1,0 +1,249 @@
+{
+  "id": "osm-146456045",
+  "slug": "fournos-cafe",
+  "osmId": "node/146456045",
+  "name": "Fournos Cafe",
+  "venueType": "cafe",
+  "descriptionFi": "Fournos Cafe tarjoaa laadukkaita kahveja, tuoreita leivonnaisia ja herkullisia lounasvaihtoehtoja.",
+  "descriptionEn": "Fournos Cafe offers high-quality coffees, fresh pastries, and delicious lunch options.",
+  "cuisines": [
+    "coffee_shop"
+  ],
+  "address": "Itämerenkatu 14",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1629399,
+    "lng": 24.9143769
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1689037676470-b72230d5236e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGNhZmUlMjBpbnRlcmlvciUyMHdpdGglMjBjb2ZmZWUlMjBhbmQlMjBwYXN0cmllc3xlbnwwfDB8fHwxNzk2MTU4OTQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy cafe interior with coffee and pastries",
+  "rating": 4.3,
+  "reviewCount": 483,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "kahvi_ja_juomat",
+      "nameFi": "Kahvi ja juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_macchiato",
+          "nameFi": "Latte Macchiato",
+          "nameEn": "Latte Macchiato",
+          "descriptionFi": "Kerroksittainen maitokahvi, jossa on pehmeä vaahto.",
+          "descriptionEn": "Layered milk coffee with a soft foam.",
+          "priceCents": 540,
+          "vatRate": 13.5,
+          "imageSearchQuery": "latte macchiato coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "americno_coffee",
+          "nameFi": "Americano",
+          "nameEn": "Americano",
+          "descriptionFi": "Tuoretta espressoa ja kuumaa vettä.",
+          "descriptionEn": "Fresh espresso and hot water.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "black americano coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "leivonnaiset",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korvapuusti",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla.",
+          "descriptionEn": "Traditional Finnish cinnamon bun.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_plain",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Savory Croissant",
+          "descriptionFi": "Rapea croissant täytetyllä juustolla ja kinkulla.",
+          "descriptionEn": "Flaky croissant filled with cheese and ham.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ham and cheese croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1627915863490-74d51279f87b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aGFtJTIwYW5kJTIwY2hlZXNlJTIwY3JvaXNzYW50fGVufDB8MHx8fDE3OTYxNDE4NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "valitse_juusto",
+              "nameFi": "Valitse juusto",
+              "nameEn": "Choose cheese",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "gouda",
+                  "nameFi": "Gouda",
+                  "nameEn": "Gouda",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "emmental",
+                  "nameFi": "Emmental",
+                  "nameEn": "Emmental",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lounas",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa ja kananmunaa.",
+          "descriptionEn": "Toasted sourdough bread, avocado, and egg.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast with egg",
+          "imageUrl": "https://images.unsplash.com/photo-1613769049987-b31b641f25b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXZvY2FkbyUyMHRvYXN0JTIwd2l0aCUyMGVnZ3xlbnwwfDB8fHwxNzk2MTIzMTk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "koko",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "normaali",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "iso",
+                  "nameFi": "Isompi annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "salaatti_caesar",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:15:17.101222+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

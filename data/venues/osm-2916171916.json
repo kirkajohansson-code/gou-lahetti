@@ -1,0 +1,249 @@
+{
+  "id": "osm-2916171916",
+  "slug": "k-supermarket-2",
+  "osmId": "node/2916171916",
+  "name": "K-Supermarket",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja helposti valmistettavia herkkuja suoraan K-Supermarketista.",
+  "descriptionEn": "Fresh groceries and easy-to-prepare delicacies delivered straight from K-Supermarket.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Elielinaukio 2 G",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1712685,
+    "lng": 24.9384046
+  },
+  "website": "https://www.k-ruoka.fi/kauppa/k-supermarket-postitalo",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "k supermarket grocery store interior",
+  "rating": 4.4,
+  "reviewCount": 518,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 06:30-23:00; Su 09:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Mejeriat ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_oat_oatley",
+          "nameFi": "Oatley kaurajuoma 1L",
+          "nameEn": "Oatley Oat Drink 1L",
+          "descriptionFi": "Samettinen ja täyteläinen kaurajuoma.",
+          "descriptionEn": "Smooth and creamy oat drink.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1553301803-768cd4a59b9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGNhcnRvbnxlbnwwfDB8fHwxNzk2MDk0MTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "greek_yogurt_large",
+          "nameFi": "Kreikkalainen jogurtti 1kg",
+          "nameEn": "Greek Yogurt 1kg",
+          "descriptionFi": "Paksua ja täyteläistä kreikkalaista jogurttia.",
+          "descriptionEn": "Thick and creamy Greek yogurt.",
+          "priceCents": 599,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek yogurt tub",
+          "imageUrl": "https://images.unsplash.com/photo-1604095853918-1a1823a63dd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JlZWslMjB5b2d1cnQlMjB0dWJ8ZW58MHwwfHx8MTc5NjA5NDE2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "flavor_selection",
+              "nameFi": "Valitse maku",
+              "nameEn": "Select flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "plain",
+                  "nameFi": "Maustamaton",
+                  "nameEn": "Plain",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "honey",
+                  "nameFi": "Hunaja",
+                  "nameEn": "Honey",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bakery_and_bread",
+      "nameFi": "Leipä ja leivonnaiset",
+      "nameEn": "Bakery & Bread",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sourdough_bread",
+          "nameFi": "Hapanjuurileipä",
+          "nameEn": "Sourdough Bread",
+          "descriptionFi": "Rapeakuorinen ja mehevä hapanjuurileipä.",
+          "descriptionEn": "Crusty and soft sourdough bread.",
+          "priceCents": 449,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh sourdough bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1586765501019-cbe3973ef8fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBzb3VyZG91Z2glMjBicmVhZCUyMGxvYWZ8ZW58MHwwfHx8MTc5NjEzMjI5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_butter",
+          "nameFi": "Voicroissant",
+          "nameEn": "Butter Croissant",
+          "descriptionFi": "Leivonnainen voilla valmistettu.",
+          "descriptionEn": "Pastry made with real butter.",
+          "priceCents": 249,
+          "vatRate": 13.5,
+          "imageSearchQuery": "golden butter croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1751151856149-5ebf1d21586a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwYnV0dGVyJTIwY3JvaXNzYW50fGVufDB8MHx8fDE3OTYxMzIzMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "single",
+                  "nameFi": "Yksittäinen",
+                  "nameEn": "Single",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "pack_of_3",
+                  "nameFi": "3 kpl pakkaus",
+                  "nameEn": "Pack of 3",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fresh_produce",
+      "nameFi": "Tuoretuotteet",
+      "nameEn": "Fresh Produce",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_ripe",
+          "nameFi": "Kypsä avokado",
+          "nameEn": "Ripe Avocado",
+          "descriptionFi": "Valmis nautittavaksi heti.",
+          "descriptionEn": "Ready to eat immediately.",
+          "priceCents": 189,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ripe avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1519162808019-7de1683fa2ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cmlwZSUyMGF2b2NhZG98ZW58MHwwfHx8MTc5NjEzMjI5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "strawberries_pack",
+          "nameFi": "Mansikka 500g",
+          "nameEn": "Strawberries 500g",
+          "descriptionFi": "Makeita ja mehukkaita kesämansikoita.",
+          "descriptionEn": "Sweet and juicy summer strawberries.",
+          "priceCents": 549,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh strawberries in punnet",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:44:37.405406+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

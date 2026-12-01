@@ -1,0 +1,225 @@
+{
+  "id": "osm-10209882649",
+  "slug": "tandoori-flames",
+  "osmId": "node/10209882649",
+  "name": "Tandoori Flames",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja intialaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Indian flavors from the heart of Helsinki.",
+  "cuisines": [
+    "indian"
+  ],
+  "address": "Mäkelänkatu 30",
+  "postalCode": "00510",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1945544,
+    "lng": 24.9562813
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "indian food spread tandoori chicken naan",
+  "rating": 4.8,
+  "reviewCount": 524,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo,Tu 11:00-21:00; We-Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starter_cat",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Vegetariset samosat",
+          "nameEn": "Vegetable Samosas",
+          "descriptionFi": "Rapeita täytettyjä piiraita, joissa on mausteista herneitä ja perunaa.",
+          "descriptionEn": "Crispy pastries filled with spiced peas and potatoes.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable samosa",
+          "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwc2Ftb3NhfGVufDB8MHx8fDE3OTYwOTc3MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Tandoori Chicken",
+          "nameEn": "Tandoori Chicken",
+          "descriptionFi": "Mausteista kanaa, joka on valmistettu perinteisessä tandoori-uunissa.",
+          "descriptionEn": "Spiced chicken cooked in a traditional tandoori oven.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tandoori chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_cat",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Butter Chicken",
+          "nameEn": "Butter Chicken",
+          "descriptionFi": "Mieto ja kermainen kana kastikkeessa, jossa on tomaattia ja voita.",
+          "descriptionEn": "Mild and creamy chicken in a tomato and butter sauce.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "butter chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YnV0dGVyJTIwY2hpY2tlbnxlbnwwfDB8fHwxNzk2MTQyMDIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Paneer Tikka Masala",
+          "nameEn": "Paneer Tikka Masala",
+          "descriptionFi": "Paistettua paneer-juustoa täyteläisessä mausteisessa kastikkeessa.",
+          "descriptionEn": "Fried paneer cheese in a rich and spicy masala sauce.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "paneer tikka masala",
+          "imageUrl": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFuZWVyJTIwdGlra2ElMjBtYXNhbGF8ZW58MHwwfHx8MTc5NjA5NzcxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_cat",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Naan-leipä",
+          "nameEn": "Naan Bread",
+          "descriptionFi": "Pehmeää ja täyteläistä intialaista leipää.",
+          "descriptionEn": "Soft and fluffy Indian flatbread.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "garlic naan bread",
+          "imageUrl": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2FybGljJTIwbmFhbiUyMGJyZWFkfGVufDB8MHx8fDE3OTYwOTc3MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_naan_flavor",
+              "nameFi": "Valitse maku",
+              "nameEn": "Choose flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_plain",
+                  "nameFi": "Perinteinen",
+                  "nameEn": "Plain",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_garlic",
+                  "nameFi": "Valkosipuli",
+                  "nameEn": "Garlic",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Basmati-riisi",
+          "nameEn": "Basmati Rice",
+          "descriptionFi": "Pitkäjyväistä ja tuoksuvaa riisiä.",
+          "descriptionEn": "Long-grain aromatic basmati rice.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "basmati rice",
+          "imageUrl": "https://images.unsplash.com/photo-1586201375761-83865001e31c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmFzbWF0aSUyMHJpY2V8ZW58MHwwfHx8MTc5NjA5NzcxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:51:49.500456+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,242 @@
+{
+  "id": "osm-5834886109",
+  "slug": "alice-italian",
+  "osmId": "node/5834886109",
+  "name": "Alice Italian",
+  "venueType": "restaurant",
+  "descriptionFi": "Aito italialainen keittiö Helsingin sydämessä. Tuoreita raaka-aineita ja perinteisiä reseptejä.",
+  "descriptionEn": "Authentic Italian kitchen in the heart of Helsinki. Fresh ingredients and traditional recipes.",
+  "cuisines": [
+    "italian"
+  ],
+  "address": "Konepajankuja 1",
+  "postalCode": "00510",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1912072,
+    "lng": 24.9492683
+  },
+  "website": "https://www.aliceitalian.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1622140739492-f82f386260b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXV0aGVudGljJTIwaXRhbGlhbiUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MTMyNDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "authentic italian restaurant interior",
+  "rating": 4.6,
+  "reviewCount": 520,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "antipasti",
+      "nameFi": "Alkupalat",
+      "nameEn": "Appetizers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bruschetta_classic",
+          "nameFi": "Bruschetta Classica",
+          "nameEn": "Classic Bruschetta",
+          "descriptionFi": "Paahdettua hapanjuurileipää, tomaattia, basilikaa ja valkosipulia.",
+          "descriptionEn": "Toasted sourdough bread with tomato, basil, and garlic.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic tomato basil bruschetta",
+          "imageUrl": "https://images.unsplash.com/photo-1792736945306-ad15bd4cc438?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMHRvbWF0byUyMGJhc2lsJTIwYnJ1c2NoZXR0YXxlbnwwfDB8fHwxNzk2MTQ1ODkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "burrata_salad",
+          "nameFi": "Burrata-salaatti",
+          "nameEn": "Burrata Salad",
+          "descriptionFi": "Kermainen burrata-juusto, rucolaa, parmankinkkua ja balsamicoa.",
+          "descriptionEn": "Creamy burrata cheese, arugula, prosciutto, and balsamic glaze.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "burrata cheese salad with prosciutto",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "margherita_special",
+          "nameFi": "Margherita Speciale",
+          "nameEn": "Margherita Speciale",
+          "descriptionFi": "Tomaattikastike, mozzarella, tuore basilika ja laadukas oliiviöljy.",
+          "descriptionEn": "Tomato sauce, mozzarella, fresh basil, and premium olive oil.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "neapolitan margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bmVhcG9saXRhbiUyMG1hcmdoZXJpdGElMjBwaXp6YXxlbnwwfDB8fHwxNzk2MTQ1ODkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "diavola_pizza",
+          "nameFi": "Pizza Diavola",
+          "nameEn": "Pizza Diavola",
+          "descriptionFi": "Tomaattikastike, mozzarella, salamia ja chiliä.",
+          "descriptionEn": "Tomato sauce, mozzarella, salami, and chili.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy salami pizza diavola",
+          "imageUrl": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3BpY3klMjBzYWxhbWklMjBwaXp6YSUyMGRpYXZvbGF8ZW58MHwwfHx8MTc5NjE0NTg5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pasta",
+      "nameFi": "Pastat",
+      "nameEn": "Pastas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "carbonara_authentic",
+          "nameFi": "Pasta Carbonara",
+          "nameEn": "Pasta Carbonara",
+          "descriptionFi": "Aito italialainen resepti: kananmunaa, pecorinoa, guancialea ja mustapippuria.",
+          "descriptionEn": "Authentic Italian recipe: egg, pecorino, guanciale, and black pepper.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "authentic italian pasta carbonara",
+          "imageUrl": "https://images.unsplash.com/photo-1588013273468-315fd88ea34c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXV0aGVudGljJTIwaXRhbGlhbiUyMHBhc3RhJTIwY2FyYm9uYXJhfGVufDB8MHx8fDE3OTYxMjMxODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "pasta_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "standard",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Iso annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pesto_pasta",
+          "nameFi": "Pesto alla Genovese",
+          "nameEn": "Pesto alla Genovese",
+          "descriptionFi": "Tuoretta basilika-pestoa, pinjansiemeniä ja parmesaania.",
+          "descriptionEn": "Fresh basil pesto, pine nuts, and parmesan.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pasta pesto alla genovese",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra_cheese",
+              "nameFi": "Lisätäytteet",
+              "nameEn": "Extra toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_parmesan",
+                  "nameFi": "Lisää parmesaania",
+                  "nameEn": "Extra parmesan",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:03:35.511314+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

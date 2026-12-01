@@ -1,0 +1,201 @@
+{
+  "id": "osm-2263065420",
+  "slug": "cafe-brahe",
+  "osmId": "node/2263065420",
+  "name": "Cafe Brahe",
+  "venueType": "cafe",
+  "descriptionFi": "Cafe Brahe tarjoaa herkullisia kahvihetkiä, tuoreita leivonnaisia ja täyttäviä lounasannoksia Helsingin sydämessä.",
+  "descriptionEn": "Cafe Brahe offers delicious coffee moments, fresh pastries, and satisfying lunch options in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1881205,
+    "lng": 24.948094
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGNhZmUlMjBpbnRlcmlvciUyMGFlc3RoZXRpY3xlbnwwfDB8fHwxNzk2MTIzMTk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.6,
+  "reviewCount": 85,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Tu off; We-Fr 08:00-18:00; Sa-Su 10:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_pastries",
+      "nameFi": "Aamupala & Leivonnaiset",
+      "nameEn": "Breakfast & Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen korvapuusti runsaalla kanelilla.",
+          "descriptionEn": "A traditional Finnish cinnamon bun with plenty of cinnamon.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1609126979532-0f514232d1a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBjaW5uYW1vbiUyMGJ1bnxlbnwwfDB8fHwxNzk2MDk0MTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kaurapuuro ja marjakeitto",
+          "nameEn": "Oatmeal with Berry Compote",
+          "descriptionFi": "Kermainen kaurapuuro ja tuoretta marjahunajaa.",
+          "descriptionEn": "Creamy oatmeal served with fresh berry compote.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oatmeal with berries",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Kauden salaatti ja paahdettu halloumi",
+          "nameEn": "Seasonal Salad with Roasted Halloumi",
+          "descriptionFi": "Tuoretta sesongin salaattia ja rapeaksi paistettua halloumi-juustoa.",
+          "descriptionEn": "Fresh seasonal salad served with crispy roasted halloumi cheese.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "halloumi salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Klassinen Club Sandwich",
+          "nameEn": "Classic Club Sandwich",
+          "descriptionFi": "Kolmikerroksinen sandwich kanaa, pekonia ja rapeaa salaattia.",
+          "descriptionEn": "Triple-decker sandwich with chicken, bacon, and fresh lettuce.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "club sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth and creamy milk coffee.",
+          "priceCents": 480,
+          "vatRate": 13.5,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1760175445000-0e01e193d1cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGF0dGUlMjBhcnQlMjBjb2ZmZWUlMjBjdXB8ZW58MHwwfHx8MTc5NjEyMzE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Tuoremehu",
+          "nameEn": "Fresh Juice",
+          "descriptionFi": "Päivän tuorepuristettu appelsiininmehu.",
+          "descriptionEn": "Freshly squeezed orange juice of the day.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh orange juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1613478223719-2ab802602423?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBvcmFuZ2UlMjBqdWljZSUyMGdsYXNzfGVufDB8MHx8fDE3OTYwOTc2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:54:02.411441+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

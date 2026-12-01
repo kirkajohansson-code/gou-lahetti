@@ -1,0 +1,201 @@
+{
+  "id": "osm-6845359098",
+  "slug": "namnam",
+  "osmId": "node/6845359098",
+  "name": "Namnam",
+  "venueType": "restaurant",
+  "descriptionFi": "Namnam tarjoaa aitoja vietnamilaisia makuja Helsingin sydämessä. Tuoreet yrtit, tasapainoinen maku ja rakkaudella valmistetut annokset.",
+  "descriptionEn": "Namnam offers authentic Vietnamese flavors in the heart of Helsinki. Fresh herbs, balanced tastes, and dishes made with love.",
+  "cuisines": [
+    "vietnamese"
+  ],
+  "address": "Fleminginkatu 21",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1878773,
+    "lng": 24.953308
+  },
+  "website": "https://cafenamnam.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "vietnamese pho soup bowl with herbs",
+  "rating": 4.8,
+  "reviewCount": 282,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 10:30-20:00; Sa 12:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Käsintehdyt Nuudelit & Pho",
+      "nameEn": "Handmade Noodles & Pho",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Bœuf Pho (Naudanlihan Pho)",
+          "nameEn": "Beef Pho",
+          "descriptionFi": "Perinteinen vietnamilainen nuudelikeitto naudanlihalla, tuoreilla yrteillä ja mausteisella liemellä.",
+          "descriptionEn": "Traditional Vietnamese noodle soup with beef, fresh herbs, and aromatic broth.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef pho noodle soup",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Lemongrass Chicken Noodles",
+          "nameEn": "Lemongrass Chicken Noodles",
+          "descriptionFi": "Paistettua sitruunaruoho-kanaa, riisinuudeleita, vihreitä kasviksia ja maapähkinäkastiketta.",
+          "descriptionEn": "Stir-fried lemongrass chicken, rice noodles, fresh vegetables, and peanut sauce.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese lemongrass chicken noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Vegetarian Pad Thai",
+          "nameEn": "Vegetarian Pad Thai",
+          "descriptionFi": "Täyteläinen paistettu nuudeli, tofu, kaakao, mungpapuja ja tuoretta korianteria.",
+          "descriptionEn": "Rich stir-fried noodles with tofu, bean sprouts, and fresh coriander.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetarian pad thai tofu",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Bánh Mì -Sandwichit",
+      "nameEn": "Bánh Mì Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Classic Pork Bánh Mì",
+          "nameEn": "Classic Pork Bánh Mì",
+          "descriptionFi": "Rapea patonki täytettynä porsaalla, pikkelöidyllä retikka-porkkanalla ja korianterilla.",
+          "descriptionEn": "Crispy baguette filled with pork, pickled radish and carrot, and fresh coriander.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese banh mi pork",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Tofu Bánh Mì",
+          "nameEn": "Tofu Bánh Mì",
+          "descriptionFi": "Kasvissyöjille sopiva rapea tofu, mausteinen kastike ja tuoreet kasvikset.",
+          "descriptionEn": "Crispy tofu with spicy sauce and fresh vegetables in a crispy baguette.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tofu banh mi sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisätäytteet & Juomat",
+      "nameEn": "Extras & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Lisää proteiinia",
+          "nameEn": "Extra Protein",
+          "descriptionFi": "Lisää nautaa, kanaa tai tofua annokseesi.",
+          "descriptionEn": "Add extra beef, chicken, or tofu to your dish.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "raw beef slices tofu",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:08:42.259236+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

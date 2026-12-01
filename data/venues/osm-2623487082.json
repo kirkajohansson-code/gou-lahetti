@@ -1,0 +1,202 @@
+{
+  "id": "osm-2623487082",
+  "slug": "kotipizza-2",
+  "osmId": "node/2623487082",
+  "name": "Kotipizza",
+  "venueType": "fast_food",
+  "descriptionFi": "Kotipizza - Kotimainen pizza ja laadukkaat raaka-aineet",
+  "descriptionEn": "Kotipizza - Authentic Finnish pizza and high-quality ingredients",
+  "cuisines": [
+    "pizza",
+    "fast_food"
+  ],
+  "address": "Lönnrotinkatu 13",
+  "postalCode": "00120",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1656877,
+    "lng": 24.9361725
+  },
+  "website": "https://www.kotipizza.fi/index/20?kotipizzaID=FI00020377",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "delicious italian pizza restaurant interior",
+  "rating": 4.2,
+  "reviewCount": 338,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:30-22:30; Fr,Sa 10:30-23:30; Su 11:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kotipizza Klassikko",
+          "nameEn": "Kotipizza Classic",
+          "descriptionFi": "Perinteinen pizza kinkkua, ananasta ja maissia.",
+          "descriptionEn": "Traditional pizza with ham, pineapple, and corn.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic ham and pineapple pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1600525599380-634f8e4f1abc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGhhbSUyMGFuZCUyMHBpbmVhcHBsZSUyMHBpenphfGVufDB8MHx8fDE3OTYxNTQwMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Pepperoni Deluxe",
+          "nameEn": "Pepperoni Deluxe",
+          "descriptionFi": "Runsaasti pepperonia, mozzarellaa ja chiliä.",
+          "descriptionEn": "Generous pepperoni, mozzarella, and chili.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pepperoni pizza with melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Vegetarian Garden",
+          "nameEn": "Vegetarian Garden",
+          "descriptionFi": "Tuoreita kasviksia ja mozzarellaa.",
+          "descriptionEn": "Fresh vegetables and mozzarella.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "veggie pizza with olives and peppers",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Mozzarella sticks",
+          "nameEn": "Mozzarella sticks",
+          "descriptionFi": "Rapeaksi paistetut juustotikut.",
+          "descriptionEn": "Crispy fried mozzarella sticks.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fried mozzarella sticks",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French fries",
+          "descriptionFi": "Klassiset rapeat ranskalaiset.",
+          "descriptionEn": "Classic crispy french fries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "golden french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Pepsi",
+          "nameEn": "Pepsi",
+          "descriptionFi": "0.5l kylmä Pepsi.",
+          "descriptionEn": "0.5l cold Pepsi.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pepsi soda can",
+          "imageUrl": "https://images.unsplash.com/photo-1727846338501-3ffcf4d00f4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwc2klMjBzb2RhJTIwY2FufGVufDB8MHx8fDE3OTYwNzk5NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:43:46.360776+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

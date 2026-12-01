@@ -1,0 +1,249 @@
+{
+  "id": "osm-462752390",
+  "slug": "robert-s-coffee",
+  "osmId": "node/462752390",
+  "name": "Robert's Coffee",
+  "venueType": "cafe",
+  "descriptionFi": "Robert's Coffee - Hämeentie 109-111",
+  "descriptionEn": "Robert's Coffee - Hämeentie 109-111",
+  "cuisines": [
+    "coffee_shop"
+  ],
+  "address": "Hämeentie 109-111",
+  "postalCode": "00560",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2026943,
+    "lng": 24.9683994
+  },
+  "website": "https://www.robertscoffee.com/cafe/arabian-kauppakeskus/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior coffee shop",
+  "rating": 4.4,
+  "reviewCount": 105,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-19:00; Sa 10:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "hot_drinks",
+      "nameFi": "Kuumat juomat",
+      "nameEn": "Hot Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_classic",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Pehmeä ja kermainen maitokahvi.",
+          "descriptionEn": "Smooth and creamy milk coffee.",
+          "priceCents": 540,
+          "vatRate": 13.5,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1760175445000-0e01e193d1cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGF0dGUlMjBhcnQlMjBjb2ZmZWUlMjBjdXB8ZW58MHwwfHx8MTc5NjEyMzE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cappuccino_classic",
+          "nameFi": "Cappuccino",
+          "nameEn": "Cappuccino",
+          "descriptionFi": "Klassinen italialainen kahvi vaahdolla.",
+          "descriptionEn": "Classic Italian coffee with foam.",
+          "priceCents": 480,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cappuccino coffee foam",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "blueberry_muffin",
+          "nameFi": "Mustikkamuffinssi",
+          "nameEn": "Blueberry Muffin",
+          "descriptionFi": "Mehevä mustikkamuffinssi.",
+          "descriptionEn": "Juicy blueberry muffin.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blueberry muffin",
+          "imageUrl": "https://images.unsplash.com/photo-1607958996333-41aef7caefaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Ymx1ZWJlcnJ5JTIwbXVmZmlufGVufDB8MHx8fDE3OTYwOTc2NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chocolate_croissant",
+          "nameFi": "Suklaaleven",
+          "nameEn": "Chocolate Croissant",
+          "descriptionFi": "Rapea ja täyteläinen suklaaleven.",
+          "descriptionEn": "Flaky and rich chocolate croissant.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "breakfast_sandwiches",
+      "nameFi": "Aamupala & Sandwich",
+      "nameEn": "Breakfast & Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "ham_cheese_sandwich",
+          "nameFi": "Kinkku-juustoleipä",
+          "nameEn": "Ham & Cheese Sandwich",
+          "descriptionFi": "Tuoretta leipää kinkulla ja juustolla.",
+          "descriptionEn": "Fresh bread with ham and cheese.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ham and cheese sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1553909489-cd47e0907980?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aGFtJTIwYW5kJTIwY2hlZXNlJTIwc2FuZHdpY2h8ZW58MHwwfHx8MTc5NjA5NDE2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "toast_option",
+              "nameFi": "Lämmitäkö?",
+              "nameEn": "Toast it?",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "toast_yes",
+                  "nameFi": "Kyllä, lämmitä",
+                  "nameEn": "Yes, toast it",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "toast_no",
+                  "nameFi": "Ei kiitos",
+                  "nameEn": "No thanks",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua leipää ja täyteläistä avokadoa.",
+          "descriptionEn": "Toasted bread with creamy avocado.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_option",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_regular",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_extra",
+                  "nameFi": "Iso annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:39:36.416699+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "osm-13087473301",
+  "slug": "krung-thep-thai-bistro",
+  "osmId": "node/13087473301",
+  "name": "Krung Thep Thai Bistro",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja thaimaalaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Thai flavors from the heart of Helsinki.",
+  "cuisines": [
+    "thai"
+  ],
+  "address": "Bermudankatu 5",
+  "postalCode": "00220",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1548695,
+    "lng": 24.9077013
+  },
+  "website": "https://www.krungthepthaibistro.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "thai food spread colorful",
+  "rating": 4.8,
+  "reviewCount": 243,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "thai_curries",
+      "nameFi": "Thaimaalaiset curryt",
+      "nameEn": "Thai Curries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "green_curry_chicken",
+          "nameFi": "Vihreä curry kana",
+          "nameEn": "Green Curry Chicken",
+          "descriptionFi": "Tulinen vihreä curry, kanaa, bambunversoja ja kookosmaitoa.",
+          "descriptionEn": "Spicy green curry with chicken, bamboo shoots, and coconut milk.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai green curry chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "red_curry_prawns",
+          "nameFi": "Punainen curry jättirapu",
+          "nameEn": "Red Curry Prawn",
+          "descriptionFi": "Samettinen punainen curry suurilla jättiravun pyrstöillä.",
+          "descriptionEn": "Creamy red curry with large king prawn tails.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai red curry prawns",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "noodles_and_rice",
+      "nameFi": "Nuudelit ja riisi",
+      "nameEn": "Noodles & Rice",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pad_thai_classic",
+          "nameFi": "Pad Thai",
+          "nameEn": "Pad Thai",
+          "descriptionFi": "Klassinen paistettu nuudeli, tofu, kananmuna, maapähkinä ja lime.",
+          "descriptionEn": "Classic stir-fried noodles with tofu, egg, peanuts, and lime.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pad thai noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "thai_basil_beef",
+          "nameFi": "Thaimaalainen basilika-nauta",
+          "nameEn": "Pad Krapow Beef",
+          "descriptionFi": "Tulinen jauhelihan ja basilikan liitto, tarjoillaan riisin kanssa.",
+          "descriptionEn": "Spicy minced beef with holy basil, served with rice.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pad krapow beef rice",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spring_rolls",
+          "nameFi": "Kevätrullat",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeita kasvisrullia, tarjoillaan makean chilikastikkeen kanssa.",
+          "descriptionEn": "Crispy vegetable spring rolls served with sweet chili sauce.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dGhhaSUyMHZlZ2V0YWJsZSUyMHNwcmluZyUyMHJvbGxzfGVufDB8MHx8fDE3OTYxNTUzMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_satay",
+          "nameFi": "Kana-satay",
+          "nameEn": "Chicken Satay",
+          "descriptionFi": "Grillattua kanaa maapähkinäkastikkeessa.",
+          "descriptionEn": "Grilled chicken skewers with peanut sauce.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken satay skewers",
+          "imageUrl": "https://images.unsplash.com/photo-1696385793103-71f51f6fd3b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMHNhdGF5JTIwc2tld2Vyc3xlbnwwfDB8fHwxNzk2MDkwNDk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:32:21.338788+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/en/fin/helsinki/restaurant/krung-thep-thai-bistro",
+  "hasOwnOrdering": false
+}

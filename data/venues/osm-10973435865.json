@@ -1,0 +1,201 @@
+{
+  "id": "osm-10973435865",
+  "slug": "adzika-georgian-street-kitchen",
+  "osmId": "node/10973435865",
+  "name": "Adzika Georgian Street Kitchen",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja georgialaisia makuja Helsingin sydämessä. Adzika tarjoaa perinteisiä georgialaisia annoksia, kuten khachapuria ja khinkali, tuoreista raaka-aineista valmistettuna.",
+  "descriptionEn": "Authentic Georgian flavors in the heart of Helsinki. Adzika offers traditional Georgian dishes like khachapuri and khinkali, made with fresh ingredients.",
+  "cuisines": [
+    "georgian"
+  ],
+  "address": "Toinen linja 7",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.181477,
+    "lng": 24.9490837
+  },
+  "website": "https://adzika.net/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "georgian food spread khachapuri khinkali",
+  "rating": 4.5,
+  "reviewCount": 234,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-20:00; Fr-Sa 11:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "khachapuri_adjarian",
+          "nameFi": "Adjaruli Khachapuri",
+          "nameEn": "Adjaruli Khachapuri",
+          "descriptionFi": "Perinteinen georgialainen leipä täytetty sulatetulla juustolla ja kananmunalla.",
+          "descriptionEn": "Traditional Georgian cheese-filled bread topped with a runny egg.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "adjarian khachapuri cheese bread egg",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "khinkali_pork",
+          "nameFi": "Khinkali (6 kpl)",
+          "nameEn": "Khinkali (6 pcs)",
+          "descriptionFi": "Perinteisiä georgialaisia höyrytettyjä nyyttejä lihatäytteellä.",
+          "descriptionEn": "Traditional Georgian steamed dumplings with meat filling.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "georgian khinkali dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "badrijani_nigari",
+          "nameFi": "Badrijani Nigari",
+          "nameEn": "Badrijani Nigari",
+          "descriptionFi": "Paahdettua munakoisoa ja pähkinäkastiketta.",
+          "descriptionEn": "Roasted eggplant rolls with walnut paste.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "badrijani nigari eggplant walnut rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_and_starters",
+      "nameFi": "Lisukkeet ja alkupalat",
+      "nameEn": "Sides and Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "georgian_salad",
+          "nameFi": "Georgialainen salaatti",
+          "nameEn": "Georgian Salad",
+          "descriptionFi": "Tuoreita vihanneksia ja yrttinen kastike.",
+          "descriptionEn": "Fresh vegetables with a herby dressing.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "georgian vegetable salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mtsvadi_skewer",
+          "nameFi": "Mtsvadi-vartaat",
+          "nameEn": "Mtsvadi Skewers",
+          "descriptionFi": "Grillattu liha vartaissa.",
+          "descriptionEn": "Grilled meat skewers.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "georgian mtsvadi meat skewers",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "borjomi_water",
+          "nameFi": "Borjomi-mineraalivesi",
+          "nameEn": "Borjomi Mineral Water",
+          "descriptionFi": "Aito georgialainen mineraalivesi.",
+          "descriptionEn": "Authentic Georgian mineral water.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "borjomi mineral water bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:49:12.120858+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "osm-10157964927",
+  "slug": "vartiokyla-pizzeria",
+  "osmId": "node/10157964927",
+  "name": "Vartiokylä Pizzeria",
+  "venueType": "restaurant",
+  "descriptionFi": "Vartiokylän suosituin pizzeria tarjoaa aitoja italialaisia makuja ja suomalaisia klassikoita.",
+  "descriptionEn": "Vartiokylä's favorite pizzeria offering authentic Italian flavors and Finnish classics.",
+  "cuisines": [
+    "pizza"
+  ],
+  "address": "Kiviportintie 6",
+  "postalCode": "00950",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2191856,
+    "lng": 25.1012599
+  },
+  "website": "https://xn--vartiokylpizzeria-yqb.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1760413445188-1318f64b128a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aXRhbGlhbiUyMHBpenplcmlhJTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDB8MHx8fDE3OTYwOTc3Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "italian pizzeria restaurant interior",
+  "rating": 4.9,
+  "reviewCount": 534,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-22:00, Sa 07:00-22:00, Su 10:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "piz_margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen tomaattikastike, mozzarella ja basilika.",
+          "descriptionEn": "Classic tomato sauce, mozzarella, and basil.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic margherita pizza basil",
+          "imageUrl": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMG1hcmdoZXJpdGElMjBwaXp6YSUyMGJhc2lsfGVufDB8MHx8fDE3OTYwOTc3NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_pepperoni",
+          "nameFi": "Pepperoni",
+          "nameEn": "Pepperoni",
+          "descriptionFi": "Runsaasti pepperonia, mozzarellaa ja tomaattikastiketta.",
+          "descriptionEn": "Plenty of pepperoni, mozzarella, and tomato sauce.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pepperoni pizza mozzarella",
+          "imageUrl": "https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emElMjBtb3p6YXJlbGxhfGVufDB8MHx8fDE3OTYxMTk1NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_special",
+          "nameFi": "Vartiokylän erikois",
+          "nameEn": "Vartiokylä Special",
+          "descriptionFi": "Kinkkua, ananasta, herkkusieniä ja mozzarellaa.",
+          "descriptionEn": "Ham, pineapple, mushrooms, and mozzarella.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "hawaiian style pizza ham pineapple",
+          "imageUrl": "https://images.unsplash.com/photo-1671572579989-fa11cbd86eef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aGF3YWlpYW4lMjBzdHlsZSUyMHBpenphJTIwaGFtJTIwcGluZWFwcGxlfGVufDB8MHx8fDE3OTYxNDE1ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sal_caesar",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "caesar salad parmesan croutons",
+          "imageUrl": "https://images.unsplash.com/photo-1746211108786-ca20c8f80ecd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2Flc2FyJTIwc2FsYWQlMjBwYXJtZXNhbiUyMGNyb3V0b25zfGVufDB8MHx8fDE3OTYxMzczNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sal_greek",
+          "nameFi": "Kreikkalainen salaatti",
+          "nameEn": "Greek Salad",
+          "descriptionFi": "Fetaa, oliiveja, kurkkua, tomaattia ja punasipulia.",
+          "descriptionEn": "Feta, olives, cucumber, tomato, and red onion.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek salad feta olives cucumber",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_garlic_bread",
+          "nameFi": "Valkosipulileipä",
+          "nameEn": "Garlic Bread",
+          "descriptionFi": "Paahdettua leipää valkosipulivoilla.",
+          "descriptionEn": "Toasted bread with garlic butter.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "garlic bread toast",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:18:15.552781+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

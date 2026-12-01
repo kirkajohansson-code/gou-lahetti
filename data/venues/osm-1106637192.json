@@ -1,0 +1,249 @@
+{
+  "id": "osm-1106637192",
+  "slug": "kasityotalo-priima",
+  "osmId": "node/1106637192",
+  "name": "Käsityötalo Priima",
+  "venueType": "home",
+  "descriptionFi": "Käsityötalo Priima tarjoaa kodin lämpöä ja aitoja makuja. Kotitekoisia herkkuja suoraan keittiöstämme.",
+  "descriptionEn": "Käsityötalo Priima offers the warmth of home and authentic flavors. Homemade delicacies straight from our kitchen.",
+  "cuisines": [
+    "Home"
+  ],
+  "address": "Mäkelänkatu 54B",
+  "postalCode": "00510",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1968145,
+    "lng": 24.9507933
+  },
+  "website": "http://priima.net/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy rustic home kitchen interior",
+  "rating": 4.4,
+  "reviewCount": 564,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Lämpimät Annokset",
+      "nameEn": "Warm Mains",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Priiman Täyteläinen Kasvissose",
+          "nameEn": "Priima's Hearty Vegetable Stew",
+          "descriptionFi": "Kausikasvoksista ja yrtteistä valmistettu täyteläinen kasvissose, tarjoillaan tuoreen hapanjuurileivän kanssa.",
+          "descriptionEn": "Hearty vegetable stew made from seasonal vegetables and herbs, served with fresh sourdough bread.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "hearty vegetable stew with sourdough bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kotitekoinen Lihapullapata",
+          "nameEn": "Homemade Meatball Stew",
+          "descriptionFi": "Perinteinen suomalainen lihapullapata paistetun sipulin ja perunamuusin kera.",
+          "descriptionEn": "Traditional Finnish meatball stew served with sautéed onions and mashed potatoes.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "swedish meatballs with mashed potatoes and gravy",
+          "imageUrl": "https://images.unsplash.com/photo-1600688685721-852c38f6e8a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3dlZGlzaCUyMG1lYXRiYWxscyUyMHdpdGglMjBtYXNoZWQlMjBwb3RhdG9lcyUyMGFuZCUyMGdyYXZ5fGVufDB8MHx8fDE3OTYwOTQwNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Paistettu Lohi ja Juurekset",
+          "nameEn": "Pan-seared Salmon and Root Vegetables",
+          "descriptionFi": "Mehevä lohifilee ja uunissa paahdetut juurekset voikastikkeella.",
+          "descriptionEn": "Juicy salmon fillet and oven-roasted root vegetables with butter sauce.",
+          "priceCents": 1790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared salmon with roasted root vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Leivät ja Salaatit",
+      "nameEn": "Sandwiches & Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Priiman Reikäleipäerikoisuus",
+          "nameEn": "Priima's Rye Bread Special",
+          "descriptionFi": "Tummaa ruisleipää, savulohta, tuoretta tilliä ja creme fraichea.",
+          "descriptionEn": "Dark rye bread topped with smoked salmon, fresh dill, and creme fraiche.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "open faced smoked salmon rye bread sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse lisäproteiini",
+              "nameEn": "Choose extra protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Lisää kananmuna",
+                  "nameEn": "Add boiled egg",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Lisää avokado",
+                  "nameEn": "Add avocado",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Metsän Kuninkaan Salaatti",
+          "nameEn": "Forest King Salad",
+          "descriptionFi": "Tuoretta salaattia, paistettuja sieniä, pähkinöitä ja balsamico-kastiketta.",
+          "descriptionEn": "Fresh salad greens, sautéed mushrooms, nuts, and balsamic dressing.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mushroom salad with nuts and balsamic",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Korvapuusti-annos",
+          "nameEn": "Cinnamon Bun Plate",
+          "descriptionFi": "Kaksi lämmintä korvapuustia ja vaniljakiisseliä.",
+          "descriptionEn": "Two warm cinnamon buns served with vanilla custard.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "swedish cinnamon buns with vanilla custard",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Herkkuannos",
+                  "nameEn": "Extra large",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:42:15.488936+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

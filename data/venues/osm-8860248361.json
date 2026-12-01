@@ -1,0 +1,225 @@
+{
+  "id": "osm-8860248361",
+  "slug": "gateau",
+  "osmId": "node/8860248361",
+  "name": "Gateau",
+  "venueType": "bakery",
+  "descriptionFi": "Gateau - artesaanileipomo Helsingin sydämessä. Tuoreita leivonnaisia ja laadukasta kahvia.",
+  "descriptionEn": "Gateau - Artisan bakery in the heart of Helsinki. Fresh pastries and high-quality coffee.",
+  "cuisines": [
+    "Bakery"
+  ],
+  "address": "Viides linja 10",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1833233,
+    "lng": 24.9527618
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "artisan bakery interior aesthetic",
+  "rating": 4.6,
+  "reviewCount": 380,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:30-19:00; Sa 08:30-17:00; Su 08:30-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "leivonnaiset",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_classic",
+          "nameFi": "Ranskalaistyylinen voicroissant",
+          "nameEn": "Classic French Butter Croissant",
+          "descriptionFi": "Klassinen, voinen ja lehtevä croissant.",
+          "descriptionEn": "Classic, buttery and flaky croissant.",
+          "priceCents": 3450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "golden flaky butter croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pain_au_chocolat",
+          "nameFi": "Suklaaleivonnainen",
+          "nameEn": "Pain au Chocolat",
+          "descriptionFi": "Lehtevä taikina täytetty tummalla suklaalla.",
+          "descriptionEn": "Flaky pastry filled with dark chocolate.",
+          "priceCents": 3850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pain au chocolat pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "blueberry_muffin",
+          "nameFi": "Mustikkamuffinssi",
+          "nameEn": "Blueberry Muffin",
+          "descriptionFi": "Mehevä muffinssi tuoreilla mustikoilla.",
+          "descriptionEn": "Moist muffin with fresh blueberries.",
+          "priceCents": 4200,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blueberry muffin close up",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "kahvit",
+      "nameFi": "Kahvit",
+      "nameEn": "Coffee",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_macchiato",
+          "nameFi": "Latte Macchiato",
+          "nameEn": "Latte Macchiato",
+          "descriptionFi": "Kermaista maitoa ja täyteläistä espressoa.",
+          "descriptionEn": "Creamy milk and rich espresso.",
+          "priceCents": 5200,
+          "vatRate": 13.5,
+          "imageSearchQuery": "latte macchiato glass",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "americano",
+          "nameFi": "Americano",
+          "nameEn": "Americano",
+          "descriptionFi": "Espressoa ja kuumaa vettä.",
+          "descriptionEn": "Espresso and hot water.",
+          "priceCents": 3900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "black americano coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "erikoistuotteet",
+      "nameFi": "Erikoistuotteet",
+      "nameEn": "Specialties",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "artisan_sourdough",
+          "nameFi": "Hapanjuurileipä",
+          "nameEn": "Artisan Sourdough Bread",
+          "descriptionFi": "Päivittäin uunista otettu hapanjuurileipä.",
+          "descriptionEn": "Freshly baked sourdough bread daily.",
+          "priceCents": 6500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sourdough bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1586765501019-cbe3973ef8fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c291cmRvdWdoJTIwYnJlYWQlMjBsb2FmfGVufDB8MHx8fDE3OTYxMTIzNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "slice_selection",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "whole_loaf",
+                  "nameFi": "Koko leipä",
+                  "nameEn": "Whole loaf",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "half_loaf",
+                  "nameFi": "Puolikas",
+                  "nameEn": "Half loaf",
+                  "priceDeltaCents": 3500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:18:15.497841+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

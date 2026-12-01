@@ -1,0 +1,226 @@
+{
+  "id": "osm-8040605625",
+  "slug": "albina-restaurant-wine-bar",
+  "osmId": "node/8040605625",
+  "name": "Albina Restaurant & Wine Bar",
+  "venueType": "restaurant",
+  "descriptionFi": "Albina Restaurant & Wine Bar tarjoaa hienostunutta pohjoismaista ja eurooppalaista ruokaa parhaiden viinien kera.",
+  "descriptionEn": "Albina Restaurant & Wine Bar offers sophisticated Nordic and European cuisine paired with fine wines.",
+  "cuisines": [
+    "european",
+    "nordic"
+  ],
+  "address": "Aleksis Kiven katu 23",
+  "postalCode": "00510",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1926599,
+    "lng": 24.9452585
+  },
+  "website": "https://restaurantalbina.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fine dining restaurant interior nordic style",
+  "rating": 4.8,
+  "reviewCount": 274,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Graavilohi ja tillikastike",
+          "nameEn": "Gravlax Salmon with Dill Sauce",
+          "descriptionFi": "Hienostunutta graavilohta, uunipetattia ja tuoretta tillikastiketta.",
+          "descriptionEn": "Sophisticated gravlax salmon, oven-roasted potatoes, and fresh dill sauce.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nordic salmon gravlax appetizer",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Paahdettu sienikeitto",
+          "nameEn": "Roasted Mushroom Soup",
+          "descriptionFi": "Sesonkin metsäsieniä kermalla ja tryffeluoilulla.",
+          "descriptionEn": "Seasonal forest mushrooms with cream and truffle oil.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy mushroom soup truffle oil",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Pohjoismainen karitsanpaisti",
+          "nameEn": "Nordic Lamb Roast",
+          "descriptionFi": "Mureaa karitsanpaistia, juureksia ja punaviinikastiketta.",
+          "descriptionEn": "Tender lamb roast, seasonal root vegetables, and red wine reduction.",
+          "priceCents": 2890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "roasted lamb rack vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Paistettu siika",
+          "nameEn": "Pan-seared Pike-perch",
+          "descriptionFi": "Paistettua siikaa, voikastiketta ja parsaa.",
+          "descriptionEn": "Pan-seared pike-perch with lemon butter sauce and asparagus.",
+          "priceCents": 2450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared pike perch asparagus",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Mustikkapiirakka",
+          "nameEn": "Blueberry Tart",
+          "descriptionFi": "Klassinen pohjoismainen jälkiruoka vaniljajäätelöllä.",
+          "descriptionEn": "Classic Nordic blueberry tart served with vanilla ice cream.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blueberry tart vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Voiperunat",
+          "nameEn": "Butter Potatoes",
+          "descriptionFi": "Pehmeitä uuniperunoita ja yrttivoita.",
+          "descriptionEn": "Soft oven-baked potatoes with herb butter.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "roasted potatoes herb butter",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_regular",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Iso annos",
+                  "nameEn": "Large Portion",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:11:44.780827+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

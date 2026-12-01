@@ -1,0 +1,263 @@
+{
+  "id": "osm-13909866957",
+  "slug": "diamondz-stylez",
+  "osmId": "node/13909866957",
+  "name": "Diamondz Stylez",
+  "venueType": "fashion",
+  "descriptionFi": "Diamondz Stylez - Tyylikkäät asusteet ja muotiasusteet Helsinki keskustassa.",
+  "descriptionEn": "Diamondz Stylez - Stylish accessories and fashion in Helsinki city center.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2094653,
+    "lng": 25.0827602
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "luxury fashion accessories aesthetic",
+  "rating": 4.5,
+  "reviewCount": 562,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "jewelry_accessories",
+      "nameFi": "Asusteet & Korut",
+      "nameEn": "Accessories & Jewelry",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Diamond Ice Chain",
+          "nameEn": "Diamond Ice Chain",
+          "descriptionFi": "Kiiltävä ja näyttävä kaulakoru, joka viimeistelee tyylisi.",
+          "descriptionEn": "A shiny and bold necklace to complete your look.",
+          "priceCents": 4990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "silver iced out cuban link chain",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Urban Gold Ring",
+          "nameEn": "Urban Gold Ring",
+          "descriptionFi": "Minimalistinen kultainen sormus urbaaniin tyyliin.",
+          "descriptionEn": "Minimalist gold ring for an urban style.",
+          "priceCents": 2990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist gold ring men fashion",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Classic Black Cap",
+          "nameEn": "Classic Black Cap",
+          "descriptionFi": "Laadukas musta lippalakki, joka sopii kaiken kanssa.",
+          "descriptionEn": "High-quality black cap that goes with everything.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "premium black baseball cap",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "streetwear_essentials",
+      "nameFi": "Streetwear-essentials",
+      "nameEn": "Streetwear Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Signature Graphic Tee",
+          "nameEn": "Signature Graphic Tee",
+          "descriptionFi": "Rento puuvillapaita Diamondz Stylez -logolla.",
+          "descriptionEn": "Relaxed cotton t-shirt with Diamondz Stylez logo.",
+          "priceCents": 3490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oversized graphic streetwear t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_s",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_m",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_l",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_xl",
+                  "nameFi": "XL",
+                  "nameEn": "XL",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Designer Sunglasses",
+          "nameEn": "Designer Sunglasses",
+          "descriptionFi": "Tyylikkäät aurinkolasit kesäpäiville.",
+          "descriptionEn": "Stylish sunglasses for sunny days.",
+          "priceCents": 5990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "luxury black designer sunglasses",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "gift_sets",
+      "nameFi": "Lahjapaketit",
+      "nameEn": "Gift Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Style Bundle",
+          "nameEn": "Style Bundle",
+          "descriptionFi": "Valmis paketti: Kaulakoru ja lippalakki.",
+          "descriptionEn": "Ready-made bundle: Necklace and cap.",
+          "priceCents": 6990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fashion gift box set",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "gift_wrap",
+              "nameFi": "Lahjapaketointi",
+              "nameEn": "Gift Wrap",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "no_wrap",
+                  "nameFi": "Ei",
+                  "nameEn": "No",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "yes_wrap",
+                  "nameFi": "Kyllä (+5,00 €)",
+                  "nameEn": "Yes (+5,00 €)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:39:43.996647+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

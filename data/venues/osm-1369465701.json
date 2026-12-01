@@ -1,0 +1,249 @@
+{
+  "id": "osm-1369465701",
+  "slug": "zetor",
+  "osmId": "node/1369465701",
+  "name": "Zetor",
+  "venueType": "restaurant",
+  "descriptionFi": "Zetor tarjoaa parhaat suomalaiset klassikot ja modernin alueellisen keittiön herkut Helsingin sydämessä.",
+  "descriptionEn": "Zetor offers the best Finnish classics and modern regional cuisine in the heart of Helsinki.",
+  "cuisines": [
+    "regional"
+  ],
+  "address": "Mannerheimintie 3",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1693871,
+    "lng": 24.9408111
+  },
+  "website": "http://www.zetor.net/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern finnish restaurant interior cozy",
+  "rating": 4.7,
+  "reviewCount": 259,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 15:00-00:30; Fr-Sa 13:00-04:30; Su 13:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Alkuvoimet & Salaatit",
+      "nameEn": "Starters & Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistettu siika ja uusi peruna",
+          "nameEn": "Pan-fried perch and new potatoes",
+          "descriptionFi": "Paistettua siikaa, voikastetta, uusia perunoita ja tilliä.",
+          "descriptionEn": "Pan-fried perch with butter sauce, new potatoes, and dill.",
+          "priceCents": 1850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan fried perch with new potatoes and dill",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Savulohi ja tillisalaatti",
+          "nameEn": "Smoked salmon and dill salad",
+          "descriptionFi": "Kylmäsavulohta, tillisalaattia, kurkkua ja kermaviilidippiä.",
+          "descriptionEn": "Cold smoked salmon, dill salad, cucumber, and sour cream dip.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "smoked salmon dill salad cucumber",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Zetorin pihvi",
+          "nameEn": "Zetor's Signature Steak",
+          "descriptionFi": "Härän sisäfilee, paistetut metsäsienet, kermaviilikastike ja perunamuusi.",
+          "descriptionEn": "Beef tenderloin, sautéed forest mushrooms, sour cream sauce, and mashed potatoes.",
+          "priceCents": 2890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef tenderloin steak with mushroom sauce and mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Karjalanpaisti",
+          "nameEn": "Traditional Karjalanpyttipannu",
+          "descriptionFi": "Hitaasti haudutettua naudanlihaa, porkkanaa ja sipulia perinteiseen tapaan.",
+          "descriptionEn": "Slow-cooked beef, carrots, and onions prepared in the traditional way.",
+          "priceCents": 2150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish karjalanpaisti beef stew",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Lohikeitto",
+          "nameEn": "Finnish Salmon Soup",
+          "descriptionFi": "Kermainen lohikeitto, fenkkelia ja perunaa.",
+          "descriptionEn": "Creamy salmon soup with fennel and potatoes.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy finnish salmon soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Lisätä leipää",
+              "nameEn": "Add bread",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Ruisleipä",
+                  "nameEn": "Rye bread",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Ei leipää",
+                  "nameEn": "No bread",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Leipäjuusto ja laklakki",
+          "nameEn": "Leipäjuusto with Cloudberry Jam",
+          "descriptionFi": "Lämmin leipäjuusto ja aito pohjoinen suopursu/lakka.",
+          "descriptionEn": "Warm squeaky cheese with authentic northern cloudberry jam.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish leipäjuusto cloudberry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Herkkusuuri",
+                  "nameEn": "Extra Large",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:09:38.421028+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

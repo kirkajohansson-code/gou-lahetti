@@ -1,0 +1,227 @@
+{
+  "id": "osm-2874230592",
+  "slug": "kahvila-stoa",
+  "osmId": "node/2874230592",
+  "name": "Kahvila Stoa",
+  "venueType": "restaurant",
+  "descriptionFi": "Kahvila Stoa tarjoaa herkullisia kahvihetkiä ja suomalaista katuruokaa Turunlinnan varrella.",
+  "descriptionEn": "Café Stoa offers delicious coffee moments and Finnish street food by Turunlinna.",
+  "cuisines": [
+    "Café",
+    "Bakery",
+    "Lunch"
+  ],
+  "address": "Turunlinnantie 1",
+  "postalCode": "00900",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2121937,
+    "lng": 25.0798727
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1689037676470-b72230d5236e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGNhZmUlMjBpbnRlcmlvciUyMHdpdGglMjBjb2ZmZWUlMjBhbmQlMjBwYXN0cmllc3xlbnwwfDB8fHwxNzk2MTU4OTQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy cafe interior with coffee and pastries",
+  "rating": 4.4,
+  "reviewCount": 489,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:30-19:00; Sa 10:30-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Lounas & Suolaiset",
+      "nameEn": "Lunch & Savory",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Pannukakkulounas",
+          "nameEn": "Finnish Pancake Lunch",
+          "descriptionFi": "Perinteinen suomalainen pannukakku, hilloa ja kermavaahtoa.",
+          "descriptionEn": "Traditional Finnish pancake served with jam and whipped cream.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish pancake with jam and whipped cream",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kaurapuurorasia",
+          "nameEn": "Oatmeal Porridge Bowl",
+          "descriptionFi": "Täyteläinen kaurapuuro marjoilla ja hunajalla.",
+          "descriptionEn": "Creamy oatmeal porridge with berries and honey.",
+          "priceCents": 850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oatmeal porridge with berries",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kalasalaatti",
+          "nameEn": "Fish Salad",
+          "descriptionFi": "Tuoretta salaattia ja savulohta.",
+          "descriptionEn": "Fresh salad with smoked salmon.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Tuore, pehmeä ja mausteinen korvapuusti.",
+          "descriptionEn": "Fresh, soft and spicy cinnamon bun.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Tuore, pehmeä ja mausteinen korvapuusti.",
+          "descriptionEn": "Fresh, soft and spicy cinnamon bun.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milk coffee.",
+          "priceCents": 480,
+          "vatRate": 13.5,
+          "imageSearchQuery": "latte coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1760175445000-0e01e193d1cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGF0dGUlMjBjb2ZmZWUlMjBjdXB8ZW58MHwwfHx8MTc5NjEzMzgyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Maito",
+              "nameEn": "Milk",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Tavallinen",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Kauramaito (+0,50 €)",
+                  "nameEn": "Oat Milk (+0.50 €)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:03:44.704517+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

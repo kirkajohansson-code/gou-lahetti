@@ -1,0 +1,216 @@
+{
+  "id": "osm-12709921665",
+  "slug": "gateau",
+  "osmId": "node/12709921665",
+  "name": "Gateau",
+  "venueType": "cafe",
+  "descriptionFi": "Gateau on tunnelmallinen kahvila Hermannin rannassa, joka tarjoaa laadukkaita leivonnaisia, artesaanikahvia ja herkullisia lounasannoksia.",
+  "descriptionEn": "Gateau is a cozy cafe located by the Helsinki waterfront, offering high-quality pastries, artisan coffee, and delicious lunch options.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Hermannin rantatie 5",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1873832,
+    "lng": 24.9792476
+  },
+  "website": "https://www.gateau.fi/myymalat/gateau-redi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGNhZmUlMjBpbnRlcmlvciUyMGFlc3RoZXRpY3xlbnwwfDB8fHwxNzk2MTIzMTk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.6,
+  "reviewCount": 145,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pastries_drinks",
+      "nameFi": "Leivonnaiset & Juomat",
+      "nameEn": "Pastries & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Käsintehty korvapuusti",
+          "nameEn": "Homemade Cinnamon Bun",
+          "descriptionFi": "Pehmeä ja mausteinen klassikko.",
+          "descriptionEn": "A soft and spicy Finnish classic.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "swedish cinnamon bun cardamom",
+          "imageUrl": "https://images.unsplash.com/photo-1593872570782-6c6e7069e67e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3dlZGlzaCUyMGNpbm5hbW9uJTIwYnVuJTIwY2FyZGFtb218ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Kauramaito-latte",
+          "nameEn": "Oat Milk Latte",
+          "descriptionFi": "Samettinen kahvi laadukkaalla kauramaidolla.",
+          "descriptionEn": "Velvety coffee made with premium oat milk.",
+          "priceCents": 540,
+          "vatRate": 13.5,
+          "imageSearchQuery": "latte art oat milk",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Suklaa-raspiberi-leivonnainen",
+          "nameEn": "Chocolate Raspberry Pastry",
+          "descriptionFi": "Täyteläinen suklaa ja raikas vadelma.",
+          "descriptionEn": "Rich chocolate paired with fresh raspberry.",
+          "priceCents": 620,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate raspberry pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_options",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Avokadoleipä ja kananmuna",
+          "nameEn": "Avocado Toast with Egg",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa ja paistettu kananmuna.",
+          "descriptionEn": "Toasted sourdough bread, avocado, and a fried egg.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast with egg",
+          "imageUrl": "https://images.unsplash.com/photo-1613769049987-b31b641f25b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXZvY2FkbyUyMHRvYXN0JTIwd2l0aCUyMGVnZ3xlbnwwfDB8fHwxNzk2MTIzMTk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Kasvisbowl",
+          "nameEn": "Vegetable Buddha Bowl",
+          "descriptionFi": "Tuoreita sesongin kasviksia, kvinoaa ja tahinia.",
+          "descriptionEn": "Fresh seasonal vegetables, quinoa, and tahini dressing.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable buddha bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Klassinen salaatti",
+          "nameEn": "Classic Garden Salad",
+          "descriptionFi": "Raikas salaatti ja kevätsipuli.",
+          "descriptionEn": "Fresh salad with spring onions.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh green salad",
+          "imageUrl": "https://images.unsplash.com/photo-1569760142069-bc6838de16c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBncmVlbiUyMHNhbGFkfGVufDB8MHx8fDE3OTYxMzM2MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisätään",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_007",
+          "nameFi": "Lisää proteiinia (kananmuna tai halloumi)",
+          "nameEn": "Extra Protein (Egg or Halloumi)",
+          "descriptionFi": "Lisää täyteläisyyttä annokseesi.",
+          "descriptionEn": "Add more richness to your meal.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fried egg and halloumi cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:09:08.428524+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "osm-6239593489",
+  "slug": "pien-brewpub",
+  "osmId": "node/6239593489",
+  "name": "Pien Brewpub",
+  "venueType": "restaurant",
+  "descriptionFi": "Pien Brewpub tarjoaa kansainvälisiä makuja ja laadukkaita olutvalikoimia rennossa tunnelmassa Hämeentiellä.",
+  "descriptionEn": "Pien Brewpub offers international flavors and quality beer selections in a relaxed atmosphere on Hämeentie.",
+  "cuisines": [
+    "international"
+  ],
+  "address": "Hämeentie 15",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1845629,
+    "lng": 24.9604625
+  },
+  "website": "https://www.pien.fi/#brewpub",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy craft beer pub interior",
+  "rating": 4.3,
+  "reviewCount": 218,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Tu 11:00-00:00; We-Th 11:00-02:00, Fr 11:00-04:00; Sa 12:00-04:00, Su 12:00-02:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "small_plates",
+      "nameFi": "Pienet purtavat",
+      "nameEn": "Small Plates",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Truuffeli-parsamapizza",
+          "nameEn": "Truffle Asparagus Pizza",
+          "descriptionFi": "Klassinen italialainen pizza, jossa on valkosipuliöljyä, tuoretta parsamia ja laadukasta tryffelillä maustettua oliiviöljyä.",
+          "descriptionEn": "Classic Italian pizza with garlic oil, fresh asparagus, and premium truffle-infused olive oil.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "truffle asparagus pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Bao-bunit ja chimichurri",
+          "nameEn": "Bao Buns with Chimichurri",
+          "descriptionFi": "Kaksi pehmeää bao-bunia täytettynä paistetulla tempehilla ja raikkaalla argentiinalaisella chimichurri-kastikkeella.",
+          "descriptionEn": "Two soft bao buns filled with sautéed tempeh and fresh Argentine chimichurri sauce.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bao buns chimichurri",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Mains",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Aasian tyylinen Curry",
+          "nameEn": "Asian Style Curry",
+          "descriptionFi": "Kermainen kookospohjainen curry, jossa on sesongin kasviksia ja tuoretta korianteria.",
+          "descriptionEn": "Creamy coconut-based curry with seasonal vegetables and fresh coriander.",
+          "priceCents": 1790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai coconut vegetable curry",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Burger & Fries",
+          "nameEn": "Burger & Fries",
+          "descriptionFi": "Mehevä artesaaniburgeri, jossa on karamellisoitua sipulia, cheddarjuustoa ja briossisämpylä.",
+          "descriptionEn": "Juicy artisan burger with caramelized onions, cheddar cheese, and a brioche bun.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "gourmet cheeseburger brioche",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku, jonka sisältä valuu sulanutta suklaata. Tarjoillaan vaniljajäätelön kanssa.",
+          "descriptionEn": "Warm chocolate cake with a molten center, served with vanilla ice cream.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate lava cake vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Marjapiirakka",
+          "nameEn": "Berry Tart",
+          "descriptionFi": "Kevyt ja raikas marjapiirakka tuoreilla metsämarjoilla.",
+          "descriptionEn": "Light and fresh berry tart with seasonal forest berries.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh berry tart",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:05:37.628944+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

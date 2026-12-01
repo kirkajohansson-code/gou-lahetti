@@ -1,0 +1,234 @@
+{
+  "id": "osm-1380974068",
+  "slug": "ravintola-penelope",
+  "osmId": "node/1380974068",
+  "name": "Ravintola Penélope",
+  "venueType": "restaurant",
+  "descriptionFi": "Ravintola Penélope tarjoaa aitoja italialaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Restaurant Penélope offers authentic Italian flavors in the heart of Helsinki.",
+  "cuisines": [
+    "Italian"
+  ],
+  "address": "Mikonkatu 9",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.169902,
+    "lng": 24.9456477
+  },
+  "website": "https://ravintolapenelope.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1622140739492-f82f386260b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXV0aGVudGljJTIwaXRhbGlhbiUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MTMyNDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "authentic italian restaurant interior",
+  "rating": 4.4,
+  "reviewCount": 434,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 17:00-23:00; Sa 15:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "antipasti",
+      "nameFi": "Alkupalat",
+      "nameEn": "Appetizers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bruschetta_classic",
+          "nameFi": "Klassinen Bruschetta",
+          "nameEn": "Classic Bruschetta",
+          "descriptionFi": "Paahdettua hapanjuurileipää, tomaattia, basilikaa ja valkosipulia.",
+          "descriptionEn": "Toasted sourdough bread with tomatoes, basil, and garlic.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic tomato basil bruschetta",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "burrata_salad",
+          "nameFi": "Burrata-salaatti",
+          "nameEn": "Burrata Salad",
+          "descriptionFi": "Kermaista burrataa, rucolaa, parmankinkkua ja balsamicoa.",
+          "descriptionEn": "Creamy burrata, arugula, parma ham, and balsamic glaze.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "burrata cheese salad with arugula",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "primi_piatti",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "carbonara_authentic",
+          "nameFi": "Aito Carbonara",
+          "nameEn": "Authentic Carbonara",
+          "descriptionFi": "Kananmunaa, pecorinoa, guancialea ja mustapippuria. Ei kermaa.",
+          "descriptionEn": "Egg yolk, pecorino cheese, guanciale, and black pepper. No cream.",
+          "priceCents": 1750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "authentic italian carbonara pasta",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "pasta_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "standard",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lasagna_classica",
+          "nameFi": "Lasagne Classica",
+          "nameEn": "Classic Lasagna",
+          "descriptionFi": "Hitaasti haudutettua Bolognese-kastiketta ja béchamelia.",
+          "descriptionEn": "Slow-cooked Bolognese sauce and creamy béchamel.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "traditional italian lasagna bolognese",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dolci",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "tiramisu_homemade",
+          "nameFi": "Kotitekoinen Tiramisu",
+          "nameEn": "Homemade Tiramisu",
+          "descriptionFi": "Mascarpone-vaahtoa, espressoa ja savukeksiä.",
+          "descriptionEn": "Mascarpone cream, espresso, and ladyfingers.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "homemade italian tiramisu",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra_topping",
+              "nameFi": "Lisätäytteet",
+              "nameEn": "Extra Toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "cocoa_dust",
+                  "nameFi": "Kaakaojauhe",
+                  "nameEn": "Cocoa powder",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "pistachio",
+                  "nameFi": "Pistaasipähkinä",
+                  "nameEn": "Pistachio",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T16:29:48.112814+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,256 @@
+{
+  "id": "osm-364554425",
+  "slug": "k-supermarket-arabia",
+  "osmId": "node/364554425",
+  "name": "K-Supermarket Arabia",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja lähiruokaa K-Supermarket Arabiasta.",
+  "descriptionEn": "Fresh groceries and local food from K-Supermarket Arabia.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Hämeentie 111",
+  "postalCode": "00560",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2029607,
+    "lng": 24.9688995
+  },
+  "website": "https://www.k-ruoka.fi/kauppa/k-supermarket-arabia",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "k supermarket storefront",
+  "rating": 4.9,
+  "reviewCount": 233,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 07:00-22:00; Su 10:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Mejeria ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Valio Es злат (Gold) Maito 1L",
+          "nameEn": "Valio Gold Milk 1L",
+          "descriptionFi": "Täysmaito, täyteläinen maku.",
+          "descriptionEn": "Full cream milk, rich flavor.",
+          "priceCents": 179,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1635436338433-89747d0ca0ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBtaWxrJTIwY2FydG9ufGVufDB8MHx8fDE3OTYwOTQxNDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Aamupalan jogurttivalikoima",
+          "nameEn": "Breakfast Yogurt Selection",
+          "descriptionFi": "Valitse suosikkisi jogurttivalikoimasta.",
+          "descriptionEn": "Choose your favorite from the yogurt selection.",
+          "priceCents": 249,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek yogurt bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "yogurt_flavor",
+              "nameFi": "Maku",
+              "nameEn": "Flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1",
+                  "nameFi": "Vadelma",
+                  "nameEn": "Raspberry",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2",
+                  "nameFi": "Banaanit",
+                  "nameEn": "Banana",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_3",
+                  "nameFi": "Luontaani",
+                  "nameEn": "Natural",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bakery_and_bread",
+      "nameFi": "Leipä ja leivonnaiset",
+      "nameEn": "Bakery & Bread",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Ruisleipä (viipale)",
+          "nameEn": "Rye Bread (slice)",
+          "descriptionFi": "Perinteistä suomalaista tummaa ruisleipää.",
+          "descriptionEn": "Traditional Finnish dark rye bread.",
+          "priceCents": 120,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dark rye bread slice",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Pulla",
+          "nameEn": "Finnish Cardamom Bun",
+          "descriptionFi": "Pehmeä ja mausteinen kardemummapulla.",
+          "descriptionEn": "Soft and spiced cardamom bun.",
+          "priceCents": 299,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish cardamom bun",
+          "imageUrl": "https://images.unsplash.com/photo-1633785587635-a5c1df91fa90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMGNhcmRhbW9tJTIwYnVufGVufDB8MHx8fDE3OTYxMzIzMzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "produce",
+      "nameFi": "Hedelmät ja vihannekset",
+      "nameEn": "Fruits & Vegetables",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Banaani (kpl)",
+          "nameEn": "Banana (pc)",
+          "descriptionFi": "Makea ja energinen välipala.",
+          "descriptionEn": "Sweet and energetic snack.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh banana",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Kurkku",
+          "nameEn": "Cucumber",
+          "descriptionFi": "Raikas ja mehukas kurkku.",
+          "descriptionEn": "Fresh and juicy cucumber.",
+          "priceCents": 189,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh cucumber",
+          "imageUrl": "https://images.unsplash.com/photo-1449300079323-02e209d9d3a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBjdWN1bWJlcnxlbnwwfDB8fHwxNzk2MTEyMzY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_option",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:38:31.412723+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

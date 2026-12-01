@@ -1,0 +1,256 @@
+{
+  "id": "osm-11730141101",
+  "slug": "dressmann",
+  "osmId": "node/11730141101",
+  "name": "Dressmann",
+  "venueType": "fashion",
+  "descriptionFi": "Dressmann Helsinki Keskusta - Tyylikkäät vaatteet ja asusteet.",
+  "descriptionEn": "Dressmann Helsinki City Center - Stylish clothing and accessories.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2126093,
+    "lng": 25.083675
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fashion retail store interior",
+  "rating": 4.7,
+  "reviewCount": 620,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "men-tops",
+      "nameFi": "Miesten yläosat",
+      "nameEn": "Men's Tops",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-1",
+          "nameFi": "Basic Cotton T-Shirt",
+          "nameEn": "Basic Cotton T-Shirt",
+          "descriptionFi": "Pehmeä ja laadukas puuvillapaita arkikäyttöön.",
+          "descriptionEn": "Soft and high-quality cotton t-shirt for everyday wear.",
+          "priceCents": 1990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "plain white cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item-2",
+          "nameFi": "Slim Fit Oxford Shirt",
+          "nameEn": "Slim Fit Oxford Shirt",
+          "descriptionFi": "Tyylikäs Oxford-paita niin toimistolle kuin vapaa-ajalle.",
+          "descriptionEn": "Stylish Oxford shirt for both office and leisure.",
+          "priceCents": 3990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blue slim fit oxford shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item-3",
+          "nameFi": "Casual Linen Shirt",
+          "nameEn": "Casual Linen Shirt",
+          "descriptionFi": "Kevyt pellavapaita lämpimiin päiviin.",
+          "descriptionEn": "Lightweight linen shirt for warmer days.",
+          "priceCents": 4490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beige linen shirt men",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "men-bottoms",
+      "nameFi": "Miesten alaosat",
+      "nameEn": "Men's Bottoms",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-4",
+          "nameFi": "Classic Chinos",
+          "nameEn": "Classic Chinos",
+          "descriptionFi": "Mukavat ja monikäyttöiset chinot.",
+          "descriptionEn": "Comfortable and versatile chinos.",
+          "priceCents": 4990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "navy blue chino pants",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size-selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size-m",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size-l",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size-xl",
+                  "nameFi": "XL",
+                  "nameEn": "XL",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item-5",
+          "nameFi": "Denim Jeans",
+          "nameEn": "Denim Jeans",
+          "descriptionFi": "Kestävä ja ajaton farkkumalli.",
+          "descriptionEn": "Durable and timeless denim jeans.",
+          "priceCents": 5990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blue denim jeans men",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size-selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size-32",
+                  "nameFi": "32/32",
+                  "nameEn": "32/32",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size-34",
+                  "nameFi": "34/32",
+                  "nameEn": "34/32",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-6",
+          "nameFi": "Leather Belt",
+          "nameEn": "Leather Belt",
+          "descriptionFi": "Tyylikäs nahkavyö asun viimeistelyyn.",
+          "descriptionEn": "Stylish leather belt to complete your outfit.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "brown leather belt men",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:21:47.412400+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

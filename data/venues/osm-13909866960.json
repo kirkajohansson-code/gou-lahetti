@@ -1,0 +1,256 @@
+{
+  "id": "osm-13909866960",
+  "slug": "muotitori",
+  "osmId": "node/13909866960",
+  "name": "Muotitori",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs ja moderni muotiliike, joka tarjoaa kuratoituja vaate- ja asustevalikoimia.",
+  "descriptionEn": "A stylish and modern fashion boutique offering curated clothing and accessory collections.",
+  "cuisines": [
+    "fashion"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2093235,
+    "lng": 25.0829972
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern minimalist fashion boutique interior",
+  "rating": 4.3,
+  "reviewCount": 458,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Klassiset vaatteet",
+      "nameEn": "Classic Apparel",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Valkoinen puuvillapaita",
+          "nameEn": "White Cotton Shirt",
+          "descriptionFi": "Ajaton ja laadukas valkoinen puuvillapaita, joka sopii jokaiseen tilanteeseen.",
+          "descriptionEn": "A timeless and high-quality white cotton shirt, perfect for any occasion.",
+          "priceCents": 5900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "white premium cotton button down shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Merinovillainen neule",
+          "nameEn": "Merino Wool Sweater",
+          "descriptionFi": "Pehmeä ja lämmin merinovillaneule tyylikkääseen arkipukeutumiseen.",
+          "descriptionEn": "A soft and warm merino wool sweater for stylish everyday wear.",
+          "priceCents": 8900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist merino wool sweater beige",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Denim-farkut (Slim Fit)",
+          "nameEn": "Denim Jeans (Slim Fit)",
+          "descriptionFi": "Kestävä ja tyylikäs slim fit -malli tummansinisessä denimissä.",
+          "descriptionEn": "Durable and stylish slim fit jeans in dark blue denim.",
+          "priceCents": 7500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dark blue slim fit denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1611007724518-5baaa6e24ce5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZGFyayUyMGJsdWUlMjBzbGltJTIwZml0JTIwZGVuaW0lMjBqZWFuc3xlbnwwfDB8fHwxNzk2MTE1OTY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size_1",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_30",
+                  "nameFi": "30",
+                  "nameEn": "30",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_32",
+                  "nameFi": "32",
+                  "nameEn": "32",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_34",
+                  "nameFi": "34",
+                  "nameEn": "34",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Minimalistinen ja laadukas nahkainen lompakko.",
+          "descriptionEn": "A minimalist and high-quality leather wallet.",
+          "priceCents": 4500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist brown leather wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1614330316567-11d8e572db16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMGJyb3duJTIwbGVhdGhlciUyMHdhbGxldHxlbnwwfDB8fHwxNzk2MDkwNDM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Silkkihuivi",
+          "nameEn": "Silk Scarf",
+          "descriptionFi": "Eleganteilla kuoseilla varustettu silkkihuivi.",
+          "descriptionEn": "An elegant silk scarf with sophisticated patterns.",
+          "priceCents": 3500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "elegant patterned silk scarf",
+          "imageUrl": "https://images.unsplash.com/photo-1776127839720-c0ab710d9d37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZWxlZ2FudCUyMHBhdHRlcm5lZCUyMHNpbGslMjBzY2FyZnxlbnwwfDB8fHwxNzk2MDkwNTE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Laukut",
+      "nameEn": "Bags",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Canvas-laukku",
+          "nameEn": "Canvas Tote Bag",
+          "descriptionFi": "Kestävä ja käytännöllinen kangaskassi arkeen.",
+          "descriptionEn": "A durable and practical canvas tote bag for everyday use.",
+          "priceCents": 2500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist canvas tote bag cream",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_color_1",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "col_beige",
+                  "nameFi": "Beige",
+                  "nameEn": "Beige",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "col_black",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:39:59.857610+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

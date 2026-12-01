@@ -1,0 +1,202 @@
+{
+  "id": "osm-6103686312",
+  "slug": "qazan",
+  "osmId": "node/6103686312",
+  "name": "Qazan",
+  "venueType": "restaurant",
+  "descriptionFi": "Qazan tarjoaa aitoja makuja Uzbekistanista ja Turkista. Mausteisia, tuoreita ja täyteläisiä makuja suoraan Helsingin sydämeen.",
+  "descriptionEn": "Qazan offers authentic flavors from Uzbekistan and Turkey. Spicy, fresh, and rich flavors delivered straight to the heart of Helsinki.",
+  "cuisines": [
+    "uzbek",
+    "turkish"
+  ],
+  "address": "Itäkatu 1-7",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2118715,
+    "lng": 25.0831814
+  },
+  "website": "https://www.qazan.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "uzbek central asian food platter",
+  "rating": 4.3,
+  "reviewCount": 407,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-21:00; Sa-Su 12:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "plov_uzbek",
+          "nameFi": "Perinteinen Uzbek Plov",
+          "nameEn": "Traditional Uzbek Plov",
+          "descriptionFi": "Aito uzbekiläinen riisiruoka, jossa on lampaanlihaa, porkkanaa, sipulia ja mausteita.",
+          "descriptionEn": "Authentic Uzbek rice dish with lamb, carrots, onions, and traditional spices.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "uzbek plov lamb rice",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "shashlik_lamb",
+          "nameFi": "Lampaan Shashlik",
+          "nameEn": "Lamb Shashlik",
+          "descriptionFi": "Kolme mehevää lampaanvartaata grillattuna, tarjoillaan sipulisalaatin kanssa.",
+          "descriptionEn": "Three juicy grilled lamb skewers served with onion salad.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "lamb shashlik skewers",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "manti_dumplings",
+          "nameFi": "Manti-nyytit",
+          "nameEn": "Manti Dumplings",
+          "descriptionFi": "Höyrytetyt taikinanyytit täytettynä mausteisella lihalla ja sipulilla.",
+          "descriptionEn": "Steamed dumplings filled with spiced meat and onions.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "uzbek manti dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "street_food",
+      "nameFi": "Katuruoka",
+      "nameEn": "Street Food",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "turkish_pide",
+          "nameFi": "Turkkilainen Pide",
+          "nameEn": "Turkish Pide",
+          "descriptionFi": "Perinteinen turkkilainen täytetty leipä jauhelihalla ja juustolla.",
+          "descriptionEn": "Traditional Turkish flatbread topped with minced meat and cheese.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "turkish pide meat cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lahmacun",
+          "nameFi": "Lahmacun",
+          "nameEn": "Lahmacun",
+          "descriptionFi": "Ohut ja rapea turkkilainen pizza mausteisella lihaseoksella.",
+          "descriptionEn": "Thin and crispy Turkish flatbread with minced meat and spices.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "turkish lahmacun",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_and_extras",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "yogurt_sauce",
+          "nameFi": "Valkosipulinen jogurttikastike",
+          "nameEn": "Garlic Yogurt Sauce",
+          "descriptionFi": "Täydellinen lisuke grillatulle lihalle.",
+          "descriptionEn": "Perfect side for grilled meat.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "garlic yogurt sauce bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:11:24.565894+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

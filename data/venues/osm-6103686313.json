@@ -1,0 +1,256 @@
+{
+  "id": "osm-6103686313",
+  "slug": "espresso-house",
+  "osmId": "node/6103686313",
+  "name": "Espresso House",
+  "venueType": "cafe",
+  "descriptionFi": "Espresso House - Itis. Nauti laadukkaista kahveista ja herkullisista välipaloista.",
+  "descriptionEn": "Espresso House - Itis. Enjoy high-quality coffee and delicious snacks.",
+  "cuisines": [
+    "coffee_shop"
+  ],
+  "address": "Itäkatu 1-7",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2123828,
+    "lng": 25.0833451
+  },
+  "website": "https://fi.espressohouse.com/coffee-shops/itis-hki/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1544031064-9de80864ade5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZXNwcmVzc28lMjBob3VzZSUyMGNhZmUlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MDgzMjg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "espresso house cafe interior",
+  "rating": 4.6,
+  "reviewCount": 365,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-21:00; Sa 09:00-20:00; Su 10:00-19:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "coffee_drinks",
+      "nameFi": "Kahvit ja juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_classic",
+          "nameFi": "Caffè Latte",
+          "nameEn": "Caffè Latte",
+          "descriptionFi": "Samettinen maitokahvi, jossa on täyteläinen maku.",
+          "descriptionEn": "Smooth milk coffee with a rich flavor.",
+          "priceCents": 480,
+          "vatRate": 13.5,
+          "imageSearchQuery": "caffe latte cup",
+          "imageUrl": "https://images.unsplash.com/photo-1568649929103-28ffbefaca1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FmZmUlMjBsYXR0ZSUyMGN1cHxlbnwwfDB8fHwxNzk2MDgzMjg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cappuccino_classic",
+          "nameFi": "Cappuccino",
+          "nameEn": "Cappuccino",
+          "descriptionFi": "Klassinen italialainen kahvi vaahdotetulla maidolla.",
+          "descriptionEn": "Classic Italian coffee with foamed milk.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cappuccino coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1506372023823-741c83b836fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcHVjY2lubyUyMGNvZmZlZXxlbnwwfDB8fHwxNzk2MDgzMjkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "iced_latte",
+          "nameFi": "Iced Latte",
+          "nameEn": "Iced Latte",
+          "descriptionFi": "Raikas jääkahvi täydelliseen hetkeen.",
+          "descriptionEn": "Refreshing iced coffee for the perfect moment.",
+          "priceCents": 520,
+          "vatRate": 13.5,
+          "imageSearchQuery": "iced latte glass",
+          "imageUrl": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aWNlZCUyMGxhdHRlJTIwZ2xhc3N8ZW58MHwwfHx8MTc5NjA4MzI5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_type",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "oat_milk",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "soy_milk",
+                  "nameFi": "Soijamaito",
+                  "nameEn": "Soy milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "almond_milk",
+                  "nameFi": "Mantelimaito",
+                  "nameEn": "Almond milk",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bakery_items",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cinnamon_bun",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Pehmeä ja mausteinen klassikko.",
+          "descriptionEn": "Soft and spicy classic.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_plain",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Croissant",
+          "descriptionFi": "Rapea ja voinen ranskalainen klassikko.",
+          "descriptionEn": "Crispy and buttery French classic.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "butter croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1623334044303-241021148842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YnV0dGVyJTIwY3JvaXNzYW50fGVufDB8MHx8fDE3OTYwODMyOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "quick_bites",
+      "nameFi": "Suolaiset välipalat",
+      "nameEn": "Savory Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bagel_cheese",
+          "nameFi": "Juustobagel",
+          "nameEn": "Cheese Bagel",
+          "descriptionFi": "Tuore bagel täytettynä sulatetulla juustolla.",
+          "descriptionEn": "Fresh bagel filled with melted cheese.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cheese bagel sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Annoskoko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "standard",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 120,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:11:40.151262+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

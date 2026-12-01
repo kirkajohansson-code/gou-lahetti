@@ -1,0 +1,201 @@
+{
+  "id": "osm-3223504268",
+  "slug": "yeastie-boi",
+  "osmId": "node/3223504268",
+  "name": "Yeastie Boi",
+  "venueType": "restaurant",
+  "descriptionFi": "Yeastie Boi tarjoaa kaupungin parhaat, tuoreet bagel-leivät ja täytteet.",
+  "descriptionEn": "Yeastie Boi offers the city's best, fresh bagels and toppings.",
+  "cuisines": [
+    "bagel"
+  ],
+  "address": "Annankatu 29 B",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1680013,
+    "lng": 24.9361285
+  },
+  "website": "https://yeastieboi.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fresh bagel sandwich platter",
+  "rating": 4.3,
+  "reviewCount": 443,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Th 11:00-22:00; Fr, Sa 11:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "signature-bagels",
+      "nameFi": "Signature Bagelit",
+      "nameEn": "Signature Bagels",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bagel-classic-lox",
+          "nameFi": "Klassinen Lohi & Cream Cheese",
+          "nameEn": "Classic Lox & Cream Cheese",
+          "descriptionFi": "Savulohi, tuorepunaplantti, sipuli ja kapris creme cheese -pohjalla.",
+          "descriptionEn": "Smoked salmon, red onion, capers and cream cheese on a fresh bagel.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "smoked salmon bagel with cream cheese and capers",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bagel-avocado-egg",
+          "nameFi": "Avokado & Kananmuna",
+          "nameEn": "Avocado & Egg",
+          "descriptionFi": "Puolikuun muotoinen avokado, paistettu kananmuna ja chilihiutaleet.",
+          "descriptionEn": "Smashed avocado, fried egg and chili flakes.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado egg bagel breakfast",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bagel-turkey-club",
+          "nameFi": "Kalkkuna & Bacon",
+          "nameEn": "Turkey & Bacon",
+          "descriptionFi": "Paahdettu kalkkuna, rapea pekoni, salaatti ja majoneesi.",
+          "descriptionEn": "Roasted turkey, crispy bacon, lettuce and mayo.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "turkey bacon bagel sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side-hashbrown",
+          "nameFi": "Rapea Hash Brown",
+          "nameEn": "Crispy Hash Brown",
+          "descriptionFi": "Rapeaksi paistettu perunalevy.",
+          "descriptionEn": "Crispy fried potato hash brown.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy hash brown",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "side-fruit-cup",
+          "nameFi": "Tuore Hedelmäkuppi",
+          "nameEn": "Fresh Fruit Cup",
+          "descriptionFi": "Kausiluontoisia tuoreita hedelmiä.",
+          "descriptionEn": "Seasonal fresh fruit pieces.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh fruit salad cup",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "nameFi": "Lisät",
+      "nameEn": "Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra-avocado",
+          "nameFi": "Lisää Avokadoa",
+          "nameEn": "Extra Avocado",
+          "descriptionFi": "Lisää mehevyyttä annokseesi.",
+          "descriptionEn": "Add more creaminess to your meal.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sliced avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:45:06.129316+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

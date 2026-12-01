@@ -1,0 +1,225 @@
+{
+  "id": "osm-2247984027",
+  "slug": "natura-restaurant",
+  "osmId": "node/2247984027",
+  "name": "Natura Restaurant",
+  "venueType": "restaurant",
+  "descriptionFi": "Natura Restaurant tarjoaa hienostuneen fine dining -elämyksen Helsingin sydämessä. Valikoimamme perustuu sesongin parhaisiin raaka-aineisiin.",
+  "descriptionEn": "Natura Restaurant offers a sophisticated fine dining experience in the heart of Helsinki. Our menu is based on the finest seasonal ingredients.",
+  "cuisines": [
+    "finedining"
+  ],
+  "address": "Iso Roobertinkatu 11",
+  "postalCode": "00120",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1636399,
+    "lng": 24.9422917
+  },
+  "website": "https://www.restaurantnatura.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fine dining restaurant interior elegant lighting",
+  "rating": 4.2,
+  "reviewCount": 486,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "We-Su 17:00-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starter_cat_1",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paahdettu tilliperuna ja savulohi",
+          "nameEn": "Roasted dill potatoes and smoked salmon",
+          "descriptionFi": "Kylmäsavustettua lohta, tilliöljyä, uunipaprikaa ja kalliota.",
+          "descriptionEn": "Cold-smoked salmon, dill oil, roasted bell pepper, and sea buckthorn.",
+          "priceCents": 1850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "smoked salmon dill oil fine dining appetizer",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Sienirisotto",
+          "nameEn": "Mushroom Risotto",
+          "descriptionFi": "Metsäsienchirassottoa, parmesaanivaahtoa ja tryffeliöljyä.",
+          "descriptionEn": "Wild mushroom risotto, parmesan foam, and truffle oil.",
+          "priceCents": 2100,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wild mushroom risotto truffle oil",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_cat_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Härän sisäfilee",
+          "nameEn": "Beef Tenderloin",
+          "descriptionFi": "Paistettua härän sisäfileetä, juureksia, punaviinikastiketta ja kermavihaa.",
+          "descriptionEn": "Pan-seared beef tenderloin, seasonal root vegetables, red wine reduction, and cream.",
+          "priceCents": 3890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef tenderloin fine dining plate",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Valkosikala",
+          "nameEn": "White Fish Fillet",
+          "descriptionFi": "Paistettua siikaa, voikastiketta, parsaa ja perunamuusia.",
+          "descriptionEn": "Pan-fried pike-perch, lemon butter sauce, asparagus, and mashed potatoes.",
+          "priceCents": 3250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan fried pike perch lemon butter sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dessert_cat_1",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaafondant, vaniljajäätelöä ja marjoja.",
+          "descriptionEn": "Warm chocolate fondant, vanilla ice cream, and seasonal berries.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate fondant vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse lisäys",
+              "nameEn": "Choose addition",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Lisää vaniljajäätelö (+3,50 €)",
+                  "nameEn": "Add vanilla ice cream (+3.50 €)",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Ei lisäystä",
+                  "nameEn": "No addition",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Marjajäätelö",
+          "nameEn": "Berry Sorbet",
+          "descriptionFi": "Kevyt metsämarrasorbetti ja minttu.",
+          "descriptionEn": "Light wild berry sorbet and fresh mint.",
+          "priceCents": 1100,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wild berry sorbet mint leaf",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T17:32:11.598062+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

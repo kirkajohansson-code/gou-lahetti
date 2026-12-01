@@ -1,0 +1,226 @@
+{
+  "id": "osm-603743691",
+  "slug": "ravintola-bronda",
+  "osmId": "node/603743691",
+  "name": "Ravintola Bronda",
+  "venueType": "restaurant",
+  "descriptionFi": "Bronda tarjoaa modernia pohjoismaista lounasta ja illallista Helsingin sydämessä.",
+  "descriptionEn": "Bronda offers modern Nordic lunch and dinner in the heart of Helsinki.",
+  "cuisines": [
+    "Nordic",
+    "Modern European"
+  ],
+  "address": "Eteläesplanadi 20",
+  "postalCode": "00130",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1670129,
+    "lng": 24.9455671
+  },
+  "website": "https://ravintolabronda.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern nordic restaurant interior aesthetic",
+  "rating": 4.6,
+  "reviewCount": 387,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:30-22:00; Fr 11:30-00:00; Sa 14:00-02:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starter_001",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Paahdettu parsa ja pekonimurustelua",
+          "nameEn": "Roasted Asparagus with Bacon Crumble",
+          "descriptionFi": "Paahdettua parsaa, pekonimurustelua ja emättömäksi vaahdotettua kermaviiliä.",
+          "descriptionEn": "Roasted asparagus, bacon crumble, and whipped crème fraîche.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "roasted asparagus with bacon crumble",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Sianliha ja sinappisalsa",
+          "nameEn": "Pork Belly with Mustard Salsa",
+          "descriptionFi": "Rapeapintainen porsaan kylki, sinappisalsa ja paahdettu retikka.",
+          "descriptionEn": "Crispy pork belly, mustard salsa, and roasted radish.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy pork belly with mustard sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_002",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Hauki ja voikastike",
+          "nameEn": "Zander with Butter Sauce",
+          "descriptionFi": "Paistettua haukea, uunijuureksia ja klassista voikastiketta.",
+          "descriptionEn": "Pan-fried zander, roasted root vegetables, and classic butter sauce.",
+          "priceCents": 2690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan fried zander fish with vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Naudan sisäfilee",
+          "nameEn": "Beef Tenderloin",
+          "descriptionFi": "Mureaa naudan sisäfileetä, perunamuusia ja punaviinikastiketta.",
+          "descriptionEn": "Tender beef tenderloin, mashed potatoes, and red wine reduction.",
+          "priceCents": 3450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef tenderloin with mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_001",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_001_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_001_2",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 650,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dessert_003",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaafondant ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate fondant and vanilla ice cream.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate fondant lava cake",
+          "imageUrl": "https://images.unsplash.com/photo-1673551490812-eaee2e9bf0ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwZm9uZGFudCUyMGxhdmElMjBjYWtlfGVufDB8MHx8fDE3OTYwODcxODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Marjapiirakka",
+          "nameEn": "Berry Tart",
+          "descriptionFi": "Kausimarjoja ja tuoretta kermaa.",
+          "descriptionEn": "Seasonal berries and fresh cream.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "berry tart with cream",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:55:22.580481+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

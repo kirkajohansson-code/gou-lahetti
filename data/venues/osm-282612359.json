@@ -241,8 +241,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-11-30T22:24:13.582811+00:00",
-  "woltStatus": "not_on_wolt",
+  "woltStatus": "wolt_only",
   "woltCheckMethod": "website_check",
-  "woltUrl": null,
+  "woltUrl": "https://wolt.com/en/fin/helsinki/restaurant/napule-pizzeria-napoletana",
   "hasOwnOrdering": false
 }

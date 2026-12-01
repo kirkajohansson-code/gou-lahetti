@@ -1,0 +1,225 @@
+{
+  "id": "osm-6080258627",
+  "slug": "way-bakery",
+  "osmId": "node/6080258627",
+  "name": "Way Bakery",
+  "venueType": "cafe",
+  "descriptionFi": "Way Bakery - laadukasta artesaanileipää, kahvia ja kauden herkkuja.",
+  "descriptionEn": "Way Bakery - high-quality artisanal sourdough, coffee, and seasonal treats.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Agricolankatu 9",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1843823,
+    "lng": 24.9535671
+  },
+  "website": "https://www.waybakery.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "aesthetic cafe interior sourdough bread coffee",
+  "rating": 4.7,
+  "reviewCount": 301,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-20:00; PH off; Sa 09:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_sandwiches_1",
+      "nameFi": "Sandwichit & Salaatit",
+      "nameEn": "Sandwiches & Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Klassinen Avocado-leipä",
+          "nameEn": "Classic Avocado Toast",
+          "descriptionFi": "Hapanjuurileipää, avokadoa, chilihiutaleita ja siemeniä.",
+          "descriptionEn": "Sourdough bread, avocado, chili flakes, and seeds.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast sourdough bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kauraleipä ja savulohi",
+          "nameEn": "Oat Bread & Smoked Salmon",
+          "descriptionFi": "Kaurapohjainen leipä, savulohta, tuoretta tilliä ja creme fraichea.",
+          "descriptionEn": "Oat-based bread, smoked salmon, fresh dill, and creme fraiche.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "smoked salmon bagel cream cheese dill",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvismuesli-salaatti",
+          "nameEn": "Vegetable Grain Salad",
+          "descriptionFi": "Paahdettuja juureksia, kvinoaa ja fetaa.",
+          "descriptionEn": "Roasted root vegetables, quinoa, and feta cheese.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "roasted vegetable quinoa salad feta",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_bakery_1",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kardemummapulla",
+          "nameEn": "Cardamom Bun",
+          "descriptionFi": "Pehmeä ja mausteinen suomalainen klassikko.",
+          "descriptionEn": "Soft and spiced Finnish classic.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "swedish cardamom bun",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Sämpylä ja juusto",
+          "nameEn": "Cheese Scone",
+          "descriptionFi": "Suolainen juustoinen sämpylä.",
+          "descriptionEn": "Savory cheese scone.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "savory cheese scone",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_drinks_1",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Erikoiskahvia ja höyrytettyä maitoa.",
+          "descriptionEn": "Specialty coffee and steamed milk.",
+          "priceCents": 520,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cappuccino latte art coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1760175445000-0e01e193d1cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcHVjY2lubyUyMGxhdHRlJTIwYXJ0JTIwY29mZmVlfGVufDB8MHx8fDE3OTYwODcxNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_milk_1",
+              "nameFi": "Maito",
+              "nameEn": "Milk",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_oat",
+                  "nameFi": "Kauramaito (+0,50 €)",
+                  "nameEn": "Oat Milk (+0.50 €)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_soy",
+                  "nameFi": "Soijamaito (+0,50 €)",
+                  "nameEn": "Soy Milk (+0.50 €)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:04:51.686466+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

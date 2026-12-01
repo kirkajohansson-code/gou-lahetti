@@ -257,8 +257,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-11-30T22:24:30.698894+00:00",
-  "woltStatus": "wolt_only",
+  "woltStatus": "wolt_and_own_site",
   "woltCheckMethod": "chain_registry",
   "woltUrl": null,
-  "hasOwnOrdering": false
+  "hasOwnOrdering": true
 }

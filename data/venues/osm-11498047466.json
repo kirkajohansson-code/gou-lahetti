@@ -1,0 +1,202 @@
+{
+  "id": "osm-11498047466",
+  "slug": "subway-2",
+  "osmId": "node/11498047466",
+  "name": "Subway",
+  "venueType": "fast_food",
+  "descriptionFi": "Tuoreita Subway-sandwichia ja lisukkeita keskellä Helsinkiä.",
+  "descriptionEn": "Fresh Subway sandwiches and sides in the heart of Helsinki.",
+  "cuisines": [
+    "fast_food",
+    "sandwich"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2106855,
+    "lng": 25.0807761
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "subway sandwich shop storefront",
+  "rating": 4.5,
+  "reviewCount": 50,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-20:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sandwiches",
+      "nameFi": "Sandwichit",
+      "nameEn": "Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sub_tuna",
+          "nameFi": "Tuna Melt",
+          "nameEn": "Tuna Melt",
+          "descriptionFi": "Klassinen tonnikalapastatäytteinen sandwich sulatetulla juustolla.",
+          "descriptionEn": "Classic tuna salad sandwich with melted cheese.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "subway tuna melt sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sub_chicken",
+          "nameFi": "Chicken Teriyaki",
+          "nameEn": "Chicken Teriyaki",
+          "descriptionFi": "Makea teriyakikana ja tuoreet kasvikset.",
+          "descriptionEn": "Sweet chicken teriyaki with fresh vegetables.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "subway chicken teriyaki sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sub_meatball",
+          "nameFi": "Meatball Marinara",
+          "nameEn": "Meatball Marinara",
+          "descriptionFi": "Lihapullia ja täyteläistä marinarakastetta.",
+          "descriptionEn": "Meatballs with rich marinara sauce.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "subway meatball marinara sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_cookies",
+          "nameFi": "Suklaakeksi",
+          "nameEn": "Chocolate Chip Cookie",
+          "descriptionFi": "Pehmeä ja mehevä suklaakeksi.",
+          "descriptionEn": "Soft and chewy chocolate chip cookie.",
+          "priceCents": 290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "subway chocolate chip cookie",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "side_chips",
+          "nameFi": "Sipsit",
+          "nameEn": "Chips",
+          "descriptionFi": "Rapeat perunasipsit.",
+          "descriptionEn": "Crunchy potato chips.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "potato chips bag",
+          "imageUrl": "https://images.unsplash.com/photo-1613919113640-25732ec5e61f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cG90YXRvJTIwY2hpcHMlMjBiYWd8ZW58MHwwfHx8MTc5NjE0MTg0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "drink_coke",
+          "nameFi": "Coca-Cola",
+          "nameEn": "Coca-Cola",
+          "descriptionFi": "Kylmä Coca-Cola.",
+          "descriptionEn": "Chilled Coca-Cola.",
+          "priceCents": 280,
+          "vatRate": 13.5,
+          "imageSearchQuery": "coca cola glass bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:19:48.425861+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "osm-1375925295",
+  "slug": "bistro-gimis",
+  "osmId": "node/1375925295",
+  "name": "Bistro Gimis",
+  "venueType": "restaurant",
+  "descriptionFi": "Bistro Gimis tarjoaa aitoja italialaisia makuja Ruoholahden sydämessä.",
+  "descriptionEn": "Bistro Gimis offers authentic Italian flavors in the heart of Ruoholahti.",
+  "cuisines": [
+    "italian"
+  ],
+  "address": "Ruoholahdenranta 3",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1621151,
+    "lng": 24.9242485
+  },
+  "website": "https://www.s-kanava.fi/toimipaikka/bistro-gimis/3350815",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy italian bistro restaurant interior",
+  "rating": 4.4,
+  "reviewCount": 502,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 06:30-10:00, Sa,Su 07:30-11:30, Sa 17:00-23:00, Mo-Fr 18:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen tomaattikastike, mozzarella, tuore basilika ja oliiviöljy.",
+          "descriptionEn": "Classic tomato sauce, mozzarella, fresh basil, and olive oil.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic margherita pizza basil",
+          "imageUrl": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMG1hcmdoZXJpdGElMjBwaXp6YSUyMGJhc2lsfGVufDB8MHx8fDE3OTYwOTc3NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Diavola",
+          "nameEn": "Diavola",
+          "descriptionFi": "Tulinen pizza, jossa on tomaattia, mozzarellaa, salamia ja chiliä.",
+          "descriptionEn": "Spicy pizza with tomato, mozzarella, salami, and chili.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy diavola pizza salami chili",
+          "imageUrl": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3BpY3klMjBkaWF2b2xhJTIwcGl6emElMjBzYWxhbWklMjBjaGlsaXxlbnwwfDB8fHwxNzk2MTM3MzY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Prosciutto e Funghi",
+          "nameEn": "Prosciutto e Funghi",
+          "descriptionFi": "Mozzarellaa, parmakinkinkua ja tuoreita herkkusieniä.",
+          "descriptionEn": "Mozzarella, prosciutto, and fresh mushrooms.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "prosciutto and mushroom pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1717883235373-ef10b2a745a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cHJvc2NpdXR0byUyMGFuZCUyMG11c2hyb29tJTIwcGl6emF8ZW58MHwwfHx8MTc5NjEzMjQwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Pastat",
+      "nameEn": "Pastas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Carbonara",
+          "nameEn": "Carbonara",
+          "descriptionFi": "Aito italialainen carbonara: kananmunaa, pekonia, parmesaania ja mustapippuria.",
+          "descriptionEn": "Authentic Italian carbonara: egg, guanciale, parmesan, and black pepper.",
+          "priceCents": 1790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "authentic spaghetti carbonara",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Pesto Pasta",
+          "nameEn": "Pesto Pasta",
+          "descriptionFi": "Pentane-pastaa tuoreella basilika-pestolla ja pinjansiemenillä.",
+          "descriptionEn": "Pasta with fresh basil pesto and pine nuts.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pasta with green basil pesto",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisät",
+      "nameEn": "Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Lisää juustoa",
+          "nameEn": "Extra cheese",
+          "descriptionFi": "Lisää reilusti parmesaania tai mozzarellaa annoksesi päälle.",
+          "descriptionEn": "Add extra parmesan or mozzarella to your dish.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "grated parmesan cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1584450086321-06632ca7faa7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JhdGVkJTIwcGFybWVzYW4lMjBjaGVlc2V8ZW58MHwwfHx8MTc5NjEzNzMzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:10:57.254983+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

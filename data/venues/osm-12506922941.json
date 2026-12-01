@@ -1,0 +1,226 @@
+{
+  "id": "osm-12506922941",
+  "slug": "damaskino",
+  "osmId": "node/12506922941",
+  "name": "Damaskino",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja damaskolaisia makuja sydämessä Helsinkiä. Tuoreita raaka-aineita ja perinteisiä reseptejä.",
+  "descriptionEn": "Authentic Damascene flavors in the heart of Helsinki. Fresh ingredients and traditional recipes.",
+  "cuisines": [
+    "Middle Eastern",
+    "Syrian"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2130715,
+    "lng": 25.0805194
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "middle eastern food platter damascus",
+  "rating": 4.8,
+  "reviewCount": 333,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Su 10:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "meze",
+      "nameFi": "Meze - Alkupalat",
+      "nameEn": "Meze - Appetizers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "hummus_classic",
+          "nameFi": "Hummus",
+          "nameEn": "Hummus",
+          "descriptionFi": "Samettista kikhernetahnaa, tahinia, sitruunaa ja oliiviöljyä.",
+          "descriptionEn": "Creamy chickpea puree with tahini, lemon, and olive oil.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic hummus with olive oil",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "falafel_plate",
+          "nameFi": "Falafel-lautanen",
+          "nameEn": "Falafel Plate",
+          "descriptionFi": "Rapeita falafel-palloja, tuoretta salaattia ja tahinikastiketta.",
+          "descriptionEn": "Crispy falafel balls, fresh salad, and tahini sauce.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "falafel plate with salad and tahini",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "lamb_shawarma",
+          "nameFi": "Lampaansisäfile Shawarma",
+          "nameEn": "Lamb Shawarma",
+          "descriptionFi": "Maustettua lampaanlihaa, pitaleipää, vastatehtyä hummusia ja tuoreita kasviksia.",
+          "descriptionEn": "Spiced lamb, pita bread, freshly made hummus, and fresh vegetables.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "lamb shawarma pita wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_tawook",
+          "nameFi": "Chicken Tawook",
+          "nameEn": "Chicken Tawook",
+          "descriptionFi": "Marinoitua kanaa grillissä, tarjoillaan riisin ja valkosipulikastikkeen kanssa.",
+          "descriptionEn": "Marinated grilled chicken served with rice and garlic sauce.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken tawook skewers with rice",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "baklava_assortment",
+          "nameFi": "Baklava-valikoima",
+          "nameEn": "Baklava Assortment",
+          "descriptionFi": "Makeita lehtitaikinakerroksia pähkinöillä ja siirapilla.",
+          "descriptionEn": "Sweet pastry layers with nuts and syrup.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "assorted baklava sweets",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "options_shawarma",
+      "nameFi": "Valitse täytteet",
+      "nameEn": "Choose toppings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_tahini",
+          "nameFi": "Lisää tahinia",
+          "nameEn": "Extra tahini",
+          "descriptionFi": "Lisää samettista tahinikastiketta.",
+          "descriptionEn": "Add extra creamy tahini sauce.",
+          "priceCents": 120,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tahini sauce bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "no_onions",
+          "nameFi": "Ei sipulia",
+          "nameEn": "No onions",
+          "descriptionFi": "Poista sipuli annoksesta.",
+          "descriptionEn": "Remove onions from the dish.",
+          "priceCents": 100,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh onions",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:30:23.711076+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,203 @@
+{
+  "id": "osm-3456460000",
+  "slug": "chill-out-cafe",
+  "osmId": "node/3456460000",
+  "name": "Chill out Cafe",
+  "venueType": "restaurant",
+  "descriptionFi": "Chill out Cafe tarjoaa tuoreita ja maukkaita lounasvaihtoehtoja, kuten meheviä burgereita, raikkaita salaatteja ja täyteläisiä voileipiä.",
+  "descriptionEn": "Chill out Cafe offers fresh and tasty lunch options, including juicy burgers, fresh salads, and hearty sandwiches.",
+  "cuisines": [
+    "sandwich",
+    "salad",
+    "burger"
+  ],
+  "address": "Varikkotie 4",
+  "postalCode": "00900",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2095381,
+    "lng": 25.0679582
+  },
+  "website": "https://www.smash.fi/pelipaikat/smash-center/chill-out-cafe/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior with plants and wooden tables",
+  "rating": 4.8,
+  "reviewCount": 96,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 09:00-18:00, Fr 09:00-20:00, Sa 10:00-18:00, Su off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_cheeseburger",
+          "nameFi": "Klassinen juustoburgeri",
+          "nameEn": "Classic Cheeseburger",
+          "descriptionFi": "Mehevä naudanlihapihvi, sulatettu cheddar, suolakurkku ja erikoiskastike.",
+          "descriptionEn": "Juicy beef patty, melted cheddar, pickles, and special sauce.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic cheeseburger with cheddar and pickles",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bbq_chicken_burger",
+          "nameFi": "BBQ-kanaburgeri",
+          "nameEn": "BBQ Chicken Burger",
+          "descriptionFi": "Paistettu broilerin filee, BBQ-kastike, sipuli ja rapea salaatti.",
+          "descriptionEn": "Grilled chicken fillet, BBQ sauce, onion, and crispy lettuce.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bbq chicken burger with lettuce and onion",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "caesar_salad",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta. (Lisää kanaa +4,90 €)",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing. (Add chicken +4.90 €)",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic caesar salad with parmesan and croutons",
+          "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNhZXNhciUyMHNhbGFkJTIwd2l0aCUyMHBhcm1lc2FuJTIwYW5kJTIwY3JvdXRvbnN8ZW58MHwwfHx8MTc5NjE1Mzg3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "greek_salad",
+          "nameFi": "Kreikkalainen salaatti",
+          "nameEn": "Greek Salad",
+          "descriptionFi": "Fetaa, oliiveja, kurkkua, tomaattia ja punasipulia.",
+          "descriptionEn": "Feta cheese, olives, cucumber, tomato, and red onion.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek salad with feta and olives",
+          "imageUrl": "https://images.unsplash.com/photo-1682617666455-3a80f4e58840?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JlZWslMjBzYWxhZCUyMHdpdGglMjBmZXRhJTIwYW5kJTIwb2xpdmVzfGVufDB8MHx8fDE3OTYxNTUyNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sandwiches",
+      "nameFi": "Leivät",
+      "nameEn": "Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "club_sandwich",
+          "nameFi": "Club Sandwich",
+          "nameEn": "Club Sandwich",
+          "descriptionFi": "Kolmikerroksinen paahtoleipä kanalla, pekonilla, salaatilla ja tomaatilla.",
+          "descriptionEn": "Triple-decker toasted bread with chicken, bacon, lettuce, and tomato.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "club sandwich with bacon and chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, kypsää avokadoa ja chilihiutaleita.",
+          "descriptionEn": "Toasted sourdough bread, ripe avocado, and chili flakes.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast with chili flakes on sourdough",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:03:58.982818+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

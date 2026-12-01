@@ -1,0 +1,201 @@
+{
+  "id": "osm-3646405537",
+  "slug": "parmesan-arabia",
+  "osmId": "node/3646405537",
+  "name": "Parmesan Arabia",
+  "venueType": "restaurant",
+  "descriptionFi": "Aito italialainen pizza-ravintola Arabiankadulla. Käytämme vain parhaita raaka-aineita.",
+  "descriptionEn": "Authentic Italian pizza restaurant on Arabiankatu. We use only the finest ingredients.",
+  "cuisines": [
+    "pizza"
+  ],
+  "address": "Arabiankatu 6c",
+  "postalCode": "00560",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2078221,
+    "lng": 24.9777482
+  },
+  "website": "http://www.parmesanarabia.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1767713362918-d6db856570ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aXRhbGlhbiUyMHBpenphJTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDB8MHx8fDE3OTYwODMzMDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "italian pizza restaurant interior",
+  "rating": 4.9,
+  "reviewCount": 440,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-22:00; Sa,Su 11:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_1",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen pizza tomaattikastikkeella, mozzarellalla ja tuoreella basilialla.",
+          "descriptionEn": "Classic pizza with tomato sauce, mozzarella, and fresh basil.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic margherita pizza basil",
+          "imageUrl": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMG1hcmdoZXJpdGElMjBwaXp6YSUyMGJhc2lsfGVufDB8MHx8fDE3OTYwOTc3NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_2",
+          "nameFi": "Diavola",
+          "nameEn": "Diavola",
+          "descriptionFi": "Tulinen pizza salamilla, chiliöljyllä ja oliivilla.",
+          "descriptionEn": "Spicy pizza with salami, chili oil, and olives.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "diavola spicy salami pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_3",
+          "nameFi": "Prosciutto e Funghi",
+          "nameEn": "Prosciutto e Funghi",
+          "descriptionFi": "Parmankinkkua, herkkusieniä ja mozzarellaa.",
+          "descriptionEn": "Parma ham, mushrooms, and mozzarella.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "prosciutto and mushroom pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1717883235373-ef10b2a745a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cHJvc2NpdXR0byUyMGFuZCUyMG11c2hyb29tJTIwcGl6emF8ZW58MHwwfHx8MTc5NjEzMjQwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_4",
+          "nameFi": "Caprese-salaatti",
+          "nameEn": "Caprese Salad",
+          "descriptionFi": "Mozzarellaa, tomaattia, basilikaa ja balsamicoa.",
+          "descriptionEn": "Mozzarella, tomato, basil, and balsamic glaze.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "caprese salad mozzarella tomato basil",
+          "imageUrl": "https://images.unsplash.com/photo-1595587870672-c79b47875c6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcmVzZSUyMHNhbGFkJTIwbW96emFyZWxsYSUyMHRvbWF0byUyMGJhc2lsfGVufDB8MHx8fDE3OTYxMzI0MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_5",
+          "nameFi": "Parmesan-salaatti",
+          "nameEn": "Parmesan Salad",
+          "descriptionFi": "Rucolaa, parmesaanilastuja ja pähkinöitä.",
+          "descriptionEn": "Arugula, parmesan shavings, and nuts.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "arugula parmesan salad",
+          "imageUrl": "https://images.unsplash.com/photo-1511994714008-b6d68a8b32a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXJ1Z3VsYSUyMHBhcm1lc2FuJTIwc2FsYWR8ZW58MHwwfHx8MTc5NjEwMTU3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruokaa",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_6",
+          "nameFi": "Tiramisu",
+          "nameEn": "Tiramisu",
+          "descriptionFi": "Aito italialainen kahvi-mascarpone-jälkiruoka.",
+          "descriptionEn": "Authentic Italian coffee and mascarpone dessert.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic italian tiramisu",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:46:03.992970+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

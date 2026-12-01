@@ -1,0 +1,249 @@
+{
+  "id": "osm-6103686596",
+  "slug": "change-lingerie",
+  "osmId": "node/6103686596",
+  "name": "Change Lingerie",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs ja laadukas alusvaateliike Helsingin Itisissä.",
+  "descriptionEn": "A stylish and high-quality lingerie boutique located in Itis, Helsinki.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Itäkatu 1-5",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2115463,
+    "lng": 25.0825692
+  },
+  "website": "https://www.change.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "luxury lingerie boutique interior",
+  "rating": 4.2,
+  "reviewCount": 471,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "lingerie_sets",
+      "nameFi": "Alusasustimet",
+      "nameEn": "Lingerie Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "lace_bra_set",
+          "nameFi": "Pitsinen biksu-setti",
+          "nameEn": "Lace Bralette Set",
+          "descriptionFi": "Hienostunut pitsinen toppi ja alushousut.",
+          "descriptionEn": "Sophisticated lace bralette and panty set.",
+          "priceCents": 5990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "elegant lace lingerie set",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "silk_nightwear",
+          "nameFi": "Silkkinen yöpaita",
+          "nameEn": "Silk Nightgown",
+          "descriptionFi": "Ylellinen ja pehmeä silkkisen tuntuinen yöpaita.",
+          "descriptionEn": "Luxurious and soft silk-feel nightgown.",
+          "priceCents": 8900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "silk nightgown luxury",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "satin_robe",
+          "nameFi": "Satiininen aamutakki",
+          "nameEn": "Satin Robe",
+          "descriptionFi": "Tyylikäs satiininen aamutakki kotihetkiin.",
+          "descriptionEn": "Stylish satin robe for relaxing at home.",
+          "priceCents": 4500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "luxury satin robe",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lingerie_bag",
+          "nameFi": "Satiininen säilytyspussi",
+          "nameEn": "Satin Storage Pouch",
+          "descriptionFi": "Suojeleva pussi herkille alusvaatteille.",
+          "descriptionEn": "Protective pouch for delicate lingerie.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "satin drawstring pouch",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "gift_items",
+      "nameFi": "Lahjat",
+      "nameEn": "Gifts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "scented_candle",
+          "nameFi": "Tuoksukynttilä",
+          "nameEn": "Scented Candle",
+          "descriptionFi": "Luksustuoksuinen kynttilä tunnelmointiin.",
+          "descriptionEn": "Luxury scented candle for ambiance.",
+          "priceCents": 2450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "luxury scented candle",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "scent_selection",
+              "nameFi": "Valitse tuoksu",
+              "nameEn": "Select Scent",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "vanilla",
+                  "nameFi": "Vanilla",
+                  "nameEn": "Vanilla",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "rose",
+                  "nameFi": "Ruusu",
+                  "nameEn": "Rose",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gift_card",
+          "nameFi": "Lahjakortti",
+          "nameEn": "Gift Card",
+          "descriptionFi": "Digitaalinen tai fyysinen lahjakortti.",
+          "descriptionEn": "Digital or physical gift card.",
+          "priceCents": 5000,
+          "vatRate": 13.5,
+          "imageSearchQuery": "elegant gift card",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "card_value",
+              "nameFi": "Arvo",
+              "nameEn": "Value",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "25e",
+                  "nameFi": "25 €",
+                  "nameEn": "25 €",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "50e",
+                  "nameFi": "50 €",
+                  "nameEn": "50 €",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:15:30.521547+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,202 @@
+{
+  "id": "osm-962999980",
+  "slug": "cafferino-oba",
+  "osmId": "node/962999980",
+  "name": "Cafferino Oba",
+  "venueType": "cafe",
+  "descriptionFi": "Cafferino Oba tarjoaa herkullisia välimerellisiä aamupalajia ja lounasannoksia Helsingin sydämessä.",
+  "descriptionEn": "Cafferino Oba offers delicious Mediterranean breakfasts and lunch options in the heart of Helsinki.",
+  "cuisines": [
+    "mediterranean",
+    "breakfast"
+  ],
+  "address": "Kalevankatu 47",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1643869,
+    "lng": 24.9292429
+  },
+  "website": "https://cafferinooba.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern mediterranean cafe interior",
+  "rating": 4.9,
+  "reviewCount": 228,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 09:00-18:00; Tu-Fr 09:00-20:00; Sa-Su 10:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_mediterranean",
+      "nameFi": "Aamupala & Brunch",
+      "nameEn": "Breakfast & Brunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "shakshuka_classic",
+          "nameFi": "Shakshuka",
+          "nameEn": "Shakshuka",
+          "descriptionFi": "Perinteinen välimerellinen kananmunaruoka tomaatti-papukastikkeessa, tarjoillaan leivän kanssa.",
+          "descriptionEn": "Traditional Mediterranean egg dish in a tomato and pepper sauce, served with bread.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "shakshuka eggs in tomato sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1793691240569-530fdba5e74a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2hha3NodWthJTIwZWdncyUyMGluJTIwdG9tYXRvJTIwc2F1Y2V8ZW58MHwwfHx8MTc5NjA5NzY1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mediterranean_yogurt_bowl",
+          "nameFi": "Välimeren jogurttikulho",
+          "nameEn": "Mediterranean Yogurt Bowl",
+          "descriptionFi": "Kreikkalaista jogurttia, hunajaa, tuoreita marjoja ja pähkinöitä.",
+          "descriptionEn": "Greek yogurt with honey, fresh berries, and nuts.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek yogurt bowl with berries and honey",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_mains",
+      "nameFi": "Lounas & Annokset",
+      "nameEn": "Lunch & Mains",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "halloumi_salad",
+          "nameFi": "Paistettu Halloumi-salaatti",
+          "nameEn": "Grilled Halloumi Salad",
+          "descriptionFi": "Paistettua halloumi-juustoa, kvinoaa, kurkkua, tomaattia ja minttua.",
+          "descriptionEn": "Grilled halloumi cheese, quinoa, cucumber, tomato, and mint.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "grilled halloumi salad with quinoa",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mediterranean_sandwich",
+          "nameFi": "Feta & Oliivileipä",
+          "nameEn": "Feta & Olive Sandwich",
+          "descriptionFi": "Tuoretta fetaa, oliiveja, rucolaa ja aurinkokuivattua tomaattia artesaanileivässä.",
+          "descriptionEn": "Fresh feta, olives, arugula, and sun-dried tomatoes in artisan bread.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "feta and olive sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lamb_pita_wrap",
+          "nameFi": "Lammaspita",
+          "nameEn": "Lamb Pita Wrap",
+          "descriptionFi": "Maustettua lammasta, tzatzikia ja tuoretta salaattia pitassa.",
+          "descriptionEn": "Spiced lamb, tzatziki, and fresh salad in a pita.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "lamb pita wrap with tzatziki",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks_and_sides",
+      "nameFi": "Juomat & Lisät",
+      "nameEn": "Drinks & Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "fresh_orange_juice",
+          "nameFi": "Tuoremehu",
+          "nameEn": "Fresh Juice",
+          "descriptionFi": "Puristettu appelsiininmehu.",
+          "descriptionEn": "Freshly squeezed orange juice.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh orange juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1613478223719-2ab802602423?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBvcmFuZ2UlMjBqdWljZSUyMGdsYXNzfGVufDB8MHx8fDE3OTYwOTc2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:05:17.912328+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

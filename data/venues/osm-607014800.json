@@ -1,0 +1,225 @@
+{
+  "id": "osm-607014800",
+  "slug": "ego-ravintola",
+  "osmId": "node/607014800",
+  "name": "Ego Ravintola",
+  "venueType": "restaurant",
+  "descriptionFi": "Ego Ravintola tarjoaa modernia pohjoismaista keittiötä parhaista raaka-aineista valmistettuna.",
+  "descriptionEn": "Ego Restaurant offers modern Nordic cuisine prepared with the finest ingredients.",
+  "cuisines": [
+    "nordic"
+  ],
+  "address": "Korkeavuorenkatu 27",
+  "postalCode": "00130",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1639482,
+    "lng": 24.9462882
+  },
+  "website": "https://ego-ravintola.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern nordic restaurant interior fine dining",
+  "rating": 4.7,
+  "reviewCount": 307,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 11:30-14:00,17:00-24:00; Sa 14:00-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starter_nordic",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Graavilohi ja tillikastike",
+          "nameEn": "Gravlax with dill sauce",
+          "descriptionFi": "Hienostunutta graavilohta, tillikastiketta ja paahdettua uunipetteriä.",
+          "descriptionEn": "Premium gravlax with dill sauce and toasted rye bread.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nordic salmon gravlax dill sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Paahdettu parsa ja uunijuusto",
+          "nameEn": "Roasted asparagus and baked cheese",
+          "descriptionFi": "Paahdettua parsaa, uunissa kuumennettua vuohenjuustoa ja yrttiriisiä.",
+          "descriptionEn": "Roasted asparagus, warm goat cheese, and herb rice.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "roasted asparagus goat cheese nordic",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_course_nordic",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Paahtopaistipiirakka",
+          "nameEn": "Beef tenderloin with seasonal vegetables",
+          "descriptionFi": "Mureaa paahtopaistia, paahdettuja juureksia ja punaviinikastiketta.",
+          "descriptionEn": "Tender beef tenderloin, roasted root vegetables, and red wine reduction.",
+          "priceCents": 3250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef tenderloin roasted root vegetables nordic",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Paistettu siika",
+          "nameEn": "Pan-seared pike-perch",
+          "descriptionFi": "Paistettua siikaa, voikastiketta, kevätsipulia ja perunamuusia.",
+          "descriptionEn": "Pan-seared pike-perch with butter sauce, spring onions, and mashed potatoes.",
+          "priceCents": 2890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared pike perch butter sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dessert_nordic",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Marjapiirakka",
+          "nameEn": "Wild berry tart",
+          "descriptionFi": "Paistettu marjapiirakka ja vaniljajäätelö.",
+          "descriptionEn": "Warm berry tart served with vanilla ice cream.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nordic berry tart vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Suklaamousse",
+          "nameEn": "Dark chocolate mousse",
+          "descriptionFi": "Tummaa suklaamoussea ja suolaisia merisuolakaramelleja.",
+          "descriptionEn": "Dark chocolate mousse with sea salt caramel.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dark chocolate mousse sea salt caramel",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size_001",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_standard",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Suuri annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:59:16.722470+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

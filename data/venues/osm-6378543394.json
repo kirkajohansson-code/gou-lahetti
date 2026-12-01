@@ -1,0 +1,216 @@
+{
+  "id": "osm-6378543394",
+  "slug": "king-kebab-kallio",
+  "osmId": "node/6378543394",
+  "name": "King Kebab Kallio",
+  "venueType": "restaurant",
+  "descriptionFi": "King Kebab Kallio tarjoaa herkullisia pizzoja ja klassisia annoksia Kallion sydämessä.",
+  "descriptionEn": "King Kebab Kallio offers delicious pizzas and classic dishes in the heart of Kallio.",
+  "cuisines": [
+    "pizza"
+  ],
+  "address": "Vaasankatu 19",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.18848,
+    "lng": 24.9560832
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kebab restaurant storefront",
+  "rating": 4.6,
+  "reviewCount": 443,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:30-22:30, Fr,Sa 11:00-05:00, Su 11:00-22:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pizza_margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen tomaattipohjainen pizza mozzarella-juustolla ja basilikalta.",
+          "descriptionEn": "Classic tomato base pizza with mozzarella cheese and basil.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "margherita pizza with basil",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWFyZ2hlcml0YSUyMHBpenphJTIwd2l0aCUyMGJhc2lsfGVufDB8MHx8fDE3OTYwOTQwMzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_pepperoni",
+          "nameFi": "Pepperoni",
+          "nameEn": "Pepperoni",
+          "descriptionFi": "Runsas pepperoni-makkara, mozzarella ja tomaattikastike.",
+          "descriptionEn": "Generous pepperoni, mozzarella, and tomato sauce.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emF8ZW58MHwwfHx8MTc5NjA4MzMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_kebab",
+          "nameFi": "Kebab Pizza",
+          "nameEn": "Kebab Pizza",
+          "descriptionFi": "Erikoisuutemme: kinkkua, kebablihaa, maissia ja salaattia.",
+          "descriptionEn": "Our specialty: ham, kebab meat, corn, and salad.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kebab pizza with salad and corn",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kebab_plate",
+          "nameFi": "Kebab-lautanen",
+          "nameEn": "Kebab Plate",
+          "descriptionFi": "Kebablihaa, ranskalaisia perunoita, salaattia ja valkosipulimajoneesia.",
+          "descriptionEn": "Kebab meat, french fries, salad, and garlic mayonnaise.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kebab platter with fries and salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_shawarma",
+          "nameFi": "Kana-Shawarma",
+          "nameEn": "Chicken Shawarma",
+          "descriptionFi": "Maustettua kanaa, tuoretta salaattia ja kastikkeita.",
+          "descriptionEn": "Spiced chicken, fresh salad, and sauces.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken shawarma wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "falafel_plate",
+          "nameFi": "Falafel-lautanen",
+          "nameEn": "Falafel Plate",
+          "descriptionFi": "Kasvisvaihtoehto: rapeaa falafelia, hummusta ja salaattia.",
+          "descriptionEn": "Vegetarian option: crispy falafel, hummus, and salad.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "falafel plate with hummus",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "fries_large",
+          "nameFi": "Ranskalaiset (Iso)",
+          "nameEn": "French Fries (Large)",
+          "descriptionFi": "Rapeat ranskalaiset perunat.",
+          "descriptionEn": "Crispy french fries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "large portion of french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:05:51.899834+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

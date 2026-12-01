@@ -1,0 +1,225 @@
+{
+  "id": "osm-3870612063",
+  "slug": "cafe-cardemumma",
+  "osmId": "node/3870612063",
+  "name": "Cafe Cardemumma",
+  "venueType": "cafe",
+  "descriptionFi": "Cafe Cardemumma tarjoaa herkullisia leivonnaisia, laadukkaita kahveja ja täyteläisiä lounasannoksia Helsingin sydämessä.",
+  "descriptionEn": "Cafe Cardemumma offers delicious pastries, high-quality coffees, and hearty lunch options in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Kaarlenkatu 15",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1864851,
+    "lng": 24.9517697
+  },
+  "website": "https://www.cafecardemumma.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior with wooden tables and coffee cups",
+  "rating": 4.6,
+  "reviewCount": 496,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:30-16:00; Sa 11:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pastries_and_breakfast",
+      "nameFi": "Leivonnaiset ja aamupala",
+      "nameEn": "Pastries & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cardamom_bun",
+          "nameFi": "Kardemummapulla",
+          "nameEn": "Cardamom Bun",
+          "descriptionFi": "Perinteinen, pehmeä ja mausteinen suomalainen pulla.",
+          "descriptionEn": "Traditional, soft and spiced Finnish bun.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "swedish cardamom bun",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa, chilihiutaleita ja siemeniä.",
+          "descriptionEn": "Toasted sourdough bread, avocado, chili flakes, and seeds.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast with chili flakes",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "add_egg",
+              "nameFi": "Lisää proteiinia",
+              "nameEn": "Add protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "poached_egg",
+                  "nameFi": "Keitetty kananmuna",
+                  "nameEn": "Poached egg",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                },
+                {
+                  "id": "smoked_salmon",
+                  "nameFi": "Kylmäsavulohi",
+                  "nameEn": "Smoked salmon",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "seasonal_soup",
+          "nameFi": "Päivän keitto",
+          "nameEn": "Soup of the Day",
+          "descriptionFi": "Tuoreista sesongin raaka-aineista valmistettu keitto. Sisältää leivän.",
+          "descriptionEn": "Soup made from fresh seasonal ingredients. Served with bread.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy vegetable soup in a bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "club_sandwich",
+          "nameFi": "Club Sandwich",
+          "nameEn": "Club Sandwich",
+          "descriptionFi": "Kolmikerroksinen täyteläinen voileipä kanaa, pekonia ja salaattia.",
+          "descriptionEn": "Triple-decker sandwich with chicken, bacon, and lettuce.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic club sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1553909489-cd47e0907980?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNsdWIlMjBzYW5kd2ljaHxlbnwwfDB8fHwxNzk2MTIzMTk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "oat_latte",
+          "nameFi": "Kauramaito Latte",
+          "nameEn": "Oat Milk Latte",
+          "descriptionFi": "Samettinen latte valmistettuna laadukkaasta kauramaidosta.",
+          "descriptionEn": "Velvety latte made with high-quality oat milk.",
+          "priceCents": 540,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oat milk latte art",
+          "imageUrl": "https://images.unsplash.com/photo-1534234757579-8ad69d218ad4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGxhdHRlJTIwYXJ0fGVufDB8MHx8fDE3OTYwOTc2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "filter_coffee",
+          "nameFi": "Suodatinkahvi",
+          "nameEn": "Filter Coffee",
+          "descriptionFi": "Tuoretta ja aromikasta suodatinkahvia.",
+          "descriptionEn": "Fresh and aromatic filter coffee.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "freshly brewed filter coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1521677633993-721dd3f95c10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2hseSUyMGJyZXdlZCUyMGZpbHRlciUyMGNvZmZlZXxlbnwwfDB8fHwxNzk2MTUzOTA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:57:46.459766+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

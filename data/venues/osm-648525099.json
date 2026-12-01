@@ -1,0 +1,264 @@
+{
+  "id": "osm-648525099",
+  "slug": "la-lasagna",
+  "osmId": "node/648525099",
+  "name": "La Lasagna",
+  "venueType": "restaurant",
+  "descriptionFi": "Aito italialainen keittiö Helsingin sydämessä. Tuoreita raaka-aineita ja perinteisiä reseptejä.",
+  "descriptionEn": "Authentic Italian kitchen in the heart of Helsinki. Fresh ingredients and traditional recipes.",
+  "cuisines": [
+    "italian"
+  ],
+  "address": "Iso Roobertinkatu 11",
+  "postalCode": "00120",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1635579,
+    "lng": 24.9420659
+  },
+  "website": "https://www.lalasagnahelsinki.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1618232648030-3ada84c0f025?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aXRhbGlhbiUyMGxhc2FnbmElMjByZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc5NjEzNzMzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "italian lasagna restaurant interior",
+  "rating": 4.9,
+  "reviewCount": 287,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:30-23:00; Fr 10:30-02:00; Sa 13:00-02:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pasta_lasagna",
+      "nameFi": "Lasagnat & Pastat",
+      "nameEn": "Lasagnas & Pastas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_lasagna",
+          "nameFi": "Klassinen Lasagna Bolognese",
+          "nameEn": "Classic Lasagna Bolognese",
+          "descriptionFi": "Hitaasti haudutettua jauhelihakastiketta, kermaista bechamelia ja parmesaania.",
+          "descriptionEn": "Slow-cooked meat sauce, creamy béchamel, and parmesan cheese.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic beef lasagna bolognese",
+          "imageUrl": "https://images.unsplash.com/photo-1709429790175-b02bb1b19207?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGJlZWYlMjBsYXNhZ25hJTIwYm9sb2duZXNlfGVufDB8MHx8fDE3OTYxMzczMzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "veggie_lasagna",
+          "nameFi": "Kasvislasagna",
+          "nameEn": "Vegetable Lasagna",
+          "descriptionFi": "Paahdettuja kesäjuomia, ricottaa ja tuoretta basilikaa.",
+          "descriptionEn": "Roasted seasonal vegetables, ricotta, and fresh basil.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable lasagna ricotta",
+          "imageUrl": "https://images.unsplash.com/photo-1666599207792-d25938831199?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwbGFzYWduYSUyMHJpY290dGF8ZW58MHwwfHx8MTc5NjEzNzMzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "margherita_pizza",
+          "nameFi": "Pizza Margherita",
+          "nameEn": "Pizza Margherita",
+          "descriptionFi": "Tomaattikastike, mozzarella, tuore basilika ja oliiviöljy.",
+          "descriptionEn": "Tomato sauce, mozzarella, fresh basil, and olive oil.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic margherita pizza basil",
+          "imageUrl": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMG1hcmdoZXJpdGElMjBwaXp6YSUyMGJhc2lsfGVufDB8MHx8fDE3OTYwOTc3NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "diavola_pizza",
+          "nameFi": "Pizza Diavola",
+          "nameEn": "Pizza Diavola",
+          "descriptionFi": "Pepperonia, chiliä, mozzarellaa ja oliiveja.",
+          "descriptionEn": "Pepperoni, chili, mozzarella, and olives.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy pepperoni pizza diavola",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "caprese_salad",
+          "nameFi": "Caprese-salaatti",
+          "nameEn": "Caprese Salad",
+          "descriptionFi": "Burrata-juustoa, tomaattia, pestoa ja rucolaa.",
+          "descriptionEn": "Burrata cheese, tomato, pesto, and arugula.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "burrata caprese salad pesto",
+          "imageUrl": "https://images.unsplash.com/photo-1661759054583-6bed1278d248?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YnVycmF0YSUyMGNhcHJlc2UlMjBzYWxhZCUyMHBlc3RvfGVufDB8MHx8fDE3OTYxMzczMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "caesar_salad",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic caesar salad parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNhZXNhciUyMHNhbGFkJTIwcGFybWVzYW58ZW58MHwwfHx8MTc5NjEzNzMzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "extra_toppings",
+      "nameFi": "Lisätäytteet",
+      "nameEn": "Extra Toppings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_cheese",
+          "nameFi": "Lisää juustoa",
+          "nameEn": "Extra Cheese",
+          "descriptionFi": "Lisää parmesaania tai mozzarellaa.",
+          "descriptionEn": "Add extra parmesan or mozzarella.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "grated parmesan cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1584450086321-06632ca7faa7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JhdGVkJTIwcGFybWVzYW4lMjBjaGVlc2V8ZW58MHwwfHx8MTc5NjEzNzMzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "size_selection",
+      "nameFi": "Annoskoko",
+      "nameEn": "Portion Size",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "regular_size",
+          "nameFi": "Normaali",
+          "nameEn": "Regular",
+          "descriptionFi": "Standard annoskoko.",
+          "descriptionEn": "Standard portion size.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "italian food plate",
+          "imageUrl": "https://images.unsplash.com/photo-1516685018646-549198525c1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aXRhbGlhbiUyMGZvb2QlMjBwbGF0ZXxlbnwwfDB8fHwxNzk2MTM3MzM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "large_size",
+          "nameFi": "Isompi annos",
+          "nameEn": "Large Portion",
+          "descriptionFi": "Nälkäisille! +50% enemmän.",
+          "descriptionEn": "For the hungry! +50% more.",
+          "priceCents": 1990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "large italian food plate",
+          "imageUrl": "https://images.unsplash.com/photo-1708593679370-0523990e8922?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGFyZ2UlMjBpdGFsaWFuJTIwZm9vZCUyMHBsYXRlfGVufDB8MHx8fDE3OTYxMzczNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:02:20.188535+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/en/discovery",
+  "hasOwnOrdering": false
+}

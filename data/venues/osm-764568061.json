@@ -1,0 +1,250 @@
+{
+  "id": "osm-764568061",
+  "slug": "unicafe-chemicum",
+  "osmId": "node/764568061",
+  "name": "UniCafe Chemicum",
+  "venueType": "restaurant",
+  "descriptionFi": "UniCafe Chemicum tarjoaa täyteläisiä ja ravitsevia lounasannoksia opiskelijoille ja henkilökunnalle.",
+  "descriptionEn": "UniCafe Chemicum offers hearty and nutritious lunch options for students and staff.",
+  "cuisines": [
+    "Lounas",
+    "Lunch"
+  ],
+  "address": "A.I. Virtasen aukio 1",
+  "postalCode": "00560",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2055999,
+    "lng": 24.9639498
+  },
+  "website": "https://unicafe.fi/restaurants/chemicum/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "university cafeteria food bright lighting",
+  "rating": 4.5,
+  "reviewCount": 224,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:00-15:30; Fr 10:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "hot_lunch_main",
+      "nameFi": "Lounaan pääruoat",
+      "nameEn": "Main Lunch Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Lohikeitto ja ruisleipä",
+          "nameEn": "Salmon Soup and Rye Bread",
+          "descriptionFi": "Klassista kermasta lohikeittoa ja tuoretta ruisleipää.",
+          "descriptionEn": "Classic creamy salmon soup served with fresh rye bread.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy salmon soup with rye bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Jauhelihakeitto ja peruna",
+          "nameEn": "Minced Meat Soup and Potato",
+          "descriptionFi": "Perinteinen suomalainen jauhelihakeitto.",
+          "descriptionEn": "Traditional Finnish minced meat soup.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish minced meat soup",
+          "imageUrl": "https://images.unsplash.com/photo-1718471342800-a4dbed1b6a57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMG1pbmNlZCUyMG1lYXQlMjBzb3VwfGVufDB8MHx8fDE3OTYwOTQwNjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Kasvispataa ja riisiä",
+          "nameEn": "Vegetable Stew and Rice",
+          "descriptionFi": "Runsas ja ravitseva kasvispata.",
+          "descriptionEn": "Hearty and nutritious vegetable stew.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "hearty vegetable stew with rice",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads_and_sides",
+      "nameFi": "Salaatit ja lisukkeet",
+      "nameEn": "Salads and Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Sesongin salaattiannos",
+          "nameEn": "Seasonal Salad Bowl",
+          "descriptionFi": "Tuoreita sesongin kasviksia ja kastike.",
+          "descriptionEn": "Fresh seasonal vegetables with dressing.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh seasonal salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1547496502-affa22d38842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBzZWFzb25hbCUyMHNhbGFkJTIwYm93bHxlbnwwfDB8fHwxNzk2MDg3MTY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_dressing",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Choose dressing",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_oil_vinegar",
+                  "nameFi": "Öljy & etikka",
+                  "nameEn": "Oil & Vinegar",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_caesar",
+                  "nameFi": "Caesar-kastike",
+                  "nameEn": "Caesar dressing",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Paistettu kana ja riisi",
+          "nameEn": "Roasted Chicken and Rice",
+          "descriptionFi": "Mieto kana ja höyryävä riisi.",
+          "descriptionEn": "Mild chicken and steaming rice.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "roasted chicken breast with rice",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks_and_dessert",
+      "nameFi": "Juomat ja jälkiruoat",
+      "nameEn": "Drinks and Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Päivän jälkiruoka",
+          "nameEn": "Dessert of the Day",
+          "descriptionFi": "Makeutettu sesongin hedelmillä.",
+          "descriptionEn": "Sweetened with seasonal fruits.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "delicious fruit dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_regular",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Iso annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:41:39.483541+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

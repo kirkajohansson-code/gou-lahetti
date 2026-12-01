@@ -1,0 +1,225 @@
+{
+  "id": "osm-1369465698",
+  "slug": "yliopiston-apteekki",
+  "osmId": "node/1369465698",
+  "name": "Yliopiston apteekki",
+  "venueType": "pharmacy",
+  "descriptionFi": "Yliopiston apteekki tarjoaa apteekkituotteiden lisäksi valikoiman päivittäistavaroita, hyvinvointituotteita ja nopeasti nautittavia elintarvikkeita.",
+  "descriptionEn": "Yliopiston apteekki offers a selection of daily essentials, wellness products, and ready-to-eat snacks alongside pharmaceutical services.",
+  "cuisines": [
+    "pharmacy"
+  ],
+  "address": "Mannerheimintie 5",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1695749,
+    "lng": 24.939536
+  },
+  "website": "https://www.yliopistonapteekki.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern pharmacy interior",
+  "rating": 4.7,
+  "reviewCount": 53,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "08:00-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "wellness_essentials",
+      "nameFi": "Hyvinvointi ja vitamiinit",
+      "nameEn": "Wellness & Vitamins",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "vit_c_effervescent",
+          "nameFi": "C-vitamiini poretabletti (10 kpl)",
+          "nameEn": "Vitamin C effervescent tablets (10 pcs)",
+          "descriptionFi": "Vahvista immuunijärjestelmääsi helpolla poretablettimuodolla.",
+          "descriptionEn": "Strengthen your immune system with easy-to-use effervescent tablets.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vitamin c effervescent tablets",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "hand_sanitizer_gel",
+          "nameFi": "Desinfioiva käsidesi 50ml",
+          "nameEn": "Hand sanitizer gel 50ml",
+          "descriptionFi": "Nopea ja tehokas käsidesi taskukokoiseen pulloon.",
+          "descriptionEn": "Quick and effective hand sanitizer in a pocket-sized bottle.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "small hand sanitizer bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1588270498832-55b4b95449a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c21hbGwlMjBoYW5kJTIwc2FuaXRpemVyJTIwYm90dGxlfGVufDB8MHx8fDE3OTYxMDg3NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "quick_snacks",
+      "nameFi": "Pikaiset välipalat",
+      "nameEn": "Quick Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "protein_bar_choc",
+          "nameFi": "Proteiinipatukka suklaa",
+          "nameEn": "Chocolate Protein Bar",
+          "descriptionFi": "Herkullinen ja proteiinipitoinen välipala.",
+          "descriptionEn": "A delicious and high-protein snack.",
+          "priceCents": 290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate protein bar",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "energy_drink_sugarfree",
+          "nameFi": "Energiajuoma sokeriton 250ml",
+          "nameEn": "Sugar-free Energy Drink 250ml",
+          "descriptionFi": "Sokeriton virkistys päivän keskelle.",
+          "descriptionEn": "Sugar-free refreshment for the middle of your day.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sugar free energy drink can",
+          "imageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "first_aid_essentials",
+      "nameFi": "Ensiapu",
+      "nameEn": "First Aid",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "plaster_pack",
+          "nameFi": "Laastipaketti (erikokoisia)",
+          "nameEn": "Plaster Pack (Assorted sizes)",
+          "descriptionFi": "Hyödyllinen ensiapupakkaus pieniin haavoihin.",
+          "descriptionEn": "Useful first aid pack for minor wounds.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "adhesive bandages pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "standard",
+                  "nameFi": "Standard",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "face_mask_box",
+          "nameFi": "Kasvomaskit (20 kpl)",
+          "nameEn": "Face Masks (20 pcs)",
+          "descriptionFi": "Suojaa itseäsi laadukkailla kirurgisilla maskeilla.",
+          "descriptionEn": "Protect yourself with high-quality surgical masks.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "surgical face masks box",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:09:17.198419+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

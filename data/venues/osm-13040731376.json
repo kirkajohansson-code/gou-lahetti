@@ -1,0 +1,232 @@
+{
+  "id": "osm-13040731376",
+  "slug": "lee-tea",
+  "osmId": "node/13040731376",
+  "name": "LEE TEA",
+  "venueType": "cafe",
+  "descriptionFi": "LEE TEA - laadukkaita teetarjoiluja ja raikkaita juomia Helsingin sydämessä.",
+  "descriptionEn": "LEE TEA - high-quality tea selections and refreshing drinks in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2118849,
+    "lng": 25.0828769
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "aesthetic tea cafe interior",
+  "rating": 4.9,
+  "reviewCount": 521,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "tea_selection",
+      "nameFi": "Teetarjoilu",
+      "nameEn": "Tea Selection",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "matcha_latte",
+          "nameFi": "Matcha Latte",
+          "nameEn": "Matcha Latte",
+          "descriptionFi": "Hienojakoista japanilaista matcha-teetä täyteläisen maidon kera.",
+          "descriptionEn": "Premium Japanese matcha tea with creamy milk.",
+          "priceCents": 540,
+          "vatRate": 13.5,
+          "imageSearchQuery": "matcha latte art",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "classic_earl_grey",
+          "nameFi": "Klassinen Earl Grey",
+          "nameEn": "Classic Earl Grey",
+          "descriptionFi": "Aromikas musta tee bergamotin vivahteilla.",
+          "descriptionEn": "Aromatic black tea with bergamot notes.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "earl grey tea cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "fruit_infusion",
+          "nameFi": "Hedelmäinen Infuusio",
+          "nameEn": "Fruit Infusion",
+          "descriptionFi": "Raikas ja luonnollinen yrtti- ja hedelmätee.",
+          "descriptionEn": "Refreshing and natural herbal and fruit tea.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fruit herbal tea infusion",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "specialty_drinks",
+      "nameFi": "Erikoisjuomat",
+      "nameEn": "Specialty Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "iced_thai_tea",
+          "nameFi": "Iced Thai Tea",
+          "nameEn": "Iced Thai Tea",
+          "descriptionFi": "Perinteinen thaimaalainen maustettu tee jäällä.",
+          "descriptionEn": "Traditional Thai spiced tea served over ice.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "iced thai milk tea",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bubble_tea_classic",
+          "nameFi": "Bubble Tea",
+          "nameEn": "Bubble Tea",
+          "descriptionFi": "Kuplajuoma, jossa on pehmeitä tapiokapalloja.",
+          "descriptionEn": "Bubble drink with soft tapioca pearls.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "brown sugar bubble tea",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_choice",
+              "nameFi": "Valitse maito",
+              "nameEn": "Choose milk",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "oat_milk",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "soy_milk",
+                  "nameFi": "Soijamaito",
+                  "nameEn": "Soy milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "almond_milk",
+                  "nameFi": "Mantelimaito",
+                  "nameEn": "Almond milk",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snacks",
+      "nameFi": "Välipalat",
+      "nameEn": "Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mochi_set",
+          "nameFi": "Mochi-setti",
+          "nameEn": "Mochi Set",
+          "descriptionFi": "Kolme erilaista pehmeää mochi-leivosta.",
+          "descriptionEn": "Three different soft mochi cakes.",
+          "priceCents": 720,
+          "vatRate": 13.5,
+          "imageSearchQuery": "colorful mochi dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:35:13.110673+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

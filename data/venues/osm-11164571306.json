@@ -1,0 +1,201 @@
+{
+  "id": "osm-11164571306",
+  "slug": "banu-cafe",
+  "osmId": "node/11164571306",
+  "name": "Banu Cafe",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja persialaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic Persian flavors in the heart of Helsinki.",
+  "cuisines": [
+    "persian"
+  ],
+  "address": "Länsisatamankatu 24",
+  "postalCode": "00220",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1571617,
+    "lng": 24.9122746
+  },
+  "website": "https://www.banu.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "persian food platter middle eastern cuisine",
+  "rating": 4.7,
+  "reviewCount": 418,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Sa, Su 11:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main-courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-1",
+          "nameFi": "Kofta Kebab",
+          "nameEn": "Kofta Kebab",
+          "descriptionFi": "Mausteinen jauhelihakebab, tarjoillaan basmatiriisin, grillatun tomaatin ja suolakurkun kanssa.",
+          "descriptionEn": "Spiced minced meat kebab served with basmati rice, grilled tomato, and pickled cucumber.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "persian kofta kebab with rice",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item-2",
+          "nameFi": "Jalfuze (Persialainen kana)",
+          "nameEn": "Jalfuze (Persian Chicken)",
+          "descriptionFi": "Miedosti maustettu kermainen kanaruoka, jossa on sahramia ja pähkinöitä.",
+          "descriptionEn": "Mildly spiced creamy chicken dish with saffron and nuts.",
+          "priceCents": 1790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "persian saffron chicken stew",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item-3",
+          "nameFi": "Zereshk Polo",
+          "nameEn": "Zereshk Polo",
+          "descriptionFi": "Klassinen persialainen riisiruoka, jossa on kanaa ja kuivattuja barberry-marjoja.",
+          "descriptionEn": "Classic Persian rice dish with chicken and dried barberries.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "persian zereshk polo chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-4",
+          "nameFi": "Hummus",
+          "nameEn": "Hummus",
+          "descriptionFi": "Samettista kikherne tahnaa ja oliiviöljyä.",
+          "descriptionEn": "Creamy chickpea dip with olive oil.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic hummus dip",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item-5",
+          "nameFi": "Naan-leipä",
+          "nameEn": "Naan Bread",
+          "descriptionFi": "Tuoretta, pehmeää persialaista leipää.",
+          "descriptionEn": "Fresh, soft Persian flatbread.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "persian naan bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-6",
+          "nameFi": "Faloodeh",
+          "nameEn": "Faloodeh",
+          "descriptionFi": "Perinteinen jäätynyt jälkiruoka ruusuvettä ja sitruunamehua sisältävä selän.",
+          "descriptionEn": "Traditional frozen dessert made of vermicelli in rose water and lime juice.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "persian faloodeh dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:29:53.199434+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

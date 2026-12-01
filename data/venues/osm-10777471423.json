@@ -1,0 +1,225 @@
+{
+  "id": "osm-10777471423",
+  "slug": "cafe-kim",
+  "osmId": "node/10777471423",
+  "name": "Cafe Kim",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja vietnamilaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic Vietnamese flavors in the heart of Helsinki.",
+  "cuisines": [
+    "vietnamese"
+  ],
+  "address": "Miina Sillanpään katu 1",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1799112,
+    "lng": 24.952767
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1597345637412-9fd611e758f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMHBobyUyMHNvdXAlMjBib3dsJTIwYWVzdGhldGljfGVufDB8MHx8fDE3OTYxNTUyNzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "vietnamese pho soup bowl aesthetic",
+  "rating": 4.6,
+  "reviewCount": 589,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-20:00; Sa, Su 10:00-19:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_pho",
+      "nameFi": "Pho-keitot",
+      "nameEn": "Pho Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_pho_beef",
+          "nameFi": "Pho Bo",
+          "nameEn": "Pho Bo",
+          "descriptionFi": "Perinteinen naudanliha-nuudelikeitto, jossa on tuoretta korianteria, sipulia ja yrttejä.",
+          "descriptionEn": "Traditional beef noodle soup with fresh coriander, onion, and herbs.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese beef pho soup",
+          "imageUrl": "https://images.unsplash.com/photo-1597345637412-9fd611e758f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMGJlZWYlMjBwaG8lMjBzb3VwfGVufDB8MHx8fDE3OTYxNTUyNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_pho_tofu",
+          "nameFi": "Pho Tofu",
+          "nameEn": "Pho Tofu",
+          "descriptionFi": "Kasvissyöjille sopiva nuudelikeitto paistetulla tofulle ja tuoreilla vihanneksilla.",
+          "descriptionEn": "Vegetarian noodle soup with fried tofu and fresh vegetables.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese tofu pho soup",
+          "imageUrl": "https://images.unsplash.com/photo-1509072619873-adb3dc289b50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMHRvZnUlMjBwaG8lMjBzb3VwfGVufDB8MHx8fDE3OTYxNTUyNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_buns",
+      "nameFi": "Banh Mi & Nuudelisalatit",
+      "nameEn": "Banh Mi & Noodle Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_banh_mi_pork",
+          "nameFi": "Banh Mi -leipä porsaalla",
+          "nameEn": "Banh Mi Pork Sandwich",
+          "descriptionFi": "Rapea patonki täytettynä marinoidulla porsaalla, pikkelöidyillä vihanneksilla ja korianterilla.",
+          "descriptionEn": "Crispy baguette filled with marinated pork, pickled vegetables, and coriander.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese banh mi pork sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1627309302198-09a50ae1b209?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMGJhbmglMjBtaSUyMHBvcmslMjBzYW5kd2ljaHxlbnwwfDB8fHwxNzk2MTU1MzQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_bun_salad_shrimp",
+          "nameFi": "Bun Cha -nuudelisalaatti katkaravulla",
+          "nameEn": "Bun Cha Shrimp Noodle Salad",
+          "descriptionFi": "Raikas riisinuudelisalaatti katkaravulla, yrteillä ja maustetulla kastikkeella.",
+          "descriptionEn": "Fresh rice noodle salad with shrimp, herbs, and seasoned dressing.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese shrimp noodle salad bun cha",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_spring_rolls",
+          "nameFi": "Keitetyt kevätkääryleet",
+          "nameEn": "Fresh Spring Rolls",
+          "descriptionFi": "Kaksi tuoretta riisipaperikääröä vihanneksilla ja yrteillä.",
+          "descriptionEn": "Two fresh rice paper rolls with vegetables and herbs.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese fresh spring rolls summer rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_summer_rolls_extra",
+          "nameFi": "Lisää proteiinia",
+          "nameEn": "Extra Protein",
+          "descriptionFi": "Lisää tofua tai katkarapuja.",
+          "descriptionEn": "Extra tofu or shrimp.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tofu shrimp topping",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_protein",
+              "nameFi": "Valitse lisäys",
+              "nameEn": "Choose addition",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_tofu",
+                  "nameFi": "Tofu",
+                  "nameEn": "Tofu",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_shrimp",
+                  "nameFi": "Katkarapu",
+                  "nameEn": "Shrimp",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:20:48.890410+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

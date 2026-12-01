@@ -1,0 +1,225 @@
+{
+  "id": "osm-2018446353",
+  "slug": "la-maision",
+  "osmId": "node/2018446353",
+  "name": "La Maision",
+  "venueType": "restaurant",
+  "descriptionFi": "La Maison tarjoaa kansainvälisiä makuja Helsingin sydämessä. Nauti laadukkaista raaka-aineista ja rennosta tunnelmasta.",
+  "descriptionEn": "La Maison offers international flavors in the heart of Helsinki. Enjoy high-quality ingredients and a relaxed atmosphere.",
+  "cuisines": [
+    "International"
+  ],
+  "address": "Tehtaankatu 21",
+  "postalCode": "00150",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1581847,
+    "lng": 24.94215
+  },
+  "website": "http://lamaison.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern restaurant interior cozy lighting",
+  "rating": 4.4,
+  "reviewCount": 551,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 17:00-01:00; Sa 15:00-01:00; Jun 20 - Aug 8 off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Truffelapasta",
+          "nameEn": "Truffle Pasta",
+          "descriptionFi": "Samettista kermapastaa, tuoretta tryffeliä ja parmesaania.",
+          "descriptionEn": "Creamy pasta with fresh truffle and parmesan.",
+          "priceCents": 1850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy truffle pasta parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Paistettu lohi ja uusi peruna",
+          "nameEn": "Pan-seared Salmon and New Potatoes",
+          "descriptionFi": "Paistettua lohta, uusia perunoita, voikastiketta ja tilliä.",
+          "descriptionEn": "Pan-seared salmon, new potatoes, butter sauce and dill.",
+          "priceCents": 2290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared salmon with new potatoes and dill",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Wagyu-hampurilainen",
+          "nameEn": "Wagyu Burger",
+          "descriptionFi": "Wagyu-nauta, briossisämpylä, cheddar ja karamellisoitu sipuli.",
+          "descriptionEn": "Wagyu beef, brioche bun, cheddar and caramelized onion.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wagyu beef burger with brioche bun and cheddar",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads_starters",
+      "nameFi": "Salaatit ja alkupalat",
+      "nameEn": "Salads & Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Burrata-salaatti",
+          "nameEn": "Burrata Salad",
+          "descriptionFi": "Tuoretta burrataa, tomaattia, basilikaa ja balsamicoa.",
+          "descriptionEn": "Fresh burrata, tomatoes, basil and balsamic glaze.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "burrata cheese salad with tomatoes and basil",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kevyt Caesar-salaatti",
+          "nameEn": "Light Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan and Caesar dressing.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic caesar salad with parmesan and croutons",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate fondant and vanilla ice cream.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate fondant with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_group_1",
+              "nameFi": "Valitse lisä",
+              "nameEn": "Choose extra",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_1",
+                  "nameFi": "Lisää vaniljajäätelö",
+                  "nameEn": "Add vanilla ice cream",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_2",
+                  "nameFi": "Lisää mansikoita",
+                  "nameEn": "Add strawberries",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T17:28:59.626175+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

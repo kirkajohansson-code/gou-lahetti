@@ -1,0 +1,249 @@
+{
+  "id": "osm-10982736757",
+  "slug": "thai-orchid-market",
+  "osmId": "node/10982736757",
+  "name": "Thai Orchid Market",
+  "venueType": "grocery",
+  "descriptionFi": "Aitoja thaimaalaisia elintarvikkeita ja raaka-aineita suoraan kotiisi.",
+  "descriptionEn": "Authentic Thai groceries and ingredients delivered straight to your door.",
+  "cuisines": [
+    "Thai Grocery"
+  ],
+  "address": "Itäkatu 7",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2103495,
+    "lng": 25.0805951
+  },
+  "website": "https://www.thaiorchidmarket.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "thai grocery store products",
+  "rating": 4.9,
+  "reviewCount": 176,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-21:00; Sa 10:00-20:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sauces_and_pastes",
+      "nameFi": "Kastikkeet ja tahnat",
+      "nameEn": "Sauces and Pastes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "thai_red_curry_paste",
+          "nameFi": "Thaimaalainen punainen currytahna",
+          "nameEn": "Thai Red Curry Paste",
+          "descriptionFi": "Aito ja mausteinen punainen currytahna (200g).",
+          "descriptionEn": "Authentic and spicy red curry paste (200g).",
+          "priceCents": 449,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai red curry paste jar",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "coconut_milk_can",
+          "nameFi": "Kookosmaito",
+          "nameEn": "Coconut Milk",
+          "descriptionFi": "Täyteläinen kookosmaito ruoanlaittoon (400ml).",
+          "descriptionEn": "Creamy coconut milk for cooking (400ml).",
+          "priceCents": 289,
+          "vatRate": 13.5,
+          "imageSearchQuery": "coconut milk can",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "noodles_and_rice",
+      "nameFi": "Nuudelit ja riisi",
+      "nameEn": "Noodles and Rice",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "jasmine_rice_bag",
+          "nameFi": "Jasmiiniriisi",
+          "nameEn": "Jasmine Rice",
+          "descriptionFi": "Pitkäjyväistä ja tuoksuvaa jasmiiniriisiä (1kg).",
+          "descriptionEn": "Long-grain and fragrant jasmine rice (1kg).",
+          "priceCents": 399,
+          "vatRate": 13.5,
+          "imageSearchQuery": "jasmine rice bag",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pad_thai_noodles",
+          "nameFi": "Pad Thai -nuudelit",
+          "nameEn": "Pad Thai Noodles",
+          "descriptionFi": "Perinteiset riisinuudelit Pad Thai -ruokaan (400g).",
+          "descriptionEn": "Traditional rice noodles for Pad Thai (400g).",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dried rice noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "snacks_and_drinks",
+      "nameFi": "Naposteltavat ja juomat",
+      "nameEn": "Snacks and Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "thai_iced_tea",
+          "nameFi": "Thaimaalainen jääteetä",
+          "nameEn": "Thai Iced Tea",
+          "descriptionFi": "Makea ja virkistävä thaimaalainen jäätee (350ml).",
+          "descriptionEn": "Sweet and refreshing Thai iced tea (350ml).",
+          "priceCents": 429,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai iced tea bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "standard",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dried_mango",
+          "nameFi": "Kuivattu mango",
+          "nameEn": "Dried Mango",
+          "descriptionFi": "Makea ja pehmeä kuivattu mangoviipale (100g).",
+          "descriptionEn": "Sweet and soft dried mango slices (100g).",
+          "priceCents": 399,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dried mango slices",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "sweetness_level",
+              "nameFi": "Makeustaso",
+              "nameEn": "Sweetness level",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "natural",
+                  "nameFi": "Luonnollinen",
+                  "nameEn": "Natural",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra_sweet",
+                  "nameFi": "Extra makea",
+                  "nameEn": "Extra sweet",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:19:03.101496+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

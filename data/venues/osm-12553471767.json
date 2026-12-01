@@ -1,0 +1,225 @@
+{
+  "id": "osm-12553471767",
+  "slug": "mandraki",
+  "osmId": "node/12553471767",
+  "name": "Mandraki",
+  "venueType": "restaurant",
+  "descriptionFi": "Mandraki tarjoilee aitoja kreikkalaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Mandraki serves authentic Greek flavors in the heart of Helsinki.",
+  "cuisines": [
+    "greek"
+  ],
+  "address": "Laivalahden puistotie 7",
+  "postalCode": "00810",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1880875,
+    "lng": 25.0311704
+  },
+  "website": "https://mandraki.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "greek restaurant food platter mediterranean",
+  "rating": 4.5,
+  "reviewCount": 234,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Moussaka",
+          "nameEn": "Moussaka",
+          "descriptionFi": "Perinteinen kreikkalainen uuniruoka: kerroksia paistettua munakoisoa, jauhelihaa ja bechamel-kastiketta.",
+          "descriptionEn": "Traditional Greek baked dish: layers of fried eggplant, minced meat, and béchamel sauce.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek moussaka dish",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Gyros Pita",
+          "nameEn": "Gyros Pita",
+          "descriptionFi": "Maustettua lihan ja tuoreiden kasvisten täytetty pita-leipä, tarjoillaan tzatzikin kera.",
+          "descriptionEn": "Pita bread filled with seasoned meat and fresh vegetables, served with tzatziki.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek gyros pita wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Souvlaki",
+          "nameEn": "Souvlaki",
+          "descriptionFi": "Grillattuja lihavartaita, tarjoillaan salaatin ja kreikkalaisen perunoiden kera.",
+          "descriptionEn": "Grilled meat skewers served with salad and Greek potatoes.",
+          "priceCents": 1850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek souvlaki skewers",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Keftedes",
+          "nameEn": "Keftedes",
+          "descriptionFi": "Kreikkalaisia lihapullia, jotka on maustettu tuoreilla yrteillä.",
+          "descriptionEn": "Greek meatballs seasoned with fresh herbs.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek meatballs keftedes",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Horiatiki",
+          "nameEn": "Horiatiki",
+          "descriptionFi": "Aito kreikkalainen salaatti: tomaattia, kurkkua, oliiveja, punasipulia ja fetaa.",
+          "descriptionEn": "Authentic Greek salad: tomato, cucumber, olives, red onion, and feta cheese.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek salad horiatiki feta",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Halloumi Salaatti",
+          "nameEn": "Halloumi Salad",
+          "descriptionFi": "Paistettua halloumi-juustoa ja sesongin vihanneksia.",
+          "descriptionEn": "Grilled halloumi cheese with seasonal vegetables.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "grilled halloumi salad",
+          "imageUrl": "https://images.unsplash.com/photo-1778851001742-dd0b7c12440b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JpbGxlZCUyMGhhbGxvdW1pJTIwc2FsYWR8ZW58MHwwfHx8MTc5NjE1NDA4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:08:08.016696+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

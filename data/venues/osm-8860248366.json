@@ -1,0 +1,223 @@
+{
+  "id": "osm-8860248366",
+  "slug": "studio-viivi",
+  "osmId": "node/8860248366",
+  "name": "Studio Viivi",
+  "venueType": "fashion",
+  "descriptionFi": "Studio Viivi on tyylikäs muotitalo, joka tarjoaa kuratoituja vaatevalikoimia ja asusteita.",
+  "descriptionEn": "Studio Viivi is a stylish fashion boutique offering curated clothing collections and accessories.",
+  "cuisines": [],
+  "address": "Viides linja 10",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1833832,
+    "lng": 24.9526354
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "minimalist fashion boutique interior aesthetic",
+  "rating": 4.3,
+  "reviewCount": 517,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_clothing_001",
+      "nameFi": "Vaatteet",
+      "nameEn": "Clothing",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Oversize-pellavapaita",
+          "nameEn": "Oversize Linen Shirt",
+          "descriptionFi": "Korkealaatuinen ja hengittävä pellavapaita, joka sopii täydellisesti kesäpäivään.",
+          "descriptionEn": "High-quality and breathable linen shirt, perfect for summer days.",
+          "priceCents": 6900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beige oversized linen shirt minimalist",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Klassiset puuvillahousut",
+          "nameEn": "Classic Cotton Trousers",
+          "descriptionFi": "Tyylikkäät ja mukavat puuvillahousut monikäyttöiseen tyyliin.",
+          "descriptionEn": "Stylish and comfortable cotton trousers for versatile styling.",
+          "priceCents": 8900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist beige cotton trousers",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Neulottu neulepusero",
+          "nameEn": "Knitted Sweater",
+          "descriptionFi": "Pehmeä ja laadukas neule, joka pitää sinut lämpimänä.",
+          "descriptionEn": "Soft and high-quality knit sweater to keep you warm.",
+          "priceCents": 11900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cream colored knitted sweater aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_accessories_002",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Minimalistinen ja kestävä nahkainen lompakko.",
+          "descriptionEn": "Minimalist and durable leather wallet.",
+          "priceCents": 4500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist tan leather wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1624538000860-24716b9050f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMHRhbiUyMGxlYXRoZXIlMjB3YWxsZXR8ZW58MHwwfHx8MTc5NjA5MDQwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Silkkihuivi",
+          "nameEn": "Silk Scarf",
+          "descriptionFi": "Eleganteilla kuvioilla varustettu silkkihuivi.",
+          "descriptionEn": "Elegant silk scarf with sophisticated patterns.",
+          "priceCents": 3500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "colorful silk scarf aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_special_003",
+      "nameFi": "Erikoistuotteet",
+      "nameEn": "Special Items",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Käsintehty kassi",
+          "nameEn": "Handmade Tote Bag",
+          "descriptionFi": "Ekologinen ja tyylikäs kangaskassi.",
+          "descriptionEn": "Ecological and stylish canvas tote bag.",
+          "priceCents": 2900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist canvas tote bag",
+          "imageUrl": "https://images.unsplash.com/photo-1574365569389-a10d488ca3fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMGNhbnZhcyUyMHRvdGUlMjBiYWd8ZW58MHwwfHx8MTc5NjEzNzMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_color_001",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_color_001_1",
+                  "nameFi": "Luonnonvalkoinen",
+                  "nameEn": "Off-white",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_color_001_2",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:18:30.837807+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

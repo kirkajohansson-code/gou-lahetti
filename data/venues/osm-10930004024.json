@@ -1,0 +1,249 @@
+{
+  "id": "osm-10930004024",
+  "slug": "kakuttaa",
+  "osmId": "node/10930004024",
+  "name": "Kakuttaa",
+  "venueType": "cafe",
+  "descriptionFi": "Kodikas kahvila Kuubankadulla. Tarjoilemme tuoreita leivonnaisia, laadukkaita kahveja ja herkullisia lounasannoksia.",
+  "descriptionEn": "Cozy cafe on Kuubankatu. We serve fresh pastries, high-quality coffees, and delicious lunch options.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Kuubankatu 3",
+  "postalCode": "00220",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.154313,
+    "lng": 24.9083734
+  },
+  "website": "https://m.facebook.com/kakuttaa/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGNhZmUlMjBpbnRlcmlvciUyMGFlc3RoZXRpY3xlbnwwfDB8fHwxNzk2MTIzMTk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.5,
+  "reviewCount": 497,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo,We-Th 11:00-19:00; Fr-Sa 11:00-20:00; Su 12:00-18:00; Tu off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_pastries",
+      "nameFi": "Leivonnaiset & Herkut",
+      "nameEn": "Pastries & Sweets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen, pehmeä ja mausteinen korvapuusti.",
+          "descriptionEn": "Traditional, soft and spicy cinnamon bun.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "swedish cinnamon bun cardamom",
+          "imageUrl": "https://images.unsplash.com/photo-1593872570782-6c6e7069e67e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3dlZGlzaCUyMGNpbm5hbW9uJTIwYnVuJTIwY2FyZGFtb218ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Mustikkapiirakka",
+          "nameEn": "Blueberry Pie",
+          "descriptionFi": "Kotitekoinen mustikkapiirakka vaniljakiisselin kera.",
+          "descriptionEn": "Homemade blueberry pie served with vanilla custard.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blueberry pie with vanilla custard",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_lunch",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Kaurapuuro ja marjat",
+          "nameEn": "Oatmeal with Berries",
+          "descriptionFi": "Täyteläinen kaurapuuro, tuoreita marjoja ja hunajaa.",
+          "descriptionEn": "Creamy oatmeal served with fresh berries and honey.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oatmeal bowl with blueberries and honey",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_standard",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Iso annos",
+                  "nameEn": "Large Portion",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Kananmunakas ja salaatti",
+          "nameEn": "Omelette & Salad",
+          "descriptionFi": "Kolmen kananmunan munakas, tuoretta salaattia ja paahtoleipää.",
+          "descriptionEn": "Three-egg omelette, fresh salad, and toasted bread.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "omelette with fresh salad and toast",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_toppings",
+              "nameFi": "Lisää täytteitä",
+              "nameEn": "Add toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_cheese",
+                  "nameFi": "Juusto",
+                  "nameEn": "Cheese",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_salmon",
+                  "nameFi": "Lohi",
+                  "nameEn": "Salmon",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "category_drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth and creamy milk coffee.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1760175445000-0e01e193d1cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGF0dGUlMjBhcnQlMjBjb2ZmZWUlMjBjdXB8ZW58MHwwfHx8MTc5NjEyMzE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Tuoremehu",
+          "nameEn": "Fresh Juice",
+          "descriptionFi": "Päivän tuorepuristettu appelsiinimehu.",
+          "descriptionEn": "Freshly squeezed orange juice of the day.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh orange juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1613478223719-2ab802602423?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBvcmFuZ2UlMjBqdWljZSUyMGdsYXNzfGVufDB8MHx8fDE3OTYwOTc2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:29:26.309485+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

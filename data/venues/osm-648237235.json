@@ -1,0 +1,201 @@
+{
+  "id": "osm-648237235",
+  "slug": "chalupa",
+  "osmId": "node/648237235",
+  "name": "Chalupa",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja meksikolaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Mexican flavors from the heart of Helsinki.",
+  "cuisines": [
+    "mexican"
+  ],
+  "address": "Lönnrotinkatu 9",
+  "postalCode": "00120",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1661102,
+    "lng": 24.9374005
+  },
+  "website": "https://chalupa.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWV4aWNhbiUyMGZvb2QlMjB0YWNvcyUyMGJ1cnJpdG8lMjBjb2xvcmZ1bHxlbnwwfDB8fHwxNzk2MTM3MjExfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "mexican food tacos burrito colorful",
+  "rating": 4.4,
+  "reviewCount": 196,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:30-21:30; Sa,Su 11:30-21:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "tacos",
+      "nameFi": "Tacos",
+      "nameEn": "Tacos",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "taco_beef",
+          "nameFi": "Bœuf Taco",
+          "nameEn": "Beef Taco",
+          "descriptionFi": "Kolme pehmeää tortillaa, maustettua naudanlihaa, salsaa ja tuoretta korianteria.",
+          "descriptionEn": "Three soft tortillas, seasoned beef, salsa, and fresh cilantro.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef tacos mexican street food",
+          "imageUrl": "https://images.unsplash.com/photo-1648437595587-e6a8b0cdf1f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmVlZiUyMHRhY29zJTIwbWV4aWNhbiUyMHN0cmVldCUyMGZvb2R8ZW58MHwwfHx8MTc5NjEzNzIxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "taco_chicken",
+          "nameFi": "Kana Taco",
+          "nameEn": "Chicken Taco",
+          "descriptionFi": "Maustettua kanaa, avokadomoussea ja pikkelöityä punasipulia.",
+          "descriptionEn": "Seasoned chicken, avocado mousse, and pickled red onion.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken tacos avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1686555759555-f54bf528e986?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMHRhY29zJTIwYXZvY2Fkb3xlbnwwfDB8fHwxNzk2MTM3MjEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "burritos",
+      "nameFi": "Burritos",
+      "nameEn": "Burritos",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "burrito_carnitas",
+          "nameFi": "Carnitas Burrito",
+          "nameEn": "Carnitas Burrito",
+          "descriptionFi": "Runsaasti hitaasti haudutettua porsaanlihaa, riisiä, papuja ja juustoa.",
+          "descriptionEn": "Plenty of slow-cooked pulled pork, rice, beans, and cheese.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pork carnitas burrito",
+          "imageUrl": "https://images.unsplash.com/photo-1600315958029-b922dee42ac2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cG9yayUyMGNhcm5pdGFzJTIwYnVycml0b3xlbnwwfDB8fHwxNzk2MTM3MjEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "burrito_vege",
+          "nameFi": "Kasvis Burrito",
+          "nameEn": "Veggie Burrito",
+          "descriptionFi": "Paahdettuja kasviksia, mustapapuja, riisiä ja guacamolea.",
+          "descriptionEn": "Roasted vegetables, black beans, rice, and guacamole.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetarian burrito veggie",
+          "imageUrl": "https://images.unsplash.com/photo-1566740933430-b5e70b06d2d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhcmlhbiUyMGJ1cnJpdG8lMjB2ZWdnaWV8ZW58MHwwfHx8MTc5NjEzNzIxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "nachos_classic",
+          "nameFi": "Nachot Chalupa",
+          "nameEn": "Chalupa Nachos",
+          "descriptionFi": "Rapeita nachoja, juustokastiketta, salsaa ja jalapenoja.",
+          "descriptionEn": "Crispy nachos, cheese sauce, salsa, and jalapeños.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "loaded nachos cheese salsa",
+          "imageUrl": "https://images.unsplash.com/photo-1582169296194-e4d644c48063?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bG9hZGVkJTIwbmFjaG9zJTIwY2hlZXNlJTIwc2Fsc2F8ZW58MHwwfHx8MTc5NjEzNzIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "guacamole_side",
+          "nameFi": "Guacamole",
+          "nameEn": "Guacamole",
+          "descriptionFi": "Tuoretta, täyteläistä avokadotäytettä.",
+          "descriptionEn": "Fresh, creamy avocado dip.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh guacamole bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1566740933449-11e38b77e6e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBndWFjYW1vbGUlMjBib3dsfGVufDB8MHx8fDE3OTYxMTIzNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:00:15.130582+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

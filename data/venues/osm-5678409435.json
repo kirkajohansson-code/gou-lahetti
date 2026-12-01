@@ -1,0 +1,249 @@
+{
+  "id": "osm-5678409435",
+  "slug": "tassumafia",
+  "osmId": "node/5678409435",
+  "name": "Tassumafia",
+  "venueType": "pets",
+  "descriptionFi": "Tervetuloa Tassumafian maailmaan! Tarjoilemme parhaat herkut lemmikeillesi.",
+  "descriptionEn": "Welcome to Tassumafia! We serve the best treats for your pets.",
+  "cuisines": [
+    "Pets"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1635844,
+    "lng": 24.9160643
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cute dog and cat eating gourmet treats",
+  "rating": 4.3,
+  "reviewCount": 484,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-19:00; Sa 10:00-14:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_delicacies",
+      "nameFi": "Kissan herkut",
+      "nameEn": "Cat Delicacies",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cat_tuna_mousse",
+          "nameFi": "Tonnikalamossu",
+          "nameEn": "Tuna Mousse",
+          "descriptionFi": "Lempeä ja täyteläinen tonnikalamossu herkkusuulle.",
+          "descriptionEn": "A gentle and rich tuna mousse for the gourmet cat.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cat tuna mousse gourmet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cat_salmon_treats",
+          "nameFi": "Lohiherkut",
+          "nameEn": "Salmon Treats",
+          "descriptionFi": "Kuivattuja lohipaloja, täynnä hyödyllisiä omega-3-rasvahappoja.",
+          "descriptionEn": "Dried salmon pieces, full of beneficial omega-3 fatty acids.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dried salmon cat treats",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dog_meals",
+      "nameFi": "Koiran ateriat",
+      "nameEn": "Dog Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "dog_beef_stew",
+          "nameFi": "Naudanlihapata",
+          "nameEn": "Beef Stew",
+          "descriptionFi": "Hitaasti haudutettua naudanlihaa ja vihanneksia.",
+          "descriptionEn": "Slow-cooked beef with vegetables.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "gourmet dog beef stew",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "dog_chicken_bowl",
+          "nameFi": "Kanaboksi",
+          "nameEn": "Chicken Bowl",
+          "descriptionFi": "Mieto kana ja riisi täydellinen päiväateria.",
+          "descriptionEn": "Mild chicken and rice, the perfect daily meal.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dog chicken and rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "snacks_and_extras",
+      "nameFi": "Naposteltavat",
+      "nameEn": "Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pet_bone_treat",
+          "nameFi": "Purettava luu",
+          "nameEn": "Chew Bone",
+          "descriptionFi": "Pitkäkestoinen ja hauska purulelu.",
+          "descriptionEn": "A long-lasting and fun chew toy.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dog chew bone",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 300,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pet_treat_mix",
+          "nameFi": "Yllätyspussi",
+          "nameEn": "Surprise Bag",
+          "descriptionFi": "Valikoima erilaisia pieniä herkkupaloja.",
+          "descriptionEn": "A selection of various small treats.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pet treats assortment",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "flavor_selection",
+              "nameFi": "Valitse maku",
+              "nameEn": "Select flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "meat",
+                  "nameFi": "Liha",
+                  "nameEn": "Meat",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "fish",
+                  "nameFi": "Kala",
+                  "nameEn": "Fish",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:23:09.304048+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

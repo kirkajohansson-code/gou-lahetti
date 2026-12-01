@@ -1,0 +1,249 @@
+{
+  "id": "osm-493753777",
+  "slug": "mango",
+  "osmId": "node/493753777",
+  "name": "Mango",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita ja laadukkaita elintarvikkeita suoraan kotiovellesi.",
+  "descriptionEn": "Fresh and high-quality groceries delivered straight to your door.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2134419,
+    "lng": 25.0806213
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fresh organic groceries basket",
+  "rating": 4.7,
+  "reviewCount": 130,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-20:30; Sa 09:00-19:30; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_eggs",
+      "nameFi": "Mejeri tuotteet ja kananmunat",
+      "nameEn": "Dairy & Eggs",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Luomumaito 1L",
+          "nameEn": "Organic Milk 1L",
+          "descriptionFi": "Tuoretta ja täyteläistä luomumaitoa.",
+          "descriptionEn": "Fresh and creamy organic milk.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "organic whole milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Kananmunat (10 kpl)",
+          "nameEn": "Eggs (10 pcs)",
+          "descriptionFi": "Luomukananmunia.",
+          "descriptionEn": "Organic eggs.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dozen organic eggs",
+          "imageUrl": "https://images.unsplash.com/photo-1498654077810-12c21d4d6dc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZG96ZW4lMjBvcmdhbmljJTIwZWdnc3xlbnwwfDB8fHwxNzk2MTA4Nzg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_and_bread",
+      "nameFi": "Leipä ja leivonnaiset",
+      "nameEn": "Bakery & Bread",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Hapanjuurileipä",
+          "nameEn": "Sourdough Bread",
+          "descriptionFi": "Rapea kuori ja pehmeä sisus.",
+          "descriptionEn": "Crusty crust and soft interior.",
+          "priceCents": 540,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh sourdough bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1586765501019-cbe3973ef8fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBzb3VyZG91Z2glMjBicmVhZCUyMGxvYWZ8ZW58MHwwfHx8MTc5NjEzMjI5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Ruisleipä",
+          "nameEn": "Rye Bread",
+          "descriptionFi": "Perinteistä suomalaista ruisleipää.",
+          "descriptionEn": "Traditional Finnish rye bread.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish rye bread slice",
+          "imageUrl": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMHJ5ZSUyMGJyZWFkJTIwc2xpY2V8ZW58MHwwfHx8MTc5NjA4MzIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "fresh_produce",
+      "nameFi": "Hedelmät ja vihannekset",
+      "nameEn": "Fresh Produce",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Banaani (kpl)",
+          "nameEn": "Banana (pc)",
+          "descriptionFi": "Makea ja energinen välipala.",
+          "descriptionEn": "Sweet and energetic snack.",
+          "priceCents": 65,
+          "vatRate": 13.5,
+          "imageSearchQuery": "single ripe banana",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Määrä",
+              "nameEn": "Quantity",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1",
+                  "nameFi": "1 kpl",
+                  "nameEn": "1 pc",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2",
+                  "nameFi": "3 kpl",
+                  "nameEn": "3 pcs",
+                  "priceDeltaCents": 130,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Avokado",
+          "nameEn": "Avocado",
+          "descriptionFi": "Kypsä ja täyteläinen avokado.",
+          "descriptionEn": "Ripe and creamy avocado.",
+          "priceCents": 185,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ripe avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1519162808019-7de1683fa2ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cmlwZSUyMGF2b2NhZG98ZW58MHwwfHx8MTc5NjEzMjI5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_ripeness",
+              "nameFi": "Kypsyysaste",
+              "nameEn": "Ripeness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_hard",
+                  "nameFi": "Kova",
+                  "nameEn": "Firm",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_soft",
+                  "nameFi": "Pehmeä",
+                  "nameEn": "Soft",
+                  "priceDeltaCents": 20,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:58:47.642421+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,202 @@
+{
+  "id": "osm-7217000933",
+  "slug": "ravintola-bad-lintu-10",
+  "osmId": "node/7217000933",
+  "name": "Ravintola BAD Lintu 10",
+  "venueType": "restaurant",
+  "descriptionFi": "Ravintola BAD Lintu 10 tarjoaa modernia suomalaista bistro-ruokaa parhaista raaka-aineista.",
+  "descriptionEn": "Restaurant BAD Lintu 10 offers modern Finnish bistro cuisine made from the finest ingredients.",
+  "cuisines": [
+    "Finnish Bistro",
+    "Modern European"
+  ],
+  "address": "Lintulahdenkuja 10",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1842509,
+    "lng": 24.9636528
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwYmlzdHJvJTIwcmVzdGF1cmFudCUyMGludGVyaW9yJTIwYWVzdGhldGljfGVufDB8MHx8fDE3OTYwOTA0Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern bistro restaurant interior aesthetic",
+  "rating": 4.8,
+  "reviewCount": 358,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistettu siika ja voikastike",
+          "nameEn": "Pan-seared Perch with Butter Sauce",
+          "descriptionFi": "Paistettua siikaa, uunijuureksia ja tilli-voikastiketta.",
+          "descriptionEn": "Pan-seared perch, roasted root vegetables, and dill butter sauce.",
+          "priceCents": 2450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared perch with roasted vegetables and butter sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Härän sisäfileepihvi",
+          "nameEn": "Beef Tenderloin Steak",
+          "descriptionFi": "Mureaa härän sisäfileetä, perunamuusia ja punaviinikastiketta.",
+          "descriptionEn": "Tender beef tenderloin, mashed potatoes, and red wine reduction.",
+          "priceCents": 3290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef tenderloin steak with mashed potatoes and red wine sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kevyt kasvispasta",
+          "nameEn": "Light Vegetable Pasta",
+          "descriptionFi": "Tuoretta pastaa, kauden kasviksia ja parmesaania.",
+          "descriptionEn": "Fresh pasta, seasonal vegetables, and parmesan cheese.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh vegetable pasta with parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads_and_starters",
+      "nameFi": "Alkuruoat & Salaatit",
+      "nameEn": "Starters & Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Siankyljys ja coleslaw",
+          "nameEn": "Pork Belly & Coleslaw",
+          "descriptionFi": "Rapea siankyljys ja raikas coleslaw-salaatti.",
+          "descriptionEn": "Crispy pork belly served with fresh coleslaw.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy pork belly with coleslaw",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Sesonki salaatti",
+          "nameEn": "Seasonal Salad",
+          "descriptionFi": "Tuoreita vihreitä, pähkinöitä ja vinaigrette.",
+          "descriptionEn": "Fresh greens, toasted nuts, and vinaigrette.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh seasonal green salad with nuts",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaafondant ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate fondant with vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate fondant with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1673551490812-eaee2e9bf0ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwZm9uZGFudCUyMHdpdGglMjB2YW5pbGxhJTIwaWNlJTIwY3JlYW18ZW58MHwwfHx8MTc5NjA5MDQ4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:09:58.775103+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

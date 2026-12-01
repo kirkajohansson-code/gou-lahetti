@@ -1,0 +1,256 @@
+{
+  "id": "osm-2717111883",
+  "slug": "kanniston-leipomo-hakaniemi",
+  "osmId": "node/2717111883",
+  "name": "Kanniston Leipomo Hakaniemi",
+  "venueType": "bakery",
+  "descriptionFi": "Kanniston Leipomo Hakaniemi tarjoaa tuoreita, artesaanityylisiä leivonnaisia ja suolaisia herkkua aamupalaksi tai välipalaksi.",
+  "descriptionEn": "Kanniston Leipomo Hakaniemi offers fresh, artisanal pastries and savory treats for breakfast or a snack.",
+  "cuisines": [
+    "Bakery"
+  ],
+  "address": "Siltasaarenkatu 11",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1807706,
+    "lng": 24.9498983
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "artisan bakery interior aesthetic",
+  "rating": 4.5,
+  "reviewCount": 268,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:30-17:00; Sa 10:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "leivonnaiset",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korvapuusti_01",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen, mehevä ja runsaalla kanelilla kuorrutettu korvapuusti.",
+          "descriptionEn": "A traditional, moist cinnamon bun with plenty of cinnamon topping.",
+          "priceCents": 380,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "karjalanpiirakka_01",
+          "nameFi": "Karjalanpiirakka ja munavoi",
+          "nameEn": "Karelian Pastry with Egg Butter",
+          "descriptionFi": "Aito karjalainen piirakka täyteläisellä munavoinilla.",
+          "descriptionEn": "Authentic Karelian pastry served with rich egg butter.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "karjalanpiirakka munavoi",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kromippu_01",
+          "nameFi": "Kromippu",
+          "nameEn": "Sweet Cream Pastry",
+          "descriptionFi": "Rapea ja makea leivonnainen täyteläisellä kermalla.",
+          "descriptionEn": "Crispy and sweet pastry filled with rich cream.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish sweet cream pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "suolaiset_herkut",
+      "nameFi": "Suolaiset herkut",
+      "nameEn": "Savory Treats",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "leipä_01",
+          "nameFi": "Hapanjuurileipä",
+          "nameEn": "Sourdough Bread",
+          "descriptionFi": "Päivittäin tuoreena paistettu hapanjuurinen artesaanileipä.",
+          "descriptionEn": "Freshly baked artisanal sourdough bread, made daily.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "artisan sourdough bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1586765501019-cbe3973ef8fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXJ0aXNhbiUyMHNvdXJkb3VnaCUyMGJyZWFkJTIwbG9hZnxlbnwwfDB8fHwxNzk2MTMyMzg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "annoskoko",
+              "nameFi": "Annoskoko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "puolikas",
+                  "nameFi": "Puolikas",
+                  "nameEn": "Half",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "kokonainen",
+                  "nameFi": "Kokonainen",
+                  "nameEn": "Whole",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "voileipä_01",
+          "nameFi": "Kinkku-juustoleipä",
+          "nameEn": "Ham and Cheese Sandwich",
+          "descriptionFi": "Tuoretta hapanjuurileipää kinkulla ja juustolla.",
+          "descriptionEn": "Fresh sourdough bread with ham and cheese.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ham and cheese sandwich sourdough",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "lisat",
+              "nameFi": "Lisää täytteitä",
+              "nameEn": "Extra toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "kurkku",
+                  "nameFi": "Kurkku",
+                  "nameEn": "Cucumber",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "tomaatti",
+                  "nameFi": "Tomaatti",
+                  "nameEn": "Tomato",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "sipuli",
+                  "nameFi": "Punasipuli",
+                  "nameEn": "Red Onion",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juomat",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kahvi_01",
+          "nameFi": "Suodatinkahvi",
+          "nameEn": "Filter Coffee",
+          "descriptionFi": "Tuoretta ja laadukasta suodatinkahvia.",
+          "descriptionEn": "Fresh and high-quality filter coffee.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh filter coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1638202518327-956c496a5240?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBmaWx0ZXIlMjBjb2ZmZWUlMjBjdXB8ZW58MHwwfHx8MTc5NjEzMjM4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:55:37.354898+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

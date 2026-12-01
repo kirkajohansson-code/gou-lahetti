@@ -1,0 +1,201 @@
+{
+  "id": "osm-11730141142",
+  "slug": "itsuyaki",
+  "osmId": "node/11730141142",
+  "name": "Itsuyaki",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja japanilaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic Japanese flavors in the heart of Helsinki.",
+  "cuisines": [
+    "japanese"
+  ],
+  "address": "Itäkatu 1-5",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2120103,
+    "lng": 25.0834199
+  },
+  "website": "https://www.itsuyaki.fi/helsinki",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504416285472-eccf03dd31eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8amFwYW5lc2UlMjByZXN0YXVyYW50JTIwaW50ZXJpb3IlMjBhZXN0aGV0aWN8ZW58MHwwfHx8MTc5NjEwODc3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "japanese restaurant interior aesthetic",
+  "rating": 4.7,
+  "reviewCount": 487,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:30-20:00; Fr-Sa 11:00-21:00; Su 12:00-19:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "maki-rolls",
+      "nameFi": "Maki-rullat",
+      "nameEn": "Maki Rolls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon-avocado-roll",
+          "nameFi": "Lohi-avokadorulla",
+          "nameEn": "Salmon Avocado Roll",
+          "descriptionFi": "Tuoretta lohta ja pehmeää avokadoa norirullassa.",
+          "descriptionEn": "Fresh salmon and creamy avocado in a seaweed roll.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon avocado maki roll",
+          "imageUrl": "https://images.unsplash.com/photo-1635526910429-051cf1ed127e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2FsbW9uJTIwYXZvY2FkbyUyMG1ha2klMjByb2xsfGVufDB8MHx8fDE3OTYwODcxNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spicy-tuna-roll",
+          "nameFi": "Spicy Tuna -rulla",
+          "nameEn": "Spicy Tuna Roll",
+          "descriptionFi": "Mausteista tonnikalaa ja kevätsipulia.",
+          "descriptionEn": "Spicy tuna and spring onion.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy tuna maki roll",
+          "imageUrl": "https://images.unsplash.com/photo-1617196035154-1e7e6e28b0db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3BpY3klMjB0dW5hJTIwbWFraSUyMHJvbGx8ZW58MHwwfHx8MTc5NjA4NzE3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main-courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon-teriyaki-bowl",
+          "nameFi": "Lohi-teriyakikulho",
+          "nameEn": "Salmon Teriyaki Bowl",
+          "descriptionFi": "Paistettua lohta teriyakikastikkeessa, tarjoillaan riisin ja edamamen kanssa.",
+          "descriptionEn": "Pan-seared salmon in teriyaki sauce, served with rice and edamame.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon teriyaki rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken-katsu-curry",
+          "nameFi": "Kana-katsu Curry",
+          "nameEn": "Chicken Katsu Curry",
+          "descriptionFi": "Rapeaksi leivitettyä kananrintaa ja täyteläistä japanilaista currykastiketta.",
+          "descriptionEn": "Crispy breaded chicken breast with rich Japanese curry sauce.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken katsu curry rice",
+          "imageUrl": "https://images.unsplash.com/photo-1723208841184-3d91ba244c60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMGthdHN1JTIwY3VycnklMjByaWNlfGVufDB8MHx8fDE3OTYxMzIyNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "edamame-beans",
+          "nameFi": "Edamame-pavluut",
+          "nameEn": "Edamame Beans",
+          "descriptionFi": "Höyrytettyjä edamame-papuja merisuolalla.",
+          "descriptionEn": "Steamed edamame beans with sea salt.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "edamame beans",
+          "imageUrl": "https://images.unsplash.com/photo-1611810174991-5cdd99a2c6b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZWRhbWFtZSUyMGJlYW5zfGVufDB8MHx8fDE3OTYwODcxNzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "miso-soup",
+          "nameFi": "Miso-keitto",
+          "nameEn": "Miso Soup",
+          "descriptionFi": "Perinteinen japanilainen miso-keitto.",
+          "descriptionEn": "Traditional Japanese miso soup.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "miso soup bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1680137248903-7af5d51a3350?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWlzbyUyMHNvdXAlMjBib3dsfGVufDB8MHx8fDE3OTYwODcxNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:23:38.176782+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

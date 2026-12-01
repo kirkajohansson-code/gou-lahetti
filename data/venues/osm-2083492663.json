@@ -1,0 +1,203 @@
+{
+  "id": "osm-2083492663",
+  "slug": "mekong",
+  "osmId": "node/2083492663",
+  "name": "Mekong",
+  "venueType": "restaurant",
+  "descriptionFi": "Mekong tarjoaa aitoja vietnamilaisia makuja ja aasialaisia klassikoita Helsingin sydämessä.",
+  "descriptionEn": "Mekong offers authentic Vietnamese flavors and Asian classics in the heart of Helsinki.",
+  "cuisines": [
+    "Vietnamese",
+    "Asian",
+    "Noodles"
+  ],
+  "address": "Lapinrinne 2",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1665025,
+    "lng": 24.9267128
+  },
+  "website": "https://mekong.restaurant/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "vietnamese restaurant interior aesthetic",
+  "rating": 4.2,
+  "reviewCount": 369,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-20:00; Sa 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "soup_and_noodles",
+      "nameFi": "Keitot ja nuudelit",
+      "nameEn": "Soups & Noodles",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pho_beef",
+          "nameFi": "Bœuf Pho",
+          "nameEn": "Beef Pho",
+          "descriptionFi": "Perinteinen vietnamilainen naudanlihan nuudelikeitto, jossa on tuoretta korianteria, basilikaa ja sipulia.",
+          "descriptionEn": "Traditional Vietnamese beef noodle soup with fresh coriander, basil, and onion.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese beef pho soup",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pad_thai",
+          "nameFi": "Pad Thai",
+          "nameEn": "Pad Thai",
+          "descriptionFi": "Paistettuja riisinuudeleita tamarindikastikkeessa, kananmunan, tofuun ja maapähkinöiden kera.",
+          "descriptionEn": "Stir-fried rice noodles in tamarind sauce with egg, tofu, and crushed peanuts.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "authentic pad thai noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vegetable_ramen",
+          "nameFi": "Kasvisramen",
+          "nameEn": "Vegetable Ramen",
+          "descriptionFi": "Rikas kasvisliemi, nuudeleita, paistettua tofua ja sesamöljyä.",
+          "descriptionEn": "Rich vegetable broth, noodles, fried tofu, and sesame oil.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable ramen bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spring_rolls",
+          "nameFi": "Kevätkääryleet",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeita kasviskääryleitä, tarjoillaan makean chilikastikkeen kanssa.",
+          "descriptionEn": "Crispy vegetable spring rolls served with sweet chili sauce.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lemongrass_chicken",
+          "nameFi": "Sitruunaruoho-kana",
+          "nameEn": "Lemongrass Chicken",
+          "descriptionFi": "Paistettua kanaa sitruunaroholla ja jasmiiniriisillä.",
+          "descriptionEn": "Stir-fried chicken with lemongrass served with jasmine rice.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "lemongrass chicken with jasmine rice",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisätäytteet",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_protein",
+          "nameFi": "Lisää proteiinia",
+          "nameEn": "Extra Protein",
+          "descriptionFi": "Lisää annokseen kanaa, tofua tai katkarapuja.",
+          "descriptionEn": "Add chicken, tofu, or prawns to your dish.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cooked chicken tofu prawns",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T17:30:18.489961+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

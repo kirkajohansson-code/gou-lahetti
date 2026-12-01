@@ -1,0 +1,201 @@
+{
+  "id": "osm-9754264197",
+  "slug": "bistro-k",
+  "osmId": "node/9754264197",
+  "name": "Bistro K",
+  "venueType": "restaurant",
+  "descriptionFi": "Bistro K tarjoaa modernia suomalaista bistro-ruokaa ja rennon tunnelman Helsingin sydämessä.",
+  "descriptionEn": "Bistro K offers modern Finnish bistro food and a relaxed atmosphere in the heart of Helsinki.",
+  "cuisines": [
+    "Restaurant"
+  ],
+  "address": "Hämeentie 68",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1901899,
+    "lng": 24.9640456
+  },
+  "website": "https://www.bistrok.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwYmlzdHJvJTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDB8MHx8fDE3OTYwOTc2MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern bistro restaurant interior",
+  "rating": 4.5,
+  "reviewCount": 317,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Bistro K:n Lohi",
+          "nameEn": "Bistro K Salmon",
+          "descriptionFi": "Paistettua lohta, paistettua perunaa, tillikastiketta ja höyrytettyjä kasviksia.",
+          "descriptionEn": "Pan-seared salmon, roasted potatoes, dill sauce, and steamed vegetables.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared salmon with potatoes and dill sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Härän sisäfileepihvi",
+          "nameEn": "Beef Tenderloin Steak",
+          "descriptionFi": "Mureaa härän sisäfileetä, kermaviilikastiketta ja uuniperunoita.",
+          "descriptionEn": "Tender beef tenderloin, sour cream sauce, and baked potatoes.",
+          "priceCents": 2450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef tenderloin steak with baked potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvispesto Pasta",
+          "nameEn": "Vegetable Pesto Pasta",
+          "descriptionFi": "Tuoretta basilika-pestoa, paahdettuja kasviksia ja parmesaania.",
+          "descriptionEn": "Fresh basil pesto, roasted vegetables, and parmesan cheese.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pasta with pesto and roasted vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads_and_soups",
+      "nameFi": "Salaatit ja keitot",
+      "nameEn": "Salads and Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Klassinen Caesar-salaatti",
+          "nameEn": "Classic Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta. (Lisää kanaa +4,90 €)",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing. (Add chicken +4.90 €)",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic caesar salad with parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNhZXNhciUyMHNhbGFkJTIwd2l0aCUyMHBhcm1lc2FufGVufDB8MHx8fDE3OTYwOTA0ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Puuron ja sipulin keitto",
+          "nameEn": "Creamy Onion Soup",
+          "descriptionFi": "Rikastettu sipulikeitto ja paahdettu leipä.",
+          "descriptionEn": "Rich onion soup served with toasted bread.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "french onion soup",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku, vaniljajäätelöllä.",
+          "descriptionEn": "Warm chocolate fondant served with vanilla ice cream.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate fondant with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1673551490812-eaee2e9bf0ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwZm9uZGFudCUyMHdpdGglMjB2YW5pbGxhJTIwaWNlJTIwY3JlYW18ZW58MHwwfHx8MTc5NjA5MDQ4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:19:45.099518+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

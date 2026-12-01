@@ -1,0 +1,202 @@
+{
+  "id": "osm-606981020",
+  "slug": "hoku",
+  "osmId": "node/606981020",
+  "name": "Hoku",
+  "venueType": "restaurant",
+  "descriptionFi": "Hoku tarjoaa parhaat maut Havaijilta ja Aasiasta suoraan Helsingin sydämeen.",
+  "descriptionEn": "Hoku brings the best flavors from Hawaii and Asia straight to the heart of Helsinki.",
+  "cuisines": [
+    "Hawaiian",
+    "Asian"
+  ],
+  "address": "Korkeavuorenkatu 4b",
+  "postalCode": "00150",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1605541,
+    "lng": 24.9463555
+  },
+  "website": "https://www.hoku.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "hawaiian asian fusion food platter",
+  "rating": 4.4,
+  "reviewCount": 206,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-15:00; Sa 12:00-16:00; PH off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "asian-bowls",
+      "nameFi": "Aasialaiset kulhot",
+      "nameEn": "Asian Bowls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-1",
+          "nameFi": "Teriyaki Kana-kulho",
+          "nameEn": "Teriyaki Chicken Bowl",
+          "descriptionFi": "Mehukas kana, paistettu tofu, riisi ja tuoreet kasvikset teriyaki-kastikkeella.",
+          "descriptionEn": "Juicy chicken, fried tofu, rice, and fresh vegetables with teriyaki sauce.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "teriyaki chicken rice bowl with vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item-2",
+          "nameFi": "Pad Thai -nuudelit",
+          "nameEn": "Pad Thai Noodles",
+          "descriptionFi": "Klassinen thaimaalainen nuudeliruoka katkaravulla ja maapähkinärouheella.",
+          "descriptionEn": "Classic Thai noodles with shrimp and crushed peanuts.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "authentic pad thai shrimp noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "hawaiian-specialties",
+      "nameFi": "Havaijilaiset erikoisuudet",
+      "nameEn": "Hawaiian Specialties",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-3",
+          "nameFi": "Kalua Pork -annos",
+          "nameEn": "Kalua Pork Plate",
+          "descriptionFi": "Hitaasti haudutettua porsaanlihaa, riisiä ja paistettua ananasta.",
+          "descriptionEn": "Slow-cooked pulled pork, rice, and grilled pineapple.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "hawaiian kalua pork plate with pineapple",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item-4",
+          "nameFi": "Poke Bowl",
+          "nameEn": "Poke Bowl",
+          "descriptionFi": "Tuoretta lohta, avokadoa, edamame-papuja ja merilevää.",
+          "descriptionEn": "Fresh salmon, avocado, edamame beans, and seaweed.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh salmon poke bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-5",
+          "nameFi": "Paistettu ananas",
+          "nameEn": "Grilled Pineapple",
+          "descriptionFi": "Makea ja mehuisa grillattu ananasviipale.",
+          "descriptionEn": "Sweet and juicy grilled pineapple slice.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "grilled pineapple slices",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item-6",
+          "nameFi": "Vihreä salaatti",
+          "nameEn": "Green Salad",
+          "descriptionFi": "Raikas salaattisekoitus sesaminkierrolla.",
+          "descriptionEn": "Fresh mixed greens with sesame dressing.",
+          "priceCents": 490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh green salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:57:22.295947+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,226 @@
+{
+  "id": "osm-11498047467",
+  "slug": "kfc",
+  "osmId": "node/11498047467",
+  "name": "KFC",
+  "venueType": "fast_food",
+  "descriptionFi": "KFC Helsinki Keskusta tarjoaa maailman kuuluisinta rapeaa kanaa suoraan Helsingin sydämeen.",
+  "descriptionEn": "KFC Helsinki City Centre offers the world's most famous crispy chicken right in the heart of Helsinki.",
+  "cuisines": [
+    "chicken",
+    "fast_food"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2107829,
+    "lng": 25.0806874
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kfc fried chicken bucket",
+  "rating": 4.9,
+  "reviewCount": 325,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 09:00-21:00; Fr 09:00-22:00; Sa 09:00-21:00; Su 11:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "chicken_meals",
+      "nameFi": "Kanaruoat",
+      "nameEn": "Chicken Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "zinger_burger_meal",
+          "nameFi": "Zinger Burger -ateria",
+          "nameEn": "Zinger Burger Meal",
+          "descriptionFi": "Mausteinen kanafilee, salaattia ja majoneesia rapeassa sämpylässä. Sisältää ranskalaiset ja juoman.",
+          "descriptionEn": "Spicy chicken fillet, lettuce and mayo in a crispy bun. Includes fries and a drink.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "zinger chicken burger meal",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "original_recipe_bucket",
+          "nameFi": "Original Recipe -ämpäri",
+          "nameEn": "Original Recipe Bucket",
+          "descriptionFi": "Klassista KFC-kanaa 6 kappaleen erissä. Maustettu 11 yrtillä ja mausteella.",
+          "descriptionEn": "6 pieces of classic KFC chicken, seasoned with 11 herbs and spices.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kfc fried chicken bucket",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_popcorn",
+          "nameFi": "Chicken Popcorn",
+          "nameEn": "Chicken Popcorn",
+          "descriptionFi": "Pieniä, rapeita kanapaloja täydellinen välipala.",
+          "descriptionEn": "Small, crispy chicken bites, the perfect snack.",
+          "priceCents": 649,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kfc chicken popcorn",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries",
+          "nameFi": "Ranskalaiset perunat",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "coleslaw",
+          "nameFi": "Coleslaw-salaatti",
+          "nameEn": "Coleslaw",
+          "descriptionFi": "Klassinen kaalisalaatti.",
+          "descriptionEn": "Classic creamy coleslaw.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "coleslaw salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cola",
+          "nameFi": "Coca-Cola",
+          "nameEn": "Coca-Cola",
+          "descriptionFi": "Kylmä Coca-Cola.",
+          "descriptionEn": "Chilled Coca-Cola.",
+          "priceCents": 290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "glass of coca cola",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:20:02.688410+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-1749881063",
+  "slug": "tapas-barcelona",
+  "osmId": "node/1749881063",
+  "name": "Tapas BarCelona",
+  "venueType": "restaurant",
+  "descriptionFi": "Aito espanjalainen tapas-baari Helsingin sydämessä. Nauti laadukkaista mausteista ja perinteisistä espanjalaisista mauista.",
+  "descriptionEn": "Authentic Spanish tapas bar in the heart of Helsinki. Enjoy high-quality spices and traditional Spanish flavors.",
+  "cuisines": [
+    "spanish"
+  ],
+  "address": "Mikonkatu 2",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1682009,
+    "lng": 24.9450061
+  },
+  "website": "https://raflaamo.fi/fi/helsinki/tapas-barcelona",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "spanish tapas platter mediterranean food",
+  "rating": 4.7,
+  "reviewCount": 255,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "tapas_classics",
+      "nameFi": "Klassiset Tapas-annokset",
+      "nameEn": "Classic Tapas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "patatas_bravas",
+          "nameFi": "Patatas Bravas",
+          "nameEn": "Patatas Bravas",
+          "descriptionFi": "Rapeita paistettuja perunoita, tarjoiltuna tulisen bravas-kastikkeen ja aiolin kera.",
+          "descriptionEn": "Crispy fried potatoes served with spicy bravas sauce and garlic aioli.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "patatas bravas spanish tapas",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "gambas_al_ajillo",
+          "nameFi": "Gambas al Ajillo",
+          "nameEn": "Gambas al Ajillo",
+          "descriptionFi": "Katkarapuja valkosipulissa ja chilissä paistettuna. Klassikko!",
+          "descriptionEn": "Shrimp sautéed in garlic and chili oil. A classic!",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "gambas al ajillo garlic shrimp",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croquetas_jamon",
+          "nameFi": "Jamón Croquetas",
+          "nameEn": "Jamón Croquetas",
+          "descriptionFi": "Kuumat ja rapeat kermaviili-kinkkukroketit.",
+          "descriptionEn": "Hot and crispy ham and béchamel croquettes.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spanish ham croquettes",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "paella_mixta",
+          "nameFi": "Paella Mixta",
+          "nameEn": "Paella Mixta",
+          "descriptionFi": "Perinteinen espanjalainen riisiruoка merenelävistä ja kanasta.",
+          "descriptionEn": "Traditional Spanish rice dish with seafood and chicken.",
+          "priceCents": 2290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mixed seafood paella",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chorizo_a_la_sidra",
+          "nameFi": "Chorizo a la Sidra",
+          "nameEn": "Chorizo a la Sidra",
+          "descriptionFi": "Mausteista chorizo-makkaraa valmistettuna siiderissä.",
+          "descriptionEn": "Spicy chorizo sausage cooked in cider.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chorizo cooked in cider",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_options",
+      "nameFi": "Lisätietoja",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_sauce",
+          "nameFi": "Lisää kastiketta",
+          "nameEn": "Extra Sauce",
+          "descriptionFi": "Valitse haluamasi kastike annoksesi kaveriksi.",
+          "descriptionEn": "Choose your favorite sauce for your dish.",
+          "priceCents": 150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dipping sauce bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "sauce_type",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Select sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "aioli",
+                  "nameFi": "Valkosipuli-aioli",
+                  "nameEn": "Garlic Aioli",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "salsa_brava",
+                  "nameFi": "Salsa Brava",
+                  "nameEn": "Salsa Brava",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T17:26:48.042041+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

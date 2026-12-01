@@ -1,0 +1,201 @@
+{
+  "id": "osm-2396263505",
+  "slug": "cafe-artist",
+  "osmId": "node/2396263505",
+  "name": "Café Artist",
+  "venueType": "cafe",
+  "descriptionFi": "Café Artist tarjoaa tyylikkään elämyksen Helsingin sydämessä. Nauti laadukkaista kahveista, tuoreista leivonnaisista ja herkullisista lounasannoksista.",
+  "descriptionEn": "Café Artist offers a stylish experience in the heart of Helsinki. Enjoy high-quality coffees, fresh pastries, and delicious lunch options.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Pohjoisesplanadi 2",
+  "postalCode": "00130",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1674024,
+    "lng": 24.9429425
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1773060006851-043116fa1157?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZWxlZ2FudCUyMGNhZmUlMjBpbnRlcmlvciUyMGhlbHNpbmtpJTIwZXNwbGFuYWRpfGVufDB8MHx8fDE3OTYxNTQwNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "elegant cafe interior helsinki esplanadi",
+  "rating": 4.8,
+  "reviewCount": 75,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_pastries",
+      "nameFi": "Aamupala & Leivonnaiset",
+      "nameEn": "Breakfast & Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_almond",
+          "nameFi": "Mantelimunkki",
+          "nameEn": "Almond Croissant",
+          "descriptionFi": "Rapea ja täyteläinen mantelimunkki.",
+          "descriptionEn": "Flaky and rich almond croissant.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "almond croissant bakery",
+          "imageUrl": "https://images.unsplash.com/photo-1710220988376-16dbd51fd1de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YWxtb25kJTIwY3JvaXNzYW50JTIwYmFrZXJ5fGVufDB8MHx8fDE3OTYxNTQwNjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa, chiliä ja kananmunaa.",
+          "descriptionEn": "Toasted sourdough bread, avocado, chili, and egg.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast egg chili",
+          "imageUrl": "https://images.unsplash.com/photo-1772717737730-85eff61606c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXZvY2FkbyUyMHRvYXN0JTIwZWdnJTIwY2hpbGl8ZW58MHwwfHx8MTc5NjA3OTk2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_main",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon_salad",
+          "nameFi": "Lohi-salaatti",
+          "nameEn": "Salmon Salad",
+          "descriptionFi": "Paistettua lohta, uusia perunoita, tilliä ja kermaviilikastiketta.",
+          "descriptionEn": "Pan-seared salmon, new potatoes, dill, and sour cream dressing.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon salad potatoes dill",
+          "imageUrl": "https://images.unsplash.com/photo-1475332363216-323c9b7f1e81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2FsbW9uJTIwc2FsYWQlMjBwb3RhdG9lcyUyMGRpbGx8ZW58MHwwfHx8MTc5NjE1NDA2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "club_sandwich",
+          "nameFi": "Club Sandwich",
+          "nameEn": "Club Sandwich",
+          "descriptionFi": "Kanaa, pekonia, salaattia ja majoneesia.",
+          "descriptionEn": "Chicken, bacon, lettuce, and mayonnaise.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic club sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1553909489-cd47e0907980?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNsdWIlMjBzYW5kd2ljaHxlbnwwfDB8fHwxNzk2MTIzMTk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "oat_latte",
+          "nameFi": "Kauramaito Latte",
+          "nameEn": "Oat Milk Latte",
+          "descriptionFi": "Erikoiskahvia kauramaidolla.",
+          "descriptionEn": "Specialty coffee with oat milk.",
+          "priceCents": 520,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oat milk latte art",
+          "imageUrl": "https://images.unsplash.com/photo-1534234757579-8ad69d218ad4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGxhdHRlJTIwYXJ0fGVufDB8MHx8fDE3OTYwOTc2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "fresh_orange_juice",
+          "nameFi": "Tuoremehu",
+          "nameEn": "Fresh Orange Juice",
+          "descriptionFi": "Päivän tuorepuristettu appelsiinimehu.",
+          "descriptionEn": "Freshly squeezed orange juice of the day.",
+          "priceCents": 480,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh orange juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1613478223719-2ab802602423?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBvcmFuZ2UlMjBqdWljZSUyMGdsYXNzfGVufDB8MHx8fDE3OTYwOTc2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:41:03.827507+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

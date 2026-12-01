@@ -1,0 +1,233 @@
+{
+  "id": "osm-1369465577",
+  "slug": "taulu",
+  "osmId": "node/1369465577",
+  "name": "Taulu",
+  "venueType": "restaurant",
+  "descriptionFi": "Rautatieaseman suosittu lounas- ja pikaruokapaikka tarjoaa klassisia suomalaisia makuja ja nopeita välipaloja.",
+  "descriptionEn": "A popular lunch and fast food spot at the Railway Station, offering classic Finnish flavors and quick snacks.",
+  "cuisines": [
+    "Finnish",
+    "Fast Food"
+  ],
+  "address": "Rautatieasema, Kaivokatu 1",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1709464,
+    "lng": 24.9421795
+  },
+  "website": "https://ravintolataulu.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern cafe restaurant interior",
+  "rating": 4.8,
+  "reviewCount": 635,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Tu 08:00-23:00; We-Fr 08:00-00:00; Sa 09:00-00:00; Su 09:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Lihapullat ja perunamuusi",
+          "nameEn": "Meatballs and Mashed Potatoes",
+          "descriptionFi": "Perinteiset kotimaiset lihapullat, pehmeä perunamuusi ja kermakastike.",
+          "descriptionEn": "Traditional Finnish meatballs served with creamy mashed potatoes and gravy.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "swedish meatballs with mashed potatoes and gravy",
+          "imageUrl": "https://images.unsplash.com/photo-1600688685721-852c38f6e8a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3dlZGlzaCUyMG1lYXRiYWxscyUyMHdpdGglMjBtYXNoZWQlMjBwb3RhdG9lcyUyMGFuZCUyMGdyYXZ5fGVufDB8MHx8fDE3OTYwOTQwNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Leikkeleitä ja perunaa",
+          "nameEn": "Cold Cuts and Potatoes",
+          "descriptionFi": "Monipuolinen lautanen erilaisia leikkeleitä, uusia perunoita ja kermaviilidippiä.",
+          "descriptionEn": "Assorted cold cuts served with new potatoes and sour cream dip.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish cold cuts platter with potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kana-pastasalaatti",
+          "nameEn": "Chicken Pasta Salad",
+          "descriptionFi": "Raikas pastasalaatti grillatulla kanalla, kurkulla ja kermaviilillä.",
+          "descriptionEn": "Fresh pasta salad with grilled chicken, cucumber, and sour cream.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken pasta salad",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "snacks",
+      "nameFi": "Välipalat",
+      "nameEn": "Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Lihapiirakka",
+          "nameEn": "Meat Pie",
+          "descriptionFi": "Klassinen suomalainen lihapiirakka, joka on täydellinen välipala.",
+          "descriptionEn": "A classic Finnish meat pie, perfect for a quick snack.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish meat pie lihapiirakka",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Hot Dog",
+          "nameEn": "Hot Dog",
+          "descriptionFi": "Mehevä nakki sämpylässä, tarjoillaan sipulin ja sinapin kanssa.",
+          "descriptionEn": "Juicy hot dog in a bun, served with onions and mustard.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic hot dog with mustard and onions",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Virvoitusjuoma",
+          "nameEn": "Soft Drink",
+          "descriptionFi": "Valitse suosikki kylmä juoma.",
+          "descriptionEn": "Choose your favorite cold soft drink.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "assorted soft drinks in bottles",
+          "imageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "drink_selection",
+              "nameFi": "Valitse maku",
+              "nameEn": "Select flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "cola",
+                  "nameFi": "Kola",
+                  "nameEn": "Cola",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "orange",
+                  "nameFi": "Appelsiini",
+                  "nameEn": "Orange",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "lemon",
+                  "nameFi": "Sitruuna",
+                  "nameEn": "Lemon",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:07:46.769559+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

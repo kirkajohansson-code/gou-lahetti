@@ -1,0 +1,264 @@
+{
+  "id": "osm-73112175",
+  "slug": "ravintola-fregatti",
+  "osmId": "node/73112175",
+  "name": "Ravintola Fregatti",
+  "venueType": "restaurant",
+  "descriptionFi": "Ravintola Fregatti tarjoaa aitoja italialaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Restaurant Fregatti offers authentic Italian flavors in the heart of Helsinki.",
+  "cuisines": [
+    "Italian"
+  ],
+  "address": "Vuotie 45",
+  "postalCode": "00980",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2066146,
+    "lng": 25.1455398
+  },
+  "website": "https://www.ravintolafregatti.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1622140739492-f82f386260b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXV0aGVudGljJTIwaXRhbGlhbiUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MTMyNDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "authentic italian restaurant interior",
+  "rating": 4.8,
+  "reviewCount": 74,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Su 11:00-21:30; Mo-Sa 10:00-23:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "antipasti",
+      "nameFi": "Alkupalat",
+      "nameEn": "Appetizers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bruschetta_classic",
+          "nameFi": "Bruschetta Classica",
+          "nameEn": "Classic Bruschetta",
+          "descriptionFi": "Paahdettua hapanjuurileipää, tomaattia, basilikaa ja valkosipulia.",
+          "descriptionEn": "Toasted sourdough bread with tomatoes, basil, and garlic.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic tomato basil bruschetta",
+          "imageUrl": "https://images.unsplash.com/photo-1792736945306-ad15bd4cc438?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMHRvbWF0byUyMGJhc2lsJTIwYnJ1c2NoZXR0YXxlbnwwfDB8fHwxNzk2MTQ1ODkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "burrata_salad",
+          "nameFi": "Burrata-salaatti",
+          "nameEn": "Burrata Salad",
+          "descriptionFi": "Pehmeä burrata-juusto, rucolaa, parmankinkkua ja balsamicoa.",
+          "descriptionEn": "Creamy burrata cheese, arugula, prosciutto, and balsamic glaze.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "burrata cheese salad with prosciutto",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "margherita_special",
+          "nameFi": "Margherita Special",
+          "nameEn": "Margherita Special",
+          "descriptionFi": "Tomaattikastike, mozzarella, tuore basilika ja laadukas oliiviöljy.",
+          "descriptionEn": "Tomato sauce, mozzarella, fresh basil, and high-quality olive oil.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "neapolitan margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bmVhcG9saXRhbiUyMG1hcmdoZXJpdGElMjBwaXp6YXxlbnwwfDB8fHwxNzk2MTQ1ODkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "diavola_pizza",
+          "nameFi": "Diavola",
+          "nameEn": "Diavola",
+          "descriptionFi": "Tomaattikastike, mozzarella, salamia ja chiliä.",
+          "descriptionEn": "Tomato sauce, mozzarella, salami, and chili.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy salami pizza diavola",
+          "imageUrl": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3BpY3klMjBzYWxhbWklMjBwaXp6YSUyMGRpYXZvbGF8ZW58MHwwfHx8MTc5NjE0NTg5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "truffle_mushroom_pizza",
+          "nameFi": "Tryffeli & Sienipizza",
+          "nameEn": "Truffle & Mushroom Pizza",
+          "descriptionFi": "Valkosipulinen valkosipulimajoneesi, metsäsienet ja tryffeliöljy.",
+          "descriptionEn": "Garlic mayo, wild mushrooms, and truffle oil.",
+          "priceCents": 1790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "truffle mushroom pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra_topping",
+              "nameFi": "Lisää täytteitä",
+              "nameEn": "Extra toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_mozzarella",
+                  "nameFi": "Lisää mozzarellaa",
+                  "nameEn": "Extra mozzarella",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra_prosciutto",
+                  "nameFi": "Lisää parmankinkkua",
+                  "nameEn": "Extra prosciutto",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dolci",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "tiramisu_classic",
+          "nameFi": "Tiramisu",
+          "nameEn": "Tiramisu",
+          "descriptionFi": "Perinteinen italialainen kahvi-mascarpone-jälkiruoka.",
+          "descriptionEn": "Traditional Italian coffee and mascarpone dessert.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic italian tiramisu",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "panna_cotta",
+          "nameFi": "Panna Cotta",
+          "nameEn": "Panna Cotta",
+          "descriptionFi": "Vadelmakuorrutteella tarjoiltu kermainen vaniljapanna cotta.",
+          "descriptionEn": "Creamy vanilla panna cotta with raspberry coulis.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vanilla panna cotta with raspberry sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "standard_size",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large_size",
+                  "nameFi": "Isompi annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 300,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:55:22.387105+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

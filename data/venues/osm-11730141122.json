@@ -1,0 +1,256 @@
+{
+  "id": "osm-11730141122",
+  "slug": "new-yorker",
+  "osmId": "node/11730141122",
+  "name": "New Yorker",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs ja moderni vaatekauppa Helsingin sydämessä.",
+  "descriptionEn": "A stylish and modern fashion boutique in the heart of Helsinki.",
+  "cuisines": [
+    "fashion"
+  ],
+  "address": "Itäkatu 1-5",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2122116,
+    "lng": 25.0836284
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1596484552993-aec4311d3381?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwY2xvdGhpbmclMjBib3V0aXF1ZSUyMGludGVyaW9yfGVufDB8MHx8fDE3OTYxNTUyOTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern clothing boutique interior",
+  "rating": 4.7,
+  "reviewCount": 261,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "clothing_essentials",
+      "nameFi": "Vaateperusvalikoima",
+      "nameEn": "Clothing Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_tshirt",
+          "nameFi": "Classic White T-Shirt",
+          "nameEn": "Classic White T-Shirt",
+          "descriptionFi": "Ajaton ja laadukas valkoinen puuvillapaita.",
+          "descriptionEn": "Timeless and high-quality white cotton t-shirt.",
+          "priceCents": 2990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "plain white premium cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "denim_jeans",
+          "nameFi": "Slim Fit Denim Jeans",
+          "nameEn": "Slim Fit Denim Jeans",
+          "descriptionFi": "Tyylikkäät ja kestävämmät farkut sinisessä sävyssä.",
+          "descriptionEn": "Stylish and durable denim jeans in blue shade.",
+          "priceCents": 7990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "slim fit blue denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1611007724518-5baaa6e24ce5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2xpbSUyMGZpdCUyMGJsdWUlMjBkZW5pbSUyMGplYW5zfGVufDB8MHx8fDE3OTYxNTUyOTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "oversized_hoodie",
+          "nameFi": "Oversized Hoodie",
+          "nameEn": "Oversized Hoodie",
+          "descriptionFi": "Mukava ja trendikäs väljä huppari.",
+          "descriptionEn": "Comfortable and trendy oversized hoodie.",
+          "priceCents": 5490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist oversized hoodie",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "leather_belt",
+          "nameFi": "Nahkavyö",
+          "nameEn": "Leather Belt",
+          "descriptionFi": "Klassinen musta nahkavyö.",
+          "descriptionEn": "Classic black leather belt.",
+          "priceCents": 3490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "black leather belt",
+          "imageUrl": "https://images.unsplash.com/photo-1624222247344-550fb60583dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmxhY2slMjBsZWF0aGVyJTIwYmVsdHxlbnwwfDB8fHwxNzk2MTU1Mjk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "belt_size",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_90",
+                  "nameFi": "90 cm",
+                  "nameEn": "90 cm",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_100",
+                  "nameFi": "100 cm",
+                  "nameEn": "100 cm",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_110",
+                  "nameFi": "110 cm",
+                  "nameEn": "110 cm",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "beanie_hat",
+          "nameFi": "Pipo",
+          "nameEn": "Beanie Hat",
+          "descriptionFi": "Pehmeä neulottu pipo.",
+          "descriptionEn": "Soft knitted beanie.",
+          "priceCents": 1990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist knit beanie",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "seasonal_wear",
+      "nameFi": "Kausivaatteet",
+      "nameEn": "Seasonal Wear",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "linen_shirt",
+          "nameFi": "Paitapusero",
+          "nameEn": "Linen Shirt",
+          "descriptionFi": "Kevyt ja hengittävä pellavapaita.",
+          "descriptionEn": "Lightweight and breathable linen shirt.",
+          "priceCents": 5990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beige linen shirt men",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "color_selection",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "color_beige",
+                  "nameFi": "Beige",
+                  "nameEn": "Beige",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "color_white",
+                  "nameFi": "Valkoinen",
+                  "nameEn": "White",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:22:56.266593+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

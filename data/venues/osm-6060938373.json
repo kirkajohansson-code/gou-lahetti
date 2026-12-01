@@ -256,8 +256,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T14:33:55.866373+00:00",
-  "woltStatus": "not_on_wolt",
+  "woltStatus": "wolt_only",
   "woltCheckMethod": "website_check",
-  "woltUrl": null,
+  "woltUrl": "https://wolt.com/fi/fin/search/search?q=reima\\u0026target=venues",
   "hasOwnOrdering": false
 }

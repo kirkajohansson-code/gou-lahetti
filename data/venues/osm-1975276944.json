@@ -1,0 +1,202 @@
+{
+  "id": "osm-1975276944",
+  "slug": "blinit",
+  "osmId": "node/1975276944",
+  "name": "BLINIt",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja venäläisiä blinejä ja herkullisia täytteitä Helsingin sydämessä.",
+  "descriptionEn": "Authentic Russian blini pancakes and delicious fillings in the heart of Helsinki.",
+  "cuisines": [
+    "russian",
+    "fast_food"
+  ],
+  "address": "Sturenkatu 9",
+  "postalCode": "00510",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1879372,
+    "lng": 24.9451876
+  },
+  "website": "https://www.blinit.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "russian blini pancakes stack",
+  "rating": 4.5,
+  "reviewCount": 182,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 13:00-22:00; Sa-Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "savory_blini",
+      "nameFi": "Suolaiset Blinit",
+      "nameEn": "Savory Blini",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "blini_salmon",
+          "nameFi": "Lohi-drain Blini",
+          "nameEn": "Salmon & Dill Blini",
+          "descriptionFi": "Perinteinen blini täytettynä savulohella, kermaviilillä ja tuoreella tillillä.",
+          "descriptionEn": "Traditional blini filled with smoked salmon, sour cream, and fresh dill.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "russian blini salmon dill sour cream",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "blini_meat",
+          "nameFi": "Liha-Blini",
+          "nameEn": "Beef & Onion Blini",
+          "descriptionFi": "Mehevä jauhelihatäyte paistetun sipulin kera.",
+          "descriptionEn": "Juicy minced meat filling with sautéed onions.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "russian blini minced meat onion",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "blini_mushroom",
+          "nameFi": "Sieniblini",
+          "nameEn": "Mushroom Blini",
+          "descriptionFi": "Paistettuja metsäsieniä ja sipulia kermaviilipohjalla.",
+          "descriptionEn": "Sautéed forest mushrooms and onions with sour cream.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "russian blini mushrooms cream",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sweet_blini",
+      "nameFi": "Makeat Blinit",
+      "nameEn": "Sweet Blini",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "blini_berry",
+          "nameFi": "Marja-Blini",
+          "nameEn": "Berry Blini",
+          "descriptionFi": "Hapankermasilla ja sesongin marjoilla.",
+          "descriptionEn": "With sour cream and seasonal berries.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "russian blini berries sour cream",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "blini_honey",
+          "nameFi": "Hunaja-Blini",
+          "nameEn": "Honey Blini",
+          "descriptionFi": "Makea klassikko hunajan ja voin kera.",
+          "descriptionEn": "Sweet classic with honey and butter.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "russian blini honey butter",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisätäytteet",
+      "nameEn": "Extra Toppings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_sourcream",
+          "nameFi": "Lisää kermaviiliä",
+          "nameEn": "Extra Sour Cream",
+          "descriptionFi": "Lisää annokseen kermaviiliä.",
+          "descriptionEn": "Extra portion of sour cream.",
+          "priceCents": 150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sour cream bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:51:57.514693+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

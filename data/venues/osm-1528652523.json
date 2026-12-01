@@ -1,0 +1,240 @@
+{
+  "id": "osm-1528652523",
+  "slug": "sushibar-wine",
+  "osmId": "node/1528652523",
+  "name": "Sushibar+Wine",
+  "venueType": "restaurant",
+  "descriptionFi": "Sushibar+Wine tarjoaa laadukasta aasialaista fuusio-keittiötä ja hienostuneita viinivalintoja Helsingin sydämessä.",
+  "descriptionEn": "Sushibar+Wine offers high-quality Asian fusion cuisine and sophisticated wine selections in the heart of Helsinki.",
+  "cuisines": [
+    "asian"
+  ],
+  "address": "Hämeentie 19",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1859999,
+    "lng": 24.961531
+  },
+  "website": "https://sushibarwine.com/ravintolat/kallio/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern sushi restaurant interior aesthetic",
+  "rating": 4.2,
+  "reviewCount": 542,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo,Tu 11:00-20:30; We,Th 11:00-21:00; Fr 11:00-21:30; Sa 14:00-21:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sushi-rolls",
+      "nameFi": "Sushi-rullat",
+      "nameEn": "Sushi Rolls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon-avocado-roll",
+          "nameFi": "Lohi-avokadorulla",
+          "nameEn": "Salmon Avocado Roll",
+          "descriptionFi": "Tuoretta lohta ja pehmeää avokadoa norirullan sisällä.",
+          "descriptionEn": "Fresh salmon and creamy avocado inside a nori roll.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon avocado sushi roll",
+          "imageUrl": "https://images.unsplash.com/photo-1635526910429-051cf1ed127e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2FsbW9uJTIwYXZvY2FkbyUyMHN1c2hpJTIwcm9sbHxlbnwwfDB8fHwxNzk2MTA4Nzc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spicy-tuna-roll",
+          "nameFi": "Spicy Tuna -rulla",
+          "nameEn": "Spicy Tuna Roll",
+          "descriptionFi": "Mausteista tonnikalaa, kurkkua ja kevätsipulia.",
+          "descriptionEn": "Spicy tuna, cucumber, and spring onion.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy tuna sushi roll",
+          "imageUrl": "https://images.unsplash.com/photo-1617196035154-1e7e6e28b0db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3BpY3klMjB0dW5hJTIwc3VzaGklMjByb2xsfGVufDB8MHx8fDE3OTYxMDg3NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "tempura-shrimp-roll",
+          "nameFi": "Tempura-katkarapurulla",
+          "nameEn": "Tempura Shrimp Roll",
+          "descriptionFi": "Rapeaa tempura-katkarapua ja makeaa teriyaki-kastiketta.",
+          "descriptionEn": "Crispy tempura shrimp and sweet teriyaki sauce.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tempura shrimp sushi roll",
+          "imageUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "hot-mains",
+      "nameFi": "Lämpimät pääruoat",
+      "nameEn": "Hot Mains",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "thai-green-curry",
+          "nameFi": "Thaimaalainen vihreä curry",
+          "nameEn": "Thai Green Curry",
+          "descriptionFi": "Kookosmaitoinen vihreä curry kasviksilla ja jasmiiniriisillä.",
+          "descriptionEn": "Coconut milk based green curry with vegetables and jasmine rice.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai green curry jasmine rice",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "yakitori-set",
+          "nameFi": "Yakitori-setti",
+          "nameEn": "Yakitori Set",
+          "descriptionFi": "Kolme grillattua kanavartta ja pieni salaatti.",
+          "descriptionEn": "Three grilled chicken skewers and a small side salad.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "yakitori chicken skewers",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "house-white-wine",
+          "nameFi": "Viinibaarin valkoviini",
+          "nameEn": "House White Wine",
+          "descriptionFi": "Kevyt ja raikas valkoviini, joka sopii täydellisesti sushin kanssa.",
+          "descriptionEn": "Light and refreshing white wine, perfect pairing for sushi.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "glass of white wine",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "glass-size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Glass Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "glass-17cl",
+                  "nameFi": "Lasi (17cl)",
+                  "nameEn": "Glass (17cl)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "glass-25cl",
+                  "nameFi": "Suuri lasi (25cl)",
+                  "nameEn": "Large glass (25cl)",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sparkling-water",
+          "nameFi": "Kuplavesi",
+          "nameEn": "Sparkling Water",
+          "descriptionFi": "0.33l raikas kuplavesi.",
+          "descriptionEn": "Refreshing 0.33l sparkling water.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sparkling water glass",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:47:33.191055+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/fi/search?q=sushibar+%2bwine&amp;target=venues",
+  "hasOwnOrdering": false
+}

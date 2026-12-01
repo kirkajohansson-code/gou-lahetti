@@ -1,0 +1,201 @@
+{
+  "id": "osm-648294900",
+  "slug": "ravintola-pastis",
+  "osmId": "node/648294900",
+  "name": "Ravintola Pastis",
+  "venueType": "restaurant",
+  "descriptionFi": "Pastis tarjoaa klassisia ranskalaisia makuja Helsingin sydämessä. Nauti aidoista bistro-annoksista suoraan kotiovellesi.",
+  "descriptionEn": "Pastis offers classic French flavors in the heart of Helsinki. Enjoy authentic bistro dishes delivered straight to your door.",
+  "cuisines": [
+    "french"
+  ],
+  "address": "Pieni Roobertinkatu 2",
+  "postalCode": "00130",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1641522,
+    "lng": 24.9475672
+  },
+  "website": "https://www.pastis.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1713547174010-b53fa1cc4b98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwYmlzdHJvJTIwcmVzdGF1cmFudCUyMGludGVyaW9yJTIwYWVzdGhldGljfGVufDB8MHx8fDE3OTYxMzcyNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "french bistro restaurant interior aesthetic",
+  "rating": 4.8,
+  "reviewCount": 423,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 16:30-23:30; Tu-Sa 11:30-23:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "entrees",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "steak_frites",
+          "nameFi": "Steak Frites",
+          "nameEn": "Steak Frites",
+          "descriptionFi": "Mehevä naudan entrecote, ranskalaiset perunat ja yrttivoi.",
+          "descriptionEn": "Juicy beef entrecote served with french fries and herb butter.",
+          "priceCents": 2450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "steak frites with herb butter",
+          "imageUrl": "https://images.unsplash.com/photo-1600891964092-4316c288032e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3RlYWslMjBmcml0ZXMlMjB3aXRoJTIwaGVyYiUyMGJ1dHRlcnxlbnwwfDB8fHwxNzk2MTM3MjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "confit_de_canard",
+          "nameFi": "Confit de Canard",
+          "nameEn": "Duck Confit",
+          "descriptionFi": "Hitaasti kypsennetty ankankonni, paistettu sipuli ja perunamuusi.",
+          "descriptionEn": "Slow-cooked duck leg served with caramelized onions and mashed potatoes.",
+          "priceCents": 2290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "duck confit with mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1617954096142-d712bc1dad61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZHVjayUyMGNvbmZpdCUyMHdpdGglMjBtYXNoZWQlMjBwb3RhdG9lc3xlbnwwfDB8fHwxNzk2MTM3MjY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "onion_soup",
+          "nameFi": "Ranskalainen sipulikeitto",
+          "nameEn": "French Onion Soup",
+          "descriptionFi": "Perinteinen sipulikeitto gratinoituna juustolla.",
+          "descriptionEn": "Traditional onion soup topped with melted cheese.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "french onion soup with melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1549203438-a7696aed4dac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwb25pb24lMjBzb3VwJTIwd2l0aCUyMG1lbHRlZCUyMGNoZWVzZXxlbnwwfDB8fHwxNzk2MTIzMTg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "escargot",
+          "nameFi": "Escargots de Bourgogne",
+          "nameEn": "Escargots de Bourgogne",
+          "descriptionFi": "Ysixluutiset etanat valkosipulivoissa ja persiljassa.",
+          "descriptionEn": "Six snails cooked in garlic butter and parsley.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "escargot garlic butter",
+          "imageUrl": "https://images.unsplash.com/photo-1719148162837-63d2f256231f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZXNjYXJnb3QlMjBnYXJsaWMlMjBidXR0ZXJ8ZW58MHwwfHx8MTc5NjEzNzI2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "foie_gras",
+          "nameFi": "Foie Gras",
+          "nameEn": "Foie Gras",
+          "descriptionFi": "Paistettu hanhenmaksa, paahdettu briossi ja hedelmähillo.",
+          "descriptionEn": "Seared foie gras served with toasted brioche and fruit compote.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "seared foie gras brioche",
+          "imageUrl": "https://images.unsplash.com/photo-1758972574371-57cf8c42bae8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2VhcmVkJTIwZm9pZSUyMGdyYXMlMjBicmlvY2hlfGVufDB8MHx8fDE3OTYxMzcyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "crème_brûlée",
+          "nameFi": "Crème Brûlée",
+          "nameEn": "Crème Brûlée",
+          "descriptionFi": "Klassinen vaniljakiisseli karamellisoidulla pintakerroksella.",
+          "descriptionEn": "Classic vanilla custard with a burnt sugar crust.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creme brulee vanilla",
+          "imageUrl": "https://images.unsplash.com/photo-1676300184943-09b2a08319a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3JlbWUlMjBicnVsZWUlMjB2YW5pbGxhfGVufDB8MHx8fDE3OTYxMzcyNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:01:11.533917+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

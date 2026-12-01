@@ -1,0 +1,249 @@
+{
+  "id": "osm-269120780",
+  "slug": "swagatam",
+  "osmId": "node/269120780",
+  "name": "Swagatam",
+  "venueType": "restaurant",
+  "descriptionFi": "Swagatam tarjoaa aitoja intialaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Swagatam offers authentic Indian flavors in the heart of Helsinki.",
+  "cuisines": [
+    "Indian"
+  ],
+  "address": "Hämeentie 135 A",
+  "postalCode": "00560",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2085089,
+    "lng": 24.9780825
+  },
+  "website": "https://swagatam.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1682862279256-b2a9e4f3d22c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aW5kaWFuJTIwcmVzdGF1cmFudCUyMGZvb2QlMjBzcHJlYWR8ZW58MHwwfHx8MTc5NjE0MjAyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "indian restaurant food spread",
+  "rating": 4.6,
+  "reviewCount": 634,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Samosa (2 kpl)",
+          "nameEn": "Samosa (2 pcs)",
+          "descriptionFi": "Rapea intialainen piirakka, jonka sisällä on maustettua perunaa ja hernettä.",
+          "descriptionEn": "Crispy Indian pastry filled with spiced potatoes and peas.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable samosa",
+          "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwc2Ftb3NhfGVufDB8MHx8fDE3OTYwOTc3MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Paneer Tikka",
+          "nameEn": "Paneer Tikka",
+          "descriptionFi": "Marinoituja paneer-juustokuutioita uunissa paistettuna.",
+          "descriptionEn": "Marinated paneer cheese cubes grilled in a tandoor oven.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "paneer tikka",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Butter Chicken",
+          "nameEn": "Butter Chicken",
+          "descriptionFi": "Mureaa kanaa täyteläisessä tomaatti-voikastikkeessa.",
+          "descriptionEn": "Tender chicken in a rich tomato and butter sauce.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "butter chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YnV0dGVyJTIwY2hpY2tlbnxlbnwwfDB8fHwxNzk2MTQyMDIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Palak Paneer",
+          "nameEn": "Palak Paneer",
+          "descriptionFi": "Paneer-juustoa ja herneitä pinaattikastikkeessa.",
+          "descriptionEn": "Paneer cheese and peas in a creamy spinach sauce.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "palak paneer",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Lamb Rogan Josh",
+          "nameEn": "Lamb Rogan Josh",
+          "descriptionFi": "Hitaasti haudutettua lammasta perinteisessä masala-kastikkeessa.",
+          "descriptionEn": "Slow-cooked lamb in a traditional masala sauce.",
+          "priceCents": 1790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "lamb rogan josh",
+          "imageUrl": "https://images.unsplash.com/photo-1559203244-78de52adba0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGFtYiUyMHJvZ2FuJTIwam9zaHxlbnwwfDB8fHwxNzk2MTQyMDIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Naan-leipä",
+          "nameEn": "Naan Bread",
+          "descriptionFi": "Pehmeä ja täyteläinen intialainen leipä.",
+          "descriptionEn": "Soft and fluffy Indian flatbread.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "garlic naan bread",
+          "imageUrl": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2FybGljJTIwbmFhbiUyMGJyZWFkfGVufDB8MHx8fDE3OTYwOTc3MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Valitse maku",
+              "nameEn": "Choose flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Tavallinen",
+                  "nameEn": "Plain",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Valkosipuli",
+                  "nameEn": "Garlic",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:37:26.202578+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,232 @@
+{
+  "id": "osm-146489323",
+  "slug": "cafe-cable",
+  "osmId": "node/146489323",
+  "name": "Café Cable",
+  "venueType": "cafe",
+  "descriptionFi": "Café Cable tarjoaa herkullisia kahvihetkiä ja suomalaista kahvilatunnelmaa Helsingin sydämessä.",
+  "descriptionEn": "Café Cable offers delicious coffee moments and a cozy Finnish cafe atmosphere in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Itämerenkatu 30",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.162916,
+    "lng": 24.9061594
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1689037676470-b72230d5236e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGNhZmUlMjBpbnRlcmlvciUyMHdpdGglMjBjb2ZmZWUlMjBhbmQlMjBwYXN0cmllc3xlbnwwfDB8fHwxNzk2MTU4OTQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy cafe interior with coffee and pastries",
+  "rating": 4.8,
+  "reviewCount": 166,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sandwich_category",
+      "nameFi": "Sandwichit & Suolaiset",
+      "nameEn": "Sandwiches & Savory",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Klassinen Kreikkalainen Halloumi-leipä",
+          "nameEn": "Classic Greek Halloumi Sandwich",
+          "descriptionFi": "Paistettua halloumi-juustoa, fetajuustoa, oliiveja, kurkkua ja feta-kastiketta patongin välissä.",
+          "descriptionEn": "Fried halloumi cheese, feta cheese, olives, cucumber, and feta sauce in a baguette.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "halloumi sandwich with vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kana-Avokado Toast",
+          "nameEn": "Chicken & Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, täyteläistä avokadoa, kanaa ja kananmunaa.",
+          "descriptionEn": "Toasted sourdough bread, creamy avocado, chicken, and egg.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado chicken sourdough toast",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvispesto-pastasalaatti",
+          "nameEn": "Vegetable Pesto Pasta Salad",
+          "descriptionFi": "Kylmää pastasalaattia tuoreella pestolla, kirsikkatomaateilla ja mozzarellalla.",
+          "descriptionEn": "Cold pasta salad with fresh pesto, cherry tomatoes, and mozzarella.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pesto pasta salad with tomatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pastry_category",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Finnish Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla runsaalla kuorrutteella.",
+          "descriptionEn": "Traditional Finnish cinnamon bun with generous icing.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Mustikkapiirakka",
+          "nameEn": "Blueberry Pie",
+          "descriptionFi": "Kotitekoinen mustikkapiirakka vaniljajäätelöllä.",
+          "descriptionEn": "Homemade blueberry pie served with vanilla ice cream.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blueberry pie with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drink_category",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milky coffee.",
+          "priceCents": 480,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cappuccino latte coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1506372023823-741c83b836fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcHVjY2lubyUyMGxhdHRlJTIwY29mZmVlJTIwY3VwfGVufDB8MHx8fDE3OTYwOTQxMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_type",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Select milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_1",
+                  "nameFi": "Täysmaito",
+                  "nameEn": "Whole milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_2",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_3",
+                  "nameFi": "Mantelimaito",
+                  "nameEn": "Almond milk",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:15:50.576415+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

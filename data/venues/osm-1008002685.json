@@ -1,0 +1,249 @@
+{
+  "id": "osm-1008002685",
+  "slug": "unicafe-exactum",
+  "osmId": "node/1008002685",
+  "name": "UniCafe Exactum",
+  "venueType": "restaurant",
+  "descriptionFi": "UniCafe Exactum tarjoaa laadukkaita ja ravitsevia lounas- ja päiväannoksia Helsingin sydämessä.",
+  "descriptionEn": "UniCafe Exactum offers high-quality and nutritious lunch and day meals in the heart of Helsinki.",
+  "cuisines": [
+    "Restaurant"
+  ],
+  "address": "Pietari Kalmin katu 5",
+  "postalCode": "00560",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2044199,
+    "lng": 24.9617693
+  },
+  "website": "https://unicafe.fi/restaurants/exactum/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern cafeteria restaurant interior",
+  "rating": 4.8,
+  "reviewCount": 329,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-14:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Lounasannokset",
+      "nameEn": "Lunch Specials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Päivän kotiruoka",
+          "nameEn": "Daily Home-style Meal",
+          "descriptionFi": "Vaihtuva lounasannos, joka sisältää proteiinin, lisukkeen ja salaattipedin.",
+          "descriptionEn": "A rotating lunch special including protein, side dish, and a salad bed.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish lunch plate with meat and potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse proteiini",
+              "nameEn": "Choose protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Kana",
+                  "nameEn": "Chicken",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Kasvis",
+                  "nameEn": "Vegetarian",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Lohikeitto",
+          "nameEn": "Salmon Soup",
+          "descriptionFi": "Kermainen lohikeitto tuoreilla yrteillä ja perunalla.",
+          "descriptionEn": "Creamy salmon soup with fresh herbs and potatoes.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy nordic salmon soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvispala",
+          "nameEn": "Vegetarian Patty",
+          "descriptionFi": "Kasvispala, kermaviilikastikkeella ja paistetulla sipulilla.",
+          "descriptionEn": "Vegetable patty served with sour cream sauce and fried onions.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetarian patty with sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Salaatit ja kevyet",
+      "nameEn": "Salads & Light Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNhZXNhciUyMHNhbGFkfGVufDB8MHx8fDE3OTYwOTc3NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Lisää proteiinia",
+              "nameEn": "Add protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Grillattu kana",
+                  "nameEn": "Grilled chicken",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Katkarapu",
+                  "nameEn": "Shrimp",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kreikkalainen salaatti",
+          "nameEn": "Greek Salad",
+          "descriptionFi": "Fetaa, oliiveja, kurkkua ja tomaattia.",
+          "descriptionEn": "Feta cheese, olives, cucumber, and tomato.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek salad with feta",
+          "imageUrl": "https://images.unsplash.com/photo-1606735584785-1848fdcaea57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JlZWslMjBzYWxhZCUyMHdpdGglMjBmZXRhfGVufDB8MHx8fDE3OTYwODMzMDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Pannukakku",
+          "nameEn": "Finnish Pancake",
+          "descriptionFi": "Perinteinen suomalainen pannukakku hilloilla.",
+          "descriptionEn": "Traditional Finnish pancake with berry jams.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish pancake with jam",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:41:56.216664+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

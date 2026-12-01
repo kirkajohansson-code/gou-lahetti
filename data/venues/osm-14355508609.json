@@ -1,0 +1,240 @@
+{
+  "id": "osm-14355508609",
+  "slug": "alilo",
+  "osmId": "node/14355508609",
+  "name": "Alilo",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja georgialaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Georgian flavors from the heart of Helsinki.",
+  "cuisines": [
+    "georgian"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2051133,
+    "lng": 25.1480564
+  },
+  "website": "https://alilo.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "georgian food spread khachapuri khinkali",
+  "rating": 4.9,
+  "reviewCount": 498,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "khachapuri_adjaruli",
+          "nameFi": "Adjaruli Khachapuri",
+          "nameEn": "Adjaruli Khachapuri",
+          "descriptionFi": "Perinteinen georgialainen juustolaisku, joka on täytetty runsaalla sulatetulla juustolla ja kananmunalla.",
+          "descriptionEn": "Traditional Georgian cheese-filled bread topped with a runny egg and butter.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "adjaruli khachapuri cheese bread egg",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "khinkali_beef",
+          "nameFi": "Khinkali (Naudanliha)",
+          "nameEn": "Khinkali (Beef)",
+          "descriptionFi": "Perinteisiä georgialaisia höyrytettyjä nyyttejä, joiden sisällä on mehevää naudanlihaa ja mausteita.",
+          "descriptionEn": "Traditional Georgian steamed dumplings filled with juicy beef and spices.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "georgian khinkali dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "badrijani_nigari",
+          "nameFi": "Badrijani Nigari",
+          "nameEn": "Badrijani Nigari",
+          "descriptionFi": "Paahdettua munakoisoa pähkinätahnan ja granaattiomenan kanssa.",
+          "descriptionEn": "Roasted eggplant rolls with walnut paste and pomegranate seeds.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "badrijani nigari eggplant walnut rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "georgian_salad",
+          "nameFi": "Georgialainen salaatti",
+          "nameEn": "Georgian Salad",
+          "descriptionFi": "Tuoreita vihanneksia, pähkinöitä ja yrttien aromia.",
+          "descriptionEn": "Fresh vegetables with walnuts and aromatic herbs.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "georgian vegetable salad walnuts",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pkhali_mix",
+          "nameFi": "Pkhali-valikoima",
+          "nameEn": "Pkhali Mix",
+          "descriptionFi": "Erilaisia pähkinäpohjaisia kasvismousseja.",
+          "descriptionEn": "Assorted vegetable pâtés with walnut paste.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "georgian pkhali vegetable pate",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "borjomi_water",
+          "nameFi": "Borjomi-mineraalivesi",
+          "nameEn": "Borjomi Mineral Water",
+          "descriptionFi": "Kuuluisa georgialainen luonnonmineraalivesi.",
+          "descriptionEn": "Famous Georgian natural mineral water.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "borjomi mineral water bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "options_khinkali",
+      "nameFi": "Valitse määrä",
+      "nameEn": "Select quantity",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_5pcs",
+          "nameFi": "5 kpl",
+          "nameEn": "5 pcs",
+          "descriptionFi": "",
+          "descriptionEn": "",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "opt_10pcs",
+          "nameFi": "10 kpl",
+          "nameEn": "10 pcs",
+          "descriptionFi": "",
+          "descriptionEn": "",
+          "priceCents": 2450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:41:45.481383+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

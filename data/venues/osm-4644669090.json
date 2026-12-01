@@ -1,0 +1,201 @@
+{
+  "id": "osm-4644669090",
+  "slug": "lezzet-anatolia",
+  "osmId": "node/4644669090",
+  "name": "Lezzet Anatolia",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja turkkilaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic Turkish flavors in the heart of Helsinki.",
+  "cuisines": [
+    "turkish"
+  ],
+  "address": "Kauppakartanonkatu 7 A",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.208352,
+    "lng": 25.083007
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "turkish kebab platter mediterranean food",
+  "rating": 4.7,
+  "reviewCount": 191,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "adana_kebab",
+          "nameFi": "Adana Kebab",
+          "nameEn": "Adana Kebab",
+          "descriptionFi": "Mausteinen lammasta ja naudanlihaa sisältävä kebab, tarjoillaan riisin, grillatun tomaatin ja chilipaprikan kanssa.",
+          "descriptionEn": "Spicy minced lamb and beef kebab, served with rice, grilled tomato, and chili pepper.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "adana kebab turkish plate",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "iskender_kebab",
+          "nameFi": "İskender Kebab",
+          "nameEn": "İskender Kebab",
+          "descriptionFi": "Leikattua döner-lihaa, tomaattikastiketta, sulatettua voita ja jogurttia pitaleivän päällä.",
+          "descriptionEn": "Sliced döner meat with tomato sauce, melted butter, and yogurt served over pita bread.",
+          "priceCents": 1790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "iskender kebab with yogurt",
+          "imageUrl": "https://images.unsplash.com/photo-1620167790054-de54f34308bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aXNrZW5kZXIlMjBrZWJhYiUyMHdpdGglMjB5b2d1cnR8ZW58MHwwfHx8MTc5NjE0NTQ2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lamb_shish",
+          "nameFi": "Lampaanvartaat",
+          "nameEn": "Lamb Shish Kebab",
+          "descriptionFi": "Meheviä lampaanlihavartaita grillattuna.",
+          "descriptionEn": "Juicy grilled lamb skewers.",
+          "priceCents": 1850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "lamb shish kebab skewers",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "meze_platter",
+          "nameFi": "Meze-lautanen",
+          "nameEn": "Meze Platter",
+          "descriptionFi": "Valikoima perinteisiä välimerellisiä dippejä ja lisukkeita.",
+          "descriptionEn": "A selection of traditional Mediterranean dips and sides.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "turkish meze platter appetizer",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "falafel_plate",
+          "nameFi": "Falafel-lautanen",
+          "nameEn": "Falafel Plate",
+          "descriptionFi": "Rapeita falafel-palloja ja tuoretta salaattia.",
+          "descriptionEn": "Crispy falafel balls served with fresh salad.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "falafel plate mediterranean",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "baklava",
+          "nameFi": "Baklava",
+          "nameEn": "Baklava",
+          "descriptionFi": "Makea lehtitaikinajälkiruoka pähkinöillä ja siirapilla.",
+          "descriptionEn": "Sweet filo pastry dessert with nuts and syrup.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "turkish baklava pistachio",
+          "imageUrl": "https://images.unsplash.com/photo-1598110750624-207050c4f28c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dHVya2lzaCUyMGJha2xhdmElMjBwaXN0YWNoaW98ZW58MHwwfHx8MTc5NjE0NTQ3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:08:17.134032+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

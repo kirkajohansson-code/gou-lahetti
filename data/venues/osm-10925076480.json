@@ -1,0 +1,225 @@
+{
+  "id": "osm-10925076480",
+  "slug": "vuokki",
+  "osmId": "node/10925076480",
+  "name": "Vuokki",
+  "venueType": "fast_food",
+  "descriptionFi": "Vuokki tarjoaa herkullisia ja täyteläisiä pikaruoka-annoksia suoraan Helsingin sydämestä.",
+  "descriptionEn": "Vuokki offers delicious and hearty fast food classics straight from the heart of Helsinki.",
+  "cuisines": [
+    "fast_food"
+  ],
+  "address": "Vuosaarentie 5",
+  "postalCode": "00980",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2085142,
+    "lng": 25.141377
+  },
+  "website": "https://nordrest.fi/restaurang/vuokki/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "delicious fast food burger and fries platter",
+  "rating": 4.6,
+  "reviewCount": 83,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:30-20:30; Sa-Su 09:00-20:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers_category",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_beef_burger",
+          "nameFi": "Klassinen Naudanlihaburgeri",
+          "nameEn": "Classic Beef Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juustoa, salaattia ja kastiketta.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, lettuce, and sauce.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic cheeseburger with lettuce",
+          "imageUrl": "https://images.unsplash.com/photo-1776042251282-08e8da4491bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNoZWVzZWJ1cmdlciUyMHdpdGglMjBsZXR0dWNlfGVufDB8MHx8fDE3OTYxMTIzNzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spicy_chicken_burger",
+          "nameFi": "Chili Chicken Burger",
+          "nameEn": "Spicy Chicken Burger",
+          "descriptionFi": "Mausteinen kanaruisku, majoneesia ja jalapenoja.",
+          "descriptionEn": "Spicy chicken fillet, mayo, and jalapeños.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy chicken burger with jalapenos",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_category",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Annoskoko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "onion_rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Leivitettyjä rapeita sipulirenkaita.",
+          "descriptionEn": "Breaded crispy onion rings.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1612487439058-0564e17f761b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwb25pb24lMjByaW5nc3xlbnwwfDB8fHwxNzk2MDc5OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks_category",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cola",
+          "nameFi": "Cola",
+          "nameEn": "Cola",
+          "descriptionFi": "Kylmä ja virkistävä cola.",
+          "descriptionEn": "Cold and refreshing cola.",
+          "priceCents": 290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "glass of cola with ice",
+          "imageUrl": "https://images.unsplash.com/photo-1517959105821-eaf2591984ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjBvZiUyMGNvbGElMjB3aXRoJTIwaWNlfGVufDB8MHx8fDE3OTYwNzk5NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "orange_juice",
+          "nameFi": "Appelsiinimehu",
+          "nameEn": "Orange Juice",
+          "descriptionFi": "Tuoretta appelsiinimehua.",
+          "descriptionEn": "Fresh orange juice.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "glass of orange juice",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:18:45.725321+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

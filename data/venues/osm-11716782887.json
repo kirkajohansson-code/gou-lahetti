@@ -1,0 +1,202 @@
+{
+  "id": "osm-11716782887",
+  "slug": "delideli",
+  "osmId": "node/11716782887",
+  "name": "DeliDeli",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita deli-tyylisiä salaatteja, täytettyjä leipiä ja laadukkaita välipaloja.",
+  "descriptionEn": "Fresh deli-style salads, filled sandwiches, and high-quality snacks.",
+  "cuisines": [
+    "Grocery",
+    "Deli"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1801029,
+    "lng": 24.9512695
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "gourmet deli sandwich and salad platter",
+  "rating": 4.9,
+  "reviewCount": 231,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sandwiches",
+      "nameFi": "Täytetyt leivät",
+      "nameEn": "Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Helsinki Deli Club",
+          "nameEn": "Helsinki Deli Club",
+          "descriptionFi": "Paahdettu hapanjuurileipä, kinkkua, emmental-juustoa, tomaattia ja salaattia.",
+          "descriptionEn": "Toasted sourdough bread, ham, emmental cheese, tomato, and lettuce.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "club sandwich sourdough ham cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kasvis-Halloumi Baguette",
+          "nameEn": "Vegetarian Halloumi Baguette",
+          "descriptionFi": "Rapea patonki, paistettua halloumi-juustoa, pestoa ja paahdettua paprikaa.",
+          "descriptionEn": "Crispy baguette, grilled halloumi cheese, pesto, and roasted peppers.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "halloumi vegetable baguette",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Kreikkalainen Deli-salaatti",
+          "nameEn": "Greek Deli Salad",
+          "descriptionFi": "Tuoretta kurkkua, tomaattia, oliiveja, fetaa ja oreganoa.",
+          "descriptionEn": "Fresh cucumber, tomato, olives, feta, and oregano.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek salad feta olives",
+          "imageUrl": "https://images.unsplash.com/photo-1622637103261-ae624e188bd0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JlZWslMjBzYWxhZCUyMGZldGElMjBvbGl2ZXN8ZW58MHwwfHx8MTc5NjA5NDEyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Kana-Avokadosalaatti",
+          "nameEn": "Chicken Avocado Salad",
+          "descriptionFi": "Grillattua kanaa, kypsää avokadoa, fetajuustoa ja vihreää salaattia.",
+          "descriptionEn": "Grilled chicken, ripe avocado, feta cheese, and mixed greens.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken avocado salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1646487793655-bbf280273d2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMGF2b2NhZG8lMjBzYWxhZCUyMGJvd2x8ZW58MHwwfHx8MTc5NjA5NDEyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "snacks",
+      "nameFi": "Välipalat & Lisät",
+      "nameEn": "Snacks & Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Ruisleipäpurilainen",
+          "nameEn": "Rye Bread Slider",
+          "descriptionFi": "Pieni suolainen välipala ruisleivällä.",
+          "descriptionEn": "Small savory snack on rye bread.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "rye bread snack",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Tuorepurukassi",
+          "nameEn": "Fresh Fruit Pot",
+          "descriptionFi": "Käsin leikattuja sesongin hedelmiä.",
+          "descriptionEn": "Hand-cut seasonal fruits.",
+          "priceCents": 690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh fruit salad cup",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:54:05.387918+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

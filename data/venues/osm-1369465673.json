@@ -1,0 +1,226 @@
+{
+  "id": "osm-1369465673",
+  "slug": "brasserie-le-havre",
+  "osmId": "node/1369465673",
+  "name": "Brasserie Le Havre",
+  "venueType": "restaurant",
+  "descriptionFi": "Brasserie Le Havre tarjoaa klassista ranskalaista tunnelmaa sydämessä Helsinkiä. Nauti laadukkaista raaka-aineista ja rennosta brasserie-tyylistä.",
+  "descriptionEn": "Brasserie Le Havre offers classic French vibes in the heart of Helsinki. Enjoy high-quality ingredients and a relaxed brasserie atmosphere.",
+  "cuisines": [
+    "French",
+    "Brasserie"
+  ],
+  "address": "Kaivokatu 12",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1700749,
+    "lng": 24.9395098
+  },
+  "website": "https://www.hotelliseurahuone.fi/brasserie-le-havre",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "french brasserie restaurant interior cozy lighting",
+  "rating": 4.7,
+  "reviewCount": 297,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "entrees_001",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Ranskalainen sipulikeitto",
+          "nameEn": "French Onion Soup",
+          "descriptionFi": "Perinteinen sipulikeitto gratinoituna juustolla ja paahdetulla leivällä.",
+          "descriptionEn": "Traditional onion soup topped with melted cheese and toasted bread.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "french onion soup with melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1549203438-a7696aed4dac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwb25pb24lMjBzb3VwJTIwd2l0aCUyMG1lbHRlZCUyMGNoZWVzZXxlbnwwfDB8fHwxNzk2MTIzMTg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Escargots de Bourgogne",
+          "nameEn": "Burgundy Snails",
+          "descriptionFi": "Kuusi etanaa valkosipulivoissa ja persiljassa.",
+          "descriptionEn": "Six snails cooked in garlic butter and parsley.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "escargot garlic butter parsley",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_002",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Steak Frites",
+          "nameEn": "Steak Frites",
+          "descriptionFi": "Herkullinen naudan entrecote, ranskalaiset perunat ja yrttivoi.",
+          "descriptionEn": "Tender beef entrecote served with french fries and herb butter.",
+          "priceCents": 2690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "steak frites with herb butter",
+          "imageUrl": "https://images.unsplash.com/photo-1600891964092-4316c288032e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3RlYWslMjBmcml0ZXMlMjB3aXRoJTIwaGVyYiUyMGJ1dHRlcnxlbnwwfDB8fHwxNzk2MTM3MjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Coq au Vin",
+          "nameEn": "Coq au Vin",
+          "descriptionFi": "Kanaa haudutettuna punaviinissä, pekonissa ja herkkusienissä.",
+          "descriptionEn": "Chicken braised in red wine with bacon and mushrooms.",
+          "priceCents": 2250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "coq au vin chicken red wine sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Quiche Lorraine",
+          "nameEn": "Quiche Lorraine",
+          "descriptionFi": "Klassinen ranskalainen suolainen piirakka pekonilla ja juustolla.",
+          "descriptionEn": "Classic French savory tart with bacon and cheese.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "quiche lorraine slice",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dessert_003",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Crème Brûlée",
+          "nameEn": "Crème Brûlée",
+          "descriptionFi": "Samettinen vaniljakiisseli karamellisoidulla sokerikuorella.",
+          "descriptionEn": "Creamy vanilla custard with a burnt sugar crust.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creme brulee vanilla custard",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size_001",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_std",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Suuri annos",
+                  "nameEn": "Large Portion",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:09:00.827255+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,232 @@
+{
+  "id": "osm-603743681",
+  "slug": "samrat",
+  "osmId": "node/603743681",
+  "name": "Samrat",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja intialaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic Indian flavors in the heart of Helsinki.",
+  "cuisines": [
+    "indian"
+  ],
+  "address": "Eteläesplanadi",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1665042,
+    "lng": 24.9447157
+  },
+  "website": "https://samrat.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1767114915989-c6ab3c8fc42e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aW5kaWFuJTIwcmVzdGF1cmFudCUyMGZvb2QlMjBwbGF0dGVyfGVufDB8MHx8fDE3OTYwOTc3MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "indian restaurant food platter",
+  "rating": 4.6,
+  "reviewCount": 172,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Samosa-leivonnainen",
+          "nameEn": "Samosa",
+          "descriptionFi": "Rapea täytetty leivonnainen, jossa on mausteista perunaa ja hernettä.",
+          "descriptionEn": "Crispy pastry filled with spiced potatoes and peas.",
+          "priceCents": 850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable samosa",
+          "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwc2Ftb3NhfGVufDB8MHx8fDE3OTYwOTc3MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Paneer Tikka",
+          "nameEn": "Paneer Tikka",
+          "descriptionFi": "Grillattuja juustokuutioita marinadissa.",
+          "descriptionEn": "Grilled cottage cheese cubes in traditional marinade.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "paneer tikka masala",
+          "imageUrl": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFuZWVyJTIwdGlra2ElMjBtYXNhbGF8ZW58MHwwfHx8MTc5NjA5NzcxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Butter Chicken",
+          "nameEn": "Butter Chicken",
+          "descriptionFi": "Klassinen kermainen kana kastikkeessa.",
+          "descriptionEn": "Classic creamy chicken in a rich tomato-based sauce.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "butter chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Lamb Rogan Josh",
+          "nameEn": "Lamb Rogan Josh",
+          "descriptionFi": "Hitaasti haudutettua lammasta aromaattisessa kastikkeessa.",
+          "descriptionEn": "Slow-cooked lamb in a rich, aromatic gravy.",
+          "priceCents": 1850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "lamb rogan josh",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Palak Paneer",
+          "nameEn": "Palak Paneer",
+          "descriptionFi": "Juustokuutioita pinaattikastikkeessa.",
+          "descriptionEn": "Cottage cheese cubes in a creamy spinach sauce.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "palak paneer",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Naan-leipä",
+          "nameEn": "Naan Bread",
+          "descriptionFi": "Pehmeä ja uunissa paistettu intialainen leipä.",
+          "descriptionEn": "Soft and freshly baked Indian flatbread.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "garlic naan bread",
+          "imageUrl": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2FybGljJTIwbmFhbiUyMGJyZWFkfGVufDB8MHx8fDE3OTYwOTc3MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse maku",
+              "nameEn": "Select flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Tavallinen",
+                  "nameEn": "Plain",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Valkosipuli",
+                  "nameEn": "Garlic",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_3",
+                  "nameFi": "Manteli",
+                  "nameEn": "Almond",
+                  "priceDeltaCents": 200,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:54:53.829388+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

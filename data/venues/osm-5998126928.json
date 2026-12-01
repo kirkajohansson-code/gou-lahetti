@@ -1,0 +1,249 @@
+{
+  "id": "osm-5998126928",
+  "slug": "lidl-2",
+  "osmId": "node/5998126928",
+  "name": "Lidl",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita elintarvikkeita ja päivittäistavaroita suoraan Lidiltä.",
+  "descriptionEn": "Fresh groceries and daily essentials delivered straight from Lidl.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Neljäs linja 3",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1821224,
+    "lng": 24.9533889
+  },
+  "website": "https://www.lidl.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "lidl supermarket storefront",
+  "rating": 4.7,
+  "reviewCount": 604,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 08:00-22:00; Su 10:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Mejeriat ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_oat_oatley",
+          "nameFi": "Kaurajuoma 1L",
+          "nameEn": "Oat Drink 1L",
+          "descriptionFi": "Terveellinen ja kaurapohjainen juoma.",
+          "descriptionEn": "Healthy and oat-based drink.",
+          "priceCents": 189,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1553301803-768cd4a59b9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGNhcnRvbnxlbnwwfDB8fHwxNzk2MDk0MTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "greek_yogurt_large",
+          "nameFi": "Kreikkalainen jogurtti 1kg",
+          "nameEn": "Greek Yogurt 1kg",
+          "descriptionFi": "Paksua ja täyteläistä kreikkalaista jogurttia.",
+          "descriptionEn": "Thick and creamy Greek yogurt.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek yogurt tub",
+          "imageUrl": "https://images.unsplash.com/photo-1604095853918-1a1823a63dd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JlZWslMjB5b2d1cnQlMjB0dWJ8ZW58MHwwfHx8MTc5NjA5NDE2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "yogurt_flavor",
+              "nameFi": "Valitse maku",
+              "nameEn": "Select flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "plain",
+                  "nameFi": "Maustamaton",
+                  "nameEn": "Plain",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "honey",
+                  "nameFi": "Hunaja",
+                  "nameEn": "Honey",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bakery_fresh",
+      "nameFi": "Leipomo",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_fresh",
+          "nameFi": "Ruisleipä",
+          "nameEn": "Rye Bread",
+          "descriptionFi": "Perinteinen suomalainen tumma ruisleipä.",
+          "descriptionEn": "Traditional Finnish dark rye bread.",
+          "priceCents": 249,
+          "vatRate": 13.5,
+          "imageSearchQuery": "rye bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_butter",
+          "nameFi": "Voicroissant",
+          "nameEn": "Butter Croissant",
+          "descriptionFi": "Leivottu tuoreista voista.",
+          "descriptionEn": "Baked with fresh butter.",
+          "priceCents": 129,
+          "vatRate": 13.5,
+          "imageSearchQuery": "butter croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1623334044303-241021148842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YnV0dGVyJTIwY3JvaXNzYW50fGVufDB8MHx8fDE3OTYwODMyOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "quantity",
+              "nameFi": "Määrä",
+              "nameEn": "Quantity",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "single",
+                  "nameFi": "1 kpl",
+                  "nameEn": "1 pc",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "triple",
+                  "nameFi": "3 kpl",
+                  "nameEn": "3 pcs",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "produce_fresh",
+      "nameFi": "Hedelmät ja vihannekset",
+      "nameEn": "Produce",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "banana_bunch",
+          "nameFi": "Banaani (per kg)",
+          "nameEn": "Banana (per kg)",
+          "descriptionFi": "Makea ja energinen välipala.",
+          "descriptionEn": "Sweet and energetic snack.",
+          "priceCents": 199,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh bananas",
+          "imageUrl": "https://images.unsplash.com/photo-1640958900081-7b069dd23e9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBiYW5hbmFzfGVufDB8MHx8fDE3OTYxMTIzNjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "avocado_ripe",
+          "nameFi": "Avokado",
+          "nameEn": "Avocado",
+          "descriptionFi": "Pehmeä ja täyteläinen avokado.",
+          "descriptionEn": "Soft and creamy avocado.",
+          "priceCents": 149,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ripe avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1519162808019-7de1683fa2ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cmlwZSUyMGF2b2NhZG98ZW58MHwwfHx8MTc5NjEzMjI5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:04:36.536772+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

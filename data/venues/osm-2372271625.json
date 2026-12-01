@@ -1,0 +1,225 @@
+{
+  "id": "osm-2372271625",
+  "slug": "helsingin-kahvipaahtimo",
+  "osmId": "node/2372271625",
+  "name": "Helsingin Kahvipaahtimo",
+  "venueType": "cafe",
+  "descriptionFi": "Helsingin Kahvipaahtimo tarjoaa laadukkaita paahtotuotteita ja herkullisia kahvilatuotteita.",
+  "descriptionEn": "Helsingin Kahvipaahtimo offers high-quality roasted coffee and delicious cafe treats.",
+  "cuisines": [
+    "coffee_shop"
+  ],
+  "address": "Päijänteentie 29",
+  "postalCode": "00510",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1915719,
+    "lng": 24.9590555
+  },
+  "website": "https://www.helsinginkahvipaahtimo.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy aesthetic cafe interior with coffee cups",
+  "rating": 4.3,
+  "reviewCount": 585,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "We-Fr 07:30-17:00; Sa 10:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "coffee_drinks",
+      "nameFi": "Kahvi ja Juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_classic",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi, jossa on täyteläinen maito ja laadukas espresso.",
+          "descriptionEn": "Velvety milk coffee with rich milk and high-quality espresso.",
+          "priceCents": 520,
+          "vatRate": 13.5,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1760175445000-0e01e193d1cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGF0dGUlMjBhcnQlMjBjb2ZmZWUlMjBjdXB8ZW58MHwwfHx8MTc5NjEyMzE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "oat_latte",
+          "nameFi": "Kauramaito-Latte",
+          "nameEn": "Oat Milk Latte",
+          "descriptionFi": "Suosittu kauramaitolatte, joka on täydellinen kasvipohjainen valinta.",
+          "descriptionEn": "Popular oat milk latte, a perfect plant-based choice.",
+          "priceCents": 560,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oat milk latte",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "filter_coffee",
+          "nameFi": "Suodatinkahvi",
+          "nameEn": "Filter Coffee",
+          "descriptionFi": "Päivän tuore paahto.",
+          "descriptionEn": "Freshly brewed coffee of the day.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "freshly brewed filter coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1521677633993-721dd3f95c10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2hseSUyMGJyZXdlZCUyMGZpbHRlciUyMGNvZmZlZXxlbnwwfDB8fHwxNzk2MTUzOTA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pastries",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_classic",
+          "nameFi": "Voileipäleivonnainen",
+          "nameEn": "Classic Croissant",
+          "descriptionFi": "Rapea ja voinen ranskalainen croissant.",
+          "descriptionEn": "Crispy and buttery French croissant.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "golden crispy croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1623334044303-241021148842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwY3Jpc3B5JTIwY3JvaXNzYW50fGVufDB8MHx8fDE3OTYwNzk5NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cinnamon_roll",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Roll",
+          "descriptionFi": "Perinteinen suomalainen korvapuusti kanelilla ja sokerilla.",
+          "descriptionEn": "Traditional Finnish cinnamon roll with cardamom and sugar.",
+          "priceCents": 480,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish cinnamon roll",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "breakfast_items",
+      "nameFi": "Aamupala",
+      "nameEn": "Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa ja chilihiutaleita.",
+          "descriptionEn": "Toasted sourdough bread, avocado, and chili flakes.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast sourdough",
+          "imageUrl": "https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXZvY2FkbyUyMHRvYXN0JTIwc291cmRvdWdofGVufDB8MHx8fDE3OTYwOTc2NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra_topping",
+              "nameFi": "Lisää täytteitä",
+              "nameEn": "Add toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "egg_poached",
+                  "nameFi": "Keitetty kananmuna",
+                  "nameEn": "Poached egg",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                },
+                {
+                  "id": "feta_cheese",
+                  "nameFi": "Feta-juusto",
+                  "nameEn": "Feta cheese",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:55:01.552893+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

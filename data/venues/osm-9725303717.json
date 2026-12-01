@@ -1,0 +1,202 @@
+{
+  "id": "osm-9725303717",
+  "slug": "pizzeria-via-tribunali",
+  "osmId": "node/9725303717",
+  "name": "Pizzeria Via Tribunali",
+  "venueType": "restaurant",
+  "descriptionFi": "Aito napolilainen pizza ja italialaisia herkkuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic Neapolitan pizza and Italian delicacies in the heart of Helsinki.",
+  "cuisines": [
+    "pizza",
+    "italian"
+  ],
+  "address": "Välimerenkatu 5",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1600617,
+    "lng": 24.9184574
+  },
+  "website": "https://viatribunali.fi/jatkasaari/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "neapolitan pizza restaurant interior",
+  "rating": 4.2,
+  "reviewCount": 392,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-21:30; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "margherita_001",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen Margherita: tomaattikastike, mozzarella, tuore basilika ja oliiviöljy.",
+          "descriptionEn": "Classic Margherita: tomato sauce, mozzarella, fresh basil, and olive oil.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic neapolitan margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "diavola_002",
+          "nameFi": "Diavola",
+          "nameEn": "Diavola",
+          "descriptionFi": "Mausteinen pizza: tomaattikastike, mozzarella, salamia ja chiliä.",
+          "descriptionEn": "Spicy pizza: tomato sauce, mozzarella, salami, and chili.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "neapolitan diavola pizza salami",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prosciutto_003",
+          "nameFi": "Prosciutto e Funghi",
+          "nameEn": "Prosciutto e Funghi",
+          "descriptionFi": "Herkullinen yhdistelmä: mozzarella, parmakinkinkku ja herkkusieniä.",
+          "descriptionEn": "Delicious combination: mozzarella, prosciutto, and mushrooms.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "neapolitan pizza prosciutto and mushrooms",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bruschetta_004",
+          "nameFi": "Bruschetta",
+          "nameEn": "Bruschetta",
+          "descriptionFi": "Paahdettua leipää, tomaattia, valkosipulia ja basilikaa.",
+          "descriptionEn": "Toasted bread topped with tomato, garlic, and basil.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "italian bruschetta tomato basil",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "caprese_005",
+          "nameFi": "Insalata Caprese",
+          "nameEn": "Insalata Caprese",
+          "descriptionFi": "Tuoretta mozzarellaa, tomaattia ja basilikaa.",
+          "descriptionEn": "Fresh mozzarella, tomato, and basil salad.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "caprese salad mozzarella tomato",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoka",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "tiramisu_006",
+          "nameFi": "Tiramisu",
+          "nameEn": "Tiramisu",
+          "descriptionFi": "Perinteinen italialainen kahvivaahtokakku.",
+          "descriptionEn": "Traditional Italian coffee-flavored dessert.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "authentic italian tiramisu",
+          "imageUrl": "https://images.unsplash.com/photo-1681564334698-8c85a9b4b1f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXV0aGVudGljJTIwaXRhbGlhbiUyMHRpcmFtaXN1fGVufDB8MHx8fDE3OTYxNDU4OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:27:06.415123+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,216 @@
+{
+  "id": "osm-648249321",
+  "slug": "aleksanteri-lounge",
+  "osmId": "node/648249321",
+  "name": "Aleksanteri Lounge",
+  "venueType": "restaurant",
+  "descriptionFi": "Aleksanteri Lounge tarjoaa tyylikkään kokemuksen Helsingin sydämessä. Nauti laadukkaista annoksista ja rennosta tunnelmasta.",
+  "descriptionEn": "Aleksanteri Lounge offers a stylish experience in the heart of Helsinki. Enjoy high-quality dishes and a relaxed atmosphere.",
+  "cuisines": [
+    "Restaurant"
+  ],
+  "address": "Albertinkatu 34",
+  "postalCode": "00120",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1645698,
+    "lng": 24.932603
+  },
+  "website": "https://www.raflaamo.fi/fi/helsinki/aleksanteri-lounge",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1550520293-d34b3f2e116d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dXBzY2FsZSUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvciUyMGxvdW5nZSUyMGFlc3RoZXRpY3xlbnwwfDB8fHwxNzk2MTM3MjQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "upscale restaurant interior lounge aesthetic",
+  "rating": 4.3,
+  "reviewCount": 315,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "starter_1",
+          "nameFi": "Paistettu siika ja fenkoli",
+          "nameEn": "Pan-seared Perch and Fennel",
+          "descriptionFi": "Paistettua siikaa, fenkolivaahtoa ja sitruunavoi.",
+          "descriptionEn": "Pan-seared perch, fennel foam, and lemon butter.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared perch fennel lemon butter",
+          "imageUrl": "https://images.unsplash.com/photo-1763867641066-cd26a5f11105?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFuJTIwc2VhcmVkJTIwcGVyY2glMjBmZW5uZWwlMjBsZW1vbiUyMGJ1dHRlcnxlbnwwfDB8fHwxNzk2MTM3MjUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "starter_2",
+          "nameFi": "Siankäristys ja juustokuorrute",
+          "nameEn": "Slow-cooked Pork Belly",
+          "descriptionFi": "Mureaa porsaan kylkeä, paahdettua sipulia ja sinappia.",
+          "descriptionEn": "Tender pork belly with roasted onions and mustard.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy pork belly roasted onion",
+          "imageUrl": "https://images.unsplash.com/photo-1712189726339-a304fd330cc7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwcG9yayUyMGJlbGx5JTIwcm9hc3RlZCUyMG9uaW9ufGVufDB8MHx8fDE3OTYxMzcyNTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "main_1",
+          "nameFi": "Härän sisäfilee",
+          "nameEn": "Beef Tenderloin",
+          "descriptionFi": "Härän sisäfileetä, talven juureksia ja punaviinikastiketta.",
+          "descriptionEn": "Beef tenderloin with seasonal root vegetables and red wine reduction.",
+          "priceCents": 3290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef tenderloin root vegetables red wine sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "main_2",
+          "nameFi": "Lohen uunifilee",
+          "nameEn": "Oven-baked Salmon",
+          "descriptionFi": "Uunissa paistettua lohta, tilli-kermaviilikastiketta ja perunaa.",
+          "descriptionEn": "Oven-baked salmon with dill cream sauce and potatoes.",
+          "priceCents": 2450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "baked salmon dill cream sauce potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1621362641986-999b4eb0f5ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmFrZWQlMjBzYWxtb24lMjBkaWxsJTIwY3JlYW0lMjBzYXVjZSUyMHBvdGF0b2VzfGVufDB8MHx8fDE3OTYxMzcyNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "main_3",
+          "nameFi": "Sienirisotto",
+          "nameEn": "Mushroom Risotto",
+          "descriptionFi": "Samettista risottoa, metsäsieniä ja parmesaania.",
+          "descriptionEn": "Creamy risotto with wild mushrooms and parmesan.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy mushroom risotto parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1633964913295-ceb43826e7c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3JlYW15JTIwbXVzaHJvb20lMjByaXNvdHRvJTIwcGFybWVzYW58ZW58MHwwfHx8MTc5NjEzNzI1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "dessert_1",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate fondant with vanilla ice cream.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate fondant vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "dessert_2",
+          "nameFi": "Marjapiirakka",
+          "nameEn": "Berry Tart",
+          "descriptionFi": "Kausimarjoja ja crème fraîchea.",
+          "descriptionEn": "Seasonal berries and crème fraîche.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "berry tart creme fraiche",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:00:54.050770+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

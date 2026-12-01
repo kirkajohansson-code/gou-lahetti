@@ -1,0 +1,225 @@
+{
+  "id": "osm-8831344703",
+  "slug": "omu-raisu",
+  "osmId": "node/8831344703",
+  "name": "Omu Raisu",
+  "venueType": "restaurant",
+  "descriptionFi": "Omu Raisu tarjoaa aitoja japanilaisia makuja Helsingin sydämessä. Laadukkaat raaka-aineet ja perinteiset valmistustavat.",
+  "descriptionEn": "Omu Raisu offers authentic Japanese flavors in the heart of Helsinki. High-quality ingredients and traditional preparation methods.",
+  "cuisines": [
+    "japanese"
+  ],
+  "address": "Kulmavuorenkatu 4",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.188395,
+    "lng": 24.9645971
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1614563637806-1d0e645e0940?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8amFwYW5lc2UlMjByYW1lbiUyMGJvd2wlMjBhZXN0aGV0aWN8ZW58MHwwfHx8MTc5NjA5NDA0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "japanese ramen bowl aesthetic",
+  "rating": 4.6,
+  "reviewCount": 509,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu 12:00-20:00; We-Th 10:30-21:00; Fr 10:30-21:30; Sa 12:00-21:30; Su 12:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "m1",
+          "nameFi": "Tonkotsu Ramen",
+          "nameEn": "Tonkotsu Ramen",
+          "descriptionFi": "Tuhti ja täyteläinen porsaanluuliemi, nuudelit, chashu-porsas, keitetty kananmuna ja kevätsipuli.",
+          "descriptionEn": "Rich and creamy pork bone broth, noodles, chashu pork, soft-boiled egg, and spring onions.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tonkotsu ramen pork chashu egg",
+          "imageUrl": "https://images.unsplash.com/photo-1772217261042-0175d0b2fcb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dG9ua290c3UlMjByYW1lbiUyMHBvcmslMjBjaGFzaHUlMjBlZ2d8ZW58MHwwfHx8MTc5NjA5NDA0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "m2",
+          "nameFi": "Salmon Teriyaki Donburi",
+          "nameEn": "Salmon Teriyaki Donburi",
+          "descriptionFi": "Paistettua lohta teriyakikastikkeessa, tarjoillaan höyrytetyn riisin ja edamame-papujen kera.",
+          "descriptionEn": "Pan-seared salmon in teriyaki sauce, served with steamed rice and edamame beans.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon teriyaki donburi rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "m3",
+          "nameFi": "Vegetarian Yasai Curry",
+          "nameEn": "Vegetarian Yasai Curry",
+          "descriptionFi": "Japanilainen kookospohjainen curry vihanneksilla ja höyrytettyllä riisillä.",
+          "descriptionEn": "Japanese coconut-based curry with seasonal vegetables and steamed rice.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "japanese vegetable curry rice",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "small_plates",
+      "nameFi": "Pientuotteet",
+      "nameEn": "Small Plates",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "s1",
+          "nameFi": "Gyoza (6 kpl)",
+          "nameEn": "Gyoza (6 pcs)",
+          "descriptionFi": "Paistettuja ja höyrytettyjä japanilaisia lihatäytteisiä nyyttejä.",
+          "descriptionEn": "Pan-fried and steamed Japanese pork dumplings.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "japanese pork gyoza dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "s2",
+          "nameFi": "Edamame",
+          "nameEn": "Edamame",
+          "descriptionFi": "Suolattuja höyrytettyjä edamame-papuja.",
+          "descriptionEn": "Steamed edamame beans with sea salt.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "steamed edamame beans salt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "d1",
+          "nameFi": "Matcha Ice Cream",
+          "nameEn": "Matcha Ice Cream",
+          "descriptionFi": "Laadukas matcha-tee jäätelö.",
+          "descriptionEn": "Premium matcha green tea ice cream.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "matcha green tea ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "options_ramen",
+      "nameFi": "Valitse lisätä",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt1",
+          "nameFi": "Lisää extraa",
+          "nameEn": "Extra toppings",
+          "descriptionFi": "Lisää annokseen jotain extraa.",
+          "descriptionEn": "Add something extra to your dish.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ramen toppings egg nori",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:13:08.361158+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

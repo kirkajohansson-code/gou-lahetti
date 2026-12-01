@@ -1,0 +1,203 @@
+{
+  "id": "osm-11775372975",
+  "slug": "roma-pizza-kebab",
+  "osmId": "node/11775372975",
+  "name": "Roma Pizza Kebab",
+  "venueType": "fast_food",
+  "descriptionFi": "Roma Pizza Kebab tarjoaa herkullisia pizzaa, kebabia ja klassisia pikaruokia Helsingin sydämessä.",
+  "descriptionEn": "Roma Pizza Kebab offers delicious pizzas, kebabs, and classic fast food in the heart of Helsinki.",
+  "cuisines": [
+    "fast_food",
+    "pizza",
+    "kebab"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1873758,
+    "lng": 24.9592566
+  },
+  "website": "https://www.romapizzakebab.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "italian pizza and kebab platter",
+  "rating": 4.8,
+  "reviewCount": 280,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pizza_margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen tomaattikastike, mozzarella ja basilika.",
+          "descriptionEn": "Classic tomato sauce, mozzarella, and basil.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "margherita pizza basil",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWFyZ2hlcml0YSUyMHBpenphJTIwYmFzaWx8ZW58MHwwfHx8MTc5NjE0MTU4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_pepperoni",
+          "nameFi": "Pepperoni",
+          "nameEn": "Pepperoni",
+          "descriptionFi": "Tomaattikastike, mozzarella ja mausteinen pepperoni.",
+          "descriptionEn": "Tomato sauce, mozzarella, and spicy pepperoni.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emF8ZW58MHwwfHx8MTc5NjA4MzMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "kebabs",
+      "nameFi": "Kebabit",
+      "nameEn": "Kebabs",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kebab_roll",
+          "nameFi": "Kebab Rulla",
+          "nameEn": "Kebab Roll",
+          "descriptionFi": "Mehevä kebabliha, salaatti ja kastikkeet tortillaan käärittynä.",
+          "descriptionEn": "Juicy kebab meat, salad, and sauces wrapped in a tortilla.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "doner kebab wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kebab_plate",
+          "nameFi": "Kebab Lautanen",
+          "nameEn": "Kebab Plate",
+          "descriptionFi": "Kebablihaa, ranskalaisia, salaattia ja valitsemasi kastikkeet.",
+          "descriptionEn": "Kebab meat, french fries, salad, and your choice of sauces.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "doner kebab plate with fries",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ranskalaiset perunat.",
+          "descriptionEn": "Crispy french fries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_wings",
+          "nameFi": "Kanansiivet",
+          "nameEn": "Chicken Wings",
+          "descriptionFi": "Mausteiset kanansiivet (6 kpl).",
+          "descriptionEn": "Spicy chicken wings (6 pcs).",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fried chicken wings",
+          "imageUrl": "https://images.unsplash.com/photo-1585703900468-13c7a978ad86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJpZWQlMjBjaGlja2VuJTIwd2luZ3N8ZW58MHwwfHx8MTc5NjExOTU3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:56:20.469610+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

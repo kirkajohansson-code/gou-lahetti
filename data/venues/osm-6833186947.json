@@ -1,0 +1,202 @@
+{
+  "id": "osm-6833186947",
+  "slug": "lie-mi",
+  "osmId": "node/6833186947",
+  "name": "Lie Mi",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja aasialaisia ja vietnamilaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic Asian and Vietnamese flavors in the heart of Helsinki.",
+  "cuisines": [
+    "asian",
+    "vietnamese"
+  ],
+  "address": "Porthaninkatu 2",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1814747,
+    "lng": 24.9498915
+  },
+  "website": "https://liemi.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1597345637412-9fd611e758f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMHBobyUyMHNvdXAlMjBib3dsJTIwYWVzdGhldGljfGVufDB8MHx8fDE3OTYxNTUyNzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "vietnamese pho soup bowl aesthetic",
+  "rating": 4.8,
+  "reviewCount": 208,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-22:00, Fr-Sa 12:00-23:00, Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Banh Mi -leipä",
+          "nameEn": "Banh Mi Sandwich",
+          "descriptionFi": "Rapea patonki täytettynä marinoituna porsaanlihalla, pikkelöidyillä vihanneksilla ja korianterilla.",
+          "descriptionEn": "Crispy baguette filled with marinated pork, pickled vegetables, and fresh cilantro.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese banh mi sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Phở-keitto",
+          "nameEn": "Phở Noodle Soup",
+          "descriptionFi": "Perinteinen vietnamilainen nuudelikeitto naudanlihalla, tuoreilla yrtteillä ja mausteisella liemellä.",
+          "descriptionEn": "Traditional Vietnamese beef noodle soup with fresh herbs and aromatic broth.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese beef pho soup",
+          "imageUrl": "https://images.unsplash.com/photo-1597345637412-9fd611e758f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMGJlZWYlMjBwaG8lMjBzb3VwfGVufDB8MHx8fDE3OTYxNTUyNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Pad Thai",
+          "nameEn": "Pad Thai",
+          "descriptionFi": "Paistettuja riisinuudeleita katkaravun, kananmunan, maapähkinöiden ja limen kanssa.",
+          "descriptionEn": "Stir-fried rice noodles with shrimp, egg, peanuts, and lime.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai pad thai shrimp",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_2",
+      "nameFi": "Alkupalat",
+      "nameEn": "Appetizers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Spring Rolls",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeita kasvisrullia, tarjoillaan makean chilikastikkeen kanssa.",
+          "descriptionEn": "Crispy vegetable spring rolls served with sweet chili sauce.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwc3ByaW5nJTIwcm9sbHN8ZW58MHwwfHx8MTc5NjA5MDQ5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Gyoza-nyytit",
+          "nameEn": "Gyoza Dumplings",
+          "descriptionFi": "Paistettuja aasialaisia nyyttejä täytettynä porsaanlihalla ja sipulilla.",
+          "descriptionEn": "Pan-fried Asian dumplings filled with pork and scallions.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pork gyoza dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cG9yayUyMGd5b3phJTIwZHVtcGxpbmdzfGVufDB8MHx8fDE3OTYwODcxNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_3",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "addon_1",
+          "nameFi": "Lisää proteiinia",
+          "nameEn": "Extra Protein",
+          "descriptionFi": "Lisää annokseen kanaa, tofua tai extra naudanlihaa.",
+          "descriptionEn": "Add chicken, tofu, or extra beef to your dish.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cooked chicken breast slices",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:08:27.100154+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

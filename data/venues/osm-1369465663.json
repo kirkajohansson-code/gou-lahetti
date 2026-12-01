@@ -1,0 +1,249 @@
+{
+  "id": "osm-1369465663",
+  "slug": "rautatieaseman-grilli",
+  "osmId": "node/1369465663",
+  "name": "Rautatieaseman grilli",
+  "venueType": "fast_food",
+  "descriptionFi": "Perinteinen aseman grilli tarjoaa klassisia suomalaisia makuja nopeasti ja tuoreelta.",
+  "descriptionEn": "A traditional station grill offering classic Finnish flavors quickly and fresh.",
+  "cuisines": [
+    "fast_food"
+  ],
+  "address": "Rautatientori, Kaivokatu",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1707245,
+    "lng": 24.9429295
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "finnish grill food station",
+  "rating": 4.2,
+  "reviewCount": 114,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_classic_burger",
+          "nameFi": "Klassinen Grilli-burgeri",
+          "nameEn": "Classic Grill Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, siivutettu suolakurkku, sipuli, salaatti ja erikoiskastike.",
+          "descriptionEn": "Juicy beef patty, sliced pickles, onion, lettuce, and special sauce.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic beef cheeseburger with pickles and lettuce",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_chicken_burger",
+          "nameFi": "Kana-maustekastikeburgeri",
+          "nameEn": "Chicken Sauce Burger",
+          "descriptionFi": "Paistettu broilerin filee, rapea salaatti ja täyteläinen kastike.",
+          "descriptionEn": "Fried chicken fillet, crispy lettuce, and rich sauce.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy chicken burger with lettuce",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_hot_dogs",
+      "nameFi": "Nakit ja Hot Dogit",
+      "nameEn": "Sausages & Hot Dogs",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_hernekeitto_nakki",
+          "nameFi": "Nakki ja hernekeitto",
+          "nameEn": "Sausage and Pea Soup",
+          "descriptionFi": "Aito suomalainen klassikko: hernekeittoa ja grillattu nakki.",
+          "descriptionEn": "An authentic Finnish classic: pea soup and a grilled sausage.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish pea soup with sausage",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_hotdog_classic",
+          "nameFi": "Perinteinen Hot Dog",
+          "nameEn": "Traditional Hot Dog",
+          "descriptionFi": "Pitkulainen nakki pehmeässä sämpylässä, tarjoillaan sipulilla.",
+          "descriptionEn": "Long sausage in a soft bun, served with onions.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic hot dog with onions",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_onionrings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Leivitettyjä ja rapeita sipulirenkaita.",
+          "descriptionEn": "Breaded and crispy onion rings.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1612487439058-0564e17f761b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwb25pb24lMjByaW5nc3xlbnwwfDB8fHwxNzk2MDc5OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_dip",
+              "nameFi": "Valitse dippi",
+              "nameEn": "Choose a dip",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_mayo",
+                  "nameFi": "Majoneesi",
+                  "nameEn": "Mayonnaise",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_chili",
+                  "nameFi": "Chilikastike",
+                  "nameEn": "Chili Sauce",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:08:29.972093+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,202 @@
+{
+  "id": "osm-12526763989",
+  "slug": "zaytun",
+  "osmId": "node/12526763989",
+  "name": "Zaytun",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja somalilaisia ja afrikkalaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic Somali and African flavors in the heart of Helsinki.",
+  "cuisines": [
+    "Somali",
+    "African"
+  ],
+  "address": "Kastelholmantie 2",
+  "postalCode": "00900",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2136114,
+    "lng": 25.0812699
+  },
+  "website": "https://www.zaytun.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "african food platter colorful",
+  "rating": 4.9,
+  "reviewCount": 575,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-22:00; Fr-Sa 12:00-24:00; Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bariisihyak",
+          "nameFi": "Bariis Iskukaris",
+          "nameEn": "Bariis Iskukaris",
+          "descriptionFi": "Perinteinen somalilainen maustettu riisiruoka, joka tarjoillaan mehevän lihan ja tuoreen salaatin kera.",
+          "descriptionEn": "Traditional Somali spiced rice served with tender meat and fresh salad.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "somali bariis iskukaris rice dish",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sambusa_meat",
+          "nameFi": "Sambusa (liha)",
+          "nameEn": "Sambusa (Meat)",
+          "descriptionFi": "Rapeita täytettyjä leivonnaisia, joiden sisällä on maustettua jauhelihaa ja sipulia.",
+          "descriptionEn": "Crispy pastry triangles filled with spiced minced meat and onions.",
+          "priceCents": 850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "meat sambusa pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "canjeero_stew",
+          "nameFi": "Canjeero ja liha-kastike",
+          "nameEn": "Canjeero with Meat Stew",
+          "descriptionFi": "Hapatettua afrikkalaista pannukakkua, joka tarjoillaan täyteläisen lihakastikkeen kera.",
+          "descriptionEn": "Fermented African pancake served with a rich meat stew.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "canjeero injera pancake with stew",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_salad",
+          "nameFi": "Tuore salaatti",
+          "nameEn": "Fresh Salad",
+          "descriptionFi": "Kevyt ja raikas salaatti tomaatista, kurkusta ja sipulista.",
+          "descriptionEn": "Light and fresh salad made of tomato, cucumber, and onion.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh tomato cucumber onion salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "extra_sauce",
+          "nameFi": "Mausteinen kastike",
+          "nameEn": "Spicy Sauce",
+          "descriptionFi": "Zaytunin oma salainen mausteinen kastike.",
+          "descriptionEn": "Zaytun's secret spicy sauce.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy african sauce bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "lassi_mango",
+          "nameFi": "Mango Lassi",
+          "nameEn": "Mango Lassi",
+          "descriptionFi": "Kermainen ja raikas mangojuoma.",
+          "descriptionEn": "Creamy and refreshing mango drink.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mango lassi drink",
+          "imageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:32:05.315402+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

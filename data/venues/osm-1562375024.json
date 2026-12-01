@@ -1,0 +1,249 @@
+{
+  "id": "osm-1562375024",
+  "slug": "se",
+  "osmId": "node/1562375024",
+  "name": "Se",
+  "venueType": "bakery",
+  "descriptionFi": "Tuoreita leivonnaisia ja artesaanileipää suoraan uunista.",
+  "descriptionEn": "Fresh pastries and artisan breads straight from the oven.",
+  "cuisines": [
+    "bakery"
+  ],
+  "address": "Itämerenkatu 16 (Itämerenkuja)",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1630657,
+    "lng": 24.9138103
+  },
+  "website": "https://www.keisari.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "artisan bakery storefront",
+  "rating": 4.9,
+  "reviewCount": 105,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:30-18:00; Sa 09:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "leivonnaiset",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korvapuusti_01",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen korvapuusti runsaalla kanelilla.",
+          "descriptionEn": "Traditional Finnish cinnamon bun with plenty of cinnamon.",
+          "priceCents": 345,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kromippu_01",
+          "nameFi": "Kromippu",
+          "nameEn": "Cream Roll",
+          "descriptionFi": "Pehmeä leivonnainen täytetty täyteläisellä vaniljakiisselillä.",
+          "descriptionEn": "Soft pastry filled with rich vanilla custard.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cream roll pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_01",
+          "nameFi": "Voicroissant",
+          "nameEn": "Butter Croissant",
+          "descriptionFi": "Rapea ja voinen ranskalainen croissant.",
+          "descriptionEn": "Flaky and buttery French croissant.",
+          "priceCents": 295,
+          "vatRate": 13.5,
+          "imageSearchQuery": "butter croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1623334044303-241021148842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YnV0dGVyJTIwY3JvaXNzYW50fGVufDB8MHx8fDE3OTYwODMyOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "leivät",
+      "nameFi": "Leivät",
+      "nameEn": "Breads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "reikäleipä_01",
+          "nameFi": "Ruisleipä",
+          "nameEn": "Rye Bread",
+          "descriptionFi": "Aidon suomalaisen ruisleivän maku.",
+          "descriptionEn": "Authentic Finnish rye bread.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish rye bread slice",
+          "imageUrl": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMHJ5ZSUyMGJyZWFkJTIwc2xpY2V8ZW58MHwwfHx8MTc5NjA4MzIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "viipaleet",
+              "nameFi": "Määrä",
+              "nameEn": "Quantity",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1",
+                  "nameFi": "1 kpl",
+                  "nameEn": "1 pc",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2",
+                  "nameFi": "2 kpl",
+                  "nameEn": "2 pcs",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hapanjuuri_01",
+          "nameFi": "Hapanjuurileipä",
+          "nameEn": "Sourdough Bread",
+          "descriptionFi": "Pitkään tekeytynyt hapanjuurileipä.",
+          "descriptionEn": "Slow-fermented sourdough bread.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sourdough bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1586765501019-cbe3973ef8fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c291cmRvdWdoJTIwYnJlYWQlMjBsb2FmfGVufDB8MHx8fDE3OTYxMTIzNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "kahvi",
+      "nameFi": "Kahvi",
+      "nameEn": "Coffee",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_01",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milk coffee.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cappuccino latte coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1506372023823-741c83b836fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcHVjY2lubyUyMGxhdHRlJTIwY29mZmVlJTIwY3VwfGVufDB8MHx8fDE3OTYwOTQxMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "maidon_tyyppi",
+              "nameFi": "Valitse maidon tyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "kaura",
+                  "nameFi": "Kauramaito (+0,50 €)",
+                  "nameEn": "Oat milk (+0.50 €)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                },
+                {
+                  "id": "perus",
+                  "nameFi": "Lehmänmaito",
+                  "nameEn": "Cow milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:17:51.859796+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

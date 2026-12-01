@@ -1,0 +1,186 @@
+{
+  "id": "osm-603743672",
+  "slug": "ravintola-teatteri",
+  "osmId": "node/603743672",
+  "name": "Ravintola Teatteri",
+  "venueType": "restaurant",
+  "descriptionFi": "Ravintola Teatteri tarjoaa herkullisia suomalaisia ja kansainvälisiä ruokia, joissa yhdistyvät perinteiset maut ja nykyaikaiset trendit.",
+  "descriptionEn": "Teatteri Restaurant offers delicious Finnish and international dishes, blending traditional flavors with modern trends.",
+  "cuisines": [
+    "Suomalainen",
+    "Klassinen"
+  ],
+  "address": "Pohjoisesplanadi 2",
+  "postalCode": "00130",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1673881,
+    "lng": 24.9439828
+  },
+  "website": "https://www.teatteri.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "wood fired pizza restaurant",
+  "rating": 4.6,
+  "reviewCount": 256,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Tu 11:00-19:00; We-Th 11:00-00:00; Fr 11:00-02:00; Sa 12:00-02:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzat",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Tomaatti, mozzarella, basil",
+          "descriptionEn": "Tomato, mozzarella, basil",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWFyZ2hlcml0YSUyMHBpenphfGVufDB8MHx8fDE3OTYxMDUxNjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 1,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": true
+                },
+                {
+                  "id": "medium",
+                  "nameFi": "Keskikoko",
+                  "nameEn": "Medium",
+                  "priceDeltaCents": 200,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 400,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pepperoni",
+          "nameFi": "Pepperoni",
+          "nameEn": "Pepperoni",
+          "descriptionFi": "Tomaatti, mozzarella, pepperoni",
+          "descriptionEn": "Tomato, mozzarella, pepperoni",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emF8ZW58MHwwfHx8MTc5NjA4MzMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 1,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": true
+                },
+                {
+                  "id": "medium",
+                  "nameFi": "Keskikoko",
+                  "nameEn": "Medium",
+                  "priceDeltaCents": 200,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 400,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:54:37.337617+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

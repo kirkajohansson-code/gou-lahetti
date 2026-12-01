@@ -1,0 +1,201 @@
+{
+  "id": "osm-2267584430",
+  "slug": "iguana",
+  "osmId": "node/2267584430",
+  "name": "Iguana",
+  "venueType": "restaurant",
+  "descriptionFi": "Iguana tarjoaa modernia ja herkullista lounas- ja päivällisruokaa Helsingin sydämessä.",
+  "descriptionEn": "Iguana offers modern and delicious lunch and dinner dishes in the heart of Helsinki.",
+  "cuisines": [
+    "Restaurant"
+  ],
+  "address": "Mannerheimintie 12",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1679089,
+    "lng": 24.940823
+  },
+  "website": "https://iguana.fi/mansku.html",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1788180622439-0856a986fac5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwcmVzdGF1cmFudCUyMGludGVyaW9yJTIwZGluaW5nfGVufDB8MHx8fDE3OTYxNTM4NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern restaurant interior dining",
+  "rating": 4.8,
+  "reviewCount": 208,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-01:00;Fr-Sa 11:00-03:00;Su 11:00-01:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Iguana Burger",
+          "nameEn": "Iguana Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juustoa, karamellisoitua sipulia ja briossisämpylä.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, caramelized onions, and a brioche bun.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "gourmet beef burger with cheddar and brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1549611016-3a70d82b5040?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z291cm1ldCUyMGJlZWYlMjBidXJnZXIlMjB3aXRoJTIwY2hlZGRhciUyMGFuZCUyMGJyaW9jaGUlMjBidW58ZW58MHwwfHx8MTc5NjE1Mzg3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Lohen muna-alku",
+          "nameEn": "Salmon & Egg Delight",
+          "descriptionFi": "Paistettua lohta, pehmeää kananmunaa, tilliä ja uunipotkuruisia perunoita.",
+          "descriptionEn": "Pan-seared salmon, soft egg, dill, and roasted new potatoes.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared salmon with dill and potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1621362641986-999b4eb0f5ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFuJTIwc2VhcmVkJTIwc2FsbW9uJTIwd2l0aCUyMGRpbGwlMjBhbmQlMjBwb3RhdG9lc3xlbnwwfDB8fHwxNzk2MTUzODc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvispasta",
+          "nameEn": "Vegetable Pasta",
+          "descriptionFi": "Tuoretta pastaa, paahdettuja kasviksia, pestoa ja parmesaania.",
+          "descriptionEn": "Fresh pasta, roasted vegetables, pesto, and parmesan cheese.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy vegetable pasta with pesto and parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1630492782892-74f99406dc59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3JlYW15JTIwdmVnZXRhYmxlJTIwcGFzdGElMjB3aXRoJTIwcGVzdG8lMjBhbmQlMjBwYXJtZXNhbnxlbnwwfDB8fHwxNzk2MTUzODc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja klassinen caesar-kastike.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and classic caesar dressing.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic caesar salad with parmesan and croutons",
+          "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNhZXNhciUyMHNhbGFkJTIwd2l0aCUyMHBhcm1lc2FuJTIwYW5kJTIwY3JvdXRvbnN8ZW58MHwwfHx8MTc5NjE1Mzg3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Karpalokasalaatti",
+          "nameEn": "Cranberry Salad",
+          "descriptionFi": "Tuoretta salaattia, vuohenjuustoa, pähkinöitä ja karpalikastiketta.",
+          "descriptionEn": "Fresh greens, goat cheese, nuts, and cranberry dressing.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "goat cheese salad with cranberries and nuts",
+          "imageUrl": "https://images.unsplash.com/photo-1561043433-aaf687c4cf04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z29hdCUyMGNoZWVzZSUyMHNhbGFkJTIwd2l0aCUyMGNyYW5iZXJyaWVzJTIwYW5kJTIwbnV0c3xlbnwwfDB8fHwxNzk2MDkwNDgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku, jossa on sulava täyte, tarjoillaan vaniljajäätelöllä.",
+          "descriptionEn": "Warm chocolate cake with a molten center, served with vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate fondant with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1673551490812-eaee2e9bf0ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwZm9uZGFudCUyMHdpdGglMjB2YW5pbGxhJTIwaWNlJTIwY3JlYW18ZW58MHwwfHx8MTc5NjA5MDQ4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:37:59.191007+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

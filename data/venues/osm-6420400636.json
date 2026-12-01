@@ -209,8 +209,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T04:06:18.738765+00:00",
-  "woltStatus": "not_on_wolt",
+  "woltStatus": "wolt_only",
   "woltCheckMethod": "website_check",
-  "woltUrl": null,
+  "woltUrl": "https://wolt.com/fi/fin/tampere/restaurant/zeytuun",
   "hasOwnOrdering": false
 }

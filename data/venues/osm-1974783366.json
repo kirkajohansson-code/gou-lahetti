@@ -1,0 +1,203 @@
+{
+  "id": "osm-1974783366",
+  "slug": "vuosaaren-kebab-pizza",
+  "osmId": "node/1974783366",
+  "name": "Vuosaaren Kebab & Pizza",
+  "venueType": "restaurant",
+  "descriptionFi": "Vuosaaren Kebab & Pizza tarjoaa aitoja turkkilaisia makuja ja herkullisia pizzoja.",
+  "descriptionEn": "Vuosaaren Kebab & Pizza offers authentic Turkish flavors and delicious pizzas.",
+  "cuisines": [
+    "turkish",
+    "kebab",
+    "pizza"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2154532,
+    "lng": 25.1327658
+  },
+  "website": "https://www.vuosaarenkebabpizza.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1532636875304-0c89119d9b4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dHVya2lzaCUyMGtlYmFiJTIwcGxhdHRlciUyMGFuZCUyMHBpenphfGVufDB8MHx8fDE3OTYxNjI1MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "turkish kebab platter and pizza",
+  "rating": 4.9,
+  "reviewCount": 89,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "kebab_platters",
+      "nameFi": "Kebabit ja Lautaset",
+      "nameEn": "Kebabs & Platters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kebab Lautanen",
+          "nameEn": "Kebab Platter",
+          "descriptionFi": "Herkullista kebablihaa, riisiä, salaattia ja kastikkeita.",
+          "descriptionEn": "Delicious kebab meat, rice, salad, and sauces.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "turkish kebab platter with rice and salad",
+          "imageUrl": "https://images.unsplash.com/photo-1532636875304-0c89119d9b4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dHVya2lzaCUyMGtlYmFiJTIwcGxhdHRlciUyMHdpdGglMjByaWNlJTIwYW5kJTIwc2FsYWR8ZW58MHwwfHx8MTc5NjE2MjUzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Döner Kebab Rulla",
+          "nameEn": "Doner Kebab Wrap",
+          "descriptionFi": "Kebablihaa, salaattia ja kastiketta tortilla-rullassa.",
+          "descriptionEn": "Kebab meat, salad, and sauce in a tortilla wrap.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "doner kebab wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1770065918246-1e0fb62ef24c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZG9uZXIlMjBrZWJhYiUyMHdyYXB8ZW58MHwwfHx8MTc5NjE2MjQ3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Pepperoni Pizza",
+          "nameEn": "Pepperoni Pizza",
+          "descriptionFi": "Täyteläinen pepperoni ja sulanut juusto.",
+          "descriptionEn": "Rich pepperoni and melted cheese.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emF8ZW58MHwwfHx8MTc5NjA4MzMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Vegetarian Pizza",
+          "nameEn": "Vegetarian Pizza",
+          "descriptionFi": "Tuoreita kasviksia ja juustoa.",
+          "descriptionEn": "Fresh vegetables and cheese.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1590947132387-155cc02f3212?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwcGl6emF8ZW58MHwwfHx8MTc5NjE2MjUzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ranskalaiset perunat.",
+          "descriptionEn": "Crispy french fries.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Falafel",
+          "nameEn": "Falafel",
+          "descriptionFi": "Neljä kappaletta rapeaa falafel-palloa.",
+          "descriptionEn": "Four pieces of crispy falafel balls.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "falafel balls",
+          "imageUrl": "https://images.unsplash.com/photo-1680990999782-ba7fe26e4d0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmFsYWZlbCUyMGJhbGxzfGVufDB8MHx8fDE3OTYxNjI1MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:02:14.891492+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

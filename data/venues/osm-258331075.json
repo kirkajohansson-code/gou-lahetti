@@ -245,5 +245,5 @@
   "woltStatus": "not_on_wolt",
   "woltCheckMethod": "website_check",
   "woltUrl": null,
-  "hasOwnOrdering": false
+  "hasOwnOrdering": true
 }

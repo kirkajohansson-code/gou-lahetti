@@ -1,0 +1,203 @@
+{
+  "id": "osm-14252455292",
+  "slug": "shin-ramen-brgrs-verkkosaari",
+  "osmId": "node/14252455292",
+  "name": "Shin Ramen & BRGRS Verkkosaari",
+  "venueType": "restaurant",
+  "descriptionFi": "Shin Ramen & BRGRS tarjoaa parhaat aasialaiset nuudelit ja mehevät burgerit Verkkosaaren sydämessä.",
+  "descriptionEn": "Shin Ramen & BRGRS offers the best Asian noodles and juicy burgers in the heart of Verkkosaari.",
+  "cuisines": [
+    "asian",
+    "burger",
+    "japanese"
+  ],
+  "address": "Hermannin rantatie 25",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1914399,
+    "lng": 24.9794192
+  },
+  "website": "https://shin.fi/ramen",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "asian ramen and juicy burger platter",
+  "rating": 4.5,
+  "reviewCount": 303,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Su 10:30-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "ramen_category",
+      "nameFi": "Ramen-kulhot",
+      "nameEn": "Ramen Bowls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "shin_ramen_classic",
+          "nameFi": "Shin Ramen Classic",
+          "nameEn": "Shin Ramen Classic",
+          "descriptionFi": "Tulinen korealainen nuudelikeitto, jossa on muna, kevätsipuli ja paistettu nori.",
+          "descriptionEn": "Spicy Korean noodle soup with egg, spring onion, and roasted nori.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy korean shin ramen bowl with egg",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "miso_ramen_special",
+          "nameFi": "Miso Ramen Special",
+          "nameEn": "Miso Ramen Special",
+          "descriptionFi": "Rikas misotäyteinen liemi, bambunversoja ja marinoitua bambua.",
+          "descriptionEn": "Rich miso broth with bamboo shoots and marinated bamboo.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "miso ramen bowl with bamboo shoots",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "burger_category",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "brgrs_classic_cheeseburger",
+          "nameFi": "BRGRS Classic Cheeseburger",
+          "nameEn": "BRGRS Classic Cheeseburger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar, suolakurkut ja erikoiskastike.",
+          "descriptionEn": "Juicy beef patty, cheddar, pickles, and special sauce.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic cheeseburger with melting cheddar",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "wasabi_beef_burger",
+          "nameFi": "Wasabi Beef Burger",
+          "nameEn": "Wasabi Beef Burger",
+          "descriptionFi": "Fuusio-burger: naudanlihaa, wasabi-majoneesia ja rapeaa sipulia.",
+          "descriptionEn": "Fusion burger: beef patty, wasabi mayo, and crispy onions.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "gourmet beef burger with wasabi mayo",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_category",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "truffle_fries",
+          "nameFi": "Tryffeliperunat",
+          "nameEn": "Truffle Fries",
+          "descriptionFi": "Rapeat ranskalaiset ja tryffeliöljy.",
+          "descriptionEn": "Crispy fries with truffle oil.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "truffle parmesan fries",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "edamame",
+          "nameFi": "Edamame-pavut",
+          "nameEn": "Edamame Beans",
+          "descriptionFi": "Suolattuja edamame-papuja.",
+          "descriptionEn": "Salted edamame beans.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "steamed edamame beans with sea salt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:13:45.102086+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

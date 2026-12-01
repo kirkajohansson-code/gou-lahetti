@@ -1,0 +1,249 @@
+{
+  "id": "osm-2328092461",
+  "slug": "lidl",
+  "osmId": "node/2328092461",
+  "name": "Lidl",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita elintarvikkeita ja päivittäistavaroita suoraan Lidiltä.",
+  "descriptionEn": "Fresh groceries and daily essentials delivered straight from Lidl.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Itäkatu 7",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2103685,
+    "lng": 25.0804264
+  },
+  "website": "https://www.lidl.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1770910054100-da258a28dd0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGlkbCUyMHN1cGVybWFya2V0JTIwc3RvcmVmcm9udHxlbnwwfDB8fHwxNzk2MTYyNTgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "lidl supermarket storefront",
+  "rating": 4.3,
+  "reviewCount": 381,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 08:00-21:00; Su 10:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_eggs",
+      "nameFi": "Meijerituotteet ja kananmunat",
+      "nameEn": "Dairy and Eggs",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_full_fat",
+          "nameFi": "Kotimaista täysmaitoa 1L",
+          "nameEn": "Finnish Whole Milk 1L",
+          "descriptionFi": "Tuoretta ja täyteläistä kotimaista maitoa.",
+          "descriptionEn": "Fresh and creamy domestic milk.",
+          "priceCents": 159,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh whole milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1553301803-768cd4a59b9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjB3aG9sZSUyMG1pbGslMjBjYXJ0b258ZW58MHwwfHx8MTc5NjE0MTg0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salted_butter",
+          "nameFi": "Suolakarjuvoi 200g",
+          "nameEn": "Salted Butter 200g",
+          "descriptionFi": "Pehmeää ja maukasta voita leivän päälle.",
+          "descriptionEn": "Soft and tasty butter for your bread.",
+          "priceCents": 289,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salted butter block",
+          "imageUrl": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2FsdGVkJTIwYnV0dGVyJTIwYmxvY2t8ZW58MHwwfHx8MTc5NjEwODc4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_fresh",
+      "nameFi": "Leipomo",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_plain",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Plain Croissant",
+          "descriptionFi": "Leivonnainen, joka on valmistettu voista.",
+          "descriptionEn": "A pastry made with real butter.",
+          "priceCents": 129,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1623334044303-241021148842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBjcm9pc3NhbnR8ZW58MHwwfHx8MTc5NjE2MjU4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "rye_bread_loaf",
+          "nameFi": "Ruisleipä 500g",
+          "nameEn": "Rye Bread 500g",
+          "descriptionFi": "Perinteistä suomalaista tummaa ruisleipää.",
+          "descriptionEn": "Traditional Finnish dark rye bread.",
+          "priceCents": 249,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dark rye bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZGFyayUyMHJ5ZSUyMGJyZWFkJTIwbG9hZnxlbnwwfDB8fHwxNzk2MTMyMzg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "slice_count",
+              "nameFi": "Viipaleiden määrä",
+              "nameEn": "Number of slices",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "whole_loaf",
+                  "nameFi": "Koko leipä",
+                  "nameEn": "Whole loaf",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "half_loaf",
+                  "nameFi": "Puolikas leipä",
+                  "nameEn": "Half loaf",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fruits_vegetables",
+      "nameFi": "Hedelmät ja vihannekset",
+      "nameEn": "Fruits and Vegetables",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bananas_kg",
+          "nameFi": "Banaanit (kg)",
+          "nameEn": "Bananas (kg)",
+          "descriptionFi": "Makea ja energinen välipala.",
+          "descriptionEn": "Sweet and energetic snack.",
+          "priceCents": 219,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh yellow bananas",
+          "imageUrl": "https://images.unsplash.com/photo-1640958900081-7b069dd23e9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjB5ZWxsb3clMjBiYW5hbmFzfGVufDB8MHx8fDE3OTYxMzIyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "avocado_ripe",
+          "nameFi": "Kypsä avokado kpl",
+          "nameEn": "Ripe Avocado per pc",
+          "descriptionFi": "Täydellisen kypsä avokado salaatteihin tai paahtoleivälle.",
+          "descriptionEn": "Perfectly ripe avocado for salads or toast.",
+          "priceCents": 149,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ripe avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1519162808019-7de1683fa2ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cmlwZSUyMGF2b2NhZG98ZW58MHwwfHx8MTc5NjEzMjI5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "ripeness",
+              "nameFi": "Kypsyysaste",
+              "nameEn": "Ripeness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "ready_to_eat",
+                  "nameFi": "Valmis syötäväksi",
+                  "nameEn": "Ready to eat",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "firm",
+                  "nameFi": "Kiinteä",
+                  "nameEn": "Firm",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:03:05.387835+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

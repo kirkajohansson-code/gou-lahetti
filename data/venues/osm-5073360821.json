@@ -1,0 +1,201 @@
+{
+  "id": "osm-5073360821",
+  "slug": "the-frogg",
+  "osmId": "node/5073360821",
+  "name": "The Frogg",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja vietnamilaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Vietnamese flavors from the heart of Helsinki.",
+  "cuisines": [
+    "vietnamese"
+  ],
+  "address": "Aleksis Kiven katu 48",
+  "postalCode": "00510",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1907818,
+    "lng": 24.948509
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1597345637412-9fd611e758f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMHBobyUyMHNvdXAlMjBib3dsJTIwYWVzdGhldGljfGVufDB8MHx8fDE3OTYxNTUyNzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "vietnamese pho soup bowl aesthetic",
+  "rating": 4.8,
+  "reviewCount": 274,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-20:00; Sa 12:00-21:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_pho",
+      "nameFi": "Pho-keitot",
+      "nameEn": "Pho Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_pho_beef",
+          "nameFi": "Pho Bo",
+          "nameEn": "Pho Bo",
+          "descriptionFi": "Perinteinen naudanlihapata riisinuudeleilla, tuoreilla yrteillä ja mausteisella liemellä.",
+          "descriptionEn": "Traditional beef noodle soup with rice noodles, fresh herbs, and aromatic broth.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese beef pho soup",
+          "imageUrl": "https://images.unsplash.com/photo-1597345637412-9fd611e758f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMGJlZWYlMjBwaG8lMjBzb3VwfGVufDB8MHx8fDE3OTYxNTUyNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_pho_tofu",
+          "nameFi": "Pho Tofu",
+          "nameEn": "Pho Tofu",
+          "descriptionFi": "Kasvissyöjille sopiva täyteläinen tofu-keitto tuoreilla kasviksilla.",
+          "descriptionEn": "Vegetarian-friendly tofu soup with fresh vegetables and aromatic broth.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese tofu pho soup",
+          "imageUrl": "https://images.unsplash.com/photo-1509072619873-adb3dc289b50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMHRvZnUlMjBwaG8lMjBzb3VwfGVufDB8MHx8fDE3OTYxNTUyNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_main",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_bun_cha",
+          "nameFi": "Bun Cha",
+          "nameEn": "Bun Cha",
+          "descriptionFi": "Grillattua porsaanlihaa, riisinuudeleita, tuoreita yrttejä ja raikkaan suupalaisen salaattia.",
+          "descriptionEn": "Grilled pork, rice vermicelli, fresh herbs, and a refreshing salad.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese bun cha pork",
+          "imageUrl": "https://images.unsplash.com/photo-1583316175701-0bc5f25a0a44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMGJ1biUyMGNoYSUyMHBvcmt8ZW58MHwwfHx8MTc5NjE1NTI3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_spring_rolls",
+          "nameFi": "Kevätkääryleet",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeita kasviskääryleitä mausteisella dippikastikkeella.",
+          "descriptionEn": "Crispy vegetable spring rolls served with a savory dipping sauce.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese crispy spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1594020292985-216a72a2c7ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMGNyaXNweSUyMHNwcmluZyUyMHJvbGxzfGVufDB8MHx8fDE3OTYxNTUyNzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_sides",
+      "nameFi": "Lisukkeet & Valinnat",
+      "nameEn": "Sides & Options",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_extra_protein",
+          "nameFi": "Lisää proteiinia",
+          "nameEn": "Extra Protein",
+          "descriptionFi": "Lisää nautinnollista proteiinia annokseesi.",
+          "descriptionEn": "Add extra protein to your dish.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cooked beef slices",
+          "imageUrl": "https://images.unsplash.com/photo-1558030006-450675393462?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29va2VkJTIwYmVlZiUyMHNsaWNlc3xlbnwwfDB8fHwxNzk2MTU1Mjc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_size_large",
+          "nameFi": "Isompi annoskoko",
+          "nameEn": "Large Portion",
+          "descriptionFi": "Nälkäinen? Valitse suurempi annoskoko.",
+          "descriptionEn": "Hungry? Choose a larger portion size.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "large bowl of noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1631709497146-a239ef373cf1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGFyZ2UlMjBib3dsJTIwb2YlMjBub29kbGVzfGVufDB8MHx8fDE3OTYxNTUyODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:01:20.309070+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-1377222624",
+  "slug": "apteekki-bulevardia",
+  "osmId": "node/1377222624",
+  "name": "Apteekki Bulevardia",
+  "venueType": "pharmacy",
+  "descriptionFi": "Apteekki Bulevardia tarjoaa laajan valikoiman apteekkituotteita, itsehoitotuotteita ja päivittäistavaroita suoraan kotiovellesi.",
+  "descriptionEn": "Pharmacy Bulevardia offers a wide selection of pharmaceutical products, self-care items, and daily essentials delivered straight to your door.",
+  "cuisines": [
+    "Pharmacy"
+  ],
+  "address": "Bulevardi 13",
+  "postalCode": "00120",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1643803,
+    "lng": 24.9366904
+  },
+  "website": "https://www.apteekkibulevardia.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern pharmacy interior",
+  "rating": 4.4,
+  "reviewCount": 127,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:30-19:00; Sa 10:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "self_care",
+      "nameFi": "Itsehoito ja hygienia",
+      "nameEn": "Self-care & Hygiene",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Kivunlievitys (Parasetamoli 500mg)",
+          "nameEn": "Pain Relief (Paracetamol 500mg)",
+          "descriptionFi": "Tehokas apu päänsärkyyn ja kuumeeseen. 20 kappaletta.",
+          "descriptionEn": "Effective relief for headaches and fever. 20 tablets.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "paracetamol tablets blister pack",
+          "imageUrl": "https://images.unsplash.com/photo-1588718889344-f7bd7a565d20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFyYWNldGFtb2wlMjB0YWJsZXRzJTIwYmxpc3RlciUyMHBhY2t8ZW58MHwwfHx8MTc5NjEwODc3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Desinfiointiaine (70% alkoholi)",
+          "nameEn": "Disinfectant (70% alcohol)",
+          "descriptionFi": "Tehokas käsidesi ja pintojen puhdistusaine. 500 ml.",
+          "descriptionEn": "Effective hand sanitizer and surface disinfectant. 500 ml.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "hand sanitizer spray bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "vitamins",
+      "nameFi": "Vitamiinit ja ravintolisät",
+      "nameEn": "Vitamins & Supplements",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "D-vitamiini kapselit",
+          "nameEn": "Vitamin D capsules",
+          "descriptionFi": "Tukee vastustuskykyä ja luustoa. 60 kapselia.",
+          "descriptionEn": "Supports immunity and bone health. 60 capsules.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vitamin d capsules bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Magnesiumlisä",
+          "nameEn": "Magnesium supplement",
+          "descriptionFi": "Auttaa lihasten ja hermoston toimintaan.",
+          "descriptionEn": "Supports muscle and nervous system function.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "magnesium supplement bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1633171029787-3a1022cfc922?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWFnbmVzaXVtJTIwc3VwcGxlbWVudCUyMGJvdHRsZXxlbnwwfDB8fHwxNzk2MTA4Nzc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "daily_essentials",
+      "nameFi": "Päivittäistavarat",
+      "nameEn": "Daily Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Kasvovoidet (Kosteuttava)",
+          "nameEn": "Face Cream (Moisturizing)",
+          "descriptionFi": "Lempeä ja kosteuttava voide herkälle iholle.",
+          "descriptionEn": "Gentle and moisturizing cream for sensitive skin.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "moisturizing face cream jar",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_50ml",
+                  "nameFi": "50 ml",
+                  "nameEn": "50 ml",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_100ml",
+                  "nameFi": "100 ml",
+                  "nameEn": "100 ml",
+                  "priceDeltaCents": 850,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Nenäsumute",
+          "nameEn": "Nasal Spray",
+          "descriptionFi": "Lievittää tukkoista nenää nopeasti.",
+          "descriptionEn": "Provides quick relief for a congested nose.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nasal spray bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:15:31.934764+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

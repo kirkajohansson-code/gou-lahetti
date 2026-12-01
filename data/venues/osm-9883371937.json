@@ -1,0 +1,250 @@
+{
+  "id": "osm-9883371937",
+  "slug": "eestin-extrat",
+  "osmId": "node/9883371937",
+  "name": "Eestin Extrat",
+  "venueType": "grocery",
+  "descriptionFi": "Eestin Extrat tarjoaa parhaat virolaiset ja itäeurooppalaiset herkut suoraan Helsinkiin!",
+  "descriptionEn": "Eestin Extrat offers the best Estonian and Eastern European delicacies delivered straight to Helsinki!",
+  "cuisines": [
+    "Grocery",
+    "Eastern European"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2081225,
+    "lng": 25.1445088
+  },
+  "website": "https://www.eestinextrat.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "estonian grocery store products",
+  "rating": 4.8,
+  "reviewCount": 615,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-19:00; Sa 10:00-18:00; Su 12:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "delicacies",
+      "nameFi": "Herkut ja leivät",
+      "nameEn": "Delicacies & Breads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Vana Tallinn -makuiset karkit",
+          "nameEn": "Vana Tallinn flavored candies",
+          "descriptionFi": "Perinteinen makea elämys.",
+          "descriptionEn": "A traditional sweet experience.",
+          "priceCents": 490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "estonian candies",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Mustaleib -ruisleipä",
+          "nameEn": "Black Rye Bread",
+          "descriptionFi": "Aito ja täyteläinen virolainen ruisleipä.",
+          "descriptionEn": "Authentic and rich Estonian rye bread.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "estonian black rye bread",
+          "imageUrl": "https://images.unsplash.com/photo-1586444248902-2f64eddc13df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZXN0b25pYW4lMjBibGFjayUyMHJ5ZSUyMGJyZWFkfGVufDB8MHx8fDE3OTYxNjI0NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Suolainen savukala",
+          "nameEn": "Salted Smoked Fish",
+          "descriptionFi": "Korkealaatuista savustettua kalaa.",
+          "descriptionEn": "High-quality smoked fish.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "smoked fish fillet",
+          "imageUrl": "https://images.unsplash.com/photo-1656389863625-59de2275fb7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c21va2VkJTIwZmlzaCUyMGZpbGxldHxlbnwwfDB8fHwxNzk2MTYyNDQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dairy",
+      "nameFi": "Maitotuotteet",
+      "nameEn": "Dairy Products",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kevraas-juusto",
+          "nameEn": "Kevraas Cheese",
+          "descriptionFi": "Mieto ja kermainen juusto.",
+          "descriptionEn": "Mild and creamy cheese.",
+          "priceCents": 540,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cream cheese block",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Hapokas jogurtti",
+          "nameEn": "Sour Yogurt",
+          "descriptionFi": "Luonnollisen hapokas ja raikas.",
+          "descriptionEn": "Naturally sour and fresh.",
+          "priceCents": 290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "white yogurt bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "snacks",
+      "nameFi": "Naposteltavat",
+      "nameEn": "Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Sisu-pähkinäsekoitus",
+          "nameEn": "Sisu Nut Mix",
+          "descriptionFi": "Suolainen ja täyteläinen pähkinäsekoitus.",
+          "descriptionEn": "Salty and rich nut mix.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mixed nuts bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_topping",
+              "nameFi": "Valitse mauste",
+              "nameEn": "Choose seasoning",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_original",
+                  "nameFi": "Alkuperäinen",
+                  "nameEn": "Original",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_chili",
+                  "nameFi": "Chili",
+                  "nameEn": "Chili",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:16:47.368929+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/en/fin/helsinki/search?q=eestin%20extrat&target=venues",
+  "hasOwnOrdering": true
+}

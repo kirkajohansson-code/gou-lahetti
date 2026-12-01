@@ -1,0 +1,202 @@
+{
+  "id": "osm-664687874",
+  "slug": "puotilan-pizza-kebab",
+  "osmId": "node/664687874",
+  "name": "Puotilan pizza & kebab",
+  "venueType": "fast_food",
+  "descriptionFi": "Puotilan Pizza & Kebab tarjoaa herkullisia ja tuoreita pikaruokia Helsingin sydämessä.",
+  "descriptionEn": "Puotila Pizza & Kebab offers delicious and fresh fast food in the heart of Helsinki.",
+  "cuisines": [
+    "kebab",
+    "fast_food"
+  ],
+  "address": "Klaavuntie 11",
+  "postalCode": "00910",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2128899,
+    "lng": 25.0967892
+  },
+  "website": "https://www.puotilanpizza.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kebab platter with pita and salad",
+  "rating": 4.7,
+  "reviewCount": 412,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "kebab_platters",
+      "nameFi": "Kebab-annokset",
+      "nameEn": "Kebab Platters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kebab_plate_classic",
+          "nameFi": "Klassinen Kebab-annos",
+          "nameEn": "Classic Kebab Platter",
+          "descriptionFi": "Mehevää kebablihaa, rapeaa salaattia, tomaattia, kurkkua ja valkosipulimajoneesia.",
+          "descriptionEn": "Juicy kebab meat, fresh salad, tomato, cucumber and garlic mayonnaise.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "turkish kebab platter with salad and pita",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kebab_wrap_special",
+          "nameFi": "Kebab-rulla",
+          "nameEn": "Kebab Wrap",
+          "descriptionFi": "Kebablihaa ja tuoreita kasviksia käärittynä pehmeään tortillaan.",
+          "descriptionEn": "Kebab meat and fresh vegetables wrapped in a soft tortilla.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "doner kebab wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pizza_margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Tomaattikastike, mozzarella ja basilika.",
+          "descriptionEn": "Tomato sauce, mozzarella and basil.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMG1hcmdoZXJpdGElMjBwaXp6YXxlbnwwfDB8fHwxNzk2MTE5NTcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_pepperoni",
+          "nameFi": "Pepperoni",
+          "nameEn": "Pepperoni",
+          "descriptionFi": "Tomaattikastike, mozzarella ja mausteinen pepperoni.",
+          "descriptionEn": "Tomato sauce, mozzarella and spicy pepperoni.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emF8ZW58MHwwfHx8MTc5NjA4MzMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_and_drinks",
+      "nameFi": "Lisukkeet ja Juomat",
+      "nameEn": "Sides & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "drink_cola",
+          "nameFi": "Kola",
+          "nameEn": "Cola",
+          "descriptionFi": "0,5l kylmä kola.",
+          "descriptionEn": "0.5l cold cola.",
+          "priceCents": 290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "glass of cola with ice",
+          "imageUrl": "https://images.unsplash.com/photo-1517959105821-eaf2591984ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjBvZiUyMGNvbGElMjB3aXRoJTIwaWNlfGVufDB8MHx8fDE3OTYwNzk5NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:59:50.822794+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/fi/fin/helsinki/restaurant/puotilan-pizza-mestari",
+  "hasOwnOrdering": false
+}

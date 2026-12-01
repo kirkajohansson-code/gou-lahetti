@@ -1,0 +1,225 @@
+{
+  "id": "osm-12506828330",
+  "slug": "newroz-21",
+  "osmId": "node/12506828330",
+  "name": "Newroz 21",
+  "venueType": "restaurant",
+  "descriptionFi": "Newroz 21 tarjoaa aitoja ja meheviä kebab-annoksia Helsingin sydämessä.",
+  "descriptionEn": "Newroz 21 offers authentic and juicy kebab dishes in the heart of Helsinki.",
+  "cuisines": [
+    "kebab"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2131491,
+    "lng": 25.0812514
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "delicious kebab platter with pita and salad",
+  "rating": 4.7,
+  "reviewCount": 371,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 10:00-22:00; Su 10:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "kebab_plates",
+      "nameFi": "Kebab-annokset",
+      "nameEn": "Kebab Plates",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kebab-annos litteällä leivällä",
+          "nameEn": "Kebab Plate with Pita",
+          "descriptionFi": "Mehevää kebablihaa, tuoretta salaattia, tomaattia, kurkkua ja valkosipulisoosia.",
+          "descriptionEn": "Juicy kebab meat, fresh salad, tomato, cucumber and garlic sauce.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "turkish kebab plate with pita bread and salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kebab-rulla",
+          "nameEn": "Kebab Wrap",
+          "descriptionFi": "Kebablihaa, rapeaa salaattia ja kastikkeita käärittynä pehmeään tortillaan.",
+          "descriptionEn": "Kebab meat, crunchy salad and sauces wrapped in a soft tortilla.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "doner kebab wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1770065918246-1e0fb62ef24c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZG9uZXIlMjBrZWJhYiUyMHdyYXB8ZW58MHwwfHx8MTc5NjE2MjQ3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kebab-lautanen riisillä",
+          "nameEn": "Kebab Plate with Rice",
+          "descriptionFi": "Kebablihaa, maustettua riisiä, salaattia ja valikoituja kastikkeita.",
+          "descriptionEn": "Kebab meat, seasoned rice, salad and selected sauces.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "doner kebab rice plate",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kebab-burger",
+          "nameEn": "Kebab Burger",
+          "descriptionFi": "Mehevä pihvi, kebablihaa, salaattia, sipulia ja erikoiskastike.",
+          "descriptionEn": "Juicy patty, kebab meat, salad, onion and special sauce.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kebab burger with sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kana-burger",
+          "nameEn": "Chicken Burger",
+          "descriptionFi": "Paistettua kanaa, salaattia, majoneesia ja pikkelöityä kurkkua.",
+          "descriptionEn": "Fried chicken, salad, mayonnaise and pickled cucumber.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken burger with salad",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier_size",
+      "nameFi": "Valitse annoskoko",
+      "nameEn": "Select size",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mod_1",
+          "nameFi": "Isompi annos",
+          "nameEn": "Large portion",
+          "descriptionFi": "Lisää annokseen enemmän lihaa ja salaattia.",
+          "descriptionEn": "Add more meat and salad to your portion.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "large portion icon",
+          "imageUrl": "https://images.unsplash.com/photo-1792648628208-556758018332?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGFyZ2UlMjBwb3J0aW9uJTIwaWNvbnxlbnwwfDB8fHwxNzk2MTQ1NzQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:30:07.644980+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

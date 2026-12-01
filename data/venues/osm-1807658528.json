@@ -1,0 +1,250 @@
+{
+  "id": "osm-1807658528",
+  "slug": "makikupla",
+  "osmId": "node/1807658528",
+  "name": "Mäkikupla",
+  "venueType": "restaurant",
+  "descriptionFi": "Mäkikupla tarjoaa herkullisia kotimaisia makuja ja rennon tunnelman Helsingin sydämessä.",
+  "descriptionEn": "Mäkikupla offers delicious local flavors and a relaxed atmosphere in the heart of Helsinki.",
+  "cuisines": [
+    "Suomalainen keittiö",
+    "Finnish Cuisine"
+  ],
+  "address": "Torkkelinkatu 2b",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1859308,
+    "lng": 24.9602402
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1578231177134-f1bbe379b054?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGZpbm5pc2glMjByZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc5NjA5NDA2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy finnish restaurant interior",
+  "rating": 4.7,
+  "reviewCount": 521,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-02:00,13:00-02:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Lounasannokset",
+      "nameEn": "Lunch Specials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Mäkikupin lihapullat",
+          "nameEn": "Mäkikupilla Meatballs",
+          "descriptionFi": "Perinteiset kotimaiset lihapullat, perunamuusi ja paistettu sipuli.",
+          "descriptionEn": "Traditional Finnish meatballs with mashed potatoes and fried onions.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "swedish meatballs with mashed potatoes and gravy",
+          "imageUrl": "https://images.unsplash.com/photo-1600688685721-852c38f6e8a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3dlZGlzaCUyMG1lYXRiYWxscyUyMHdpdGglMjBtYXNoZWQlMjBwb3RhdG9lcyUyMGFuZCUyMGdyYXZ5fGVufDB8MHx8fDE3OTYwOTQwNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Paistettu lohi",
+          "nameEn": "Pan-seared Salmon",
+          "descriptionFi": "Paistettua lohta, uunijuureksia ja tillikastiketta.",
+          "descriptionEn": "Pan-seared salmon with roasted root vegetables and dill sauce.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared salmon with roasted vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1560717845-968823efbee1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFuJTIwc2VhcmVkJTIwc2FsbW9uJTIwd2l0aCUyMHJvYXN0ZWQlMjB2ZWdldGFibGVzfGVufDB8MHx8fDE3OTYwOTQwNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvispata",
+          "nameEn": "Vegetable Stew",
+          "descriptionFi": "Kermainen kasvispata ja ruisleipä.",
+          "descriptionEn": "Creamy vegetable stew served with rye bread.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy vegetable stew",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Karjalanpaisti",
+          "nameEn": "Karelian Stew",
+          "descriptionFi": "Hitaasti haudutettua naudanlihaa ja porkkanaa.",
+          "descriptionEn": "Slow-cooked beef and carrot stew.",
+          "priceCents": 1850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "karelian stew beef",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Jauhelihapihvi",
+          "nameEn": "Beef Patty",
+          "descriptionFi": "Mehevä jauhelihapihvi ja paistetut perunat.",
+          "descriptionEn": "Juicy beef patty with fried potatoes.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef patty with fried potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Herkuruisku",
+                  "nameEn": "Extra Large",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Leipäjuusto ja hillo",
+          "nameEn": "Leipäjuusto & Jam",
+          "descriptionFi": "Paistettu leipäjuusto ja lakkatäyte.",
+          "descriptionEn": "Baked squeaky cheese with cloudberry jam.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish leipäjuusto with cloudberry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Valitse hillo",
+              "nameEn": "Choose jam",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Lakka",
+                  "nameEn": "Cloudberry",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Mansikka",
+                  "nameEn": "Strawberry",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:49:10.433805+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

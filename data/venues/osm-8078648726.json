@@ -1,0 +1,256 @@
+{
+  "id": "osm-8078648726",
+  "slug": "kesakahvila-kumpu",
+  "osmId": "node/8078648726",
+  "name": "Kesäkahvila Kumpu",
+  "venueType": "cafe",
+  "descriptionFi": "Kesäkahvila Kumpu tarjoaa kesäisiä herkkuja ja laadukkaita kahveja Helsingin sydämessä.",
+  "descriptionEn": "Summer Café Kumpu offers seasonal delights and high-quality coffees in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Jyrängöntie 2",
+  "postalCode": "00560",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2024132,
+    "lng": 24.9575576
+  },
+  "website": "http://www.luomus.fi/fi/kumpula#myym%C3%A4l%C3%A4",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy outdoor cafe terrace summer",
+  "rating": 4.8,
+  "reviewCount": 548,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Leivonnaiset ja herkut",
+      "nameEn": "Pastries & Treats",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen, mehevä ja kanelinen suomalainen klassikko.",
+          "descriptionEn": "A traditional, moist and cinnamon-filled Finnish classic.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1609126979532-0f514232d1a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBjaW5uYW1vbiUyMGJ1bnxlbnwwfDB8fHwxNzk2MDk0MTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Mustikkapiirakka",
+          "nameEn": "Blueberry Pie",
+          "descriptionFi": "Kotitekoinen piirakka täynnä aitoja suomalaisia mustikoita.",
+          "descriptionEn": "Homemade pie filled with authentic Finnish blueberries.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blueberry pie slice",
+          "imageUrl": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Ymx1ZWJlcnJ5JTIwcGllJTIwc2xpY2V8ZW58MHwwfHx8MTc5NjA5NDAxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kauraleipä ja avokado",
+          "nameEn": "Oat Bread with Avocado",
+          "descriptionFi": "Paahdettua kauraleipää, avokadoa ja chilihiutaleita.",
+          "descriptionEn": "Toasted oat bread topped with avocado and chili flakes.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast on oat bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi, valmistettu laadukkaista pavuista.",
+          "descriptionEn": "Velvety milk coffee made from high-quality beans.",
+          "priceCents": 480,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cappuccino latte art",
+          "imageUrl": "https://images.unsplash.com/photo-1503240778100-fd245e17a273?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcHVjY2lubyUyMGxhdHRlJTIwYXJ0fGVufDB8MHx8fDE3OTYxMjMxOTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Täysmaito",
+                  "nameEn": "Whole milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_3",
+                  "nameFi": "Mantelimaito",
+                  "nameEn": "Almond milk",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Jäätävä kaakao",
+          "nameEn": "Iced Cocoa",
+          "descriptionFi": "Raikas ja makea kaakao jääpalojen kera.",
+          "descriptionEn": "Refreshing and sweet cocoa served with ice cubes.",
+          "priceCents": 520,
+          "vatRate": 13.5,
+          "imageSearchQuery": "iced chocolate drink",
+          "imageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Kesäinen salaatti",
+          "nameEn": "Summer Salad",
+          "descriptionFi": "Tuoretta sesongin salaattia ja kevyttä kastiketta.",
+          "descriptionEn": "Fresh seasonal salad with a light dressing.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh summer salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Lisää proteiinia",
+              "nameEn": "Add protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Kana",
+                  "nameEn": "Chicken",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Halloumi",
+                  "nameEn": "Halloumi",
+                  "priceDeltaCents": 300,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:50:33.883390+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

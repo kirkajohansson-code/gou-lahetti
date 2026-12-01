@@ -1,0 +1,225 @@
+{
+  "id": "osm-96514512",
+  "slug": "ben-s-way",
+  "osmId": "node/96514512",
+  "name": "Ben's Way",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja aasialaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic Asian flavors in the heart of Helsinki.",
+  "cuisines": [
+    "chinese"
+  ],
+  "address": "Kauppakartanonkatu 10",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2091436,
+    "lng": 25.0881984
+  },
+  "website": "https://bens-way-chinese-restaurant.webnode.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1592284165799-7971b3029268?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpbmVzZSUyMGZvb2QlMjByZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc5NjEzMjM0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "chinese food restaurant interior",
+  "rating": 4.8,
+  "reviewCount": 376,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Su 11:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistetut nuudelit ja kana",
+          "nameEn": "Fried Noodles with Chicken",
+          "descriptionFi": "Mausteiset nuudelit, kanaa, vihanneksia ja kevätrullia.",
+          "descriptionEn": "Spicy noodles with chicken, vegetables, and spring rolls.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chinese fried noodles with chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Sweet and Sour -kana",
+          "nameEn": "Sweet and Sour Chicken",
+          "descriptionFi": "Rapeaa kanaa, ananasta ja paprikaa makeassa kastikkeessa.",
+          "descriptionEn": "Crispy chicken, pineapple, and bell peppers in sweet and sour sauce.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sweet and sour chicken chinese food",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kana, maapähkinöitä ja kuivattuja chilipaprikoita.",
+          "descriptionEn": "Spicy chicken with peanuts and dried chili peppers.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kung pao chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1605704922285-e82455dba38b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a3VuZyUyMHBhbyUyMGNoaWNrZW58ZW58MHwwfHx8MTc5NjEwODc3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Keitot",
+      "nameEn": "Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Wonton-keitto",
+          "nameEn": "Wonton Soup",
+          "descriptionFi": "Herkullinen kana-katkarapukäätykeitto.",
+          "descriptionEn": "Delicious chicken and shrimp dumpling soup.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wonton soup chinese",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Mausteinen nuudelikeitto",
+          "nameEn": "Spicy Noodle Soup",
+          "descriptionFi": "Tulinen liemi, nuudelit ja tuoreet kasvikset.",
+          "descriptionEn": "Spicy broth, noodles, and fresh vegetables.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy asian noodle soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Riisi tai nuudelit",
+          "nameEn": "Rice or Noodles",
+          "descriptionFi": "Valitse lisukkeeksi joko höyrytetty riisi tai paistetut nuudelit.",
+          "descriptionEn": "Choose steamed rice or fried noodles as a side.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "steamed rice and fried noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse tyyppi",
+              "nameEn": "Select type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Riisi",
+                  "nameEn": "Rice",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Nuudelit",
+                  "nameEn": "Noodles",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:56:19.843100+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

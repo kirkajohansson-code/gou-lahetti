@@ -1,0 +1,250 @@
+{
+  "id": "osm-606996903",
+  "slug": "kamp-brasserie-bar",
+  "osmId": "node/606996903",
+  "name": "Kämp Brasserie & Bar",
+  "venueType": "cafe",
+  "descriptionFi": "Kämp Brasserie & Bar tarjoaa hienostuneita eurooppalaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Kämp Brasserie & Bar offers sophisticated European flavors in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe",
+    "Brasserie"
+  ],
+  "address": "Pohjoisesplanadi 29",
+  "postalCode": "00130",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1679182,
+    "lng": 24.9473194
+  },
+  "website": "https://www.brasseriekamp.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "elegant cafe brasserie interior",
+  "rating": 4.5,
+  "reviewCount": 279,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:30-22:00; Fr 11:30-23:00; Sa 12:00-23:00; Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_brunch",
+      "nameFi": "Aamiainen & Brunch",
+      "nameEn": "Breakfast & Brunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "eggs_benedict",
+          "nameFi": "Eggs Benedict",
+          "nameEn": "Eggs Benedict",
+          "descriptionFi": "Kaksi uppomunaa, paistettu leipä, hollandaise-kastike ja tuoretta pinaattia.",
+          "descriptionEn": "Two poached eggs, toasted bread, hollandaise sauce, and fresh spinach.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "eggs benedict hollandaise sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Hapanjuurileipä, kypsää avokadoa, chilihiutaleita ja siemeniä.",
+          "descriptionEn": "Sourdough bread, ripe avocado, chili flakes, and seeds.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast sourdough chili flakes",
+          "imageUrl": "https://images.unsplash.com/photo-1641283339694-f7bc5b3673ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXZvY2FkbyUyMHRvYXN0JTIwc291cmRvdWdoJTIwY2hpbGklMjBmbGFrZXN8ZW58MHwwfHx8MTc5NjA5NzY5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_main",
+      "nameFi": "Lounas & Pääruoat",
+      "nameEn": "Lunch & Mains",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_club_sandwich",
+          "nameFi": "Klassinen Club Sandwich",
+          "nameEn": "Classic Club Sandwich",
+          "descriptionFi": "Kanaa, pekonia, salaattia, tomaattia ja majoneesia paahtoleivässä.",
+          "descriptionEn": "Chicken, bacon, lettuce, tomato, and mayo in toasted bread.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic club sandwich chicken bacon",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "caesar_salad",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, parmesaania, krutonkeja ja klassista Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, parmesan, croutons, and classic Caesar dressing.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "caesar salad parmesan croutons",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "add_protein",
+              "nameFi": "Lisää proteiinia",
+              "nameEn": "Add protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "add_chicken",
+                  "nameFi": "Grillattu kana",
+                  "nameEn": "Grilled chicken",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                },
+                {
+                  "id": "add_shrimp",
+                  "nameFi": "Katkarapu",
+                  "nameEn": "Shrimp",
+                  "priceDeltaCents": 650,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts_drinks",
+      "nameFi": "Jälkiruoat & Juomat",
+      "nameEn": "Desserts & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "chocolate_fondant",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku, jossa on valuva täyte, tarjoillaan vaniljajäätelöllä.",
+          "descriptionEn": "Warm chocolate cake with a molten center, served with vanilla ice cream.",
+          "priceCents": 1100,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate fondant molten lava ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "flat_white",
+          "nameFi": "Flat White",
+          "nameEn": "Flat White",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milky coffee.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "flat white coffee art",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_choice",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "oat_milk",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "soy_milk",
+                  "nameFi": "Soijamaito",
+                  "nameEn": "Soy milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:58:28.150236+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

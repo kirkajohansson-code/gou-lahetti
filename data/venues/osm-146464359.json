@@ -1,0 +1,241 @@
+{
+  "id": "osm-146464359",
+  "slug": "meritahti",
+  "osmId": "node/146464359",
+  "name": "Meritähti",
+  "venueType": "restaurant",
+  "descriptionFi": "Meritähti tarjoaa herkullisia mereneläviä ja klassisia suomalaisia makuja tyylikkäässä ympäristössä.",
+  "descriptionEn": "Meritähti offers delicious seafood and classic Finnish flavors in a stylish setting.",
+  "cuisines": [
+    "Seafood",
+    "Finnish"
+  ],
+  "address": "Itämerenkuja 2",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1626674,
+    "lng": 24.9143055
+  },
+  "website": "http://www.meritahti.net/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "coastal restaurant interior seafood",
+  "rating": 4.7,
+  "reviewCount": 211,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:00-23:00; Fr 10:00-00:00; Sa 10:00-23:00; Su 10:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon_porridge_special",
+          "nameFi": "Paistettu lohi ja uuniperuna",
+          "nameEn": "Pan-seared Salmon and Baked Potato",
+          "descriptionFi": "Mehevä lohifilee, uuniperuna, voikastike ja paistetut kasvikset.",
+          "descriptionEn": "Juicy salmon fillet, baked potato, butter sauce, and sautéed vegetables.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared salmon with baked potato and vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "seafood_pasta",
+          "nameFi": "Merenelävä pasta",
+          "nameEn": "Seafood Pasta",
+          "descriptionFi": "Kermainen pasta katkaravulla, simpukalla ja valkosipulilla.",
+          "descriptionEn": "Creamy pasta with prawns, mussels, and garlic.",
+          "priceCents": 1850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy seafood pasta with prawns and mussels",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "meatballs_classic",
+          "nameFi": "Isohäkiölihapullat",
+          "nameEn": "Classic Meatballs",
+          "descriptionFi": "Perinteiset lihapullat, perunamuusi ja puolukkahillo.",
+          "descriptionEn": "Traditional meatballs, mashed potatoes, and lingonberry jam.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "swedish meatballs with mashed potatoes and lingonberry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "caesar_salad_seafood",
+          "nameFi": "Katkarapusalaatti",
+          "nameEn": "Shrimp Caesar Salad",
+          "descriptionFi": "Rapeaa romaines-salaattia, katkarapuja, parmesaania ja krutonkeja.",
+          "descriptionEn": "Crispy romaine lettuce, prawns, parmesan, and croutons.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "shrimp caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "greek_salad",
+          "nameFi": "Kreikkalainen salaatti",
+          "nameEn": "Greek Salad",
+          "descriptionFi": "Fetajuustoa, oliiveja, kurkkua ja tomaattia.",
+          "descriptionEn": "Feta cheese, olives, cucumber, and tomato.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek salad with feta cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "berry_pancake",
+          "nameFi": "Marjapiirakka",
+          "nameEn": "Berry Tart",
+          "descriptionFi": "Lämmin marjapiirakka vaniljajäätelöllä.",
+          "descriptionEn": "Warm berry tart with vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "berry tart with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "ice_cream_choice",
+              "nameFi": "Valitse jäätelö",
+              "nameEn": "Choose ice cream",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "vanilla",
+                  "nameFi": "Vanilja",
+                  "nameEn": "Vanilla",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "chocolate",
+                  "nameFi": "Suklaa",
+                  "nameEn": "Chocolate",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chocolate_lava",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Lava Cake",
+          "descriptionFi": "Lämmin suklaafondant ja vadelmasose.",
+          "descriptionEn": "Warm chocolate lava cake with raspberry coulis.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate lava cake with raspberry sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:15:34.662742+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

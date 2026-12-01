@@ -1,0 +1,264 @@
+{
+  "id": "osm-11764038814",
+  "slug": "ne-keksit",
+  "osmId": "node/11764038814",
+  "name": "Ne Keksit",
+  "venueType": "bakery",
+  "descriptionFi": "Tuoreet ja artesaanileivonnaiset suoraan uunista.",
+  "descriptionEn": "Fresh artisanal pastries straight from the oven.",
+  "cuisines": [
+    "Bakery"
+  ],
+  "address": "Itämerenkatu 8",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.163298,
+    "lng": 24.9186633
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "artisan bakery pastries aesthetic",
+  "rating": 4.4,
+  "reviewCount": 176,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "leivonnaiset",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korvapuusti_01",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla runsaalla kuorrutteella.",
+          "descriptionEn": "Traditional Finnish cinnamon bun with rich icing.",
+          "priceCents": 380,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kromippu_01",
+          "nameFi": "Kromippu",
+          "nameEn": "Cream Croissant",
+          "descriptionFi": "Rapea voileipätaikinasta valmistettu croissant täyteläisellä kermavaahdolla.",
+          "descriptionEn": "Flaky croissant filled with rich whipped cream.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cream filled croissant pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pulla_01",
+          "nameFi": "Mustikkapiirakka",
+          "nameEn": "Blueberry Pie",
+          "descriptionFi": "Kotitekoinen mustikkapiirakka.",
+          "descriptionEn": "Homemade blueberry pie.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blueberry pie slice",
+          "imageUrl": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Ymx1ZWJlcnJ5JTIwcGllJTIwc2xpY2V8ZW58MHwwfHx8MTc5NjA5NDAxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "suolaiset",
+      "nameFi": "Suolaiset",
+      "nameEn": "Savory",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "leipä_01",
+          "nameFi": "Sämpylä kinkku-juustolla",
+          "nameEn": "Ham and Cheese Roll",
+          "descriptionFi": "Mehevä sämpylä täytettynä laadukkaalla kinkulla ja juustolla.",
+          "descriptionEn": "Juicy roll filled with high-quality ham and cheese.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ham and cheese roll sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "lisatäytteet",
+              "nameFi": "Valitse täytteet",
+              "nameEn": "Choose toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_cheese",
+                  "nameFi": "Lisää juustoa",
+                  "nameEn": "Extra cheese",
+                  "priceDeltaCents": 80,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra_ham",
+                  "nameFi": "Lisää kinkkua",
+                  "nameEn": "Extra ham",
+                  "priceDeltaCents": 120,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "piirakka_01",
+          "nameFi": "Sipulipiirakka",
+          "nameEn": "Onion Quiche",
+          "descriptionFi": "Suolainen sipulipiirakka.",
+          "descriptionEn": "Savory onion quiche.",
+          "priceCents": 520,
+          "vatRate": 13.5,
+          "imageSearchQuery": "onion quiche slice",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "juomat",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kahvi_01",
+          "nameFi": "Suodatinkahvi",
+          "nameEn": "Filter Coffee",
+          "descriptionFi": "Tuoretta ja aromaattista suodatinkahvia.",
+          "descriptionEn": "Fresh and aromatic filter coffee.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh filter coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1638202518327-956c496a5240?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBmaWx0ZXIlMjBjb2ZmZWUlMjBjdXB8ZW58MHwwfHx8MTc5NjEzMjM4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "koko",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mehu_01",
+          "nameFi": "Appelsiinimehu",
+          "nameEn": "Orange Juice",
+          "descriptionFi": "Raikas puristettu appelsiinimehu.",
+          "descriptionEn": "Freshly squeezed orange juice.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh orange juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1613478223719-2ab802602423?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBvcmFuZ2UlMjBqdWljZSUyMGdsYXNzfGVufDB8MHx8fDE3OTYwOTc2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:30:23.584062+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

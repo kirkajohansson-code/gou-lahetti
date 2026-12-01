@@ -1,0 +1,240 @@
+{
+  "id": "osm-11716782898",
+  "slug": "kirsikka",
+  "osmId": "node/11716782898",
+  "name": "Kirsikka",
+  "venueType": "restaurant",
+  "descriptionFi": "Kirsikka tarjoaa modernia suomalaista bistro-ruokaa parhaista raaka-aineista valmistettuna.",
+  "descriptionEn": "Kirsikka offers modern Finnish bistro cuisine made from the finest ingredients.",
+  "cuisines": [
+    "Bistro"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1799674,
+    "lng": 24.9509468
+  },
+  "website": "https://www.kirsikka.fi/etusivu",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwYmlzdHJvJTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDB8MHx8fDE3OTYwOTc2MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern bistro restaurant interior",
+  "rating": 4.2,
+  "reviewCount": 600,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistettu lohi ja paahdetut juurekset",
+          "nameEn": "Pan-seared Salmon and Roasted Root Vegetables",
+          "descriptionFi": "Tuoretta lohta, paahdettuja juureksia ja tillikastiketta.",
+          "descriptionEn": "Fresh salmon, roasted root vegetables, and dill sauce.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared salmon with roasted vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1560717845-968823efbee1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFuJTIwc2VhcmVkJTIwc2FsbW9uJTIwd2l0aCUyMHJvYXN0ZWQlMjB2ZWdldGFibGVzfGVufDB8MHx8fDE3OTYwOTQwNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kirsikan erikoisburgeri",
+          "nameEn": "Kirsikka Special Burger",
+          "descriptionFi": "Naudanlihapihvi, karamellisoitu sipuli, cheddar ja briossisämpylä.",
+          "descriptionEn": "Beef patty, caramelized onion, cheddar, and brioche bun.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "gourmet beef burger with cheddar and caramelized onions",
+          "imageUrl": "https://images.unsplash.com/photo-1549611016-3a70d82b5040?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z291cm1ldCUyMGJlZWYlMjBidXJnZXIlMjB3aXRoJTIwY2hlZGRhciUyMGFuZCUyMGNhcmFtZWxpemVkJTIwb25pb25zfGVufDB8MHx8fDE3OTYxNDExNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Sienirisotto",
+          "nameEn": "Mushroom Risotto",
+          "descriptionFi": "Samettista risottoa metsäsienillä ja parmesaanilla.",
+          "descriptionEn": "Creamy risotto with forest mushrooms and parmesan.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy mushroom risotto with parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1633964913295-ceb43826e7c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3JlYW15JTIwbXVzaHJvb20lMjByaXNvdHRvJTIwd2l0aCUyMHBhcm1lc2FufGVufDB8MHx8fDE3OTYwOTA0Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kaurasalaatti",
+          "nameEn": "Oat & Grain Salad",
+          "descriptionFi": "Paahdettua kauraa, fetaa, kurkkua ja yrttidressingiä.",
+          "descriptionEn": "Toasted oats, feta cheese, cucumber, and herb dressing.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "healthy grain salad with feta and cucumber",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kana-avokadosalaatti",
+          "nameEn": "Chicken & Avocado Salad",
+          "descriptionFi": "Grillattua kanaa, kypsää avokadoa ja rapeaa salaattia.",
+          "descriptionEn": "Grilled chicken, ripe avocado, and crisp salad greens.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "grilled chicken avocado salad",
+          "imageUrl": "https://images.unsplash.com/photo-1543339308-43e59d6b73a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JpbGxlZCUyMGNoaWNrZW4lMjBhdm9jYWRvJTIwc2FsYWR8ZW58MHwwfHx8MTc5NjA5NDA4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate fondant with vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate fondant with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1673551490812-eaee2e9bf0ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwZm9uZGFudCUyMHdpdGglMjB2YW5pbGxhJTIwaWNlJTIwY3JlYW18ZW58MHwwfHx8MTc5NjA5MDQ4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "options_burger",
+      "nameFi": "Valitse lisäys burgeriin",
+      "nameEn": "Add to your burger",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_1",
+          "nameFi": "Lisää pekonia",
+          "nameEn": "Add bacon",
+          "descriptionFi": "Rapeaa paistettua pekonia.",
+          "descriptionEn": "Crispy fried bacon.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy bacon strips",
+          "imageUrl": "https://images.unsplash.com/photo-1780082514459-50021fa9c908?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwYmFjb24lMjBzdHJpcHN8ZW58MHwwfHx8MTc5NjEwMTU2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "opt_2",
+          "nameFi": "Lisää avokadoa",
+          "nameEn": "Add avocado",
+          "descriptionFi": "Puolikas kypsää avokadoa.",
+          "descriptionEn": "Half a ripe avocado.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sliced avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:55:40.304422+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

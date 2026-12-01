@@ -1,0 +1,201 @@
+{
+  "id": "osm-12218139657",
+  "slug": "multicook",
+  "osmId": "node/12218139657",
+  "name": "Multicook",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja ukrainalaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic Ukrainian flavors in the heart of Helsinki.",
+  "cuisines": [
+    "ukrainian"
+  ],
+  "address": "Itäkatu 1-7",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2106361,
+    "lng": 25.0816699
+  },
+  "website": "https://multicook.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "ukrainian food platter aesthetic",
+  "rating": 4.3,
+  "reviewCount": 483,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "soup_category",
+      "nameFi": "Keitot",
+      "nameEn": "Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "borscht_001",
+          "nameFi": "Borsch",
+          "nameEn": "Borscht",
+          "descriptionFi": "Perinteinen punajuurikeitto, joka tarjoillaan kermaviilillä ja tuoreella tillillä.",
+          "descriptionEn": "Traditional beet soup served with sour cream and fresh dill.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic ukrainian borscht with sour cream",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "solyanka_002",
+          "nameFi": "Solyanka",
+          "nameEn": "Solyanka",
+          "descriptionFi": "Tuhti ja mausteinen lihaliemi.",
+          "descriptionEn": "Hearty and spicy meat soup.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ukrainian meat solyanka soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_course_category",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "varenyky_003",
+          "nameFi": "Varenyky",
+          "nameEn": "Varenyky",
+          "descriptionFi": "Täytetyt taikinanyytit (peruna/juusto), tarjoillaan paistetun sipulin kanssa.",
+          "descriptionEn": "Filled dumplings (potato/cheese) served with fried onions.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ukrainian varenyky dumplings with onions",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "holubtsi_004",
+          "nameFi": "Holubtsi",
+          "nameEn": "Holubtsi",
+          "descriptionFi": "Kaalikääryleet lihalla ja riisillä, tarjoillaan kermaviilillä.",
+          "descriptionEn": "Cabbage rolls stuffed with meat and rice, served with sour cream.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ukrainian cabbage rolls holubtsi",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_category",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salat_005",
+          "nameFi": "Vinnytsia Salaatti",
+          "nameEn": "Vinnytsia Salad",
+          "descriptionFi": "Tuoretta vihannessalaattia perinteisellä kastikkeella.",
+          "descriptionEn": "Fresh vegetable salad with traditional dressing.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh ukrainian vegetable salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bread_006",
+          "nameFi": "Kotitekoinen leipä",
+          "nameEn": "Homemade Bread",
+          "descriptionFi": "Tuoretta ukrainalaista maalaisleipää.",
+          "descriptionEn": "Fresh Ukrainian rustic bread.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ukrainian rye bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:27:23.651644+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

@@ -1,0 +1,249 @@
+{
+  "id": "osm-12710224532",
+  "slug": "rf-asian-market",
+  "osmId": "node/12710224532",
+  "name": "RF Asian Market",
+  "venueType": "grocery",
+  "descriptionFi": "Laadukkaita aasialaisia elintarvikkeita ja erikoisuustuotteita suoraan lähikaupastasi.",
+  "descriptionEn": "High-quality Asian groceries and specialty products directly from your local market.",
+  "cuisines": [
+    "Asian Grocery"
+  ],
+  "address": "Insinöörinkatu 2",
+  "postalCode": "00880",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.194025,
+    "lng": 25.0334904
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1781579239593-c76d875c55cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXNpYW4lMjBncm9jZXJ5JTIwc3RvcmUlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MTMzNjk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "asian grocery store interior",
+  "rating": 4.2,
+  "reviewCount": 623,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-19:00; Su 10:00-19:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Pikaruoka ja Nuudelit",
+      "nameEn": "Instant Noodles & Quick Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_1",
+          "nameFi": "Spicy Korean Ramen",
+          "nameEn": "Spicy Korean Ramen",
+          "descriptionFi": "Tulinen ja täyteläinen korealainen nuudelikeitto.",
+          "descriptionEn": "Spicy and flavorful Korean instant noodle soup.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy korean ramen bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_2",
+          "nameFi": "Pad Thai -valmisateria",
+          "nameEn": "Pad Thai Ready Meal",
+          "descriptionFi": "Aito thaimaalainen nuudeliruoka.",
+          "descriptionEn": "Authentic Thai Pad Thai noodle dish.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pad thai noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_3",
+          "nameFi": "Sushisetti (Lohi & Tonnikala)",
+          "nameEn": "Sushi Set (Salmon & Tuna)",
+          "descriptionFi": "Tuoreita sushirullia päivittäin.",
+          "descriptionEn": "Fresh sushi rolls made daily.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon and tuna sushi set",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse lisuke",
+              "nameEn": "Select extra",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Extra Soijakastike",
+                  "nameEn": "Extra Soy Sauce",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Wasabi-lisä",
+                  "nameEn": "Extra Wasabi",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Juomat",
+      "nameEn": "Beverages",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_4",
+          "nameFi": "Matcha-tee (250ml)",
+          "nameEn": "Matcha Green Tea (250ml)",
+          "descriptionFi": "Perinteinen japanilainen vihreä tee.",
+          "descriptionEn": "Traditional Japanese green tea.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bottled matcha green tea",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_5",
+          "nameFi": "Thai Iced Tea",
+          "nameEn": "Thai Iced Tea",
+          "descriptionFi": "Makea ja aromaattinen aasialainen jäätee.",
+          "descriptionEn": "Sweet and aromatic Thai iced tea.",
+          "priceCents": 490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai iced tea glass",
+          "imageUrl": "https://images.unsplash.com/photo-1644203541701-0c534473e616?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dGhhaSUyMGljZWQlMjB0ZWElMjBnbGFzc3xlbnwwfDB8fHwxNzk2MTU4ODg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Snacks",
+      "nameEn": "Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_6",
+          "nameFi": "Panko-korppujauhot (500g)",
+          "nameEn": "Panko Breadcrumbs (500g)",
+          "descriptionFi": "Rapeaan paistamiseen.",
+          "descriptionEn": "For extra crispy frying.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "panko breadcrumbs bag",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Pakkauskoko",
+              "nameEn": "Pack size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Standard 500g",
+                  "nameEn": "Standard 500g",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Iso 1kg",
+                  "nameEn": "Large 1kg",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:09:24.644482+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

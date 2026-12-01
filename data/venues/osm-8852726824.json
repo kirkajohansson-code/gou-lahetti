@@ -1,0 +1,225 @@
+{
+  "id": "osm-8852726824",
+  "slug": "indian-express",
+  "osmId": "node/8852726824",
+  "name": "Indian Express",
+  "venueType": "restaurant",
+  "descriptionFi": "Mausteista ja aitoa intialaista ruokaa Helsingin sydämessä.",
+  "descriptionEn": "Authentic and spicy Indian cuisine in the heart of Helsinki.",
+  "cuisines": [
+    "Indian"
+  ],
+  "address": "Hämeentie 36",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.184284,
+    "lng": 24.9593623
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "indian food platter curry naan",
+  "rating": 4.4,
+  "reviewCount": 140,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "butter_chicken_001",
+          "nameFi": "Butter Chicken",
+          "nameEn": "Butter Chicken",
+          "descriptionFi": "Mieto ja kermainen kana kastikkeessa, joka on valmistettu tomaatista, voista ja mausteista.",
+          "descriptionEn": "Mild and creamy chicken in a sauce made of tomatoes, butter, and spices.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "butter chicken curry",
+          "imageUrl": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YnV0dGVyJTIwY2hpY2tlbiUyMGN1cnJ5fGVufDB8MHx8fDE3OTYwOTc3MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lamb_rogan_josh_002",
+          "nameFi": "Lamb Rogan Josh",
+          "nameEn": "Lamb Rogan Josh",
+          "descriptionFi": "Perinteinen kashmirilainen lampaanlihapata, jossa on vahva mausteinen kastike.",
+          "descriptionEn": "Traditional Kashmiri lamb curry with a rich, spicy sauce.",
+          "priceCents": 1790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "lamb rogan josh curry",
+          "imageUrl": "https://images.unsplash.com/photo-1710091691780-c7eb0dc50cf8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGFtYiUyMHJvZ2FuJTIwam9zaCUyMGN1cnJ5fGVufDB8MHx8fDE3OTYwOTc3MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "paneer_tikka_masala_003",
+          "nameFi": "Paneer Tikka Masala",
+          "nameEn": "Paneer Tikka Masala",
+          "descriptionFi": "Paistettua paneer-juustoa täyteläisessä masala-kastikkeessa.",
+          "descriptionEn": "Fried paneer cheese in a rich masala sauce.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "paneer tikka masala",
+          "imageUrl": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFuZWVyJTIwdGlra2ElMjBtYXNhbGF8ZW58MHwwfHx8MTc5NjA5NzcxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_and_breads",
+      "nameFi": "Lisukkeet ja leivät",
+      "nameEn": "Sides and Breads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "garlic_naan_004",
+          "nameFi": "Valkosipulinaan",
+          "nameEn": "Garlic Naan",
+          "descriptionFi": "Pehmeä intialainen leipä valkosipulilla ja voilla.",
+          "descriptionEn": "Soft Indian flatbread with garlic and butter.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "garlic naan bread",
+          "imageUrl": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2FybGljJTIwbmFhbiUyMGJyZWFkfGVufDB8MHx8fDE3OTYwOTc3MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "basmati_rice_005",
+          "nameFi": "Basmatiriisi",
+          "nameEn": "Basmati Rice",
+          "descriptionFi": "Pitkäjyväistä, aromikasta basmatiriisiä.",
+          "descriptionEn": "Long-grain, aromatic basmati rice.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "basmati rice",
+          "imageUrl": "https://images.unsplash.com/photo-1586201375761-83865001e31c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmFzbWF0aSUyMHJpY2V8ZW58MHwwfHx8MTc5NjA5NzcxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "onion_samosa_006",
+          "nameFi": "Samosat (2 kpl)",
+          "nameEn": "Samosas (2 pcs)",
+          "descriptionFi": "Rapeita piiraita, joiden täytteenä on maustettua sipulia ja herneitä.",
+          "descriptionEn": "Crispy pastries filled with spiced onion and peas.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable samosa",
+          "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwc2Ftb3NhfGVufDB8MHx8fDE3OTYwOTc3MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "spiciness_level",
+              "nameFi": "Mausteisuus",
+              "nameEn": "Spiciness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "mild",
+                  "nameFi": "Mieto",
+                  "nameEn": "Mild",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "spicy",
+                  "nameFi": "Tulinen",
+                  "nameEn": "Spicy",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:16:26.461714+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

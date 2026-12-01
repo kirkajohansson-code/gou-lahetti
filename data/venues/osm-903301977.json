@@ -1,0 +1,201 @@
+{
+  "id": "osm-903301977",
+  "slug": "kantipur",
+  "osmId": "node/903301977",
+  "name": "Kantipur",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja nepalalaisia makuja sydämessä Helsinkiä.",
+  "descriptionEn": "Authentic Nepalese flavors in the heart of Helsinki.",
+  "cuisines": [
+    "nepalese"
+  ],
+  "address": "Lönnrotinkatu 25",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1646347,
+    "lng": 24.9331951
+  },
+  "website": "https://www.ravintolakantipur.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "nepalese food platter momos curry",
+  "rating": 4.9,
+  "reviewCount": 584,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 12:00-23:00; Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "momos",
+      "nameFi": "Momot (höyrytetyt nyytit)",
+      "nameEn": "Momos (Steamed Dumplings)",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "momo_veg",
+          "nameFi": "Kasvismomot",
+          "nameEn": "Vegetable Momos",
+          "descriptionFi": "Höyrytettyjä nyyttejä täytettynä tuoreilla kasviksilla ja mausteilla.",
+          "descriptionEn": "Steamed dumplings filled with fresh vegetables and spices.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable momos nepalese",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "momo_chicken",
+          "nameFi": "Kanamomot",
+          "nameEn": "Chicken Momos",
+          "descriptionFi": "Maustettua kanaa sisältävät höyrytetyt nyytit.",
+          "descriptionEn": "Steamed dumplings filled with spiced chicken.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken momos nepalese",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mutton_curry",
+          "nameFi": "Mutton Curry",
+          "nameEn": "Mutton Curry",
+          "descriptionFi": "Hitaasti haudutettua lammasta perinteisessä nepalalaisessa currykastikkeessa.",
+          "descriptionEn": "Slow-cooked mutton in a traditional Nepalese curry sauce.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nepalese mutton curry",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "dal_bhat",
+          "nameFi": "Dal Bhat",
+          "nameEn": "Dal Bhat",
+          "descriptionFi": "Nepalin kansallisruoka: linssimuhennosta, riisiä ja vihanneksia.",
+          "descriptionEn": "Nepal's national dish: lentil soup, rice, and seasonal vegetables.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nepalese dal bhat set",
+          "imageUrl": "https://images.unsplash.com/photo-1756821753226-c0fc88056cf7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bmVwYWxlc2UlMjBkYWwlMjBiaGF0JTIwc2V0fGVufDB8MHx8fDE3OTYxMzM3ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "tandoori_cauli",
+          "nameFi": "Tandoori-kukkakaali",
+          "nameEn": "Tandoori Cauliflower",
+          "descriptionFi": "Maustettua ja uunissa paistettua kukkakaalia.",
+          "descriptionEn": "Spiced and roasted cauliflower.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tandoori cauliflower",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "naan_bread",
+          "nameFi": "Naan-leipä",
+          "nameEn": "Naan Bread",
+          "descriptionFi": "Tuoretta, pehmeää naan-leipää.",
+          "descriptionEn": "Fresh, soft naan bread.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh naan bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:04:34.617980+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

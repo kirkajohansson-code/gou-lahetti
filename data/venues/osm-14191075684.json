@@ -1,0 +1,202 @@
+{
+  "id": "osm-14191075684",
+  "slug": "taco-bell",
+  "osmId": "node/14191075684",
+  "name": "Taco Bell",
+  "venueType": "fast_food",
+  "descriptionFi": "Aitoja Tex-Mex makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Tex-Mex flavors from the heart of Helsinki.",
+  "cuisines": [
+    "tex-mex",
+    "fast_food"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1863575,
+    "lng": 24.9793408
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "taco bell mexican food spread",
+  "rating": 4.3,
+  "reviewCount": 213,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "tacos_burritos",
+      "nameFi": "Taco Bell Klassikot",
+      "nameEn": "Taco Bell Classics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "soft_taco_beef",
+          "nameFi": "Beef Soft Taco",
+          "nameEn": "Beef Soft Taco",
+          "descriptionFi": "Pehmeä tortilla täytetty jauhelihalla, salaatilla ja juustolla.",
+          "descriptionEn": "Soft tortilla filled with seasoned beef, lettuce, and cheese.",
+          "priceCents": 649,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef soft taco",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "crunchy_taco_chicken",
+          "nameFi": "Chicken Crunchy Taco",
+          "nameEn": "Chicken Crunchy Taco",
+          "descriptionFi": "Rapea taco-kuori kana-täytteellä ja mausteisella kastikkeella.",
+          "descriptionEn": "Crunchy taco shell with chicken filling and spicy sauce.",
+          "priceCents": 699,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken crunchy taco",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "beef_burrito",
+          "nameFi": "Beef Burrito",
+          "nameEn": "Beef Burrito",
+          "descriptionFi": "Tuhti burrito täytetty naudanlihalla, riisillä ja salsalla.",
+          "descriptionEn": "Hearty burrito filled with beef, rice, and salsa.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef burrito",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_nachos",
+      "nameFi": "Lisukkeet & Nachot",
+      "nameEn": "Sides & Nachos",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cheese_nachos",
+          "nameFi": "Juusto-Nachot",
+          "nameEn": "Cheese Nachos",
+          "descriptionFi": "Rapeita nachoja täytettynä lämpimällä juustokastikkeella.",
+          "descriptionEn": "Crunchy nachos topped with warm cheese sauce.",
+          "priceCents": 749,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nachos with cheese sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "quesadilla_cheese",
+          "nameFi": "Juusto-Quesadilla",
+          "nameEn": "Cheese Quesadilla",
+          "descriptionFi": "Paistettu tortillaleipä täytetty sulalla juustolla.",
+          "descriptionEn": "Toasted tortilla filled with melted cheese.",
+          "priceCents": 849,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cheese quesadilla",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "frozen_margarita_nonalc",
+          "nameFi": "Frozen Margarita (Alkoholiton)",
+          "nameEn": "Frozen Margarita (Non-alcoholic)",
+          "descriptionFi": "Jäätävä ja raikas lime-margarita ilman alkoholia.",
+          "descriptionEn": "Icy and refreshing lime margarita without alcohol.",
+          "priceCents": 549,
+          "vatRate": 13.5,
+          "imageSearchQuery": "frozen lime margarita non alcoholic",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:13:16.753735+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

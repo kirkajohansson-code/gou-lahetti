@@ -1,0 +1,201 @@
+{
+  "id": "osm-13244623901",
+  "slug": "18grams",
+  "osmId": "node/13244623901",
+  "name": "18grams",
+  "venueType": "cafe",
+  "descriptionFi": "18grams on tyylikäs ja moderni kahvila Helsingin sydämessä, tarjoten laadukkaita erikoiskahveja, artesaanileivonnaisia ja herkullisia aamiaislautasia.",
+  "descriptionEn": "18grams is a stylish and modern cafe in the heart of Helsinki, offering high-quality specialty coffees, artisanal pastries, and delicious breakfast plates.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Livornonkatu 6",
+  "postalCode": "00220",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1579733,
+    "lng": 24.9157533
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern aesthetic cafe interior",
+  "rating": 4.5,
+  "reviewCount": 354,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 09:00-18:00; Sa-Su 11:30-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "coffee_drinks",
+      "nameFi": "Kahvit ja Juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_macchiato",
+          "nameFi": "Latte Macchiato",
+          "nameEn": "Latte Macchiato",
+          "descriptionFi": "Kerroksittainen maitokahvi, jossa on pehmeä vaahto.",
+          "descriptionEn": "Layered milk coffee with a soft foam.",
+          "priceCents": 540,
+          "vatRate": 13.5,
+          "imageSearchQuery": "latte macchiato glass",
+          "imageUrl": "https://images.unsplash.com/photo-1621865091587-42f462729948?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGF0dGUlMjBtYWNjaGlhdG8lMjBnbGFzc3xlbnwwfDB8fHwxNzk2MTU4OTM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "oat_flat_white",
+          "nameFi": "Kauramaito Flat White",
+          "nameEn": "Oat Flat White",
+          "descriptionFi": "Intensiivinen espresso ja samettinen kauramaito.",
+          "descriptionEn": "Intense espresso and velvety oat milk.",
+          "priceCents": 520,
+          "vatRate": 13.5,
+          "imageSearchQuery": "flat white coffee oat milk",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "breakfast_plates",
+      "nameFi": "Aamiaiset",
+      "nameEn": "Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa, chiliä ja kananmunaa.",
+          "descriptionEn": "Toasted sourdough bread, avocado, chili, and egg.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast with egg",
+          "imageUrl": "https://images.unsplash.com/photo-1613769049987-b31b641f25b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXZvY2FkbyUyMHRvYXN0JTIwd2l0aCUyMGVnZ3xlbnwwfDB8fHwxNzk2MTIzMTk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "acai_bowl",
+          "nameFi": "Acai-kulho",
+          "nameEn": "Acai Bowl",
+          "descriptionFi": "Acai-marjaa, granolaa, banaania ja tuoreita marjoja.",
+          "descriptionEn": "Acai berry, granola, banana, and fresh berries.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "acai bowl with berries and granola",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pastries",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_almond",
+          "nameFi": "Mantelikroissant",
+          "nameEn": "Almond Croissant",
+          "descriptionFi": "Rapea ja täyteläinen mantelileivonnainen.",
+          "descriptionEn": "Flaky and rich almond pastry.",
+          "priceCents": 480,
+          "vatRate": 13.5,
+          "imageSearchQuery": "almond croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cinnamon_bun",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen korvapuusti.",
+          "descriptionEn": "Traditional Finnish cinnamon bun.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:32:50.017623+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

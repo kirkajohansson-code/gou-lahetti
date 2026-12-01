@@ -1,0 +1,249 @@
+{
+  "id": "osm-10202231027",
+  "slug": "freeesh-sushi-kalasatama",
+  "osmId": "node/10202231027",
+  "name": "Freeesh Sushi Kalasatama",
+  "venueType": "restaurant",
+  "descriptionFi": "Tuoretta ja laadukasta sushia Helsingin Kalasataman sydämestä.",
+  "descriptionEn": "Fresh and high-quality sushi from the heart of Helsinki, Kalasatama.",
+  "cuisines": [
+    "sushi"
+  ],
+  "address": "Työpajankatu 6",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1887824,
+    "lng": 24.9752645
+  },
+  "website": "https://www.freeesh.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fresh sushi platter on wooden board",
+  "rating": 4.7,
+  "reviewCount": 196,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:30-15:00; Fr 10:30-19:00; Sa 12:00-19:00; Su 13:00-19:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "maki-rolls",
+      "nameFi": "Maki-rullat",
+      "nameEn": "Maki Rolls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon-avocado-maki",
+          "nameFi": "Lohi-avokado Maki",
+          "nameEn": "Salmon Avocado Maki",
+          "descriptionFi": "Klassinen lohi ja pehmeä avokado.",
+          "descriptionEn": "Classic salmon and creamy avocado.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon avocado maki sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spicy-tuna-maki",
+          "nameFi": "Spicy Tuna Maki",
+          "nameEn": "Spicy Tuna Maki",
+          "descriptionFi": "Mausteinen tonnikala ja kevätsipuli.",
+          "descriptionEn": "Spicy tuna and spring onion.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy tuna maki sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "tempura-shrimp-maki",
+          "nameFi": "Tempura-katkarapu Maki",
+          "nameEn": "Tempura Shrimp Maki",
+          "descriptionFi": "Rapea katkaraputempura ja seesaminsiemenet.",
+          "descriptionEn": "Crispy tempura shrimp and sesame seeds.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tempura shrimp maki sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "nigiri-sets",
+      "nameFi": "Nigiri-setit",
+      "nameEn": "Nigiri Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon-nigiri-set",
+          "nameFi": "Lohi-nigiri (3 kpl)",
+          "nameEn": "Salmon Nigiri (3 pcs)",
+          "descriptionFi": "Kolme tuoretta lohinigiripalaa.",
+          "descriptionEn": "Three pieces of fresh salmon nigiri.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon nigiri sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1583623025817-d180a2221d0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2FsbW9uJTIwbmlnaXJpJTIwc3VzaGl8ZW58MHwwfHx8MTc5NjEzMzc0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra-wasabi",
+              "nameFi": "Lisävalinnat",
+              "nameEn": "Extra options",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra-wasabi",
+                  "nameFi": "Lisää wasabia",
+                  "nameEn": "Extra wasabi",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra-ginger",
+                  "nameFi": "Lisää inkivääriä",
+                  "nameEn": "Extra ginger",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tuna-nigiri-set",
+          "nameFi": "Tonnikala-nigiri (3 kpl)",
+          "nameEn": "Tuna Nigiri (3 pcs)",
+          "descriptionFi": "Kolme laadukasta tonnikalanigiripalaa.",
+          "descriptionEn": "Three pieces of high-quality tuna nigiri.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tuna nigiri sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "edamame",
+          "nameFi": "Edamame-pavut",
+          "nameEn": "Edamame Beans",
+          "descriptionFi": "Höyrytettyjä edamame-papuja merisuolalla.",
+          "descriptionEn": "Steamed edamame beans with sea salt.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "edamame beans",
+          "imageUrl": "https://images.unsplash.com/photo-1611810174991-5cdd99a2c6b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZWRhbWFtZSUyMGJlYW5zfGVufDB8MHx8fDE3OTYwODcxNzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size-selection",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "standard-size",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large-size",
+                  "nameFi": "Iso annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:04:44.880973+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

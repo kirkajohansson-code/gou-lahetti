@@ -1,0 +1,201 @@
+{
+  "id": "osm-7060388168",
+  "slug": "verstas247",
+  "osmId": "node/7060388168",
+  "name": "Verstas247",
+  "venueType": "home",
+  "descriptionFi": "Verstas247 - Kotikeittiö Helsingin sydämessä. Tarjoamme laadukkaita, kotitekoisia annoksia suoraan keittiöstämme.",
+  "descriptionEn": "Verstas247 - Home kitchen in the heart of Helsinki. We serve high-quality, homemade dishes straight from our kitchen.",
+  "cuisines": [
+    "Home"
+  ],
+  "address": "Toinen linja 23",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1830357,
+    "lng": 24.9452238
+  },
+  "website": "https://www.verstas247.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy home kitchen interior",
+  "rating": 4.3,
+  "reviewCount": 72,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Lohikeitto klassikkoannoksella",
+          "nameEn": "Classic Salmon Soup",
+          "descriptionFi": "Samettinen lohikeitto, jossa on runsaasti lohta, perunaa ja tuoretta tilliä.",
+          "descriptionEn": "Creamy salmon soup with plenty of salmon, potatoes, and fresh dill.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy nordic salmon soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Jauhelihalihapi",
+          "nameEn": "Homemade Beef Meatball Plate",
+          "descriptionFi": "Kolme mehevää jauhelihapullaa, perunamuusia ja paistettuja kasviksia.",
+          "descriptionEn": "Three juicy beef meatballs served with mashed potatoes and sautéed vegetables.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "swedish meatballs with mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvispannu",
+          "nameEn": "Vegetable Pan",
+          "descriptionFi": "Paistettuja sesongin kasviksia ja kaurapohjaista kastiketta.",
+          "descriptionEn": "Sautéed seasonal vegetables with a creamy oat-based sauce.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "roasted seasonal vegetables plate",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Salaatit ja kevyet",
+      "nameEn": "Salads & Light Bites",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kreikkalainen salaatti",
+          "nameEn": "Greek Salad",
+          "descriptionFi": "Tuoretta kurkkua, tomaattia, oliivia ja aitoa fetajuustoa.",
+          "descriptionEn": "Fresh cucumber, tomato, olives, and authentic feta cheese.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek salad feta cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kana-avokadosalaatti",
+          "nameEn": "Chicken Avocado Salad",
+          "descriptionFi": "Grillattua kanaa, kypsää avokadoa ja rapeaa salaattia.",
+          "descriptionEn": "Grilled chicken, ripe avocado, and crispy salad greens.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken avocado salad",
+          "imageUrl": "https://images.unsplash.com/photo-1543339308-43e59d6b73a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMGF2b2NhZG8lMjBzYWxhZHxlbnwwfDB8fHwxNzk2MDk0MDY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisätäytteet ja valinnat",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Lisää juustoa",
+          "nameEn": "Extra Cheese",
+          "descriptionFi": "Lisää suolaista fetaa tai emmentalia.",
+          "descriptionEn": "Add extra feta or emmental cheese.",
+          "priceCents": 180,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cheese slice",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:09:11.563861+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,202 @@
+{
+  "id": "osm-11012063503",
+  "slug": "burger-company-kallio",
+  "osmId": "node/11012063503",
+  "name": "Burger Company Kallio",
+  "venueType": "restaurant",
+  "descriptionFi": "Burger Company Kallio tarjoaa mehevät artesaaniburgerit ja ranskalaiset Helsingin sydämessä.",
+  "descriptionEn": "Burger Company Kallio offers juicy artisan burgers and fries in the heart of Helsinki.",
+  "cuisines": [
+    "Burgers",
+    "American"
+  ],
+  "address": "Vaasankatu 25A",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1884651,
+    "lng": 24.9542661
+  },
+  "website": "https://www.burgercompany.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "juicy beef burger with melting cheese and fries on wooden table",
+  "rating": 4.3,
+  "reviewCount": 359,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 14:00-02:00;Fr-Sa 12:00-02:00;Su 12:00-01:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers_cat",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Kallion Klassikko",
+          "nameEn": "Kallio Classic",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juusto, suolakurkkua, sipulia ja erikoiskastike.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, pickles, onion, and special sauce.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic cheeseburger with pickles and onion",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNoZWVzZWJ1cmdlciUyMHdpdGglMjBwaWNrbGVzJTIwYW5kJTIwb25pb258ZW58MHwwfHx8MTc5NjA3OTk1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Bacon BBQ Burger",
+          "nameEn": "Bacon BBQ Burger",
+          "descriptionFi": "Naudanlihapihvi, rapeaa pekonia, BBQ-kastiketta ja sipuliconfit.",
+          "descriptionEn": "Beef patty, crispy bacon, BBQ sauce, and onion confit.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bacon bbq cheeseburger",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Vegetarian Halloumi",
+          "nameEn": "Vegetarian Halloumi",
+          "descriptionFi": "Paistettua halloumi-juustoa, avokadoa, tomaattia ja chili-majoneesia.",
+          "descriptionEn": "Fried halloumi cheese, avocado, tomato, and chili mayo.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "halloumi burger with avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_cat",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy french fries in a basket",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXMlMjBpbiUyMGElMjBiYXNrZXR8ZW58MHwwfHx8MTc5NjA3OTk2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Truffeliranskalaiset",
+          "nameEn": "Truffle Fries",
+          "descriptionFi": "Ranskalaiset, paraguay-tryffeliöljyllä ja parmesaanilla.",
+          "descriptionEn": "French fries with truffle oil and parmesan.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "truffle parmesan fries",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks_cat",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Coca-Cola",
+          "nameEn": "Coca-Cola",
+          "descriptionFi": "33cl tölkki.",
+          "descriptionEn": "33cl can.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "coca cola can",
+          "imageUrl": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29jYSUyMGNvbGElMjBjYW58ZW58MHwwfHx8MTc5NjEwMTU3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:50:50.532519+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

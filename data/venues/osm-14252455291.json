@@ -1,0 +1,202 @@
+{
+  "id": "osm-14252455291",
+  "slug": "tortilla-corner",
+  "osmId": "node/14252455291",
+  "name": "Tortilla Corner",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja meksikolaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Mexican flavors from the heart of Helsinki.",
+  "cuisines": [
+    "mexican",
+    "tex-mex"
+  ],
+  "address": "Kalasatamankatu 36",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1925853,
+    "lng": 24.9805619
+  },
+  "website": "https://tortillacorner.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "mexican food spread tacos burritos",
+  "rating": 4.2,
+  "reviewCount": 454,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Su 10:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burritos",
+      "nameFi": "Burritot",
+      "nameEn": "Burritos",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "burrito_beef",
+          "nameFi": "Naudanliha-Burrito",
+          "nameEn": "Beef Burrito",
+          "descriptionFi": "Täyteläinen burrito täytettynä hitaasti haudutetulla naudanlihalla, riisillä, pavuilla ja salsalla.",
+          "descriptionEn": "Hearty burrito filled with slow-cooked beef, rice, beans, and salsa.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef burrito mexican",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "burrito_chicken",
+          "nameFi": "Kana-Burrito",
+          "nameEn": "Chicken Burrito",
+          "descriptionFi": "Maustettu kanasuikale, tuore guacamole, riisi ja salsan yhdistelmä.",
+          "descriptionEn": "Spiced chicken strips, fresh guacamole, rice, and salsa combination.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken burrito mexican",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "tacos",
+      "nameFi": "Tacot",
+      "nameEn": "Tacos",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "taco_set_3",
+          "nameFi": "Taco-setti (3 kpl)",
+          "nameEn": "Taco Set (3 pcs)",
+          "descriptionFi": "Kolme rapeaa tacoa täytettynä maustetulla jauhelihalla, salaatilla ja juustolla.",
+          "descriptionEn": "Three crispy tacos filled with seasoned minced meat, lettuce, and cheese.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef tacos crispy",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "taco_veg",
+          "nameFi": "Kasvis-Tacot",
+          "nameEn": "Vegetarian Tacos",
+          "descriptionFi": "Maustetut mustapavut, avokado, salsan ja tuoreen korianterin kanssa.",
+          "descriptionEn": "Seasoned black beans, avocado, salsa, and fresh cilantro.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetarian tacos black beans",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet & Dippaukset",
+      "nameEn": "Sides & Dips",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_guacamole",
+          "nameFi": "Guacamole-dippi",
+          "nameEn": "Guacamole Dip",
+          "descriptionFi": "Kermainen ja tuore avokadodippi.",
+          "descriptionEn": "Creamy and fresh avocado dip.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "guacamole bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "side_nachos",
+          "nameFi": "Nachot",
+          "nameEn": "Nachos",
+          "descriptionFi": "Rapeita nachochipsejä, sulatettua juustoa ja jalapenoja.",
+          "descriptionEn": "Crispy nacho chips, melted cheese, and jalapeños.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nachos with melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:13:30.702176+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

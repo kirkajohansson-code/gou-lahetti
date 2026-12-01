@@ -1,0 +1,225 @@
+{
+  "id": "osm-1867558997",
+  "slug": "selma-palmu",
+  "osmId": "node/1867558997",
+  "name": "Selma Palmu",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs ja ajaton muotikauppa Helsingin sydämessä.",
+  "descriptionEn": "A stylish and timeless fashion boutique in the heart of Helsinki.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Neljäs linja 20",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1838015,
+    "lng": 24.9484494
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "boutique storefront aesthetic",
+  "rating": 4.4,
+  "reviewCount": 405,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 12:00-18:00; Sa 10:00-14:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Klassiset vaatteet",
+      "nameEn": "Classic Apparel",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Valkoinen puuvillapaita",
+          "nameEn": "White Cotton Shirt",
+          "descriptionFi": "Korkealaatuinen ja hengittävä puuvillapaita, joka sopii joka tilanteeseen.",
+          "descriptionEn": "High-quality and breathable cotton shirt, perfect for any occasion.",
+          "priceCents": 5900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist white cotton button up shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1603252109612-24fa03d145c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMHdoaXRlJTIwY290dG9uJTIwYnV0dG9uJTIwdXAlMjBzaGlydHxlbnwwfDB8fHwxNzk2MTAxNTc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Beige villapaita",
+          "nameEn": "Beige Wool Sweater",
+          "descriptionFi": "Pehmeä ja lämmin neule laadukkaasta villasta.",
+          "descriptionEn": "Soft and warm knitwear made from premium wool.",
+          "priceCents": 8900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beige oversized wool sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Musta satiinimekko",
+          "nameEn": "Black Satin Dress",
+          "descriptionFi": "Tyylikäs ja hienostunut mekko iltaan.",
+          "descriptionEn": "Elegant and sophisticated dress for evening wear.",
+          "priceCents": 12900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "elegant black satin midi dress",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Nahkainen vyö",
+          "nameEn": "Leather Belt",
+          "descriptionFi": "Klassinen musta nahkavyö kultaisella soljella.",
+          "descriptionEn": "Classic black leather belt with a gold buckle.",
+          "priceCents": 3500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "black leather belt gold buckle",
+          "imageUrl": "https://images.unsplash.com/photo-1590508340390-ea4ba24fca36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmxhY2slMjBsZWF0aGVyJTIwYmVsdCUyMGdvbGQlMjBidWNrbGV8ZW58MHwwfHx8MTc5NjA5MDUxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kultaiset korvakorut",
+          "nameEn": "Gold Earrings",
+          "descriptionFi": "Minimalistiset kultaiset rengaskorvakorut.",
+          "descriptionEn": "Minimalist gold hoop earrings.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist gold hoop earrings",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Laukut",
+      "nameEn": "Bags",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Nahkainen olkalaukku",
+          "nameEn": "Leather Shoulder Bag",
+          "descriptionFi": "Käytännöllinen ja tyylikäs laukku arkeen.",
+          "descriptionEn": "Practical and stylish bag for everyday use.",
+          "priceCents": 14500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tan leather shoulder bag minimalist",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Väri",
+              "nameEn": "Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Ruskea",
+                  "nameEn": "Tan",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:51:12.886979+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

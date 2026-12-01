@@ -1,0 +1,225 @@
+{
+  "id": "osm-8059357860",
+  "slug": "solu-afro-asian-food-market",
+  "osmId": "node/8059357860",
+  "name": "Solu Afro Asian Food Market",
+  "venueType": "grocery",
+  "descriptionFi": "Aitoja aasialaisia makuja ja laadukkaita elintarvikkeita.",
+  "descriptionEn": "Authentic Asian flavors and high-quality groceries.",
+  "cuisines": [
+    "Asian"
+  ],
+  "address": "Hiihtomäentie 14",
+  "postalCode": "00800",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1948521,
+    "lng": 25.0289246
+  },
+  "website": "https://www.facebook.com/pages/category/Grocery-Store/Solu-Afro-Asian-Food-Market-101830858366273/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1781579239593-c76d875c55cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXNpYW4lMjBncm9jZXJ5JTIwc3RvcmUlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MTMzNjk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "asian grocery store interior",
+  "rating": 4.7,
+  "reviewCount": 131,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 10:00-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "ready_meals",
+      "nameFi": "Valmisruoat",
+      "nameEn": "Ready Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "thai_green_curry",
+          "nameFi": "Thaimaalainen vihreä curry",
+          "nameEn": "Thai Green Curry",
+          "descriptionFi": "Mausteinen vihreä curry kanaa, bambua ja kookosmaitoa.",
+          "descriptionEn": "Spicy green curry with chicken, bamboo shoots, and coconut milk.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai green curry chicken bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1696906594893-e9995c4d7082?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dGhhaSUyMGdyZWVuJTIwY3VycnklMjBjaGlja2VuJTIwYm93bHxlbnwwfDB8fHwxNzk2MTU4ODg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pad_thai",
+          "nameFi": "Pad Thai -nuudelit",
+          "nameEn": "Pad Thai Noodles",
+          "descriptionFi": "Paistettuja riisinuudeleita katkaravun, kananmunan ja maapähkinöiden kanssa.",
+          "descriptionEn": "Fried rice noodles with shrimp, egg, and peanuts.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pad thai shrimp noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1559314809-0d155014e29e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFkJTIwdGhhaSUyMHNocmltcCUyMG5vb2RsZXN8ZW58MHwwfHx8MTc5NjE1ODg4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vegetable_stirfry",
+          "nameFi": "Kasviswokki",
+          "nameEn": "Vegetable Stir-fry",
+          "descriptionFi": "Tuoreita kauden vihanneksia ja soijakastiketta.",
+          "descriptionEn": "Fresh seasonal vegetables in soy sauce.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable stir fry asian style",
+          "imageUrl": "https://images.unsplash.com/photo-1592578630143-fac65cda7a67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwc3RpciUyMGZyeSUyMGFzaWFuJTIwc3R5bGV8ZW58MHwwfHx8MTc5NjE1ODg4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "protein_option",
+              "nameFi": "Lisää proteiinia",
+              "nameEn": "Add protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "tofu",
+                  "nameFi": "Tofu",
+                  "nameEn": "Tofu",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                },
+                {
+                  "id": "chicken",
+                  "nameFi": "Kana",
+                  "nameEn": "Chicken",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snacks_drinks",
+      "nameFi": "Snacks & Juomat",
+      "nameEn": "Snacks & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mango_sticky_rice",
+          "nameFi": "Mango Sticky Rice",
+          "nameEn": "Mango Sticky Rice",
+          "descriptionFi": "Perinteinen thaimaalainen jälkiruoka.",
+          "descriptionEn": "Traditional Thai dessert with mango and coconut sticky rice.",
+          "priceCents": 850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mango sticky rice dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1711161988375-da7eff032e45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWFuZ28lMjBzdGlja3klMjByaWNlJTIwZGVzc2VydHxlbnwwfDB8fHwxNzk2MTU4ODg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "thai_iced_tea",
+          "nameFi": "Thaimaalainen jäätee",
+          "nameEn": "Thai Iced Tea",
+          "descriptionFi": "Makea ja kermainen aasialainen jäätee.",
+          "descriptionEn": "Sweet and creamy Thai iced tea.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai iced tea glass",
+          "imageUrl": "https://images.unsplash.com/photo-1644203541701-0c534473e616?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dGhhaSUyMGljZWQlMjB0ZWElMjBnbGFzc3xlbnwwfDB8fHwxNzk2MTU4ODg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pantry_essentials",
+      "nameFi": "Kuivatuotteet",
+      "nameEn": "Pantry Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "jasmine_rice_1kg",
+          "nameFi": "Jasmiiniriisi 1kg",
+          "nameEn": "Jasmine Rice 1kg",
+          "descriptionFi": "Laadukasta ja tuoksuvaa jasmiiniriisiä.",
+          "descriptionEn": "High-quality and fragrant jasmine rice.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "jasmine rice bag",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:01:29.390860+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

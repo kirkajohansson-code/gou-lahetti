@@ -1,0 +1,201 @@
+{
+  "id": "osm-13143989866",
+  "slug": "fry-day",
+  "osmId": "node/13143989866",
+  "name": "Fry Day",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja aasialaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Asian flavors from the heart of Helsinki.",
+  "cuisines": [
+    "asian"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1943469,
+    "lng": 25.0330799
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1591814468924-caf88d1232e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXNpYW4lMjBmb29kJTIwYm93bCUyMGFlc3RoZXRpY3xlbnwwfDB8fHwxNzk2MDkwNDk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "asian food bowl aesthetic",
+  "rating": 4.7,
+  "reviewCount": 551,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistettu nuudeli ja kana",
+          "nameEn": "Chicken Fried Noodles",
+          "descriptionFi": "Mausteista nuudelia, kanaa, kasviksia ja seesamiöljyä.",
+          "descriptionEn": "Spicy noodles with chicken, vegetables, and sesame oil.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken fried noodles asian cuisine",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Thai-tyylinen punainen curry",
+          "nameEn": "Thai Red Curry",
+          "descriptionFi": "Kookosmaitoa, punaista currytahnaa, bambua ja kanaa. Tarjoillaan riisin kanssa.",
+          "descriptionEn": "Coconut milk, red curry paste, bamboo shoots, and chicken. Served with rice.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai red curry chicken rice",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Pad Thai -katkarapu",
+          "nameEn": "Shrimp Pad Thai",
+          "descriptionFi": "Klassinen thaimaalainen nuudeliruoka katkaravuilla ja maapähkinärouheella.",
+          "descriptionEn": "Classic Thai rice noodles with shrimp and crushed peanuts.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "shrimp pad thai noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Vihreät edamame-pavut",
+          "nameEn": "Edamame Beans",
+          "descriptionFi": "Höyrytettyjä edamame-papuja merisuolalla.",
+          "descriptionEn": "Steamed edamame beans with sea salt.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "edamame beans sea salt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Spring rolls",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeita kasvisrullia, tarjoillaan sweet chili -dippin kanssa.",
+          "descriptionEn": "Crispy vegetable spring rolls served with sweet chili dip.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwc3ByaW5nJTIwcm9sbHN8ZW58MHwwfHx8MTc5NjA5MDQ5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisät",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Lisää kanaa",
+          "nameEn": "Extra Chicken",
+          "descriptionFi": "Lisää proteiinia annokseesi.",
+          "descriptionEn": "Extra protein for your dish.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cooked chicken breast pieces",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:11:09.342596+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

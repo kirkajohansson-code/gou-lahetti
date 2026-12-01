@@ -1,0 +1,202 @@
+{
+  "id": "osm-12155962112",
+  "slug": "lohtu",
+  "osmId": "node/12155962112",
+  "name": "Lohtu",
+  "venueType": "restaurant",
+  "descriptionFi": "Lohtu tarjoaa tuoretta, laadukasta kalaa ja pohjoismaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Lohtu offers fresh, high-quality fish and Nordic flavors in the heart of Helsinki.",
+  "cuisines": [
+    "Seafood",
+    "Finnish"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1802073,
+    "lng": 24.9514753
+  },
+  "website": "https://www.ravintolalohtu.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern seafood restaurant interior",
+  "rating": 4.5,
+  "reviewCount": 217,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon_bowl",
+          "nameFi": "Paistettu lohi ja kvinoabowli",
+          "nameEn": "Pan-seared Salmon & Quinoa Bowl",
+          "descriptionFi": "Mehevä lohifilee, kvinoaa, avokadoa, kurkkua ja tilliä.",
+          "descriptionEn": "Juicy salmon fillet, quinoa, avocado, cucumber, and dill.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared salmon quinoa bowl avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "fish_soup",
+          "nameFi": "Klassinen Lohikeitto",
+          "nameEn": "Classic Salmon Soup",
+          "descriptionFi": "Samettinen kermainen lohikeitto, perunaa ja fenkolia.",
+          "descriptionEn": "Creamy salmon soup with potatoes and fennel.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy nordic salmon soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "fish_burger",
+          "nameFi": "Lohen makuinen Fish Burger",
+          "nameEn": "Salmon Fish Burger",
+          "descriptionFi": "Lohta, remoulade-kastiketta, salaattia ja briossisämpylä.",
+          "descriptionEn": "Salmon patty, remoulade sauce, lettuce, and brioche bun.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon burger brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "nordic_salad",
+          "nameFi": "Pohjoinen salaatti",
+          "nameEn": "Nordic Salad",
+          "descriptionFi": "Tuoretta salaattia, marinoitua siikaa ja fenkolia.",
+          "descriptionEn": "Fresh greens, marinated whitefish, and fennel.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nordic fish salad fennel",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "shrimp_salad",
+          "nameFi": "Jättiläismuun katkarapusalaatti",
+          "nameEn": "Giant Shrimp Salad",
+          "descriptionFi": "Suuria katkarapuja, kananmunaa ja yrttejä.",
+          "descriptionEn": "Large shrimps, boiled egg, and fresh herbs.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "shrimp salad mediterranean style",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "berry_dessert",
+          "nameFi": "Marjapiirakka ja vaniljajäätelö",
+          "nameEn": "Berry Pie & Vanilla Ice Cream",
+          "descriptionFi": "Paistettua metsämarjapiirakkaa ja laadukasta vaniljajäätelöä.",
+          "descriptionEn": "Baked wild berry pie with premium vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "berry pie vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:58:03.823778+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

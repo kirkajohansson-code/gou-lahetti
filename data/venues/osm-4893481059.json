@@ -1,0 +1,226 @@
+{
+  "id": "osm-4893481059",
+  "slug": "restaurant-la-sirena-pizza-grill",
+  "osmId": "node/4893481059",
+  "name": "Restaurant La Sirena Pizza & Grill",
+  "venueType": "restaurant",
+  "descriptionFi": "Restaurant La Sirena Pizza & Grill tarjoaa herkullisia italialaisia pizzoja ja grilliruokia Helsingin sydämessä.",
+  "descriptionEn": "Restaurant La Sirena Pizza & Grill offers delicious Italian pizzas and grill specialties in the heart of Helsinki.",
+  "cuisines": [
+    "Pizza",
+    "Grill"
+  ],
+  "address": "Livornonkatu 8",
+  "postalCode": "00220",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1579117,
+    "lng": 24.9158364
+  },
+  "website": "https://lasirena.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "italian restaurant interior pizza grill",
+  "rating": 4.8,
+  "reviewCount": 417,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 12:00-21:00; Tu-Fr 10:00-21:00; Sa-Su 11:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_1",
+          "nameFi": "Pizza Margherita",
+          "nameEn": "Pizza Margherita",
+          "descriptionFi": "Klassinen pizza tomaattikastikkeella, mozzarellalla ja basilialla.",
+          "descriptionEn": "Classic pizza with tomato sauce, mozzarella, and basil.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "margherita pizza basil mozzarella",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_2",
+          "nameFi": "Pizza Pepperoni",
+          "nameEn": "Pizza Pepperoni",
+          "descriptionFi": "Runsaasti pepperonia ja sulatettua mozzarellaa.",
+          "descriptionEn": "Loaded with pepperoni and melted mozzarella.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pepperoni pizza mozzarella",
+          "imageUrl": "https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emElMjBtb3p6YXJlbGxhfGVufDB8MHx8fDE3OTYxMTk1NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_3",
+          "nameFi": "Pizza Quattro Formaggi",
+          "nameEn": "Pizza Quattro Formaggi",
+          "descriptionFi": "Neljän eri juuston täyteläinen yhdistelmä.",
+          "descriptionEn": "Rich combination of four different cheeses.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "four cheese pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1627461985459-51600559fffe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Zm91ciUyMGNoZWVzZSUyMHBpenphfGVufDB8MHx8fDE3OTYwODMzMDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "grill_specialties",
+      "nameFi": "Grilliruoka",
+      "nameEn": "Grill Specialties",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_4",
+          "nameFi": "Grillattu Kanarinta",
+          "nameEn": "Grilled Chicken Breast",
+          "descriptionFi": "Mehevä grillattu kanarinta, tarjoillaan paistettujen perunoiden ja salaatin kanssa.",
+          "descriptionEn": "Juicy grilled chicken breast served with roasted potatoes and salad.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "grilled chicken breast with potatoes and salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_5",
+          "nameFi": "Burger La Sirena",
+          "nameEn": "La Sirena Burger",
+          "descriptionFi": "Premion naudanlihapihvi, cheddar-juustolla ja erikoiskastikkeella.",
+          "descriptionEn": "Premium beef patty with cheddar cheese and special sauce.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cheeseburger with cheddar",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_6",
+          "nameFi": "Ranskalaiset Perunat",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:22:05.638293+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

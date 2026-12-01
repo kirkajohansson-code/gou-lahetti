@@ -1,0 +1,249 @@
+{
+  "id": "osm-59967450",
+  "slug": "ruoholahden-apteekki",
+  "osmId": "node/59967450",
+  "name": "Ruoholahden apteekki",
+  "venueType": "pharmacy",
+  "descriptionFi": "Laaja valikoima apteekkituotteita, lääkkeitä ja päivittäistavaroita.",
+  "descriptionEn": "A wide selection of pharmacy products, medicines, and daily essentials.",
+  "cuisines": [
+    "pharmacy"
+  ],
+  "address": "Itämerenkatu 21",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1635083,
+    "lng": 24.9099552
+  },
+  "website": "https://www.ruoholahdenapteekki.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern pharmacy interior",
+  "rating": 4.2,
+  "reviewCount": 373,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-20:00; Sa 10:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "rx_over_counter",
+      "nameFi": "Apteekkituotteet & Lääkkeet",
+      "nameEn": "Pharmacy & Medicines",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Burana 400mg (10 kpl)",
+          "nameEn": "Burana 400mg (10 pcs)",
+          "descriptionFi": "Tehokas ibuprofeeni kipuun ja tulehdukseen.",
+          "descriptionEn": "Effective ibuprofen for pain and inflammation.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ibuprofen tablets blister pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Panadol Extra (20 kpl)",
+          "nameEn": "Panadol Extra (20 pcs)",
+          "descriptionFi": "Parasetamoli ja kofeiini helpottamaan päänsärkyä.",
+          "descriptionEn": "Paracetamol and caffeine to relieve headache.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "paracetamol tablets pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "C-vitamiini tabletteja",
+          "nameEn": "Vitamin C tablets",
+          "descriptionFi": "Vahvista immuunijärjestelmääsi.",
+          "descriptionEn": "Strengthen your immune system.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vitamin c supplement bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1648139346494-2b961c5a2bb7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dml0YW1pbiUyMGMlMjBzdXBwbGVtZW50JTIwYm90dGxlfGVufDB8MHx8fDE3OTYxMDg3NzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "hygiene_care",
+      "nameFi": "Hygienia & Ihonhoito",
+      "nameEn": "Hygiene & Skincare",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Desinfioiva käsidesi (50ml)",
+          "nameEn": "Disinfectant Hand Sanitizer (50ml)",
+          "descriptionFi": "Pieni ja kätevä desinfiointi käsimukana.",
+          "descriptionEn": "Small and convenient hand sanitizer.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "small hand sanitizer spray bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Aurinkovoide SPF 50",
+          "nameEn": "Sunscreen SPF 50",
+          "descriptionFi": "Korkean suojan aurinkorasva herkälle iholle.",
+          "descriptionEn": "High protection sunscreen for sensitive skin.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sunscreen lotion tube",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_50ml",
+                  "nameFi": "50 ml",
+                  "nameEn": "50 ml",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_150ml",
+                  "nameFi": "150 ml",
+                  "nameEn": "150 ml",
+                  "priceDeltaCents": 750,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily_essentials",
+      "nameFi": "Päivittäistavarat",
+      "nameEn": "Daily Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Kasvoharha / Maski",
+          "nameEn": "Face Mask",
+          "descriptionFi": "Suojaa hengitystietsi tehokkaasti.",
+          "descriptionEn": "Protect your airways effectively.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "disposable face mask",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_type",
+              "nameFi": "Tyyppi",
+              "nameEn": "Type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_surgical",
+                  "nameFi": "Kirurginen maski",
+                  "nameEn": "Surgical mask",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_fpp2",
+                  "nameFi": "FFP2-maski",
+                  "nameEn": "FFP2 mask",
+                  "priceDeltaCents": 120,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:14:50.119649+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

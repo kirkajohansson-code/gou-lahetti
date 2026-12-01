@@ -1,0 +1,254 @@
+{
+  "id": "osm-11730141102",
+  "slug": "sinsay",
+  "osmId": "node/11730141102",
+  "name": "Sinsay",
+  "venueType": "fashion",
+  "descriptionFi": "Sinsay Fashion -tyylikäs vaatevalikoima suoraan kotiisi.",
+  "descriptionEn": "Sinsay Fashion - stylish clothing selection delivered to your door.",
+  "cuisines": [],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2127983,
+    "lng": 25.0840041
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fashion clothing store aesthetic",
+  "rating": 4.7,
+  "reviewCount": 355,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-21:00; Sa 10:00-20:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Naisten vaatteet",
+      "nameEn": "Women's Clothing",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Oversize t-paita",
+          "nameEn": "Oversize T-shirt",
+          "descriptionFi": "Mukava ja rento väljä t-paita.",
+          "descriptionEn": "Comfortable and relaxed oversized t-shirt.",
+          "priceCents": 1499,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oversized cotton t-shirt white",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Korkeavyötäröiset farkut",
+          "nameEn": "High Waist Jeans",
+          "descriptionFi": "Tyylikkäät ja istuvat farkut.",
+          "descriptionEn": "Stylish and well-fitting high waist jeans.",
+          "priceCents": 2999,
+          "vatRate": 13.5,
+          "imageSearchQuery": "high waist blue denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Neulepusero",
+          "nameEn": "Knit Sweater",
+          "descriptionFi": "Pehmeä neule sesongin vaihtoehdoksi.",
+          "descriptionEn": "Soft knit sweater for the season.",
+          "priceCents": 1999,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beige knit sweater woman",
+          "imageUrl": "https://images.unsplash.com/photo-1588271968087-4c51abe05afc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmVpZ2UlMjBrbml0JTIwc3dlYXRlciUyMHdvbWFufGVufDB8MHx8fDE3OTYxNjI1MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Pienikokoinen laukku",
+          "nameEn": "Mini Bag",
+          "descriptionFi": "Tyylikäs laukku pienille tavaroille.",
+          "descriptionEn": "Stylish bag for small essentials.",
+          "priceCents": 1299,
+          "vatRate": 13.5,
+          "imageSearchQuery": "small trendy crossbody bag",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Aurinkolasit",
+          "nameEn": "Sunglasses",
+          "descriptionFi": "Modernit aurinkolasit kesäpäiviin.",
+          "descriptionEn": "Modern sunglasses for sunny days.",
+          "priceCents": 799,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fashionable black sunglasses",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Väri",
+              "nameEn": "Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Ruskea",
+                  "nameEn": "Brown",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Kengät",
+      "nameEn": "Shoes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Valkoiset tennarit",
+          "nameEn": "White Sneakers",
+          "descriptionFi": "Klassiset valkoiset tennarit.",
+          "descriptionEn": "Classic white sneakers.",
+          "priceCents": 2499,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist white sneakers",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "36",
+                  "nameEn": "36",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "38",
+                  "nameEn": "38",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_3",
+                  "nameFi": "40",
+                  "nameEn": "40",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:22:02.484362+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

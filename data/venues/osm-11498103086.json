@@ -1,0 +1,247 @@
+{
+  "id": "osm-11498103086",
+  "slug": "kicks",
+  "osmId": "node/11498103086",
+  "name": "Kicks",
+  "venueType": "beauty",
+  "descriptionFi": "Kicks - Kauneuden ja hyvinvoinnin asiantuntija. Löydät meiltä parhaat ihonhoitotuotteet, meikit ja hajuvedet.",
+  "descriptionEn": "Kicks - Your beauty and wellness expert. Find the best skincare, makeup, and fragrances here.",
+  "cuisines": [],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2115258,
+    "lng": 25.081944
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "beauty cosmetics store interior",
+  "rating": 4.5,
+  "reviewCount": 584,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "skincare",
+      "nameFi": "Ihonhoito",
+      "nameEn": "Skincare",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "skincare_01",
+          "nameFi": "Kosteuttava kasvoseerumi",
+          "nameEn": "Hydrating Face Serum",
+          "descriptionFi": "Rikas ja imeytyvä seerumi syvälle iholle.",
+          "descriptionEn": "Rich and fast-absorbing serum for deep hydration.",
+          "priceCents": 3490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "luxury hydrating face serum bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "skincare_02",
+          "nameFi": "Päivävoide SPF 30",
+          "nameEn": "Daily Moisturizer SPF 30",
+          "descriptionFi": "Suojaa ihoa auringolta ja pitää sen pehmeänä.",
+          "descriptionEn": "Protects skin from sun rays and keeps it soft.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "face moisturizer sunscreen tube",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_50ml",
+                  "nameFi": "50 ml",
+                  "nameEn": "50 ml",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_100ml",
+                  "nameFi": "100 ml",
+                  "nameEn": "100 ml",
+                  "priceDeltaCents": 1200,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "makeup",
+      "nameFi": "Meikit",
+      "nameEn": "Makeup",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "makeup_01",
+          "nameFi": "Pitkäkestoinen luomiväripaletti",
+          "nameEn": "Long-lasting Eyeshadow Palette",
+          "descriptionFi": "Intensiiviset värit ja helppo levitettävyys.",
+          "descriptionEn": "Intense colors and easy application.",
+          "priceCents": 4290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "colorful eyeshadow palette",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "makeup_02",
+          "nameFi": "Vettä hylkivä ripsiväri",
+          "nameEn": "Waterproof Mascara",
+          "descriptionFi": "Antaa tuuheat ja pitkät ripset koko päiväksi.",
+          "descriptionEn": "Provides voluminous and long lashes all day long.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "black waterproof mascara wand",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "fragrance",
+      "nameFi": "Tuoksut",
+      "nameEn": "Fragrance",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "fragrance_01",
+          "nameFi": "Luksushajuvesi - Eau de Parfum",
+          "nameEn": "Luxury Eau de Parfum",
+          "descriptionFi": "Tyylikäs ja hienostunut tuoksu.",
+          "descriptionEn": "Elegant and sophisticated scent.",
+          "priceCents": 8990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "luxury perfume glass bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "scent_type",
+              "nameFi": "Valitse tuoksu",
+              "nameEn": "Select scent",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "scent_floral",
+                  "nameFi": "Kukkainen",
+                  "nameEn": "Floral",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "scent_woody",
+                  "nameFi": "Puunnuinen",
+                  "nameEn": "Woody",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fragrance_02",
+          "nameFi": "Parfyymitesti / Näyte",
+          "nameEn": "Perfume Sample",
+          "descriptionFi": "Pieni näyte suosituista tuoksuista.",
+          "descriptionEn": "Small sample of popular fragrances.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "perfume sample vial",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:20:46.405754+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

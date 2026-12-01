@@ -1,0 +1,218 @@
+{
+  "id": "osm-7685489951",
+  "slug": "cafe-monami",
+  "osmId": "node/7685489951",
+  "name": "Cafe Monami",
+  "venueType": "cafe",
+  "descriptionFi": "Cafe Monami tarjoaa herkullisia kahvihetkiä, tuoreita leivonnaisia ja täyteläisiä lounasannoksia Helsingin sydämessä.",
+  "descriptionEn": "Cafe Monami offers delicious coffee moments, fresh pastries, and hearty lunch options in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Karavaanikatu 4",
+  "postalCode": "00980",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2076025,
+    "lng": 25.1181479
+  },
+  "website": "https://cafemonami.fi/etusivu",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1689037676470-b72230d5236e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGNhZmUlMjBpbnRlcmlvciUyMHdpdGglMjBjb2ZmZWUlMjBhbmQlMjBwYXN0cmllc3xlbnwwfDB8fHwxNzk2MTU4OTQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy cafe interior with coffee and pastries",
+  "rating": 4.7,
+  "reviewCount": 439,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:00-16:00; Fr 10:00-22:00; Sa 11:00-22:00, Su 11:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_brunch",
+      "nameFi": "Aamiainen & Brunch",
+      "nameEn": "Breakfast & Brunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast_01",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadomössöä, kananmunaa ja chilihiutaleita.",
+          "descriptionEn": "Toasted sourdough bread, mashed avocado, egg, and chili flakes.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast with poached egg",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "breakfast_bowl_01",
+          "nameFi": "Aamupalakuppi",
+          "nameEn": "Breakfast Bowl",
+          "descriptionFi": "Kreikkalaista jogurttia, granolaa, marjoja ja hunajaa.",
+          "descriptionEn": "Greek yogurt, granola, berries, and honey.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "yogurt bowl with granola and berries",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_mains",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon_salad_01",
+          "nameFi": "Lohi-salaatti",
+          "nameEn": "Salmon Salad",
+          "descriptionFi": "Paistettua lohta, uunijuureksia, fetajuustoa ja pinaattia.",
+          "descriptionEn": "Pan-seared salmon, roasted root vegetables, feta cheese, and spinach.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "grilled salmon salad with roasted vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "club_sandwich_01",
+          "nameFi": "Club-sandwich",
+          "nameEn": "Club Sandwich",
+          "descriptionFi": "Kanaa, pekonia, salaattia ja majoneesia paahtoleivässä.",
+          "descriptionEn": "Chicken, bacon, lettuce, and mayo in toasted bread.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic club sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1553909489-cd47e0907980?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNsdWIlMjBzYW5kd2ljaHxlbnwwfDB8fHwxNzk2MTIzMTk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks_bakery",
+      "nameFi": "Juomat & Leivonnaiset",
+      "nameEn": "Drinks & Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cappuccino_01",
+          "nameFi": "Cappuccino",
+          "nameEn": "Cappuccino",
+          "descriptionFi": "Erikoiskahvia ja höyrytettyä maitoa.",
+          "descriptionEn": "Specialty coffee and steamed milk.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cappuccino coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_01",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Savory Croissant",
+          "descriptionFi": "Rapea croissant täytettynä kinkulla ja juustolla.",
+          "descriptionEn": "Flaky croissant filled with ham and cheese.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ham and cheese croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1627915863490-74d51279f87b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aGFtJTIwYW5kJTIwY2hlZXNlJTIwY3JvaXNzYW50fGVufDB8MHx8fDE3OTYxNDE4NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra_cheese",
+              "nameFi": "Lisätä",
+              "nameEn": "Add-on",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_cheese_option",
+                  "nameFi": "Lisää juustoa",
+                  "nameEn": "Extra cheese",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:16:16.945882+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

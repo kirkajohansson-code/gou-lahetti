@@ -1,0 +1,249 @@
+{
+  "id": "osm-2682050758",
+  "slug": "musti-ja-mirri",
+  "osmId": "node/2682050758",
+  "name": "Musti ja Mirri",
+  "venueType": "pets",
+  "descriptionFi": "Musti ja Mirri - Siltasaari. Kaikki lemmikkisi parhaat palat suoraan kotiovellesi!",
+  "descriptionEn": "Musti ja Mirri - Siltasaari. All your pet's favorite treats delivered straight to your door!",
+  "cuisines": [
+    "Pets"
+  ],
+  "address": "Siltasaarenkatu 12",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1788675,
+    "lng": 24.9496069
+  },
+  "website": "https://www.mustijamirri.fi/helsinki-hakaniemi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cute cat and dog with pet food",
+  "rating": 4.6,
+  "reviewCount": 357,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-17:00; Su 11:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_food",
+      "nameFi": "Kissan ruoka",
+      "nameEn": "Cat Food",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cat_wet_food_premium",
+          "nameFi": "Premium Lohi-kana -mousse",
+          "nameEn": "Premium Salmon & Chicken Mousse",
+          "descriptionFi": "Mehevä ja proteiinipitoinen mousse laadukkaasta lohesta ja kanasta.",
+          "descriptionEn": "A delicious and protein-rich mousse made from high-quality salmon and chicken.",
+          "priceCents": 449,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wet cat food salmon chicken mousse",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cat_dry_food_grainfree",
+          "nameFi": "Herkullinen Kanakuivaruoka (viljaton)",
+          "nameEn": "Tasty Chicken Dry Food (Grain-free)",
+          "descriptionFi": "Rapeita ja ravinnepitoisia kuivaruokapalloja ilman lisättyjä viljoja.",
+          "descriptionEn": "Crunchy and nutrient-dense kibbles without added grains.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "grain free cat dry food kibbles",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dog_treats",
+      "nameFi": "Koiran herkut",
+      "nameEn": "Dog Treats",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "dog_chew_bone",
+          "nameFi": "Nautankalunluu",
+          "nameEn": "Beef Bone",
+          "descriptionFi": "Luonnollinen ja pitkäkestoinen purulelu koiran hampaiden puhdistukseen.",
+          "descriptionEn": "A natural and long-lasting chew for dental health.",
+          "priceCents": 599,
+          "vatRate": 13.5,
+          "imageSearchQuery": "natural beef bone for dogs",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "dog_soft_treats",
+          "nameFi": "Pehmeät Naudanlihapalat",
+          "nameEn": "Soft Beef Bites",
+          "descriptionFi": "Pehmeitä ja maukkaita treffipaloja koulutuskäyttöön.",
+          "descriptionEn": "Soft and tasty bites perfect for training sessions.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "soft beef dog treats",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Tarvikkeet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pet_toy_ball",
+          "nameFi": "Interaktiivinen lelukloppu",
+          "nameEn": "Interactive Toy Ball",
+          "descriptionFi": "Viihdyttävä pallo, joka aktivoi lemmikkisi vaistoja.",
+          "descriptionEn": "An entertaining ball that stimulates your pet's instincts.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "interactive pet toy ball",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pet_bowl",
+          "nameFi": "Keraaminen ruokakuppi",
+          "nameEn": "Ceramic Food Bowl",
+          "descriptionFi": "Tyylikäs ja helppo puhdistaa keraaminen kuppi.",
+          "descriptionEn": "Stylish and easy-to-clean ceramic bowl.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ceramic pet food bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "color_selection",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "color_blue",
+                  "nameFi": "Sininen",
+                  "nameEn": "Blue",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "color_grey",
+                  "nameFi": "Harmaa",
+                  "nameEn": "Grey",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:55:19.844015+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

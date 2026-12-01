@@ -1,0 +1,201 @@
+{
+  "id": "osm-1378950381",
+  "slug": "grill-it",
+  "osmId": "node/1378950381",
+  "name": "Grill it",
+  "venueType": "restaurant",
+  "descriptionFi": "Grill it tarjoaa meheviä grilliruokia ja klassisia pikaruokaklassikoita Helsingin sydämessä.",
+  "descriptionEn": "Grill it offers juicy grilled dishes and classic fast food favorites in the heart of Helsinki.",
+  "cuisines": [
+    "Grill"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1678894,
+    "lng": 24.9296354
+  },
+  "website": "https://www.raflaamo.fi/en/helsinki/grill-it-helsinki",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1778221489553-9730e52f46fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8anVpY3klMjBidXJnZXIlMjBhbmQlMjBmcmllcyUyMG9uJTIwd29vZGVuJTIwYm9hcmR8ZW58MHwwfHx8MTc5NjE0MjExNHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "juicy burger and fries on wooden board",
+  "rating": 4.3,
+  "reviewCount": 594,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Tu 11:00-23:00; We-Fr 11:00-24:00; Sa 14:00-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_burger",
+          "nameFi": "Grill it Klassikko",
+          "nameEn": "Grill it Classic",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juusto, salaatti, tomaatti ja erikoiskastike.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, lettuce, tomato and special sauce.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic cheeseburger with lettuce and tomato",
+          "imageUrl": "https://images.unsplash.com/photo-1776042251282-08e8da4491bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNoZWVzZWJ1cmdlciUyMHdpdGglMjBsZXR0dWNlJTIwYW5kJTIwdG9tYXRvfGVufDB8MHx8fDE3OTYxMzM3NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bbq_bacon_burger",
+          "nameFi": "BBQ Bacon Burger",
+          "nameEn": "BBQ Bacon Burger",
+          "descriptionFi": "Naudanlihapihvi, rapea pekoni, BBQ-kastike ja sipuli.",
+          "descriptionEn": "Beef patty, crispy bacon, BBQ sauce and onion.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bbq bacon cheeseburger",
+          "imageUrl": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmJxJTIwYmFjb24lMjBjaGVlc2VidXJnZXJ8ZW58MHwwfHx8MTc5NjE0MjExNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_burger",
+          "nameFi": "Kana-Grilli",
+          "nameEn": "Chicken Grill",
+          "descriptionFi": "Paistettu kananrintapala, majoneesi ja raikas salaatti.",
+          "descriptionEn": "Grilled chicken breast, mayonnaise and fresh lettuce.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "grilled chicken burger",
+          "imageUrl": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JpbGxlZCUyMGNoaWNrZW4lMjBidXJnZXJ8ZW58MHwwfHx8MTc5NjE0MjExNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "onion_rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Leivitetyt ja uppopaistetut sipulirenkaat.",
+          "descriptionEn": "Breaded and deep-fried onion rings.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "golden onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cola",
+          "nameFi": "Cola",
+          "nameEn": "Cola",
+          "descriptionFi": "0,5l kylmä virvoitusjuoma.",
+          "descriptionEn": "0.5l cold soft drink.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "glass of cola with ice",
+          "imageUrl": "https://images.unsplash.com/photo-1517959105821-eaf2591984ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjBvZiUyMGNvbGElMjB3aXRoJTIwaWNlfGVufDB8MHx8fDE3OTYwNzk5NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T16:21:57.174976+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

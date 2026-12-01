@@ -1,0 +1,225 @@
+{
+  "id": "osm-2263065434",
+  "slug": "taverna-zorbas",
+  "osmId": "node/2263065434",
+  "name": "Taverna Zorbas",
+  "venueType": "restaurant",
+  "descriptionFi": "Aito kreikkalainen ravintola Helsingin sydämessä. Tarjoilemme perinteisiä kreikkalaisia makuja ja tunnelmaa.",
+  "descriptionEn": "Authentic Greek restaurant in the heart of Helsinki. We serve traditional Greek flavors and atmosphere.",
+  "cuisines": [
+    "greek"
+  ],
+  "address": "Läntinen Brahenkatu 4a",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1875729,
+    "lng": 24.9480835
+  },
+  "website": "https://www.zorbas.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "greek restaurant interior mediterranean style",
+  "rating": 4.4,
+  "reviewCount": 161,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo off; Tu-Th 15:00-22:00; Fr 15:00-23:00; Sa 13:00-23:00; Su 13:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "mezedes",
+      "nameFi": "Mezedes & Alkupalat",
+      "nameEn": "Mezedes & Appetizers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "tzatziki_pita",
+          "nameFi": "Tzatziki & Pita-leipä",
+          "nameEn": "Tzatziki & Pita Bread",
+          "descriptionFi": "Klassinen kreikkalainen valkosipulinen kurkkudippi ja lämmin pita-leipä.",
+          "descriptionEn": "Classic Greek garlic cucumber dip served with warm pita bread.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek tzatziki with pita bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "greek_salad",
+          "nameFi": "Kreikkalainen salaatti",
+          "nameEn": "Greek Salad",
+          "descriptionFi": "Tuoretta kurkkua, tomaattia, oliiveja, punasipulia ja aitoa fetaa.",
+          "descriptionEn": "Fresh cucumber, tomato, olives, red onion, and authentic feta cheese.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek salad feta olives",
+          "imageUrl": "https://images.unsplash.com/photo-1622637103261-ae624e188bd0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JlZWslMjBzYWxhZCUyMGZldGElMjBvbGl2ZXN8ZW58MHwwfHx8MTc5NjA5NDEyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "moussaka",
+          "nameFi": "Moussaka",
+          "nameEn": "Moussaka",
+          "descriptionFi": "Perinteinen kreikkalainen uuniruoka: kerroksia munakoisoa, jauhelihaa ja bechamel-kastiketta.",
+          "descriptionEn": "Traditional Greek baked dish: layers of eggplant, minced meat, and creamy béchamel sauce.",
+          "priceCents": 1790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek moussaka baked dish",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "souvlaki_platter",
+          "nameFi": "Souvlaki-lautas",
+          "nameEn": "Souvlaki Platter",
+          "descriptionFi": "Grillattuja lihavartaita, salaattia, ranskalaisia ja tzatzikia.",
+          "descriptionEn": "Grilled meat skewers served with salad, french fries, and tzatziki.",
+          "priceCents": 1850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek souvlaki platter meat skewers",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "meat_choice",
+              "nameFi": "Valitse liha",
+              "nameEn": "Choose meat",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "chicken",
+                  "nameFi": "Kana",
+                  "nameEn": "Chicken",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "pork",
+                  "nameFi": "Possu",
+                  "nameEn": "Pork",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "baklava",
+          "nameFi": "Baklava",
+          "nameEn": "Baklava",
+          "descriptionFi": "Makea ja rapea leivonnainen pähkinöillä ja hunajalla.",
+          "descriptionEn": "Sweet and crispy pastry filled with nuts and honey syrup.",
+          "priceCents": 850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek baklava pastry honey nuts",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "greek_yogurt",
+          "nameFi": "Kreikkalainen jogurtti ja hunaja",
+          "nameEn": "Greek Yogurt with Honey",
+          "descriptionFi": "Tuoretta kreikkalaista jogurttia, hunajaa ja pähkinöitä.",
+          "descriptionEn": "Fresh Greek yogurt topped with honey and nuts.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek yogurt honey nuts",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:54:35.449989+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

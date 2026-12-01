@@ -1,0 +1,202 @@
+{
+  "id": "osm-1379054404",
+  "slug": "taco-bell",
+  "osmId": "node/1379054404",
+  "name": "Taco Bell",
+  "venueType": "fast_food",
+  "descriptionFi": "Tervetuloa Taco Bellille! Nauti aidoista Tex-Mex -mauista Helsingin sydämessä.",
+  "descriptionEn": "Welcome to Taco Bell! Enjoy authentic Tex-Mex flavors in the heart of Helsinki.",
+  "cuisines": [
+    "tex-mex",
+    "fast_food"
+  ],
+  "address": "Kalevankatu 2",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1679502,
+    "lng": 24.9401204
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "taco bell restaurant interior",
+  "rating": 4.7,
+  "reviewCount": 559,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-21:00; Fr-Sa 11:00-24:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "tacos_burritos",
+      "nameFi": "Taco & Burritot",
+      "nameEn": "Tacos & Burritos",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "soft_taco_beef",
+          "nameFi": "Beef Soft Taco",
+          "nameEn": "Beef Soft Taco",
+          "descriptionFi": "Pehmeä tortilla täytetty jauhelihalla, salaatilla ja juustolla.",
+          "descriptionEn": "Soft tortilla filled with seasoned beef, lettuce, and cheese.",
+          "priceCents": 640,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef soft taco",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "crunchy_taco_chicken",
+          "nameFi": "Chicken Crunchy Taco",
+          "nameEn": "Chicken Crunchy Taco",
+          "descriptionFi": "Rapea taco kana-täytteellä ja raikkaalla salaatilla.",
+          "descriptionEn": "Crunchy taco with chicken filling and fresh lettuce.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken crunchy taco",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "beef_burrito",
+          "nameFi": "Beef Burrito",
+          "nameEn": "Beef Burrito",
+          "descriptionFi": "Tuhti burrito täytettynä naudanlihalla, riisillä ja salsalla.",
+          "descriptionEn": "Hearty burrito filled with beef, rice, and salsa.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef burrito",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_nachos",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "nachos_cheese",
+          "nameFi": "Nacho-lautanen juustolla",
+          "nameEn": "Nachos with Cheese",
+          "descriptionFi": "Rapeita nachoja ja lämmintä juustokastiketta.",
+          "descriptionEn": "Crunchy nachos served with warm cheese sauce.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nachos with cheese sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "quesadilla_cheese",
+          "nameFi": "Juustokysadilla",
+          "nameEn": "Cheese Quesadilla",
+          "descriptionFi": "Paistettu tortillaleipä täytetty sulalla juustolla.",
+          "descriptionEn": "Toasted tortilla filled with melted cheese.",
+          "priceCents": 820,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cheese quesadilla",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "soft_drink_cola",
+          "nameFi": "Cola",
+          "nameEn": "Cola",
+          "descriptionFi": "Kylmä ja virkistävä cola.",
+          "descriptionEn": "Cold and refreshing cola.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "glass of cola with ice",
+          "imageUrl": "https://images.unsplash.com/photo-1517959105821-eaf2591984ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjBvZiUyMGNvbGElMjB3aXRoJTIwaWNlfGVufDB8MHx8fDE3OTYwNzk5NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T16:26:14.614408+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,108 @@
+{
+  "id": "osm-10796965434",
+  "slug": "havikkikukkakauppa-kukkis",
+  "osmId": "node/10796965434",
+  "name": "Hävikkikukkakauppa Kukkis",
+  "venueType": "flowers",
+  "descriptionFi": "Kukkis tarjoaa kauniita, käsin sidottuja kukkakimppuja ja lahjakokonaisuuksia suoraan Helsingin sydämestä.",
+  "descriptionEn": "Kukkis offers beautiful, hand-tied flower bouquets and gift sets delivered straight from the heart of Helsinki.",
+  "cuisines": [
+    "flowers"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.166824,
+    "lng": 24.914137
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "beautiful flower bouquet aesthetic",
+  "rating": 4.4,
+  "reviewCount": 219,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquets",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Flower Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    },
+    {
+      "id": "gifts",
+      "nameFi": "Lahjakokonaisuudet",
+      "nameEn": "Gift Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:28:30.977311+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

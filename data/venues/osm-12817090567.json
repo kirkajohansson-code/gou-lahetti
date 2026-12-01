@@ -1,0 +1,240 @@
+{
+  "id": "osm-12817090567",
+  "slug": "bisoubisou-brasserie-bar",
+  "osmId": "node/12817090567",
+  "name": "BISOUBISOU brasserie & bar",
+  "venueType": "restaurant",
+  "descriptionFi": "Tyylikäs ranskalainen brasserie Helsingin sydämessä. Tarjoamme klassisia ranskalaisia makuja ja laadukkaita juomia.",
+  "descriptionEn": "A stylish French brasserie in the heart of Helsinki. We serve classic French flavors and high-quality drinks.",
+  "cuisines": [
+    "french"
+  ],
+  "address": "Hermannin rantatie 9",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1876988,
+    "lng": 24.9779444
+  },
+  "website": "https://bisoubisou.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "french brasserie interior restaurant atmosphere",
+  "rating": 4.8,
+  "reviewCount": 109,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-14:00,16:30-24:00; Sa 14:00-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "entrees",
+      "nameFi": "Alkupalat & Pääruoat",
+      "nameEn": "Starters & Mains",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "onion_soup",
+          "nameFi": "Ranskalainen sipulikeitto",
+          "nameEn": "French Onion Soup",
+          "descriptionFi": "Perinteinen sipulikeitto gratinoituna juustolla ja krutonkeilla.",
+          "descriptionEn": "Traditional onion soup topped with melted cheese and croutons.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "french onion soup with melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1549203438-a7696aed4dac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwb25pb24lMjBzb3VwJTIwd2l0aCUyMG1lbHRlZCUyMGNoZWVzZXxlbnwwfDB8fHwxNzk2MTIzMTg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "confit_de_canard",
+          "nameFi": "Ankan koipiconfit",
+          "nameEn": "Duck Confit",
+          "descriptionFi": "Hitaasti kypsennetty ankka, tarjoillaan paistettujen perunoiden ja punaviinikastikkeen kera.",
+          "descriptionEn": "Slow-cooked duck leg served with roasted potatoes and red wine reduction.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "duck confit with potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "steak_frites",
+          "nameFi": "Steak Frites",
+          "nameEn": "Steak Frites",
+          "descriptionFi": "Paistettu naudan sisäfilee ja rapeat ranskalaiset perunat.",
+          "descriptionEn": "Pan-seared beef tenderloin served with crispy french fries.",
+          "priceCents": 2890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "steak frites with french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "crème_brûlée",
+          "nameFi": "Crème Brûlée",
+          "nameEn": "Crème Brûlée",
+          "descriptionFi": "Samettinen vaniljakiisseli ja rapea sokerikuorrute.",
+          "descriptionEn": "Creamy vanilla custard with a burnt sugar crust.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic creme brulee",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mousse_au_chocolat",
+          "nameFi": "Suklaamousse",
+          "nameEn": "Chocolate Mousse",
+          "descriptionFi": "Tumma suklaamousse ja tuoreet marjat.",
+          "descriptionEn": "Dark chocolate mousse with fresh berries.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dark chocolate mousse with berries",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "glass_wine",
+          "nameFi": "Lasillinen punaviiniä",
+          "nameEn": "Glass of Red Wine",
+          "descriptionFi": "Valikoimamme laadukas punaviini.",
+          "descriptionEn": "A glass of our selected premium red wine.",
+          "priceCents": 900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "glass of red wine",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "wine_selection",
+              "nameFi": "Valitse viini",
+              "nameEn": "Select wine",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "bordelais",
+                  "nameFi": "Bordeaux",
+                  "nameEn": "Bordeaux",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "rhone",
+                  "nameFi": "Rhône",
+                  "nameEn": "Rhône",
+                  "priceDeltaCents": 200,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "espresso",
+          "nameFi": "Espresso",
+          "nameEn": "Espresso",
+          "descriptionFi": "Intensiivinen ja aromaattinen kahvi.",
+          "descriptionEn": "Intense and aromatic coffee.",
+          "priceCents": 400,
+          "vatRate": 13.5,
+          "imageSearchQuery": "single shot espresso",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:09:55.302637+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

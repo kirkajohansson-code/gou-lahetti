@@ -1,0 +1,225 @@
+{
+  "id": "osm-795252369",
+  "slug": "southland",
+  "osmId": "node/795252369",
+  "name": "Southland",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja aasialaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Asian flavors from the heart of Helsinki.",
+  "cuisines": [
+    "chinese"
+  ],
+  "address": "Meri-Rastilan tie 3",
+  "postalCode": "00980",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2041114,
+    "lng": 25.1172352
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1753541152133-0972eef71b24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpbmVzZSUyMGZvb2QlMjB0YWtlb3V0JTIwY29udGFpbmVyJTIwY2hvcHN0aWNrc3xlbnwwfDB8fHwxNzk2MTYyNDIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "chinese food takeout container chopsticks",
+  "rating": 4.9,
+  "reviewCount": 534,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Suosikit",
+      "nameEn": "Favorites",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistetut nuudelit katkaravulla",
+          "nameEn": "Fried Noodles with Prawns",
+          "descriptionFi": "Mausteiset nuudelit, tuoreet kasvikset ja mehukkaat katkaravut.",
+          "descriptionEn": "Spicy noodles with fresh vegetables and juicy prawns.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chinese fried noodles with prawns",
+          "imageUrl": "https://images.unsplash.com/photo-1585032226651-759b368d7246?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpbmVzZSUyMGZyaWVkJTIwbm9vZGxlcyUyMHdpdGglMjBwcmF3bnN8ZW58MHwwfHx8MTc5NjE2MjQyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kanaruoka maapähkinöillä ja chilillä.",
+          "descriptionEn": "Spicy chicken dish with peanuts and chili.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kung pao chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1605704922285-e82455dba38b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a3VuZyUyMHBhbyUyMGNoaWNrZW58ZW58MHwwfHx8MTc5NjEwODc3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Sweet and Sour -kana",
+          "nameEn": "Sweet and Sour Chicken",
+          "descriptionFi": "Klassinen makeanhapan kana ja ananas.",
+          "descriptionEn": "Classic sweet and sour chicken with pineapple.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sweet and sour chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1670207415519-3cc41f5768b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3dlZXQlMjBhbmQlMjBzb3VyJTIwY2hpY2tlbnxlbnwwfDB8fHwxNzk2MTMyMzQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Riisiannokset",
+      "nameEn": "Rice Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Paistettu riisi",
+          "nameEn": "Fried Rice",
+          "descriptionFi": "Klassinen paistettu riisi kananmunalla ja vihanneksilla.",
+          "descriptionEn": "Classic fried rice with egg and vegetables.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chinese egg fried rice",
+          "imageUrl": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpbmVzZSUyMGVnZyUyMGZyaWVkJTIwcmljZXxlbnwwfDB8fHwxNzk2MTYyNDIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Cashew-kana",
+          "nameEn": "Chicken with Cashew Nuts",
+          "descriptionFi": "Mieto kana-cashew-kastike ja rapeat pähkinät.",
+          "descriptionEn": "Mild chicken cashew sauce with crunchy nuts.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken cashew nuts chinese food",
+          "imageUrl": "https://images.unsplash.com/photo-1710508787399-e3dc878838a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMGNhc2hldyUyMG51dHMlMjBjaGluZXNlJTIwZm9vZHxlbnwwfDB8fHwxNzk2MTYyNDI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Spring Roll -rullat (3 kpl)",
+          "nameEn": "Spring Rolls (3 pcs)",
+          "descriptionFi": "Rapeat kasvisrullat dippikastikkeella.",
+          "descriptionEn": "Crispy vegetable rolls with dipping sauce.",
+          "priceCents": 690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chinese spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpbmVzZSUyMHNwcmluZyUyMHJvbGxzfGVufDB8MHx8fDE3OTYxNjI0MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse dippi",
+              "nameEn": "Choose your dip",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Chilikastike",
+                  "nameEn": "Chili sauce",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Makea kastike",
+                  "nameEn": "Sweet sauce",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:00:24.911521+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,240 @@
+{
+  "id": "osm-11498047464",
+  "slug": "apteekki-medena",
+  "osmId": "node/11498047464",
+  "name": "Apteekki Medena",
+  "venueType": "pharmacy",
+  "descriptionFi": "Apteekki Medena tarjoaa laajan valikoiman apteekkituotteita, hyvinvointituotteita ja päivittäistavaroita kotiinkuljetuksella.",
+  "descriptionEn": "Pharmacy Medena offers a wide selection of pharmacy products, wellness items, and daily essentials delivered to your door.",
+  "cuisines": [
+    "pharmacy"
+  ],
+  "address": "Itäkatu 1-5",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2100888,
+    "lng": 25.0789371
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1681418290255-a5355089dc6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwcGhhcm1hY3klMjBpbnRlcmlvciUyMHdpdGglMjBzaGVsdmVzfGVufDB8MHx8fDE3OTYxNDE5MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern pharmacy interior with shelves",
+  "rating": 4.6,
+  "reviewCount": 377,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-20:00; Sa 10:00-19:00; Su 11:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "wellness_and_vitamins",
+      "nameFi": "Hyvinvointi ja vitamiinit",
+      "nameEn": "Wellness and Vitamins",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "vit_c_effervescent",
+          "nameFi": "C-vitamiini poretabletti (10 kpl)",
+          "nameEn": "Vitamin C effervescent tablets (10 pcs)",
+          "descriptionFi": "Vahvistaa vastustuskykyäsi. Helppo tapa saada päivittäinen annos C-vitamiinia.",
+          "descriptionEn": "Boost your immunity. An easy way to get your daily dose of Vitamin C.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vitamin c effervescent tablets",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "magnesium_capsules",
+          "nameFi": "Magnesium-kapselit (30 kpl)",
+          "nameEn": "Magnesium capsules (30 pcs)",
+          "descriptionFi": "Auttaa lihasten ja hermoston normaaliin toimintaan.",
+          "descriptionEn": "Supports normal muscle and nervous system function.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "magnesium supplement capsules",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "omega3_oil",
+          "nameFi": "Omega-3 kalaöljy (1000 mg)",
+          "nameEn": "Omega-3 fish oil (1000 mg)",
+          "descriptionFi": "Korkealaatuista kalaöljyä sydämen ja aivojen terveydelle.",
+          "descriptionEn": "High-quality fish oil for heart and brain health.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "omega 3 fish oil bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "first_aid_and_care",
+      "nameFi": "Ensiapu ja hoito",
+      "nameEn": "First Aid and Care",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "painkiller_paracetamol",
+          "nameFi": "Parasetamoli 500mg (20 kpl)",
+          "nameEn": "Paracetamol 500mg (20 pcs)",
+          "descriptionFi": "Kipulääke ja kuumeen alentaja.",
+          "descriptionEn": "Pain reliever and fever reducer.",
+          "priceCents": 540,
+          "vatRate": 13.5,
+          "imageSearchQuery": "paracetamol tablets pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "plasters_assorted",
+          "nameFi": "Laastipaketti (erikokoisia)",
+          "nameEn": "Assorted plaster pack",
+          "descriptionFi": "Hyödyllinen ensiapulaukussa tai taskussa.",
+          "descriptionEn": "Useful in a first aid kit or in your pocket.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "adhesive bandages pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygiene_and_daily",
+      "nameFi": "Hygienia ja päivittäistavarat",
+      "nameEn": "Hygiene and Daily Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "hand_sanitizer",
+          "nameFi": "Käsihuuhde 50ml",
+          "nameEn": "Hand sanitizer 50ml",
+          "descriptionFi": "Tehokas ja kuivattava käsidesi.",
+          "descriptionEn": "Effective and moisturizing hand sanitizer.",
+          "priceCents": 290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "small hand sanitizer bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1588270498832-55b4b95449a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c21hbGwlMjBoYW5kJTIwc2FuaXRpemVyJTIwYm90dGxlfGVufDB8MHx8fDE3OTYxMDg3NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "face_mask",
+          "nameFi": "Kirurginen maski (5 kpl)",
+          "nameEn": "Surgical mask (5 pcs)",
+          "descriptionFi": "Suojaa hengitysteitä tehokkaasti.",
+          "descriptionEn": "Effectively protects the respiratory tract.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blue surgical face masks",
+          "imageUrl": "https://images.unsplash.com/photo-1614290501125-d72aeb735c10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Ymx1ZSUyMHN1cmdpY2FsJTIwZmFjZSUyMG1hc2tzfGVufDB8MHx8fDE3OTYxMTk1Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:19:36.567588+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

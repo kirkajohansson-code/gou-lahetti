@@ -1,0 +1,217 @@
+{
+  "id": "osm-6103686308",
+  "slug": "zhao-tea",
+  "osmId": "node/6103686308",
+  "name": "Zhao Tea",
+  "venueType": "cafe",
+  "descriptionFi": "Zhao Tea tarjoaa aitoja ja raikkaita bubble teitä sekä erikoisjuomia Helsingin sydämessä.",
+  "descriptionEn": "Zhao Tea offers authentic and refreshing bubble teas and specialty drinks in the heart of Helsinki.",
+  "cuisines": [
+    "bubble_tea",
+    "cafe"
+  ],
+  "address": "Itäkatu 7",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2104347,
+    "lng": 25.0796177
+  },
+  "website": "https://zhaotea.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "bubble tea aesthetic drink",
+  "rating": 4.8,
+  "reviewCount": 145,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 11:00-20:00; Su 12:00-19:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "signature_bubble_tea",
+      "nameFi": "Signature Bubble Tea",
+      "nameEn": "Signature Bubble Tea",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Taro Milk Tea",
+          "nameEn": "Taro Milk Tea",
+          "descriptionFi": "Kermainen ja pehmeä taro-juoma, jossa on luonnollinen pistaasin sävy.",
+          "descriptionEn": "Creamy and smooth taro drink with a natural nutty flavor.",
+          "priceCents": 690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "taro bubble milk tea",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Brown Sugar Deerskin",
+          "nameEn": "Brown Sugar Deerskin",
+          "descriptionFi": "Makea maitotee tummalla fariinisokerilla ja karamellisoituna tapiokalla.",
+          "descriptionEn": "Sweet milk tea with dark brown sugar and caramelized tapioca pearls.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "brown sugar boba milk tea",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Matcha Latte",
+          "nameEn": "Matcha Latte",
+          "descriptionFi": "Laadukasta japanilaista matcha-teetä ja täyteläistä maitoa.",
+          "descriptionEn": "Premium Japanese matcha tea with creamy milk.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "matcha latte drink",
+          "imageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "fruit_tea",
+      "nameFi": "Hedelmäteet",
+      "nameEn": "Fruit Teas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Mango Green Tea",
+          "nameEn": "Mango Green Tea",
+          "descriptionFi": "Raikas vihreä tee ja aito mangon maku.",
+          "descriptionEn": "Refreshing green tea infused with real mango flavor.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mango green tea bubble tea",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Passionfruit Tea",
+          "nameEn": "Passionfruit Tea",
+          "descriptionFi": "Trooppinen ja hapokas passionsuun maku.",
+          "descriptionEn": "Tropical and tangy passionfruit infused tea.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "passionfruit tea drink",
+          "imageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisätäytteet",
+      "nameEn": "Toppings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "addon_001",
+          "nameFi": "Tapioka-helmet",
+          "nameEn": "Tapioca Pearls",
+          "descriptionFi": "Perinteiset mustat tapioka-helmet.",
+          "descriptionEn": "Traditional black tapioca pearls.",
+          "priceCents": 120,
+          "vatRate": 13.5,
+          "imageSearchQuery": "black tapioca pearls",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "addon_002",
+          "nameFi": "Popping Boba",
+          "nameEn": "Popping Boba",
+          "descriptionFi": "Mehukas 'poksahteleva' täyte.",
+          "descriptionEn": "Juicy popping boba pearls.",
+          "priceCents": 150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "popping boba",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:11:10.326191+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

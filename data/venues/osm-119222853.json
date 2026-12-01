@@ -1,0 +1,225 @@
+{
+  "id": "osm-119222853",
+  "slug": "cheng-long",
+  "osmId": "node/119222853",
+  "name": "Cheng Long",
+  "venueType": "restaurant",
+  "descriptionFi": "Cheng Long tarjoaa aitoja ja maukkaita kiinalaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Cheng Long offers authentic and delicious Chinese flavors in the heart of Helsinki.",
+  "cuisines": [
+    "chinese"
+  ],
+  "address": "Mäkelänkatu 38",
+  "postalCode": "00510",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1951566,
+    "lng": 24.9548625
+  },
+  "website": "http://www.ravintolachenglong.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "chinese restaurant food photography",
+  "rating": 4.8,
+  "reviewCount": 546,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 10:30-21:00; Sa,Su 12:00-21:00; Mo off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kevätrullat (4 kpl)",
+          "nameEn": "Spring Rolls (4 pcs)",
+          "descriptionFi": "Rapeita kevätrolleja, täytettynä kasviksilla. Tarjoillaan sweet chili -kastikkeen kera.",
+          "descriptionEn": "Crispy spring rolls filled with vegetables. Served with sweet chili sauce.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwc3ByaW5nJTIwcm9sbHN8ZW58MHwwfHx8MTc5NjA5MDQ5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Siimoja ja kevätrullia",
+          "nameEn": "Dim Sum Selection",
+          "descriptionFi": "Valikoima höyrytettyjä dim sum -nyyttejä.",
+          "descriptionEn": "A selection of steamed dim sum dumplings.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "steamed dim sum dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1563245372-f21724e3856d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3RlYW1lZCUyMGRpbSUyMHN1bSUyMGR1bXBsaW5nc3xlbnwwfDB8fHwxNzk2MDg3MTc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kana-annos, jossa on paahdettuja maapähkinöitä, chilipaprikoita ja vihanneksia.",
+          "descriptionEn": "Spicy chicken dish with roasted peanuts, chili peppers, and vegetables.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kung pao chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1605704922285-e82455dba38b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a3VuZyUyMHBhbyUyMGNoaWNrZW58ZW58MHwwfHx8MTc5NjEwODc3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Sweet and Sour -kana",
+          "nameEn": "Sweet and Sour Chicken",
+          "descriptionFi": "Klassinen kiinalainen annos: rapeaa kanaa, ananasta ja paprikaa makeassa kastikkeessa.",
+          "descriptionEn": "Classic Chinese dish: crispy chicken, pineapple, and bell peppers in a sweet sauce.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sweet and sour chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1670207415519-3cc41f5768b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3dlZXQlMjBhbmQlMjBzb3VyJTIwY2hpY2tlbnxlbnwwfDB8fHwxNzk2MTMyMzQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Paistettu nuudeli",
+          "nameEn": "Fried Noodles",
+          "descriptionFi": "Mausteisia nuudeleita paahdettujen vihannesten ja soijakastikkeen kera.",
+          "descriptionEn": "Savory noodles with roasted vegetables and soy sauce.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chinese fried noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Riisi",
+          "nameEn": "Steamed Rice",
+          "descriptionFi": "Pehmeää ja höyrytettyä jasmiiniriisiä.",
+          "descriptionEn": "Soft and steamed jasmine rice.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "jasmine rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:35:32.403448+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

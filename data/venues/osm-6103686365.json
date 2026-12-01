@@ -1,0 +1,225 @@
+{
+  "id": "osm-6103686365",
+  "slug": "jesper-junior",
+  "osmId": "node/6103686365",
+  "name": "Jesper Junior",
+  "venueType": "fashion",
+  "descriptionFi": "Jesper Junior on tyylikäs vaatekauppa, joka tarjoaa ajattomia muotituotteita ja asusteita.",
+  "descriptionEn": "Jesper Junior is a stylish fashion boutique offering timeless apparel and accessories.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Itäkatu 1-5",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2118981,
+    "lng": 25.0825245
+  },
+  "website": "https://www.jesperjunior.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1770226415002-dbbd40327ec7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwbWluaW1hbGlzdCUyMGNsb3RoaW5nJTIwYm91dGlxdWUlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MDgxNzcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern minimalist clothing boutique interior",
+  "rating": 4.8,
+  "reviewCount": 614,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-21:00; Sa 10:00-20:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Vaatteet",
+      "nameEn": "Apparel",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Klassinen puuvillapaita",
+          "nameEn": "Classic Cotton Shirt",
+          "descriptionFi": "Laadukas ja ajaton valkoinen puuvillapaita.",
+          "descriptionEn": "A high-quality and timeless white cotton shirt.",
+          "priceCents": 5900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "white classic cotton button down shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Minimalistinen neule",
+          "nameEn": "Minimalist Knitwear",
+          "descriptionFi": "Pehmeä ja tyylikäs neule eri väreissä.",
+          "descriptionEn": "Soft and stylish knitwear available in various colors.",
+          "priceCents": 8900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist beige knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1759229874914-c1ffdb3ebd0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMGJlaWdlJTIwa25pdCUyMHN3ZWF0ZXJ8ZW58MHwwfHx8MTc5NjE1NTI5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Denim-housut",
+          "nameEn": "Denim Jeans",
+          "descriptionFi": "Tyylikkäät ja kestävämmät farkut.",
+          "descriptionEn": "Stylish and durable denim jeans.",
+          "priceCents": 7500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "slim fit blue denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1611007724518-5baaa6e24ce5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2xpbSUyMGZpdCUyMGJsdWUlMjBkZW5pbSUyMGplYW5zfGVufDB8MHx8fDE3OTYxNTUyOTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Käsintehty laadukas nahkalompakko.",
+          "descriptionEn": "Handcrafted high-quality leather wallet.",
+          "priceCents": 4500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "brown leather minimalist wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Aurinkolasit",
+          "nameEn": "Sunglasses",
+          "descriptionFi": "Modernit aurinkolasit kesäiseen tyyliin.",
+          "descriptionEn": "Modern sunglasses for a summer look.",
+          "priceCents": 12900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic black wayfarer sunglasses",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Kokoelmat",
+      "nameEn": "Collections",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Erikoisvalinta: Designer-huivi",
+          "nameEn": "Special Selection: Designer Scarf",
+          "descriptionFi": "Ylellinen silkkihuivi.",
+          "descriptionEn": "Luxurious silk scarf.",
+          "priceCents": 6500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "luxury silk patterned scarf",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Väri",
+              "nameEn": "Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Merensininen",
+                  "nameEn": "Navy Blue",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Samppanja",
+                  "nameEn": "Champagne",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:14:14.045431+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

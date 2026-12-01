@@ -1,0 +1,226 @@
+{
+  "id": "osm-2624409832",
+  "slug": "food-and-co-ruoholahti",
+  "osmId": "node/2624409832",
+  "name": "Food and Co Ruoholahti",
+  "venueType": "restaurant",
+  "descriptionFi": "Ruoholahden sydämessä sijaitseva Food and Co tarjoaa laadukkaita lounas- ja päivällisannoksia tuoreista raaka-aineista.",
+  "descriptionEn": "Located in the heart of Ruoholahti, Food and Co offers high-quality lunch and dinner dishes made from fresh ingredients.",
+  "cuisines": [
+    "Modern European",
+    "Casual Dining"
+  ],
+  "address": "Itämerenkatu 11-13",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1640164,
+    "lng": 24.9153288
+  },
+  "website": "https://www.foodandco.fi/en/restaurants/Ravintolat-kaupungeittain/helsinki/ruoholahti/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1667388968964-4aa652df0a9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwcmVzdGF1cmFudCUyMGludGVyaW9yJTIwY296eSUyMGxpZ2h0aW5nfGVufDB8MHx8fDE3OTYxMTU5NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern restaurant interior cozy lighting",
+  "rating": 4.8,
+  "reviewCount": 91,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-14:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistettu lohi ja perunamuusi",
+          "nameEn": "Pan-seared Salmon and Mashed Potatoes",
+          "descriptionFi": "Paistettua lohta, kermainen perunamuusi ja paahdettuja juureksia.",
+          "descriptionEn": "Pan-seared salmon, creamy mashed potatoes, and roasted root vegetables.",
+          "priceCents": 1850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared salmon with mashed potatoes and roasted vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Naudanlihan pihvi ja ranskalaiset",
+          "nameEn": "Beef Steak and Fries",
+          "descriptionFi": "Mehevä naudanlihan pihvi, rapeat ranskalaiset ja valkosipulimajoneesi.",
+          "descriptionEn": "Juicy beef steak, crispy fries, and garlic mayonnaise.",
+          "priceCents": 2290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "juicy beef steak with french fries and garlic mayo",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvispasta pesto",
+          "nameEn": "Vegetable Pesto Pasta",
+          "descriptionFi": "Tuoretta basilika-pestoa, paahdettuja kasviksia ja parmesaania.",
+          "descriptionEn": "Fresh basil pesto, roasted vegetables, and parmesan cheese.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable pesto pasta with parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Caesar-salaatti kanalla",
+          "nameEn": "Chicken Caesar Salad",
+          "descriptionFi": "Romainesalaattia, grillattua kanaa, krutonkeja ja caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, grilled chicken, croutons, and caesar dressing.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Halloumi-salaatti",
+          "nameEn": "Halloumi Salad",
+          "descriptionFi": "Paistettua halloumi-juustoa, kvinoaa ja värikästä salaattia.",
+          "descriptionEn": "Fried halloumi cheese, quinoa, and colorful salad mix.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "halloumi salad with quinoa",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate fondant and vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate fondant with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1673551490812-eaee2e9bf0ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwZm9uZGFudCUyMHdpdGglMjB2YW5pbGxhJTIwaWNlJTIwY3JlYW18ZW58MHwwfHx8MTc5NjA5MDQ4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_group_1",
+              "nameFi": "Valitse lisuke",
+              "nameEn": "Choose a topping",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_1",
+                  "nameFi": "Vaniljajäätelö",
+                  "nameEn": "Vanilla Ice Cream",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_2",
+                  "nameFi": "Vadelmakastike",
+                  "nameEn": "Raspberry Sauce",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:19:53.762847+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,247 @@
+{
+  "id": "osm-12218139660",
+  "slug": "piazza-italia",
+  "osmId": "node/12218139660",
+  "name": "Piazza Italia",
+  "venueType": "restaurant",
+  "descriptionFi": "Aito italialainen pizzeria Helsingin sydämessä. Käytämme vain parhaita raaka-aineita.",
+  "descriptionEn": "Authentic Italian pizzeria in the heart of Helsinki. We use only the finest ingredients.",
+  "cuisines": [
+    "pizza"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2108256,
+    "lng": 25.0816002
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "authentic italian pizza restaurant interior",
+  "rating": 4.3,
+  "reviewCount": 235,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pizza_margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Tomaattikastike, mozzarella, tuore basilika ja oliiviöljy.",
+          "descriptionEn": "Tomato sauce, mozzarella, fresh basil, and olive oil.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic margherita pizza basil",
+          "imageUrl": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMG1hcmdoZXJpdGElMjBwaXp6YSUyMGJhc2lsfGVufDB8MHx8fDE3OTYwOTc3NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_diavola",
+          "nameFi": "Diavola",
+          "nameEn": "Diavola",
+          "descriptionFi": "Tomaattikastike, mozzarella, salamia ja chiliä.",
+          "descriptionEn": "Tomato sauce, mozzarella, salami, and chili.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy pepperoni diavola pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_prosciutto",
+          "nameFi": "Prosciutto e Funghi",
+          "nameEn": "Prosciutto e Funghi",
+          "descriptionFi": "Tomaattikastike, mozzarella, ilmakuivattu kinkku ja herkkusienet.",
+          "descriptionEn": "Tomato sauce, mozzarella, prosciutto, and mushrooms.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "prosciutto and mushroom pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1717883235373-ef10b2a745a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cHJvc2NpdXR0byUyMGFuZCUyMG11c2hyb29tJTIwcGl6emF8ZW58MHwwfHx8MTc5NjEzMjQwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salad_caprese",
+          "nameFi": "Caprese-salaatti",
+          "nameEn": "Caprese Salad",
+          "descriptionFi": "Mozzarellaa, tomaattia, basilikaa ja balsamicoa.",
+          "descriptionEn": "Mozzarella, tomato, basil, and balsamic glaze.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "caprese salad mozzarella tomato basil",
+          "imageUrl": "https://images.unsplash.com/photo-1595587870672-c79b47875c6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcmVzZSUyMHNhbGFkJTIwbW96emFyZWxsYSUyMHRvbWF0byUyMGJhc2lsfGVufDB8MHx8fDE3OTYxMzI0MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salad_caesar",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNhZXNhciUyMHNhbGFkfGVufDB8MHx8fDE3OTYwOTc3NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "dessert_tiramisu",
+          "nameFi": "Tiramisu",
+          "nameEn": "Tiramisu",
+          "descriptionFi": "Perinteinen italialainen kahvi-maskarponejälkiruoka.",
+          "descriptionEn": "Traditional Italian coffee and mascarpone dessert.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "authentic italian tiramisu",
+          "imageUrl": "https://images.unsplash.com/photo-1681564334698-8c85a9b4b1f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXV0aGVudGljJTIwaXRhbGlhbiUyMHRpcmFtaXN1fGVufDB8MHx8fDE3OTYxNDU4OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "dessert_gelato",
+          "nameFi": "Gelato",
+          "nameEn": "Gelato",
+          "descriptionFi": "Kaksi palloa artesaanikelatoa.",
+          "descriptionEn": "Two scoops of artisanal gelato.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "italian gelato scoops",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "gelato_flavors",
+              "nameFi": "Valitse maut",
+              "nameEn": "Choose flavors",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "vanilla",
+                  "nameFi": "Vanilja",
+                  "nameEn": "Vanilla",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "pistachio",
+                  "nameFi": "Pistaasi",
+                  "nameEn": "Pistachio",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "strawberry",
+                  "nameFi": "Mansikka",
+                  "nameEn": "Strawberry",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:28:06.851763+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

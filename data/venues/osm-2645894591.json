@@ -1,0 +1,201 @@
+{
+  "id": "osm-2645894591",
+  "slug": "rax-buffet",
+  "osmId": "node/2645894591",
+  "name": "Rax Buffet",
+  "venueType": "restaurant",
+  "descriptionFi": "Rax Buffet tarjoaa herkullisia pizzoja ja klassikoita.",
+  "descriptionEn": "Rax Buffet offers delicious pizzas and classics.",
+  "cuisines": [
+    "pizza"
+  ],
+  "address": "Turunlinnantie 6",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2122235,
+    "lng": 25.0824339
+  },
+  "website": "https://www.rax.fi/ravintolat/helsinki-itakeskus/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1767713362918-d6db856570ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aXRhbGlhbiUyMHBpenphJTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDB8MHx8fDE3OTYwODMzMDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "italian pizza restaurant interior",
+  "rating": 4.8,
+  "reviewCount": 550,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-22:00; Sa-Su 11:00-19:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "piz_margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen tomaattikastike, mozzarella ja basilika.",
+          "descriptionEn": "Classic tomato sauce, mozzarella, and basil.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "margherita pizza basil mozzarella",
+          "imageUrl": "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWFyZ2hlcml0YSUyMHBpenphJTIwYmFzaWwlMjBtb3p6YXJlbGxhfGVufDB8MHx8fDE3OTYxNjI1OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_pepperoni",
+          "nameFi": "Pepperoni",
+          "nameEn": "Pepperoni",
+          "descriptionFi": "Runsas pepperoni ja mozzarella.",
+          "descriptionEn": "Generous pepperoni and mozzarella.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emF8ZW58MHwwfHx8MTc5NjA4MzMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "piz_bbq_chicken",
+          "nameFi": "BBQ Chicken",
+          "nameEn": "BBQ Chicken",
+          "descriptionFi": "Kanaa, BBQ-kastiketta, sipulia ja mozzarellaa.",
+          "descriptionEn": "Chicken, BBQ sauce, onion, and mozzarella.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bbq chicken pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1652952561151-97e82f26c336?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmJxJTIwY2hpY2tlbiUyMHBpenphfGVufDB8MHx8fDE3OTYxNDU3OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sal_caesar",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "caesar salad parmesan croutons",
+          "imageUrl": "https://images.unsplash.com/photo-1746211108786-ca20c8f80ecd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2Flc2FyJTIwc2FsYWQlMjBwYXJtZXNhbiUyMGNyb3V0b25zfGVufDB8MHx8fDE3OTYxMzczNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sal_greek",
+          "nameFi": "Kreikkalainen salaatti",
+          "nameEn": "Greek Salad",
+          "descriptionFi": "Fetaa, oliiveja, kurkkua ja tomaattia.",
+          "descriptionEn": "Feta, olives, cucumber, and tomato.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek salad feta olives",
+          "imageUrl": "https://images.unsplash.com/photo-1622637103261-ae624e188bd0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JlZWslMjBzYWxhZCUyMGZldGElMjBvbGl2ZXN8ZW58MHwwfHx8MTc5NjA5NDEyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_garlic_bread",
+          "nameFi": "Valkosipulileipä",
+          "nameEn": "Garlic Bread",
+          "descriptionFi": "Paahdettua leipää valkosipulivoilla.",
+          "descriptionEn": "Toasted bread with garlic butter.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "garlic bread",
+          "imageUrl": "https://images.unsplash.com/photo-1619535860434-ba1d8fa12536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2FybGljJTIwYnJlYWR8ZW58MHwwfHx8MTc5NjEwMTU3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:03:17.353670+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

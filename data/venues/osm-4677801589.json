@@ -1,0 +1,249 @@
+{
+  "id": "osm-4677801589",
+  "slug": "kukkakauppa-puntti",
+  "osmId": "node/4677801589",
+  "name": "Kukkakauppa Puntti",
+  "venueType": "flowers",
+  "descriptionFi": "Kukkakauppa Puntti tarjoaa kauniita ja tuoreita kukkakimppuja suoraan Helsingin sydämeen.",
+  "descriptionEn": "Flower Shop Puntti offers beautiful and fresh flower bouquets delivered straight to the heart of Helsinki.",
+  "cuisines": [
+    "flowers"
+  ],
+  "address": "Hämeentie 111",
+  "postalCode": "00560",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2026102,
+    "lng": 24.9680038
+  },
+  "website": "https://www.kukkakauppapuntti.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "beautiful flower shop interior",
+  "rating": 4.5,
+  "reviewCount": 513,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-19:00; Sa 10:00-18:00; Su 11:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquets",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Klassinen Ruusu-kimppu",
+          "nameEn": "Classic Rose Bouquet",
+          "descriptionFi": "Tyylikäs ja ajaton kimppu punaisia ruusuja.",
+          "descriptionEn": "A stylish and timeless bouquet of red roses.",
+          "priceCents": 2990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "red rose bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kesäinen Niittykimppu",
+          "nameEn": "Summer Meadow Bouquet",
+          "descriptionFi": "Värikäs ja rento sekoitus kauden kukkia.",
+          "descriptionEn": "A colorful and relaxed mix of seasonal flowers.",
+          "priceCents": 2450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wildflower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Minimalistinen Valkoinen Kimppu",
+          "nameEn": "Minimalist White Bouquet",
+          "descriptionFi": "Puhdaslinjainen ja tyylikäs valkoisten kukkien kokonaisuus.",
+          "descriptionEn": "A clean and elegant arrangement of white flowers.",
+          "priceCents": 2700,
+          "vatRate": 13.5,
+          "imageSearchQuery": "white lily and tulip bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "plants",
+      "nameFi": "Huonekasvit",
+      "nameEn": "Houseplants",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Yksinkertainen viherkasvi",
+          "nameEn": "Simple Green Plant",
+          "descriptionFi": "Helppohoitoinen viherkasvi kotiin tai toimistoon.",
+          "descriptionEn": "An easy-to-care-for green plant for your home or office.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "potted monstera plant",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "pot_size",
+              "nameFi": "Ruukun koko",
+              "nameEn": "Pot size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 800,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kaktus ja mehikasvi",
+          "nameEn": "Cactus and Succulent",
+          "descriptionFi": "Söpö ja kestävä pieni kasvi.",
+          "descriptionEn": "A cute and hardy small plant.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "small succulent in pot",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisätarvikkeet",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Syntymäpäiväkortti",
+          "nameEn": "Birthday Card",
+          "descriptionFi": "Lisää henkilökohtainen viesti kukkien mukaan.",
+          "descriptionEn": "Add a personal message to your flowers.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blank greeting card",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "card_type",
+              "nameFi": "Kortin tyyli",
+              "nameEn": "Card style",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "standard",
+                  "nameFi": "Perinteinen",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "premium",
+                  "nameFi": "Premium-kortti",
+                  "nameEn": "Premium Card",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:47:17.164012+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

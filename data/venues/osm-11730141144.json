@@ -1,0 +1,201 @@
+{
+  "id": "osm-11730141144",
+  "slug": "ahaan-tam-sang",
+  "osmId": "node/11730141144",
+  "name": "Ahaan Tam Sang",
+  "venueType": "restaurant",
+  "descriptionFi": "Ahaan Tam Sang tarjoaa aitoja ja maukkaita thaimaalaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Ahaan Tam Sang offers authentic and delicious Thai flavors in the heart of Helsinki.",
+  "cuisines": [
+    "thai"
+  ],
+  "address": "Itäkatu 1-5",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2122138,
+    "lng": 25.0829188
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "authentic thai food spread",
+  "rating": 4.4,
+  "reviewCount": 462,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Pad Thai",
+          "nameEn": "Pad Thai",
+          "descriptionFi": "Paistettua nuudelia, kananmunaa, tofuja, mungpavun ituja ja maapähkinöitä.",
+          "descriptionEn": "Stir-fried rice noodles with egg, tofu, bean sprouts, and peanuts.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pad thai noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Thaimaalainen vihreä curry",
+          "nameEn": "Thai Green Curry",
+          "descriptionFi": "Kookosmaitoa, vihreää currytahnaa, bambunversoja ja tuoreita yrttejä.",
+          "descriptionEn": "Coconut milk, green curry paste, bamboo shoots, and fresh herbs.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai green curry coconut milk",
+          "imageUrl": "https://images.unsplash.com/photo-1720949579179-b4d04403f548?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dGhhaSUyMGdyZWVuJTIwY3VycnklMjBjb2NvbnV0JTIwbWlsa3xlbnwwfDB8fHwxNzk2MTU1MzI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Red Curry kana",
+          "nameEn": "Red Chicken Curry",
+          "descriptionFi": "Tulinen punainen curry kanaa, paprikaa ja bambunversoja.",
+          "descriptionEn": "Spicy red curry with chicken, bell peppers, and bamboo shoots.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai red chicken curry",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Alkupalat",
+      "nameEn": "Appetizers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Thaimaalaiset kanapulla",
+          "nameEn": "Thai Chicken Satay",
+          "descriptionFi": "Grillattuja kanavartaita tarjoiltuna maapähkinäkastikkeen kanssa.",
+          "descriptionEn": "Grilled chicken skewers served with peanut sauce.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken satay skewers",
+          "imageUrl": "https://images.unsplash.com/photo-1696385793103-71f51f6fd3b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMHNhdGF5JTIwc2tld2Vyc3xlbnwwfDB8fHwxNzk2MDkwNDk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Spring Rolls",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeita kasvisrullia, tarjoiltuna makean chilikastikkeen kanssa.",
+          "descriptionEn": "Crispy vegetable spring rolls served with sweet chili sauce.",
+          "priceCents": 850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwc3ByaW5nJTIwcm9sbHN8ZW58MHwwfHx8MTc5NjA5MDQ5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Lisää riisiä",
+          "nameEn": "Extra Rice",
+          "descriptionFi": "Annos höyrytettyä jasmiiniriisiä.",
+          "descriptionEn": "A portion of steamed jasmine rice.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "steamed jasmine rice",
+          "imageUrl": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3RlYW1lZCUyMGphc21pbmUlMjByaWNlfGVufDB8MHx8fDE3OTYxMzIzNDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:24:03.407579+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

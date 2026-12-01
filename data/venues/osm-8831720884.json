@@ -1,0 +1,280 @@
+{
+  "id": "osm-8831720884",
+  "slug": "ravintola-kaenpesa",
+  "osmId": "node/8831720884",
+  "name": "Ravintola Käenpesä",
+  "venueType": "restaurant",
+  "descriptionFi": "Ravintola Käenpesä tarjoaa perinteistä suomalaista kotiruokaa ja lämminhenkistä tunnelmaa.",
+  "descriptionEn": "Restaurant Käenpesä offers traditional Finnish home cooking and a warm atmosphere.",
+  "cuisines": [
+    "Finnish",
+    "Home cooking"
+  ],
+  "address": "Käenkuja 1",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1857462,
+    "lng": 24.9624163
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1578231177134-f1bbe379b054?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGZpbm5pc2glMjByZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc5NjA5NDA2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy finnish restaurant interior",
+  "rating": 4.5,
+  "reviewCount": 484,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Karjalanpaisti",
+          "nameEn": "Karelian Stew",
+          "descriptionFi": "Hitaasti haudutettua naudanlihaa ja porkkanaa, tarjoillaan perunamuusin ja suolakurkkujen kanssa.",
+          "descriptionEn": "Slow-cooked beef and carrot stew, served with mashed potatoes and pickled cucumbers.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish karjalanpaisti beef stew",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Lohikeitto",
+          "nameEn": "Salmon Soup",
+          "descriptionFi": "Samettinen lohikeitto kermalla, tillillä ja paistetulla leivällä.",
+          "descriptionEn": "Creamy salmon soup with dill and toasted bread.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish creamy salmon soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Lihapullat ja muusi",
+          "nameEn": "Meatballs and Mashed Potatoes",
+          "descriptionFi": "Perinteiset lihapullat kermakastikkeessa ja paistetussa kaurapuurossä.",
+          "descriptionEn": "Traditional meatballs in cream sauce with mashed potatoes.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "swedish style meatballs with mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_salads",
+      "nameFi": "Salaatit ja kevyet",
+      "nameEn": "Salads & Light Bites",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Paistettu halloumi-salaatti",
+          "nameEn": "Fried Halloumi Salad",
+          "descriptionFi": "Tuoretta sesongnisalaattia, paistettua halloumi-juustoa ja balsamico-kastiketta.",
+          "descriptionEn": "Fresh seasonal salad with fried halloumi cheese and balsamic dressing.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "halloumi salad with balsamic",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Kananlapasalaatti",
+          "nameEn": "Chicken Caesar Salad",
+          "descriptionFi": "Rapeaa romaines-salaattia, kanaa, parmesaania ja krutonkeja.",
+          "descriptionEn": "Crispy romaine lettuce, chicken, parmesan, and croutons.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Leipäjuusto ja laklakki",
+          "nameEn": "Leipäjuusto with Cloudberry Jam",
+          "descriptionFi": "Paistettu leipäjuusto ja aito pohjoinen kuusenkarvia tai lakka.",
+          "descriptionEn": "Baked squeaky cheese served with authentic northern cloudberry jam.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish leipäjuusto cloudberry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "opt_size",
+      "nameFi": "Annoskoko",
+      "nameEn": "Portion Size",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_size_regular",
+          "nameFi": "Normaali",
+          "nameEn": "Regular",
+          "descriptionFi": "Standard annoskoko",
+          "descriptionEn": "Standard portion size",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "opt_size_large",
+          "nameFi": "Isompi annos",
+          "nameEn": "Large Portion",
+          "descriptionFi": "Lisää täyttävyyttä päivään",
+          "descriptionEn": "Extra satisfying",
+          "priceCents": 1850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "opt_toppings",
+      "nameFi": "Valitse lisäkkeet",
+      "nameEn": "Select Toppings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "top_extra_sauce",
+          "nameFi": "Extra kermakastike",
+          "nameEn": "Extra Cream Sauce",
+          "descriptionFi": "Lisää kastiketta annokseen",
+          "descriptionEn": "Extra sauce for your dish",
+          "priceCents": 150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "top_extra_veg",
+          "nameFi": "Lisää kasviksia",
+          "nameEn": "Extra Vegetables",
+          "descriptionFi": "Lisää sesongnivihanneksia",
+          "descriptionEn": "Extra seasonal vegetables",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:15:11.962535+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

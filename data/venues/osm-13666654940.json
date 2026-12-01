@@ -1,0 +1,202 @@
+{
+  "id": "osm-13666654940",
+  "slug": "corint-bistro",
+  "osmId": "node/13666654940",
+  "name": "Corint Bistro",
+  "venueType": "restaurant",
+  "descriptionFi": "Corint Bistro tarjoaa modernia eurooppalaista bistro-ruokaa Helsingin sydämessä.",
+  "descriptionEn": "Corint Bistro offers modern European bistro cuisine in the heart of Helsinki.",
+  "cuisines": [
+    "Bistro",
+    "European"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2066654,
+    "lng": 25.1457833
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwYmlzdHJvJTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDB8MHx8fDE3OTYwOTc2MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern bistro restaurant interior",
+  "rating": 4.6,
+  "reviewCount": 422,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Su 10:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Corintin burgueri",
+          "nameEn": "Corint Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, briossisämpylä, karamellisoitu sipuli ja truffelimajoneesi.",
+          "descriptionEn": "Juicy beef patty, brioche bun, caramelized onion, and truffle mayo.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "gourmet beef burger with truffle mayo",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Lohipastapaistos",
+          "nameEn": "Salmon Pasta",
+          "descriptionFi": "Tuoretta lohta, kermaista pestoa ja paistettuja parsakaaleja.",
+          "descriptionEn": "Fresh salmon, creamy pesto, and sautéed broccoli.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy salmon pesto pasta",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvisrisotto",
+          "nameEn": "Vegetable Risotto",
+          "descriptionFi": "Hitaasti haudutettua risottoa sesongin kasviksilla ja parmesaanilla.",
+          "descriptionEn": "Slow-cooked risotto with seasonal vegetables and parmesan.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable risotto with parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads_starters",
+      "nameFi": "Salaatit ja alkupalat",
+      "nameEn": "Salads & Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Burrata-salaatti",
+          "nameEn": "Burrata Salad",
+          "descriptionFi": "Pehmeä burrata, mehukas tomaatti, basilika ja balsamico.",
+          "descriptionEn": "Soft burrata, juicy tomatoes, basil, and balsamic glaze.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "burrata salad with tomatoes and basil",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kananlapasalaatti",
+          "nameEn": "Chicken Caesar Salad",
+          "descriptionFi": "Grillattua kanaa, romainesalaattia, krutonkeja ja caesar-kastiketta.",
+          "descriptionEn": "Grilled chicken, romaine lettuce, croutons, and caesar dressing.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate fondant with vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate fondant with ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:38:56.768565+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

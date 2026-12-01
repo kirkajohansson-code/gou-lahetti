@@ -1,0 +1,201 @@
+{
+  "id": "osm-9870770490",
+  "slug": "krung-thep-thai-bistro",
+  "osmId": "node/9870770490",
+  "name": "Krung Thep Thai Bistro",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja thaimaalaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Thai flavors from the heart of Helsinki.",
+  "cuisines": [
+    "thai"
+  ],
+  "address": "Hämeentie 153b",
+  "postalCode": "00560",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2117768,
+    "lng": 24.9782668
+  },
+  "website": "https://www.krungthepthaibistro.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "thai food restaurant interior",
+  "rating": 4.7,
+  "reviewCount": 529,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Th 11:00-21:00; Fr 11:00-22:00; Sa 13:00-22:00; Su 13:30-20:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "curry_classics",
+      "nameFi": "Kana- ja kasviscurryt",
+      "nameEn": "Chicken and Vegetable Curries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "green_thai_curry",
+          "nameFi": "Vihreä thaimaalainen curry",
+          "nameEn": "Green Thai Curry",
+          "descriptionFi": "Tulinen vihreä curry kanaa, bambua ja kookosmaitoa.",
+          "descriptionEn": "Spicy green curry with chicken, bamboo shoots, and coconut milk.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai green curry chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "massaman_curry",
+          "nameFi": "Massaman curry",
+          "nameEn": "Massaman Curry",
+          "descriptionFi": "Miedompi ja pähkinäinen curry perunalla ja mausteilla.",
+          "descriptionEn": "Mild and nutty curry with potatoes and aromatic spices.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "massaman curry thai",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "wok_and_noodles",
+      "nameFi": "Wokit ja nuudelit",
+      "nameEn": "Wok and Noodles",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pad_thai",
+          "nameFi": "Pad Thai",
+          "nameEn": "Pad Thai",
+          "descriptionFi": "Paistetut riisinuudelit katkaravulla, kananmunalla ja maapähkinöillä.",
+          "descriptionEn": "Stir-fried rice noodles with prawns, egg, and peanuts.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pad thai prawns",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "thai_basil_stirfry",
+          "nameFi": "Thai-basilika wok",
+          "nameEn": "Thai Basil Stir-fry",
+          "descriptionFi": "Tulinen jauheliha-kana wok tulisen basilikan kera.",
+          "descriptionEn": "Spicy minced chicken and beef stir-fry with Thai basil.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pad kra pao basil stir fry",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_and_extras",
+      "nameFi": "Lisätäytteet",
+      "nameEn": "Sides and Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "jasmine_rice",
+          "nameFi": "Jasmiiniriisi",
+          "nameEn": "Jasmine Rice",
+          "descriptionFi": "Aromikas jasmiiniriisi.",
+          "descriptionEn": "Aromatic jasmine rice.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "steamed jasmine rice",
+          "imageUrl": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3RlYW1lZCUyMGphc21pbmUlMjByaWNlfGVufDB8MHx8fDE3OTYxMzIzNDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "extra_protein",
+          "nameFi": "Lisää proteiinia",
+          "nameEn": "Extra Protein",
+          "descriptionFi": "Lisää kanaa, katkarapuja tai tofua annokseen.",
+          "descriptionEn": "Add chicken, prawns, or tofu to your dish.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cooked chicken breast and prawns",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:51:35.395680+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/en/fin/helsinki/restaurant/krung-thep-thai-bistro",
+  "hasOwnOrdering": false
+}

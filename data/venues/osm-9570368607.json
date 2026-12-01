@@ -1,0 +1,225 @@
+{
+  "id": "osm-9570368607",
+  "slug": "luckiefun-s-sushibuffet",
+  "osmId": "node/9570368607",
+  "name": "Luckiefun's Sushibuffet",
+  "venueType": "restaurant",
+  "descriptionFi": "Nauti laadukkaasta sushibuffetista ja valikoimista suoraan kotiovellesi.",
+  "descriptionEn": "Enjoy high-quality sushi buffet and selections delivered straight to your door.",
+  "cuisines": [
+    "Asian"
+  ],
+  "address": "Linnanrakentajantie 2",
+  "postalCode": "00880",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1941484,
+    "lng": 25.0338
+  },
+  "website": "https://www.luckiefun.com/ravintolat/sushibuffet-helsinki/hertsi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1514190051997-0f6f39ca5cde?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3VzaGklMjBwbGF0dGVyJTIwYnVmZmV0JTIwcmVzdGF1cmFudHxlbnwwfDB8fHwxNzk2MTU4OTk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "sushi platter buffet restaurant",
+  "rating": 4.8,
+  "reviewCount": 266,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:30-20:45; Sa 12:00-20:45; Su 12:00-18:45",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sushi_sets",
+      "nameFi": "Sushisetit",
+      "nameEn": "Sushi Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon_nigiri_set",
+          "nameFi": "Lohi-nigiriset (6 kpl)",
+          "nameEn": "Salmon Nigiri (6 pcs)",
+          "descriptionFi": "Tuoretta lohenpalaa riisin päällä.",
+          "descriptionEn": "Fresh salmon slices on top of seasoned rice.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon nigiri sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1583623025817-d180a2221d0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2FsbW9uJTIwbmlnaXJpJTIwc3VzaGl8ZW58MHwwfHx8MTc5NjEzMzc0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "maki_roll_set",
+          "nameFi": "Maki-rullat (8 kpl)",
+          "nameEn": "Maki Rolls (8 pcs)",
+          "descriptionFi": "Klassisia kasvismaki-rullia.",
+          "descriptionEn": "Classic vegetable maki rolls.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable maki sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "premium_sushi_box",
+          "nameFi": "Premium Sushi Box",
+          "nameEn": "Premium Sushi Box",
+          "descriptionFi": "Monipuolinen valikoima lohta, tonnikalaa ja katkarapua.",
+          "descriptionEn": "A diverse selection of salmon, tuna, and shrimp.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "assorted sushi platter",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "hot_food",
+      "nameFi": "Lämpimät annokset",
+      "nameEn": "Hot Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "tempura_shrimp",
+          "nameFi": "Katkarapu-tempura",
+          "nameEn": "Shrimp Tempura",
+          "descriptionFi": "Rapeaksi paistettua katkarapua.",
+          "descriptionEn": "Crispy fried shrimp tempura.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "shrimp tempura",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "yakisoba_noodles",
+          "nameFi": "Yakisoba-nuudelit",
+          "nameEn": "Yakisoba Noodles",
+          "descriptionFi": "Paistettuja nuudeleita vihanneksilla.",
+          "descriptionEn": "Fried noodles with seasonal vegetables.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "yakisoba noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1680675494363-75bbf9838a09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8eWFraXNvYmElMjBub29kbGVzfGVufDB8MHx8fDE3OTYxMzM2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "edamame",
+          "nameFi": "Edamame-pavut",
+          "nameEn": "Edamame Beans",
+          "descriptionFi": "Suolattuja soijapapuja.",
+          "descriptionEn": "Salted edamame beans.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "edamame beans",
+          "imageUrl": "https://images.unsplash.com/photo-1611810174991-5cdd99a2c6b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZWRhbWFtZSUyMGJlYW5zfGVufDB8MHx8fDE3OTYwODcxNzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "spice_level",
+              "nameFi": "Mausteisuus",
+              "nameEn": "Spice Level",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "mild",
+                  "nameFi": "Mieto",
+                  "nameEn": "Mild",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "spicy",
+                  "nameFi": "Mausteinen",
+                  "nameEn": "Spicy",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:03:19.476399+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

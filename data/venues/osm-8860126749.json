@@ -1,0 +1,249 @@
+{
+  "id": "osm-8860126749",
+  "slug": "syvasen-kukka-2",
+  "osmId": "node/8860126749",
+  "name": "Syväsen kukka",
+  "venueType": "flowers",
+  "descriptionFi": "Syväsen Kukka - kauniita kukkia ja elämyksiä Helsingin sydämessä.",
+  "descriptionEn": "Syväsen Kukka - beautiful flowers and experiences in the heart of Helsinki.",
+  "cuisines": [
+    "flowers"
+  ],
+  "address": "Porthaninkatu 11",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1828756,
+    "lng": 24.9528291
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "beautiful flower bouquet aesthetic",
+  "rating": 4.5,
+  "reviewCount": 78,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-18:00; Sa 10:00-15:00; Su 11:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquet_category",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Flower Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Syväsen Klassikko",
+          "nameEn": "Syväsen Classic",
+          "descriptionFi": "Tyylikäs ja ajaton sesongin kukkakimppu.",
+          "descriptionEn": "A stylish and timeless seasonal flower bouquet.",
+          "priceCents": 3490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "elegant seasonal flower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Pastelliunelma",
+          "nameEn": "Pastel Dream",
+          "descriptionFi": "Pehmeitä pastellisävyjä ja herkkiä kukkia.",
+          "descriptionEn": "Soft pastel shades and delicate flowers.",
+          "priceCents": 2990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pastel colored flower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Aamunkoitto",
+          "nameEn": "Dawn",
+          "descriptionFi": "Kirkkaita ja pirteitä värejä päivän piristykseksi.",
+          "descriptionEn": "Bright and cheerful colors to brighten your day.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bright colorful flower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "plant_category",
+      "nameFi": "Huonekasvit",
+      "nameEn": "Houseplants",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Viherkasvi 'Helsinki'",
+          "nameEn": "Houseplant 'Helsinki'",
+          "descriptionFi": "Helppohoitoinen ja tyylikäs viherkasvi kotiin.",
+          "descriptionEn": "Easy-care and stylish houseplant for your home.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist indoor houseplant in ceramic pot",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_group",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 1000,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Kaktus-yhdistelmä",
+          "nameEn": "Cactus Combo",
+          "descriptionFi": "Kolme erilaista pientä kaktusta tyylikkäässä ruukussa.",
+          "descriptionEn": "Three different small cacti in a stylish pot.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "small cactus arrangement in pot",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "gift_category",
+      "nameFi": "Lahjapaketit",
+      "nameEn": "Gift Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Herkkuhetki",
+          "nameEn": "Delightful Moment",
+          "descriptionFi": "Kukkakimppu ja laadukas suklaakonvehti.",
+          "descriptionEn": "A flower bouquet and high-quality chocolate box.",
+          "priceCents": 4590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "flowers and chocolate gift box",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "chocolate_type",
+              "nameFi": "Suklaan maku",
+              "nameEn": "Chocolate flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_milk",
+                  "nameFi": "Maitosuklaa",
+                  "nameEn": "Milk Chocolate",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_dark",
+                  "nameFi": "Tumma suklaa",
+                  "nameEn": "Dark Chocolate",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:17:42.856637+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,256 @@
+{
+  "id": "osm-1768014645",
+  "slug": "lindex",
+  "osmId": "node/1768014645",
+  "name": "Lindex",
+  "venueType": "fashion",
+  "descriptionFi": "Lindex Fashion & Accessories - Helsinki",
+  "descriptionEn": "Lindex Fashion & Accessories - Helsinki",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Vuotie 45",
+  "postalCode": "00980",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2071045,
+    "lng": 25.1451061
+  },
+  "website": "https://www.lindex.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "lindex clothing store interior",
+  "rating": 4.6,
+  "reviewCount": 121,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-20:00; Sa 10:00-18:00; Su 12:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "women_essentials",
+      "nameFi": "Naisten perusvaatteet",
+      "nameEn": "Women's Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Puuvillainen t-paita",
+          "nameEn": "Cotton T-shirt",
+          "descriptionFi": "Pehmeä ja laadukas perust-t-paita.",
+          "descriptionEn": "Soft and high-quality basic t-shirt.",
+          "priceCents": 1990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "white cotton t-shirt flat lay",
+          "imageUrl": "https://images.unsplash.com/photo-1651761179569-4ba2aa054997?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8d2hpdGUlMjBjb3R0b24lMjB0LXNoaXJ0JTIwZmxhdCUyMGxheXxlbnwwfDB8fHwxNzk2MTYyNTE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Slim Fit -farkut",
+          "nameEn": "Slim Fit Jeans",
+          "descriptionFi": "Tyylikkäät ja mukavat farkut jokapäiväiseen käyttöön.",
+          "descriptionEn": "Stylish and comfortable jeans for everyday use.",
+          "priceCents": 4490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blue slim fit denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1611007724518-5baaa6e24ce5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Ymx1ZSUyMHNsaW0lMjBmaXQlMjBkZW5pbSUyMGplYW5zfGVufDB8MHx8fDE3OTYxNjI1MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Neulepusero",
+          "nameEn": "Knit Sweater",
+          "descriptionFi": "Lämmin ja pehmeä neule sesongin väreissä.",
+          "descriptionEn": "Warm and soft knit sweater in seasonal colors.",
+          "priceCents": 3990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beige knit sweater woman",
+          "imageUrl": "https://images.unsplash.com/photo-1588271968087-4c51abe05afc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmVpZ2UlMjBrbml0JTIwc3dlYXRlciUyMHdvbWFufGVufDB8MHx8fDE3OTYxNjI1MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Nahkainen laukku",
+          "nameEn": "Leather Bag",
+          "descriptionFi": "Tyylikäs laukku, joka täydentää asun.",
+          "descriptionEn": "A stylish bag to complete your outfit.",
+          "priceCents": 5990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "black leather handbag",
+          "imageUrl": "https://images.unsplash.com/photo-1705909237050-7a7625b47fac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmxhY2slMjBsZWF0aGVyJTIwaGFuZGJhZ3xlbnwwfDB8fHwxNzk2MTYyNTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "color_selection",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_black",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_brown",
+                  "nameFi": "Ruskea",
+                  "nameEn": "Brown",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Silkkihuivi",
+          "nameEn": "Silk Scarf",
+          "descriptionFi": "Hienostunut asuste juhlaan tai arkeen.",
+          "descriptionEn": "Sophisticated accessory for celebrations or everyday.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "colorful silk scarf pattern",
+          "imageUrl": "https://images.unsplash.com/photo-1768744326593-50f2c9ad0d53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29sb3JmdWwlMjBzaWxrJTIwc2NhcmYlMjBwYXR0ZXJufGVufDB8MHx8fDE3OTYwODMyNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "kids_wear",
+      "nameFi": "Lastenvaatteet",
+      "nameEn": "Kids' Wear",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Lasten huppari",
+          "nameEn": "Kids' Hoodie",
+          "descriptionFi": "Mukava ja kestävä huppari lapsille.",
+          "descriptionEn": "Comfortable and durable hoodie for kids.",
+          "priceCents": 2990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "colorful kids cotton hoodie",
+          "imageUrl": "https://images.unsplash.com/photo-1613155266464-b76318091db3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29sb3JmdWwlMjBraWRzJTIwY290dG9uJTIwaG9vZGllfGVufDB8MHx8fDE3OTYxNjI1MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_92",
+                  "nameFi": "92",
+                  "nameEn": "92",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_104",
+                  "nameFi": "104",
+                  "nameEn": "104",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_116",
+                  "nameFi": "116",
+                  "nameEn": "116",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:02:01.988631+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

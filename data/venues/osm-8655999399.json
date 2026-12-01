@@ -242,8 +242,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T00:06:25.501009+00:00",
-  "woltStatus": "not_on_wolt",
+  "woltStatus": "wolt_and_own_site",
   "woltCheckMethod": "website_check",
-  "woltUrl": null,
-  "hasOwnOrdering": false
+  "woltUrl": "https://wolt.com/fi/fin/espoo/restaurant/mount-nepal",
+  "hasOwnOrdering": true
 }

@@ -1,0 +1,226 @@
+{
+  "id": "osm-12506922947",
+  "slug": "kardinia-sweet",
+  "osmId": "node/12506922947",
+  "name": "Kardinia Sweet",
+  "venueType": "bakery",
+  "descriptionFi": "Kardinia Sweet on tunnelmallinen artesaanileipomo Helsingin sydämessä, tarjoten tuoreita leivonnaisia, laadukkaita kahveja ja herkullisia lounasvaihtoehtoja.",
+  "descriptionEn": "Kardinia Sweet is a charming artisanal bakery in the heart of Helsinki, offering fresh pastries, high-quality coffees, and delicious lunch options.",
+  "cuisines": [
+    "Bakery",
+    "Cafe"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2133429,
+    "lng": 25.0808643
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "aesthetic bakery cafe interior",
+  "rating": 4.6,
+  "reviewCount": 597,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-22:00; Sa-Su 08:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "leivonnaiset_pastries",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_plain",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Butter Croissant",
+          "descriptionFi": "Klassinen, voinen ja rapea ranskalainen croissant.",
+          "descriptionEn": "A classic, buttery and flaky French croissant.",
+          "priceCents": 3450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh butter croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1623334044303-241021148842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBidXR0ZXIlMjBjcm9pc3NhbnR8ZW58MHwwfHx8MTc5NjEzMjM4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pain_au_chocolat",
+          "nameFi": "Suklaaleivonnainen",
+          "nameEn": "Pain au Chocolat",
+          "descriptionFi": "Täyteläinen voitaikina täytetty laadukkaalla tummalla suklaalla.",
+          "descriptionEn": "Rich pastry filled with high-quality dark chocolate.",
+          "priceCents": 3800,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pain au chocolat",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "blueberry_muffin",
+          "nameFi": "Mustikkamuffinssi",
+          "nameEn": "Blueberry Muffin",
+          "descriptionFi": "Mehevä muffinssi tuoreilla mustikoilla.",
+          "descriptionEn": "Moist muffin with fresh blueberries.",
+          "priceCents": 3200,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blueberry muffin",
+          "imageUrl": "https://images.unsplash.com/photo-1607958996333-41aef7caefaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Ymx1ZWJlcnJ5JTIwbXVmZmlufGVufDB8MHx8fDE3OTYwOTc2NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lounas_lunch",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa, chiliä ja seesaminsiemeniä.",
+          "descriptionEn": "Toasted sourdough bread, avocado, chili, and sesame seeds.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast sourdough",
+          "imageUrl": "https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXZvY2FkbyUyMHRvYXN0JTIwc291cmRvdWdofGVufDB8MHx8fDE3OTYwOTc2NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "quiche_season",
+          "nameFi": "Päivän Quiche",
+          "nameEn": "Daily Quiche",
+          "descriptionFi": "Käsintehty suolainen piirakka, sesongin täytteillä.",
+          "descriptionEn": "Handmade savory tart with seasonal fillings.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "savory quiche slice",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "juomat_drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "oat_latte",
+          "nameFi": "Kauramaito Latte",
+          "nameEn": "Oat Milk Latte",
+          "descriptionFi": "Samettinen latte valmistettuna laadukkaasta kauramaidosta.",
+          "descriptionEn": "Creamy latte made with high-quality oat milk.",
+          "priceCents": 520,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oat milk latte art",
+          "imageUrl": "https://images.unsplash.com/photo-1534234757579-8ad69d218ad4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGxhdHRlJTIwYXJ0fGVufDB8MHx8fDE3OTYwOTc2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 800,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:31:39.653245+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "osm-12709921660",
+  "slug": "crazy-bing",
+  "osmId": "node/12709921660",
+  "name": "Crazy Bing",
+  "venueType": "restaurant",
+  "descriptionFi": "Crazy Bing tarjoaa herkullisia ja täyteläisiä annoksia suoraan Hermannin sydämestä.",
+  "descriptionEn": "Crazy Bing offers delicious and hearty meals straight from the heart of Kallio.",
+  "cuisines": [
+    "Burgers & Fries"
+  ],
+  "address": "Hermannin rantatie 5",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1864482,
+    "lng": 24.97911
+  },
+  "website": "http://crazybing.net",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "juicy gourmet burger and fries",
+  "rating": 4.2,
+  "reviewCount": 528,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Crazy Signature Burger",
+          "nameEn": "Crazy Signature Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddarjuustoa, karamellisoitua sipulia ja erikoiskastiketta.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, caramelized onions, and special sauce.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "gourmet cheeseburger with caramelized onions",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Bacon Cheese Burger",
+          "nameEn": "Bacon Cheese Burger",
+          "descriptionFi": "Tupla-cheddar, rapeaa pekonia ja mausteinen majoneesi.",
+          "descriptionEn": "Double cheddar, crispy bacon, and spicy mayo.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bacon cheeseburger",
+          "imageUrl": "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmFjb24lMjBjaGVlc2VidXJnZXJ8ZW58MHwwfHx8MTc5NjA3OTk0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Vegetarian Halloumi Burger",
+          "nameEn": "Vegetarian Halloumi Burger",
+          "descriptionFi": "Paistettua halloumi-juustoa, avokadoa ja tuoretta salaattia.",
+          "descriptionEn": "Fried halloumi cheese, avocado, and fresh salad.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "halloumi burger with avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Mozzarella Sticks",
+          "nameEn": "Mozzarella Sticks",
+          "descriptionFi": "Neljä kappaletta rapeaa juustotikkuja.",
+          "descriptionEn": "Four pieces of crispy mozzarella sticks.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mozzarella sticks",
+          "imageUrl": "https://images.unsplash.com/photo-1734774924912-dcbb467f8599?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW96emFyZWxsYSUyMHN0aWNrc3xlbnwwfDB8fHwxNzk2MTM3MzE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Coca-Cola",
+          "nameEn": "Coca-Cola",
+          "descriptionFi": "0.35l kylmä virvoitusjuoma.",
+          "descriptionEn": "0.35l cold soft drink.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "coca cola can",
+          "imageUrl": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29jYSUyMGNvbGElMjBjYW58ZW58MHwwfHx8MTc5NjEwMTU3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:08:53.718254+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

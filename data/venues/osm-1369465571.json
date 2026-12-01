@@ -1,0 +1,249 @@
+{
+  "id": "osm-1369465571",
+  "slug": "coffee-house",
+  "osmId": "node/1369465571",
+  "name": "Coffee House",
+  "venueType": "cafe",
+  "descriptionFi": "Tunnelmallinen kahvila Helsingin sydämessä. Tarjoamme laadukkaita kahveja, tuoreita leivonnaisia ja herkullisia lounasannoksia.",
+  "descriptionEn": "A cozy cafe in the heart of Helsinki. We offer high-quality coffees, fresh pastries, and delicious lunch options.",
+  "cuisines": [
+    "coffee_shop"
+  ],
+  "address": "Asema-aukio 2",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.170758,
+    "lng": 24.9390144
+  },
+  "website": "https://www.raflaamo.fi/fi/ravintola/helsinki/coffee-house-asema-aukio-helsinki",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGNhZmUlMjBpbnRlcmlvciUyMGFlc3RoZXRpY3xlbnwwfDB8fHwxNzk2MTIzMTk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.6,
+  "reviewCount": 571,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-19:00; Sa-Su 10:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "kahvit_and_juomat",
+      "nameFi": "Kahvit & Juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_macchiato",
+          "nameFi": "Latte Macchiato",
+          "nameEn": "Latte Macchiato",
+          "descriptionFi": "Kerroksittainen maitokahvi, joka on täydellinen nautittavaksi kiireettömästi.",
+          "descriptionEn": "Layered milk coffee, perfect for enjoying slowly.",
+          "priceCents": 540,
+          "vatRate": 13.5,
+          "imageSearchQuery": "latte macchiato glass",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "flat_white",
+          "nameFi": "Flat White",
+          "nameEn": "Flat White",
+          "descriptionFi": "Samettisen pehmeä espresso ja mikrovaahdotettu maito.",
+          "descriptionEn": "Velvety smooth espresso and microfoamed milk.",
+          "priceCents": 480,
+          "vatRate": 13.5,
+          "imageSearchQuery": "flat white coffee art",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "iced_americano",
+          "nameFi": "Iced Americano",
+          "nameEn": "Iced Americano",
+          "descriptionFi": "Raikas ja virkistävä jääkahvi.",
+          "descriptionEn": "Refreshing and crisp iced coffee.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "iced americano glass",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "leivonnaiset",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korvapuusti",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla, jossa on runsaasti kardemummaa.",
+          "descriptionEn": "Traditional Finnish cinnamon bun with cardamom.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish cinnamon bun cardamom",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_cheese",
+          "nameFi": "Juustoinen Croissant",
+          "nameEn": "Cheese Croissant",
+          "descriptionFi": "Lehtevä croissant täytettynä laadukkaalla juustolla.",
+          "descriptionEn": "Flaky croissant filled with high-quality cheese.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cheese croissant pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "lämmitetty",
+              "nameFi": "Valitse valmistustapa",
+              "nameEn": "Choose preparation",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "kylman_ena",
+                  "nameFi": "Kylmänä",
+                  "nameEn": "Cold",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "lämmitetty_ena",
+                  "nameFi": "Lämmitettynä",
+                  "nameEn": "Warmed up",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lounas",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa, chiliä ja kananmunaa.",
+          "descriptionEn": "Toasted sourdough bread, avocado, chili, and egg.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast egg chili",
+          "imageUrl": "https://images.unsplash.com/photo-1772717737730-85eff61606c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXZvY2FkbyUyMHRvYXN0JTIwZWdnJTIwY2hpbGl8ZW58MHwwfHx8MTc5NjA3OTk2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "koko",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "normaali",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "suuri",
+                  "nameFi": "Suuri (+3,50€)",
+                  "nameEn": "Large (+3.50€)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:07:31.415921+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

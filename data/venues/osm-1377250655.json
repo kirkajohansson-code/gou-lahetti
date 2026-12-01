@@ -1,0 +1,217 @@
+{
+  "id": "osm-1377250655",
+  "slug": "ravintola-pomo-dor",
+  "osmId": "node/1377250655",
+  "name": "Ravintola Pomo D’or",
+  "venueType": "restaurant",
+  "descriptionFi": "Aito italialainen ravintola Hietalahdenrannassa. Tarjoamme artesaanipizzoja ja klassisia italialaisia makuja.",
+  "descriptionEn": "Authentic Italian restaurant at Hietalahdenranta. We serve artisanal pizzas and classic Italian flavors.",
+  "cuisines": [
+    "pizza",
+    "italian"
+  ],
+  "address": "Hietalahdenranta 11",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1620441,
+    "lng": 24.9285051
+  },
+  "website": "https://www.pomodor.net/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1622140739492-f82f386260b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXV0aGVudGljJTIwaXRhbGlhbiUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MTMyNDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "authentic italian restaurant interior",
+  "rating": 4.4,
+  "reviewCount": 223,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "antipasti",
+      "nameFi": "Alkupalat",
+      "nameEn": "Appetizers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bruschetta_classic",
+          "nameFi": "Bruschetta Classica",
+          "nameEn": "Classic Bruschetta",
+          "descriptionFi": "Paahdettua hapanjuurileipää, tomaattia, basilikaa ja valkosipulia.",
+          "descriptionEn": "Toasted sourdough bread with tomato, basil, and garlic.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic tomato basil bruschetta",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "caprese_salad",
+          "nameFi": "Caprese-salaatti",
+          "nameEn": "Caprese Salad",
+          "descriptionFi": "Mozzarellaa, tomaattia, tuoretta basilikaa ja laadukasta oliiviöljyä.",
+          "descriptionEn": "Mozzarella, tomato, fresh basil, and high-quality olive oil.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "caprese salad mozzarella tomato basil",
+          "imageUrl": "https://images.unsplash.com/photo-1595587870672-c79b47875c6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcmVzZSUyMHNhbGFkJTIwbW96emFyZWxsYSUyMHRvbWF0byUyMGJhc2lsfGVufDB8MHx8fDE3OTYxMzI0MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pizza_margherita",
+          "nameFi": "Pizza Margherita",
+          "nameEn": "Pizza Margherita",
+          "descriptionFi": "Tomaattikastike, mozzarella, basilika ja oliiviöljy.",
+          "descriptionEn": "Tomato sauce, mozzarella, basil, and olive oil.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "neapolitan margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_diavola",
+          "nameFi": "Pizza Diavola",
+          "nameEn": "Pizza Diavola",
+          "descriptionFi": "Tomaattikastike, mozzarella, salamia ja chiliä.",
+          "descriptionEn": "Tomato sauce, mozzarella, salami, and chili.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy pepperoni diavola pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_prosciutto",
+          "nameFi": "Pizza Prosciutto e Funghi",
+          "nameEn": "Pizza Prosciutto e Funghi",
+          "descriptionFi": "Tomaattikastike, mozzarella, kinkku ja herkkusienet.",
+          "descriptionEn": "Tomato sauce, mozzarella, prosciutto, and mushrooms.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pizza prosciutto and mushrooms",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dolci",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "tiramisu_classic",
+          "nameFi": "Tiramisu",
+          "nameEn": "Tiramisu",
+          "descriptionFi": "Klassinen italialainen jälkiruoka mascarponejuustolla ja espressolla.",
+          "descriptionEn": "Classic Italian dessert with mascarpone cheese and espresso.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "authentic italian tiramisu",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "panna_cotta",
+          "nameFi": "Panna Cotta",
+          "nameEn": "Panna Cotta",
+          "descriptionFi": "Samettinen vaniljapanna cotta marjakastikkeella.",
+          "descriptionEn": "Velvety vanilla panna cotta with berry sauce.",
+          "priceCents": 850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vanilla panna cotta with berry sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:24:55.864337+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

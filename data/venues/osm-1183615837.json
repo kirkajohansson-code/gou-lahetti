@@ -1,0 +1,250 @@
+{
+  "id": "osm-1183615837",
+  "slug": "eestin-herkut",
+  "osmId": "node/1183615837",
+  "name": "Eestin herkut",
+  "venueType": "grocery",
+  "descriptionFi": "Aitoja virolaisia herkkutuotteita ja paikallisia makuja suomalaisille kuluttajille.",
+  "descriptionEn": "Authentic Estonian delicacies and local flavors for Finnish customers.",
+  "cuisines": [
+    "Estonian Delicacies",
+    "Grocery"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2041116,
+    "lng": 25.1464029
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "estonian food basket rye bread cheese",
+  "rating": 4.7,
+  "reviewCount": 331,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-20:00; Sa 11:00-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "delicacies_01",
+      "nameFi": "Eestiläiset herkut",
+      "nameEn": "Estonian Delicacies",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_01",
+          "nameFi": "Vana Tallinn -likööri (200ml)",
+          "nameEn": "Vana Tallinn Liqueur (200ml)",
+          "descriptionFi": "Perinteinen ja aromaattinen virolainen yrttilikööri.",
+          "descriptionEn": "Traditional and aromatic Estonian herbal liqueur.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vana tallinn liqueur bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_02",
+          "nameFi": "Must leib -ruisleipä",
+          "nameEn": "Black Rye Bread",
+          "descriptionFi": "Tummaa ja täyteläistä perinteistä virolaista ruisleipää.",
+          "descriptionEn": "Dark and rich traditional Estonian rye bread.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "estonian black rye bread",
+          "imageUrl": "https://images.unsplash.com/photo-1586444248902-2f64eddc13df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZXN0b25pYW4lMjBibGFjayUyMHJ5ZSUyMGJyZWFkfGVufDB8MHx8fDE3OTYxNjI0NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_03",
+          "nameFi": "Suolattu savukala",
+          "nameEn": "Salted Smoked Fish",
+          "descriptionFi": "Korkealaatuista savustettua kalaa suoraan mereltä.",
+          "descriptionEn": "High-quality smoked fish straight from the sea.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "smoked fish fillet",
+          "imageUrl": "https://images.unsplash.com/photo-1656389863625-59de2275fb7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c21va2VkJTIwZmlzaCUyMGZpbGxldHxlbnwwfDB8fHwxNzk2MTYyNDQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_02",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_04",
+          "nameFi": "Kohupiimaleivasalaatti",
+          "nameEn": "Curd Cheese Pastry",
+          "descriptionFi": "Makea ja pehmeä juustoleivonnainen.",
+          "descriptionEn": "Sweet and soft curd cheese pastry.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "estonian curd cheese pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1702742322469-36315505728f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZXN0b25pYW4lMjBjdXJkJTIwY2hlZXNlJTIwcGFzdHJ5fGVufDB8MHx8fDE3OTYxNjI0NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_01",
+              "nameFi": "Valitse lisäke",
+              "nameEn": "Choose topping",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_01_a",
+                  "nameFi": "Marjahillo",
+                  "nameEn": "Berry Jam",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_01_b",
+                  "nameFi": "Kermavaahto",
+                  "nameEn": "Whipped Cream",
+                  "priceDeltaCents": 80,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prod_05",
+          "nameFi": "Karamellisoitu kaurapuuro",
+          "nameEn": "Caramelized Oat Porridge",
+          "descriptionFi": "Perinteinen aamupala täyteläisellä maulla.",
+          "descriptionEn": "Traditional breakfast with a rich flavor.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oatmeal porridge bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1610406765661-57646c40da59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0bWVhbCUyMHBvcnJpZGdlJTIwYm93bHxlbnwwfDB8fHwxNzk2MTYyNDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cheese_03",
+      "nameFi": "Juustot",
+      "nameEn": "Cheeses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_06",
+          "nameFi": "Paistettu juusto",
+          "nameEn": "Fried Cheese",
+          "descriptionFi": "Kultainen ja rapea juustopala.",
+          "descriptionEn": "Golden and crispy cheese piece.",
+          "priceCents": 690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fried cheese snack",
+          "imageUrl": "https://images.unsplash.com/photo-1728468314335-3f973a10e53d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJpZWQlMjBjaGVlc2UlMjBzbmFja3xlbnwwfDB8fHwxNzk2MTYyNDQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_02",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_02_a",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_02_b",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:00:44.571114+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

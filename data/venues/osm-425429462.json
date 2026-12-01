@@ -1,0 +1,233 @@
+{
+  "id": "osm-425429462",
+  "slug": "kumpulan-maauimalan-kahvio",
+  "osmId": "node/425429462",
+  "name": "Kumpulan maauimalan kahvio",
+  "venueType": "cafe",
+  "descriptionFi": "Kumpulan maauimalan viihtyisä kahvio tarjoaa herkullisia välipaloja ja juomia uinnin lomaan.",
+  "descriptionEn": "Kumpula Sea Pool's cozy cafe offers delicious snacks and drinks to enjoy after your swim.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00550",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2084035,
+    "lng": 24.9576788
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy cafe interior with wooden tables",
+  "rating": 4.3,
+  "reviewCount": 368,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sandwich_category",
+      "nameFi": "Välipalat & Leivät",
+      "nameEn": "Snacks & Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kaurapuuro marjoilla",
+          "nameEn": "Oatmeal with berries",
+          "descriptionFi": "Klassinen aamupala tai välipala: kaurapuuroa ja tuoreita marjoja.",
+          "descriptionEn": "A classic breakfast or snack: oatmeal topped with fresh berries.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oatmeal with fresh berries in a bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kylmä voileipä",
+          "nameEn": "Cold Sandwich",
+          "descriptionFi": "Tuoretta paahtoleipää, kinkkua, juustoa ja salaattia.",
+          "descriptionEn": "Fresh toasted bread with ham, cheese, and salad.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ham and cheese sandwich on white bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_group_1",
+              "nameFi": "Valitse leipä",
+              "nameEn": "Choose bread",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1",
+                  "nameFi": "Valkoinen paahtoleipä",
+                  "nameEn": "White toast",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2",
+                  "nameFi": "Ruisleipä",
+                  "nameEn": "Rye bread",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Pannukakku",
+          "nameEn": "Finnish Pancake",
+          "descriptionFi": "Perinteinen suomalainen pannukakku hilloilla.",
+          "descriptionEn": "Traditional Finnish pancake served with berry jam.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish pancake with raspberry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drink_category",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Suodatinkahvi",
+          "nameEn": "Filter Coffee",
+          "descriptionFi": "Tuoretta ja laadukasta suodatinkahvia.",
+          "descriptionEn": "Fresh and high-quality filter coffee.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cup of black filter coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Tuoremehu",
+          "nameEn": "Fresh Juice",
+          "descriptionFi": "Appelsiini- tai omenamehua.",
+          "descriptionEn": "Orange or apple juice.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "glass of orange juice",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Lämmin kaakao",
+          "nameEn": "Hot Chocolate",
+          "descriptionFi": "Samettinen ja täyteläinen kaakao.",
+          "descriptionEn": "Velvety and rich hot chocolate.",
+          "priceCents": 480,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cup of hot chocolate with marshmallows",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_group_2",
+              "nameFi": "Lisätä",
+              "nameEn": "Add-ons",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_3",
+                  "nameFi": "Kermavaahto",
+                  "nameEn": "Whipped cream",
+                  "priceDeltaCents": 60,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:38:47.027568+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

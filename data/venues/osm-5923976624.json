@@ -1,0 +1,250 @@
+{
+  "id": "osm-5923976624",
+  "slug": "maustekeidas",
+  "osmId": "node/5923976624",
+  "name": "Maustekeidas",
+  "venueType": "grocery",
+  "descriptionFi": "Maustekeidas tarjoaa laadukkaita mausteseinäisiä herkkua ja tuoreita raaka-aineita suoraan kotiisi.",
+  "descriptionEn": "Maustekeidas offers high-quality spiced delicacies and fresh ingredients delivered straight to your home.",
+  "cuisines": [
+    "Grocery",
+    "Specialty Food"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.18022,
+    "lng": 24.9515769
+  },
+  "website": "https://www.hakaniemenkauppahalli.fi/kauppias/maustekeidas/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "spices and gourmet grocery store aesthetic",
+  "rating": 4.4,
+  "reviewCount": 449,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Mausteseinäiset herkut",
+      "nameEn": "Spiced Delicacies",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_1",
+          "nameFi": "Savustettu Paprikasuola",
+          "nameEn": "Smoked Paprika Salt",
+          "descriptionFi": "Käsityönä tehty, syväsavustettu paprikasuola.",
+          "descriptionEn": "Handcrafted, deep-smoked paprika salt.",
+          "priceCents": 690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "smoked paprika salt jar",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_2",
+          "nameFi": "Chili-Garlic Öljy",
+          "nameEn": "Chili-Garlic Oil",
+          "descriptionFi": "Hitaasti uutettu valkosipuli- ja chilinuoli.",
+          "descriptionEn": "Slow-infused garlic and chili oil.",
+          "priceCents": 850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chili garlic oil bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_3",
+          "nameFi": "Kurkuma-Inkivääri Seos",
+          "nameEn": "Turmeric-Ginger Blend",
+          "descriptionFi": "Terveellinen ja kirkas mausteseos.",
+          "descriptionEn": "Healthy and vibrant spice blend.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "turmeric ginger spice powder",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Tuoreet Raaka-aineet",
+      "nameEn": "Fresh Ingredients",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_4",
+          "nameFi": "Aasialainen Basilika",
+          "nameEn": "Thai Basil",
+          "descriptionFi": "Tuoretta ja tuoksuvaa basilikaa.",
+          "descriptionEn": "Fresh and aromatic basil.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh thai basil bunch",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_5",
+          "nameFi": "Erikois-Hummus",
+          "nameEn": "Specialty Hummus",
+          "descriptionFi": "Samettinen ja täyteläinen hummus.",
+          "descriptionEn": "Velvety and rich hummus.",
+          "priceCents": 540,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy hummus bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse maku",
+              "nameEn": "Select flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Perinteinen",
+                  "nameEn": "Classic",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Pähkinäinen",
+                  "nameEn": "Nutty",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Pientuottajien Juomat",
+      "nameEn": "Artisan Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_6",
+          "nameFi": "Inkivääriolut",
+          "nameEn": "Ginger Beer",
+          "descriptionFi": "Luonnollinen ja hieman tulinen juoma.",
+          "descriptionEn": "Natural and slightly spicy drink.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "craft ginger beer bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "330ml",
+                  "nameEn": "330ml",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "500ml",
+                  "nameEn": "500ml",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:04:06.176796+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

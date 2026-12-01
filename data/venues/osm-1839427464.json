@@ -1,0 +1,249 @@
+{
+  "id": "osm-1839427464",
+  "slug": "alepa-3",
+  "osmId": "node/1839427464",
+  "name": "Alepa",
+  "venueType": "grocery",
+  "descriptionFi": "Alepa - Tuoreita päivittäistavaroita ja herkkuja suoraan kotiovellesi.",
+  "descriptionEn": "Alepa - Fresh groceries and snacks delivered straight to your door.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Sturenkatu 40",
+  "postalCode": "00550",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1960664,
+    "lng": 24.9597035
+  },
+  "website": "https://alepa.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "alepa grocery store storefront",
+  "rating": 4.3,
+  "reviewCount": 610,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 06:30-23:00; Sa 08:00-23:00; Su 09:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Mejeriat ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_valio_1l",
+          "nameFi": "Valio Kulta Maito 1l",
+          "nameEn": "Valio Kulta Milk 1l",
+          "descriptionFi": "Täysmaito, laadukas ja kermainen.",
+          "descriptionEn": "Full cream milk, high quality and creamy.",
+          "priceCents": 189,
+          "vatRate": 13.5,
+          "imageSearchQuery": "valio gold milk 1l",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "oatly_oat_milk",
+          "nameFi": "Oatly Kaura-juoma",
+          "nameEn": "Oatly Oat Drink",
+          "descriptionFi": "Herkullinen ja kaurapohjainen juoma.",
+          "descriptionEn": "Delicious and oat-based drink.",
+          "priceCents": 249,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oatly oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_500ml",
+                  "nameFi": "500 ml",
+                  "nameEn": "500 ml",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_1l",
+                  "nameFi": "1 l",
+                  "nameEn": "1 l",
+                  "priceDeltaCents": 80,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bakery_and_snacks",
+      "nameFi": "Leipomo ja välipalat",
+      "nameEn": "Bakery & Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "finnish_rye_bread",
+          "nameFi": "Ruisleipä (viipale)",
+          "nameEn": "Rye Bread (slice)",
+          "descriptionFi": "Perinteistä suomalaista tummaa ruisleipää.",
+          "descriptionEn": "Traditional Finnish dark rye bread.",
+          "priceCents": 120,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish rye bread slice",
+          "imageUrl": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMHJ5ZSUyMGJyZWFkJTIwc2xpY2V8ZW58MHwwfHx8MTc5NjA4MzIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "fazer_chocolate",
+          "nameFi": "Fazer Sininen",
+          "nameEn": "Fazer Blue Chocolate",
+          "descriptionFi": "Maailman parasta suklaata.",
+          "descriptionEn": "The world's best chocolate.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fazer blue chocolate bar",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "beverages",
+      "nameFi": "Juomat",
+      "nameEn": "Beverages",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "coca_cola_classic",
+          "nameFi": "Coca-Cola 0.5l",
+          "nameEn": "Coca-Cola 0.5l",
+          "descriptionFi": "Klassinen virvoitusjuoma.",
+          "descriptionEn": "Classic refreshing soft drink.",
+          "priceCents": 199,
+          "vatRate": 13.5,
+          "imageSearchQuery": "coca cola 0.5l bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kulta_pilsner",
+          "nameFi": "Kulta Pilsner 0.33l",
+          "nameEn": "Kulta Pilsner 0.33l",
+          "descriptionFi": "Raikas ja kevyt lager.",
+          "descriptionEn": "Fresh and light lager.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beer bottle pilsner",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "temperature_selection",
+              "nameFi": "Lämpötila",
+              "nameEn": "Temperature",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "chilled",
+                  "nameFi": "Kylmänä",
+                  "nameEn": "Chilled",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "room_temp",
+                  "nameFi": "Huoneenlämpöisenä",
+                  "nameEn": "Room temperature",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:43:14.439132+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

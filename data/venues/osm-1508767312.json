@@ -1,0 +1,186 @@
+{
+  "id": "osm-1508767312",
+  "slug": "osaka-sushi",
+  "osmId": "node/1508767312",
+  "name": "Osaka Sushi",
+  "venueType": "restaurant",
+  "descriptionFi": "Tuoretta ja laadukasta sushia sydämessä Helsinkiä.",
+  "descriptionEn": "Fresh and high-quality sushi in the heart of Helsinki.",
+  "cuisines": [
+    "sushi"
+  ],
+  "address": "Kampinkuja 2",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1679111,
+    "lng": 24.9309121
+  },
+  "website": "https://www.osakasushi.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1765100023015-941b763b78c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3VzaGklMjBwbGF0dGVyJTIwcmVzdGF1cmFudHxlbnwwfDB8fHwxNzk2MTQ1NTkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "sushi platter restaurant",
+  "rating": 4.4,
+  "reviewCount": 475,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:30-21:00; Sa-Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "maki-setit",
+      "nameFi": "Maki-setit",
+      "nameEn": "Maki Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon-nigiri-set",
+          "nameFi": "Lohi-nigiri (6 kpl)",
+          "nameEn": "Salmon Nigiri (6 pcs)",
+          "descriptionFi": "Tuoretta lohenpalaa riisin päällä.",
+          "descriptionEn": "Fresh salmon slices on top of seasoned rice.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon nigiri sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1583623025817-d180a2221d0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2FsbW9uJTIwbmlnaXJpJTIwc3VzaGl8ZW58MHwwfHx8MTc5NjEzMzc0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salmon-avocado-maki",
+          "nameFi": "Lohi & avokado -maki",
+          "nameEn": "Salmon & Avocado Maki",
+          "descriptionFi": "Klassinen maki-rulla lohella ja pehmeällä avokadolla.",
+          "descriptionEn": "Classic maki roll with salmon and creamy avocado.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon avocado maki roll",
+          "imageUrl": "https://images.unsplash.com/photo-1635526910429-051cf1ed127e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2FsbW9uJTIwYXZvY2FkbyUyMG1ha2klMjByb2xsfGVufDB8MHx8fDE3OTYwODcxNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "erikoisrollit",
+      "nameFi": "Erikoisrollit",
+      "nameEn": "Special Rolls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "dragon-roll",
+          "nameFi": "Dragon Roll",
+          "nameEn": "Dragon Roll",
+          "descriptionFi": "Uskomatonta herkuttelua: katkarapua, kurkkua ja avokadoa.",
+          "descriptionEn": "Delicious roll with shrimp, cucumber, and avocado.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dragon roll sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1712192674556-4a89f20240c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZHJhZ29uJTIwcm9sbCUyMHN1c2hpfGVufDB8MHx8fDE3OTYxNDU1OTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spicy-tuna-roll",
+          "nameFi": "Spicy Tuna Roll",
+          "nameEn": "Spicy Tuna Roll",
+          "descriptionFi": "Mausteista tonnikalaa ja kevätsipulia.",
+          "descriptionEn": "Spicy tuna with spring onion.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy tuna roll sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1617196035154-1e7e6e28b0db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3BpY3klMjB0dW5hJTIwcm9sbCUyMHN1c2hpfGVufDB8MHx8fDE3OTYxNDU1OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lisat",
+      "nameFi": "Lisät",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "edamame",
+          "nameFi": "Edamame-pavut",
+          "nameEn": "Edamame Beans",
+          "descriptionFi": "Suolattuja höyrytettyjä edamame-papuja.",
+          "descriptionEn": "Salted steamed edamame beans.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "edamame beans",
+          "imageUrl": "https://images.unsplash.com/photo-1611810174991-5cdd99a2c6b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZWRhbWFtZSUyMGJlYW5zfGVufDB8MHx8fDE3OTYwODcxNzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T17:19:52.868635+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

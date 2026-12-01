@@ -1,0 +1,249 @@
+{
+  "id": "osm-11546979308",
+  "slug": "bibi",
+  "osmId": "node/11546979308",
+  "name": "Bibi",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja persialaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Persian flavors from the heart of Helsinki.",
+  "cuisines": [
+    "persian"
+  ],
+  "address": "Kauppakartanonkatu 3",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2094236,
+    "lng": 25.0857291
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "persian food platter aesthetic",
+  "rating": 4.5,
+  "reviewCount": 334,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starters_persian",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Hummus ja tuore pita",
+          "nameEn": "Hummus and fresh pita",
+          "descriptionFi": "Samettista kikhernehummusta, tarjoillaan lämpimän pitaleivän kanssa.",
+          "descriptionEn": "Creamy chickpea hummus served with warm pita bread.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "hummus with pita bread",
+          "imageUrl": "https://images.unsplash.com/photo-1591299177061-2151e53fcaea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aHVtbXVzJTIwd2l0aCUyMHBpdGElMjBicmVhZHxlbnwwfDB8fHwxNzk2MTU0MDg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Falafel-annos",
+          "nameEn": "Falafel platter",
+          "descriptionFi": "Rapeita falafel-palloja, tahinia ja raikasta salaattia.",
+          "descriptionEn": "Crispy falafel balls served with tahini and fresh salad.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "falafel platter with tahini",
+          "imageUrl": "https://images.unsplash.com/photo-1786174045057-89e6449f47d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmFsYWZlbCUyMHBsYXR0ZXIlMjB3aXRoJTIwdGFoaW5pfGVufDB8MHx8fDE3OTYxNTQwODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains_persian",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Kofta Kebab ja safraaniriisi",
+          "nameEn": "Kofta Kebab and saffron rice",
+          "descriptionFi": "Mausteista jauhelihakebabia, safraanilla maustettua riisiä ja grillattuja kasviksia.",
+          "descriptionEn": "Spiced minced meat kofta, saffron-infused rice, and grilled vegetables.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kofta kebab with saffron rice",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Jalfrezi Chicken",
+          "nameEn": "Jalfrezi Chicken",
+          "descriptionFi": "Kanaa ja paprikaa mausteisessa kastikkeessa.",
+          "descriptionEn": "Chicken and bell peppers in a spicy sauce.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken curry with peppers",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_persian",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Extra safraaniriisi",
+          "nameEn": "Extra saffron rice",
+          "descriptionFi": "Lisäannos meidän täyteläistä safraaniriisiä.",
+          "descriptionEn": "Extra portion of our rich saffron rice.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "saffron rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Tzatziki / Tahini -kastike",
+          "nameEn": "Tzatziki / Tahini sauce",
+          "descriptionFi": "Valitse suosikkikastikkeeksi.",
+          "descriptionEn": "Choose your favorite sauce.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tahini sauce bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Choose sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_tahini",
+                  "nameFi": "Tahini",
+                  "nameEn": "Tahini",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_yogurt",
+                  "nameFi": "Valkosipuli-jogurtti",
+                  "nameEn": "Garlic Yogurt",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:21:17.581140+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

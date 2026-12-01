@@ -1,0 +1,201 @@
+{
+  "id": "osm-10202231026",
+  "slug": "ravintola-masala-hut",
+  "osmId": "node/10202231026",
+  "name": "Ravintola Masala Hut",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja nepalalaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic Nepalese flavors in the heart of Helsinki.",
+  "cuisines": [
+    "nepalese"
+  ],
+  "address": "Työpajankatu 6",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1888329,
+    "lng": 24.9748943
+  },
+  "website": "https://www.masalahut.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "nepalese momos and curry food photography",
+  "rating": 4.3,
+  "reviewCount": 380,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-21:00; Sa 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "momos",
+      "nameFi": "Momot",
+      "nameEn": "Momos",
+      "descriptionFi": "Höyrytetyt tai paistetut nepalalaiset nyytit.",
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "veg_momo",
+          "nameFi": "Kasvis-momot",
+          "nameEn": "Vegetable Momos",
+          "descriptionFi": "Höyrytetyt nyytit täytettynä tuoreilla kasviksilla ja mausteilla.",
+          "descriptionEn": "Steamed dumplings filled with fresh vegetables and spices.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable momos nepalese",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_momo",
+          "nameFi": "Kana-momot",
+          "nameEn": "Chicken Momos",
+          "descriptionFi": "Mausteinen kanatäyte, tarjoillaan mausteisen chutneyn kanssa.",
+          "descriptionEn": "Spiced chicken filling, served with spicy chutney.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken momos nepalese",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": "Perinteisiä nepalalaisia klassikoita.",
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "chicken_curry",
+          "nameFi": "Kana-curry",
+          "nameEn": "Chicken Curry",
+          "descriptionFi": "Mieto ja aromaattinen kana-curry, tarjoillaan basmatiriisin kanssa.",
+          "descriptionEn": "Mild and aromatic chicken curry, served with basmati rice.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nepalese chicken curry basmati rice",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lamb_mutton_curry",
+          "nameFi": "Lampaankarri",
+          "nameEn": "Lamb Curry",
+          "descriptionFi": "Hitaasti haudutettua lammasta nepalalaisilla mausteilla.",
+          "descriptionEn": "Slow-cooked lamb with authentic Nepalese spices.",
+          "priceCents": 1850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nepalese lamb curry",
+          "imageUrl": "https://images.unsplash.com/photo-1710091691802-7dedb8af9a77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bmVwYWxlc2UlMjBsYW1iJTIwY3Vycnl8ZW58MHwwfHx8MTc5NjEzMzc4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": "Täydellisiä lisukkeita ateriallesi.",
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "naan_bread",
+          "nameFi": "Naan-leipä",
+          "nameEn": "Naan Bread",
+          "descriptionFi": "Tuoretta, pehmeää naan-leipää.",
+          "descriptionEn": "Fresh, soft naan bread.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh naan bread",
+          "imageUrl": "https://images.unsplash.com/photo-1655979284091-eea0e93405ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBuYWFuJTIwYnJlYWR8ZW58MHwwfHx8MTc5NjE0MTMyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "rice_extra",
+          "nameFi": "Lisäriisi",
+          "nameEn": "Extra Rice",
+          "descriptionFi": "Lisäannos höyrytettyä basmatiriisiä.",
+          "descriptionEn": "Extra portion of steamed basmati rice.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "basmati rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:04:29.144020+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

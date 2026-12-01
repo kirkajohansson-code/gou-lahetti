@@ -1,0 +1,225 @@
+{
+  "id": "osm-7086261467",
+  "slug": "siisti-kirppis",
+  "osmId": "node/7086261467",
+  "name": "Siisti Kirppis",
+  "venueType": "fashion",
+  "descriptionFi": "Siisti Kirppis on trendikäs vaatekauppa Helsingin sydämessä. Löydät meiltä kuratoitua vintage-muotia, laadukkaita second hand -vaatteita ja uniikkeja asusteita.",
+  "descriptionEn": "Siisti Kirppis is a trendy fashion boutique in the heart of Helsinki. Find curated vintage fashion, high-quality second-hand clothing, and unique accessories.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Suezinkatu 3",
+  "postalCode": "00220",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.158503,
+    "lng": 24.920395
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "aesthetic vintage clothing store interior",
+  "rating": 4.7,
+  "reviewCount": 586,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 11:00-18:00; Sa 11:00-15:00; Su 12:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "vintage-vaatteet",
+      "nameFi": "Vintage-vaatteet",
+      "nameEn": "Vintage Clothing",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "vint-001",
+          "nameFi": "Retro Denim Takki",
+          "nameEn": "Retro Denim Jacket",
+          "descriptionFi": "Klassinen 90-luvun tyylinen denim takki, jossa on upea patina.",
+          "descriptionEn": "Classic 90s style denim jacket with a beautiful patina.",
+          "priceCents": 4500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vintage oversized denim jacket",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vint-002",
+          "nameFi": "Boho-tyylinen Silkkihihna",
+          "nameEn": "Boho Silk Scarf",
+          "descriptionFi": "Pieni ja tyylikäs silkkihuivi, joka tuo väriä asuun.",
+          "descriptionEn": "Small and stylish silk scarf to add color to your outfit.",
+          "priceCents": 1850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vintage silk floral scarf",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vint-003",
+          "nameFi": "Yliinnyt Neule",
+          "nameEn": "Oversized Knit Sweater",
+          "descriptionFi": "Pehmeä ja lämmin neule, täydellinen syksyn asuste.",
+          "descriptionEn": "Soft and warm knit sweater, the perfect autumn accessory.",
+          "priceCents": 3200,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oversized vintage knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "asusteet",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "acc-001",
+          "nameFi": "Kultainen Koruranneke",
+          "nameEn": "Gold Bangle Bracelet",
+          "descriptionFi": "Ajaton kultainen rannekoru, sopii niin juhlaan kuin arkeen.",
+          "descriptionEn": "Timeless gold bangle, perfect for both celebrations and everyday wear.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vintage gold bangle bracelet",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "acc-002",
+          "nameFi": "Nahkainen Laukku",
+          "nameEn": "Leather Handbag",
+          "descriptionFi": "Laadukas vintage nahkalaukku, jossa on tilaa tärkeimmille tavaroille.",
+          "descriptionEn": "High-quality vintage leather handbag with space for your essentials.",
+          "priceCents": 5900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vintage brown leather handbag",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt-001",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt-001-1",
+                  "nameFi": "Ruskea",
+                  "nameEn": "Brown",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt-001-2",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "erikoistuotteet",
+      "nameFi": "Erikoistuotteet",
+      "nameEn": "Special Finds",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spec-001",
+          "nameFi": "Designer-huivi",
+          "nameEn": "Designer Scarf",
+          "descriptionFi": "Harvinainen löytö tunnetulta brändiltä.",
+          "descriptionEn": "A rare find from a well-known brand.",
+          "priceCents": 8900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "luxury designer silk scarf",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:24:42.039441+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-6103686362",
+  "slug": "kappahl",
+  "osmId": "node/6103686362",
+  "name": "KappAhl",
+  "venueType": "fashion",
+  "descriptionFi": "KappAhl Fashion Store - Itis",
+  "descriptionEn": "KappAhl Fashion Store - Itis",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Itäkatu 1-5",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2117908,
+    "lng": 25.0823347
+  },
+  "website": "https://www.kappahl.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fashion clothing store interior",
+  "rating": 4.9,
+  "reviewCount": 311,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-21:00; Sa 10:00-20:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "womens_wear",
+      "nameFi": "Naisten vaatteet",
+      "nameEn": "Women's Wear",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Klassinen neulepusero",
+          "nameEn": "Classic Knit Sweater",
+          "descriptionFi": "Tyylikäs ja pehmeä neule jokapäiväiseen käyttöön.",
+          "descriptionEn": "Stylish and soft knit sweater for everyday use.",
+          "priceCents": 3490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "women's casual knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "High Waist -farkut",
+          "nameEn": "High Waist Jeans",
+          "descriptionFi": "Imartelevat korkeavyötäröiset farkut, jossa on joustava vyötärö.",
+          "descriptionEn": "Flattering high-waisted jeans with a stretch waist.",
+          "priceCents": 4990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "women's high waist blue jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kesäinen maksimekko",
+          "nameEn": "Summer Maxi Dress",
+          "descriptionFi": "Kepeä ja värikäs mekko lämpimiin päiviin.",
+          "descriptionEn": "Light and colorful dress for warm days.",
+          "priceCents": 5990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "women's floral maxi dress",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mens_wear",
+      "nameFi": "Miesten vaatteet",
+      "nameEn": "Men's Wear",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Basic T-paita",
+          "nameEn": "Basic T-shirt",
+          "descriptionFi": "Laadukas puuvillainen t-paita eri väreissä.",
+          "descriptionEn": "High-quality cotton t-shirt in various colors.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "men's plain cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Chinos-housut",
+          "nameEn": "Chino Pants",
+          "descriptionFi": "Monikäyttöiset chino-housut vapaa-aikaan ja töihin.",
+          "descriptionEn": "Versatile chino pants for leisure and work.",
+          "priceCents": 3990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "men's slim fit chino pants",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Vakoseteli",
+          "nameEn": "Fashion Belt",
+          "descriptionFi": "Tyylikäs nahkavyö asun viimeistelyyn.",
+          "descriptionEn": "Stylish leather belt to complete your outfit.",
+          "priceCents": 1990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "men's leather belt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "color_selection",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "black",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "brown",
+                  "nameFi": "Ruskea",
+                  "nameEn": "Brown",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:13:43.625135+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

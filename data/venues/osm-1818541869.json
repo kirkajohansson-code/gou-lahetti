@@ -1,0 +1,256 @@
+{
+  "id": "osm-1818541869",
+  "slug": "everlast",
+  "osmId": "node/1818541869",
+  "name": "Everlast",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs vaatevalikoima suoraan kotiisi.",
+  "descriptionEn": "Stylish fashion selection delivered straight to your door.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Hämeentie 22",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1823633,
+    "lng": 24.9561056
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1770226415002-dbbd40327ec7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwbWluaW1hbGlzdCUyMGNsb3RoaW5nJTIwYm91dGlxdWUlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MDgxNzcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern minimalist clothing boutique interior",
+  "rating": 4.9,
+  "reviewCount": 540,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 12:00-17:00; Sa 12:00-16:00; Su off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Klassikot",
+      "nameEn": "Classics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Valkoinen puuvillapaita",
+          "nameEn": "White Cotton Shirt",
+          "descriptionFi": "Ajaton ja laadukas valkoinen puuvillapaita jokaiselle tilanteeseen.",
+          "descriptionEn": "Timeless and high-quality white cotton shirt for every occasion.",
+          "priceCents": 4590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "white premium cotton button down shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Denim-farkut",
+          "nameEn": "Denim Jeans",
+          "descriptionFi": "Kestävä ja tyylikäs denim-farkku suosituilla leikkauksilla.",
+          "descriptionEn": "Durable and stylish denim jeans with a popular fit.",
+          "priceCents": 7990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic blue denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1640336437301-8368b53861ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGJsdWUlMjBkZW5pbSUyMGplYW5zfGVufDB8MHx8fDE3OTYwOTA0Mzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Neulepusero",
+          "nameEn": "Knit Sweater",
+          "descriptionFi": "Pehmeä neulepusero, joka sopii täydellisesti kerrospukeutumiseen.",
+          "descriptionEn": "Soft knit sweater, perfect for layering.",
+          "priceCents": 5490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist beige knit sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Nahkavyö",
+          "nameEn": "Leather Belt",
+          "descriptionFi": "Korkealaatuinen nahkavyö mustana tai ruskeana.",
+          "descriptionEn": "High-quality leather belt available in black or brown.",
+          "priceCents": 2990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "black leather belt minimalist",
+          "imageUrl": "https://images.unsplash.com/photo-1786553283657-4b080ff5c103?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmxhY2slMjBsZWF0aGVyJTIwYmVsdCUyMG1pbmltYWxpc3R8ZW58MHwwfHx8MTc5NjExNTk2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Väri",
+              "nameEn": "Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Ruskea",
+                  "nameEn": "Brown",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Aurinkolasit",
+          "nameEn": "Sunglasses",
+          "descriptionFi": "Tyylikkäät aurinkolasit UV-suojalla.",
+          "descriptionEn": "Stylish sunglasses with UV protection.",
+          "priceCents": 12900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "modern black sunglasses",
+          "imageUrl": "https://images.unsplash.com/photo-1610136649349-0f646f318053?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwYmxhY2slMjBzdW5nbGFzc2VzfGVufDB8MHx8fDE3OTYwOTA0NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Uutuudet",
+      "nameEn": "New Arrivals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Oversize-t-paita",
+          "nameEn": "Oversize T-Shirt",
+          "descriptionFi": "Rentoon tyyliin sopiva väljä t-paita.",
+          "descriptionEn": "Loose-fit t-shirt for a relaxed style.",
+          "priceCents": 2990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oversized heavy cotton t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_3",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:49:25.862222+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

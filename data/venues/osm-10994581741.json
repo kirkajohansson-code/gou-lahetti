@@ -1,0 +1,279 @@
+{
+  "id": "osm-10994581741",
+  "slug": "la-mardino-s-pizzeria",
+  "osmId": "node/10994581741",
+  "name": "La Mardino's pizzeria",
+  "venueType": "fast_food",
+  "descriptionFi": "La Mardino's Pizzeria tarjoaa aitoja italialaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "La Mardino's Pizzeria offers authentic Italian flavors in the heart of Helsinki.",
+  "cuisines": [
+    "pizza"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.18159,
+    "lng": 24.9552097
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1760413445188-1318f64b128a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aXRhbGlhbiUyMHBpenplcmlhJTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDB8MHx8fDE3OTYwOTc3Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "italian pizzeria restaurant interior",
+  "rating": 4.3,
+  "reviewCount": 590,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:00-22:00; Fr 10:00-23:00; Sa 11:00-23:00; Su 11:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_1",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen tomaattikastike, mozzarella ja basilika.",
+          "descriptionEn": "Classic tomato sauce, mozzarella, and basil.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic margherita pizza basil",
+          "imageUrl": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMG1hcmdoZXJpdGElMjBwaXp6YSUyMGJhc2lsfGVufDB8MHx8fDE3OTYwOTc3NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_2",
+          "nameFi": "Diavola",
+          "nameEn": "Diavola",
+          "descriptionFi": "Tulinen pizza salamilla, chilillä ja oliiveilla.",
+          "descriptionEn": "Spicy pizza with salami, chili, and olives.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "diavola spicy salami pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_3",
+          "nameFi": "Quattro Formaggi",
+          "nameEn": "Quattro Formaggi",
+          "descriptionFi": "Neljä eri juustoa: mozzarella, gorgonzola, parmesan ja fontina.",
+          "descriptionEn": "Four cheeses: mozzarella, gorgonzola, parmesan, and fontina.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "four cheese pizza gorgonzola",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_4",
+          "nameFi": "Mozzarellatikut",
+          "nameEn": "Mozzarella Sticks",
+          "descriptionFi": "Rapeaksi paistetut juustotikut dippikastikkeella.",
+          "descriptionEn": "Crispy fried mozzarella sticks with dipping sauce.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fried mozzarella sticks",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_5",
+          "nameFi": "Perunaviherros",
+          "nameEn": "Potato Wedges",
+          "descriptionFi": "Mausteiset lohkoperunat.",
+          "descriptionEn": "Spiced potato wedges.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "seasoned potato wedges",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_6",
+          "nameFi": "Coca-Cola",
+          "nameEn": "Coca-Cola",
+          "descriptionFi": "0.35l kylmä virvoitusjuoma.",
+          "descriptionEn": "0.35l cold soft drink.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "coca cola can",
+          "imageUrl": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29jYSUyMGNvbGElMjBjYW58ZW58MHwwfHx8MTc5NjEwMTU3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "opt_size",
+      "nameFi": "Valitse koko",
+      "nameEn": "Select size",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_size_reg",
+          "nameFi": "Regular",
+          "nameEn": "Regular",
+          "descriptionFi": "Normaali koko",
+          "descriptionEn": "Standard size",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "opt_size_large",
+          "nameFi": "Suuri",
+          "nameEn": "Large",
+          "descriptionFi": "Suuri koko",
+          "descriptionEn": "Large size",
+          "priceCents": 1790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "opt_toppings",
+      "nameFi": "Lisätä täytteet",
+      "nameEn": "Extra toppings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "top_pepperoni",
+          "nameFi": "Pepperoni",
+          "nameEn": "Pepperoni",
+          "descriptionFi": "Lisää tulisuutta!",
+          "descriptionEn": "Add some spice!",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "top_mushroom",
+          "nameFi": "Herkku",
+          "nameEn": "Mushroom",
+          "descriptionFi": "Tuoreita herkkunsiivuja.",
+          "descriptionEn": "Fresh mushroom slices.",
+          "priceCents": 200,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:50:20.243432+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

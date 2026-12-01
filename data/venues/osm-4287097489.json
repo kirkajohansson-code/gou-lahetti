@@ -1,0 +1,201 @@
+{
+  "id": "osm-4287097489",
+  "slug": "puotilan-kartano",
+  "osmId": "node/4287097489",
+  "name": "Puotilan kartano",
+  "venueType": "restaurant",
+  "descriptionFi": "Puotilan kartano tarjoaa perinteisiä suomalaisia makuja ja paikallisia raaka-aineita kauniissa ympäristössä.",
+  "descriptionEn": "Puotilan kartano offers traditional Finnish flavors and local ingredients in a beautiful setting.",
+  "cuisines": [
+    "regional"
+  ],
+  "address": "Puotilantie 7",
+  "postalCode": "00910",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2118782,
+    "lng": 25.107025
+  },
+  "website": "https://www.puotilankartano.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "finnish manor restaurant interior",
+  "rating": 4.3,
+  "reviewCount": 383,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-14:30; Sa,Su 11:00-14:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Savulohi ja tillikastike",
+          "nameEn": "Smoked Salmon with Dill Sauce",
+          "descriptionFi": "Laadukasta savulohta, tuoretta tillikastiketta ja uutta perunaa.",
+          "descriptionEn": "High-quality smoked salmon with fresh dill sauce and new potatoes.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "smoked salmon dill sauce potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Sienikeitto",
+          "nameEn": "Mushroom Soup",
+          "descriptionFi": "Paikallisia metsäsieniä kermaviilillä ja paistetulla leivällä.",
+          "descriptionEn": "Local forest mushrooms with cream and toasted bread.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy forest mushroom soup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Puotilan pihvi",
+          "nameEn": "Puotila Steak",
+          "descriptionFi": "Mehevä naudanpihvi, paistettuja juureksia ja yrttivoita.",
+          "descriptionEn": "Juicy beef steak with roasted root vegetables and herb butter.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef steak roasted root vegetables herb butter",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Paistettu siika",
+          "nameEn": "Pan-fried Pike-perch",
+          "descriptionFi": "Paistettua siikaa, voikastiketta ja kevyttä vihanneslisuketta.",
+          "descriptionEn": "Pan-fried pike-perch with butter sauce and light vegetable side.",
+          "priceCents": 2150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan fried pike perch vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Leipäjuusto ja laklakki",
+          "nameEn": "Leipäjuusto with Cloudberry Jam",
+          "descriptionFi": "Lämmin leipäjuusto ja aito pohjoinen kuusenmarja tai lakka.",
+          "descriptionEn": "Warm squeaky cheese with authentic northern cloudberry jam.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish leipäjuusto cloudberry jam",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Mansikkajälkiruoka",
+          "nameEn": "Strawberry Dessert",
+          "descriptionFi": "Tuoreita mansikoita, vaniljakiisseliä ja kermavaahtoa.",
+          "descriptionEn": "Fresh strawberries with vanilla custard and whipped cream.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "strawberry vanilla custard cream",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:04:48.266221+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

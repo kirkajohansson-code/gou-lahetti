@@ -1,0 +1,249 @@
+{
+  "id": "osm-1378007270",
+  "slug": "konditoria-briossi",
+  "osmId": "node/1378007270",
+  "name": "Konditoria Briossi",
+  "venueType": "cafe",
+  "descriptionFi": "Konditoria Briossi - laadukkaita leivonnaisia, kahvia ja herkullisia lounasannoksia Helsingin sydämessä.",
+  "descriptionEn": "Konditoria Briossi - high-quality pastries, coffee, and delicious lunch options in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Kalevankatu 9",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1674438,
+    "lng": 24.9380094
+  },
+  "website": "http://www.briossi.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGNhZmUlMjBpbnRlcmlvciUyMGFlc3RoZXRpY3xlbnwwfDB8fHwxNzk2MTIzMTk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.3,
+  "reviewCount": 421,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 08:00-18:00; Fr 08:00-17:00; Sa 09:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pastries_coffee",
+      "nameFi": "Leivonnaiset & Kahvi",
+      "nameEn": "Pastries & Coffee",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla.",
+          "descriptionEn": "A traditional Finnish cinnamon bun.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish cinnamon bun cardamom",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milk coffee.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cappuccino latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "milk_type",
+              "nameFi": "Maitotyyppi",
+              "nameEn": "Milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_1",
+                  "nameFi": "Täysmaito",
+                  "nameEn": "Whole milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_2",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Karjalanpiirakka & Munavoi",
+          "nameEn": "Karelian Pastry with Egg Butter",
+          "descriptionFi": "Tuore karjalanpiirakka täyteläisellä munavoilla.",
+          "descriptionEn": "Fresh Karelian pastry with rich egg butter.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "karelian pastry egg butter",
+          "imageUrl": "https://images.unsplash.com/photo-1741768785646-956b38de4903?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a2FyZWxpYW4lMjBwYXN0cnklMjBlZ2clMjBidXR0ZXJ8ZW58MHwwfHx8MTc5NjEzMzgyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kauden salaatti",
+          "nameEn": "Seasonal Salad",
+          "descriptionFi": "Tuoretta sesongin salaattia ja öljykastiketta.",
+          "descriptionEn": "Fresh seasonal salad with oil dressing.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh seasonal salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1547496502-affa22d38842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBzZWFzb25hbCUyMHNhbGFkJTIwYm93bHxlbnwwfDB8fHwxNzk2MDg3MTY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "protein_add",
+              "nameFi": "Lisää proteiinia",
+              "nameEn": "Add protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_chicken",
+                  "nameFi": "Kana",
+                  "nameEn": "Chicken",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_tofu",
+                  "nameFi": "Tofu",
+                  "nameEn": "Tofu",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Klassinen Club Sandwich",
+          "nameEn": "Classic Club Sandwich",
+          "descriptionFi": "Kanaa, pekonia, salaattia ja majoneesia paahtoleivällä.",
+          "descriptionEn": "Chicken, bacon, lettuce, and mayo on toasted bread.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "club sandwich with fries",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sweet_treats",
+      "nameFi": "Makeat herkut",
+      "nameEn": "Sweet Treats",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaaleivos",
+          "nameEn": "Chocolate Cake Slice",
+          "descriptionFi": "Mehevä suklaaleivos.",
+          "descriptionEn": "Moist chocolate cake slice.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate cake slice gourmet",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:32:56.220230+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

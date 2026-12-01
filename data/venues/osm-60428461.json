@@ -257,8 +257,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T14:19:38.052501+00:00",
-  "woltStatus": "not_on_wolt",
+  "woltStatus": "wolt_only",
   "woltCheckMethod": "website_check",
-  "woltUrl": null,
+  "woltUrl": "https://wolt.com/fi/fin/helsinki/restaurant/mantra",
   "hasOwnOrdering": false
 }

@@ -1,0 +1,225 @@
+{
+  "id": "osm-2208040742",
+  "slug": "diva-boutique-helsinki",
+  "osmId": "node/2208040742",
+  "name": "Diva Boutique Helsinki",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs ja moderni vaatekauppa Helsingin sydämessä. Löydät meiltä kuratoidun valikoiman sesongin trendikäkkäimpiä asusteita ja vaatteita.",
+  "descriptionEn": "A stylish and modern fashion boutique in the heart of Helsinki. Discover our curated selection of the season's trendiest accessories and apparel.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Hämeentie 64",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1889975,
+    "lng": 24.9636334
+  },
+  "website": "https://linktr.ee/divaboutique.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwYm91dGlxdWUlMjBpbnRlcmlvciUyMGFlc3RoZXRpY3xlbnwwfDB8fHwxNzk2MDkwNTE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern boutique interior aesthetic",
+  "rating": 4.3,
+  "reviewCount": 618,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 11:00-18:00; Tu-Fr 10:00-18:00; Sa 11:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "clothing_essentials",
+      "nameFi": "Vaateperuspalat",
+      "nameEn": "Clothing Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Oversize puuvillapaita",
+          "nameEn": "Oversize Cotton Shirt",
+          "descriptionFi": "Mukava ja laadukas puuvillapaita, joka sopii niin juhlaan kuin arkikäyttöön.",
+          "descriptionEn": "A comfortable and high-quality cotton shirt, perfect for both formal and casual occasions.",
+          "priceCents": 4500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist oversized white cotton shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Klassiset denim-farkut",
+          "nameEn": "Classic Denim Jeans",
+          "descriptionFi": "Ajaton leikkaus ja kestävä materiaali. Sopivat kaikkiin asukokonaisuuksiin.",
+          "descriptionEn": "Timeless cut and durable material. Fits perfectly with any outfit.",
+          "priceCents": 7900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic blue denim jeans lifestyle",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Neulottu neulepusero",
+          "nameEn": "Knitted Sweater",
+          "descriptionFi": "Pehmeä ja lämmin neule sesongin viileisiin päiviin.",
+          "descriptionEn": "Soft and warm knit for the cooler days of the season.",
+          "priceCents": 5900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beige aesthetic knitted sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Minimalistinen ja tyylikäs nahkalompakko.",
+          "descriptionEn": "Minimalist and stylish leather wallet.",
+          "priceCents": 3500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist tan leather wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1624538000860-24716b9050f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMHRhbiUyMGxlYXRoZXIlMjB3YWxsZXR8ZW58MHwwfHx8MTc5NjA5MDQwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Aurinkolasit - Urban Style",
+          "nameEn": "Sunglasses - Urban Style",
+          "descriptionFi": "Lisää tyyliä asuusi näillä moderneilla aurinkolaseilla.",
+          "descriptionEn": "Add style to your outfit with these modern sunglasses.",
+          "priceCents": 2900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "trendy black sunglasses",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "gift_sets",
+      "nameFi": "Lahjapaketit",
+      "nameEn": "Gift Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Lifestyle-lahjapaketti",
+          "nameEn": "Lifestyle Gift Set",
+          "descriptionFi": "Kokoelma suosituimpia asusteitamme kauniissa paketissa.",
+          "descriptionEn": "A collection of our most popular accessories in a beautiful gift box.",
+          "priceCents": 12000,
+          "vatRate": 13.5,
+          "imageSearchQuery": "aesthetic gift box packaging",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_color",
+              "nameFi": "Valitse väriteema",
+              "nameEn": "Select Color Theme",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_earth",
+                  "nameFi": "Earth Tones",
+                  "nameEn": "Earth Tones",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_monochrome",
+                  "nameFi": "Monochrome",
+                  "nameEn": "Monochrome",
+                  "priceDeltaCents": 500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:53:15.485002+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

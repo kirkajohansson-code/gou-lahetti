@@ -1,0 +1,249 @@
+{
+  "id": "osm-11716782895",
+  "slug": "roiniset",
+  "osmId": "node/11716782895",
+  "name": "Roiniset",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja helposti nautittavia välipaloja.",
+  "descriptionEn": "Fresh groceries and easy-to-eat snacks.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1800799,
+    "lng": 24.951034
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern grocery store interior",
+  "rating": 4.3,
+  "reviewCount": 638,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Aamupala & Välipalat",
+      "nameEn": "Breakfast & Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kreikkalainen jogurtti mansikoilla",
+          "nameEn": "Greek yogurt with strawberries",
+          "descriptionFi": "Paksu kreikkalainen jogurtti ja tuoreita mansikoita.",
+          "descriptionEn": "Thick Greek yogurt with fresh strawberries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek yogurt with strawberries bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Tuore patonki",
+          "nameEn": "Fresh baguette",
+          "descriptionFi": "Päivän tuore, rapeakuorinen patonki.",
+          "descriptionEn": "Freshly baked crispy baguette.",
+          "priceCents": 290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh baguette bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Päivittäistavarat",
+      "nameEn": "Groceries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Luomumaito 1L",
+          "nameEn": "Organic milk 1L",
+          "descriptionFi": "Suomalaista laadukasta luomumaitoa.",
+          "descriptionEn": "High-quality Finnish organic milk.",
+          "priceCents": 189,
+          "vatRate": 13.5,
+          "imageSearchQuery": "organic milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Avoimet kananmunat (6 kpl)",
+          "nameEn": "Free-range eggs (6 pcs)",
+          "descriptionFi": "Kuuden kappaleen pakkaus luomukananmunia.",
+          "descriptionEn": "Pack of six organic free-range eggs.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "six eggs in carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Valmisruoat",
+      "nameEn": "Ready Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Kana-pastasalaatti",
+          "nameEn": "Chicken pasta salad",
+          "descriptionFi": "Ruokaisa salaatti kanasta, pastasta ja vihanneksista.",
+          "descriptionEn": "Hearty salad with chicken, pasta, and vegetables.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken pasta salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMHBhc3RhJTIwc2FsYWQlMjBib3dsfGVufDB8MHx8fDE3OTYxMzM2NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Lisää kastiketta",
+              "nameEn": "Add sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Pesto",
+                  "nameEn": "Pesto",
+                  "priceDeltaCents": 120,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Kastike (ilmainen)",
+                  "nameEn": "Dressing (free)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Kasvisleipä",
+          "nameEn": "Vegetable sandwich",
+          "descriptionFi": "Täyteläinen kasvisleipä tuoreilla kasviksilla.",
+          "descriptionEn": "Hearty vegetable sandwich with fresh veggies.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:55:23.735677+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

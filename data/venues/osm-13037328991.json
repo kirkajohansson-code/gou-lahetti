@@ -1,0 +1,217 @@
+{
+  "id": "osm-13037328991",
+  "slug": "burger-king",
+  "osmId": "node/13037328991",
+  "name": "Burger King",
+  "venueType": "fast_food",
+  "descriptionFi": "Burger King Helsinki Keskusta - nauti herkullisista burgereista suoraan kotiovellesi.",
+  "descriptionEn": "Burger King Helsinki Center - enjoy delicious burgers delivered straight to your door.",
+  "cuisines": [
+    "fast_food",
+    "burger"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1863049,
+    "lng": 24.9793709
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1716825340664-d52a315a0011?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YnVyZ2VyJTIwa2luZyUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MDg3MTY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "burger king restaurant interior",
+  "rating": 4.3,
+  "reviewCount": 513,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bk_classic_whopper",
+          "nameFi": "Whopper®",
+          "nameEn": "Whopper®",
+          "descriptionFi": "Klassinen naudanlihaburgeri, jossa on majoneesia, salaattia, tomaattia ja sipulia.",
+          "descriptionEn": "The classic beef burger with mayonnaise, lettuce, tomato, and onion.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "whopper burger",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bk_cheeseburger",
+          "nameFi": "Juustoburgeri",
+          "nameEn": "Cheeseburger",
+          "descriptionFi": "Mehevä naudanlihapihvi ja sulanut juusto.",
+          "descriptionEn": "Juicy beef patty and melted cheese.",
+          "priceCents": 540,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cheeseburger",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bk_chicken_king",
+          "nameFi": "Chicken King",
+          "nameEn": "Chicken King",
+          "descriptionFi": "Rapea kananlihapihvi ja mausteinen kastike.",
+          "descriptionEn": "Crispy chicken patty and spicy sauce.",
+          "priceCents": 620,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy chicken burger",
+          "imageUrl": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwY2hpY2tlbiUyMGJ1cmdlcnxlbnwwfDB8fHwxNzk2MDc5OTQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bk_fries",
+          "nameFi": "Ranskalaiset perunat",
+          "nameEn": "French Fries",
+          "descriptionFi": "Kultaisen väriset ja rapeat ranskalaiset.",
+          "descriptionEn": "Golden and crispy french fries.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bk_onion_rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Rapeaksi paistetut sipulirenkaat.",
+          "descriptionEn": "Crispy fried onion rings.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1612487439058-0564e17f761b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b25pb24lMjByaW5nc3xlbnwwfDB8fHwxNzk2MDc5OTUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bk_coke",
+          "nameFi": "Coca-Cola",
+          "nameEn": "Coca-Cola",
+          "descriptionFi": "Kylmä ja virkistävä Coca-Cola.",
+          "descriptionEn": "Cold and refreshing Coca-Cola.",
+          "priceCents": 290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "coca cola glass",
+          "imageUrl": "https://images.unsplash.com/photo-1627260110809-df22a915242b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29jYSUyMGNvbGElMjBnbGFzc3xlbnwwfDB8fHwxNzk2MDc5OTU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bk_sprite",
+          "nameFi": "Sprite",
+          "nameEn": "Sprite",
+          "descriptionFi": "Sitruuna-limejuoma.",
+          "descriptionEn": "Lemon-lime soda.",
+          "priceCents": 290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sprite soda",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:10:39.629386+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

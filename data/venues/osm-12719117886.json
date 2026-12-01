@@ -1,0 +1,201 @@
+{
+  "id": "osm-12719117886",
+  "slug": "burger-company",
+  "osmId": "node/12719117886",
+  "name": "Burger Company",
+  "venueType": "fast_food",
+  "descriptionFi": "Burger Company tarjoaa mehevät artesaanihampurilaiset ja ranskalaiset Itiksessä!",
+  "descriptionEn": "Burger Company offers juicy artisan burgers and fries in Itis!",
+  "cuisines": [
+    "burger"
+  ],
+  "address": "Itäkatu 1-7",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2119197,
+    "lng": 25.0834011
+  },
+  "website": "https://www.burgercompany.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "juicy beef burger with melting cheese and fries on wooden table",
+  "rating": 4.7,
+  "reviewCount": 324,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Hampurilaiset",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_burger",
+          "nameFi": "Klassikko-hampurilainen",
+          "nameEn": "Classic Burger",
+          "descriptionFi": "Naudanlihapihvi, cheddar-juusto, suolakurkut, sipuli ja erikoiskastike.",
+          "descriptionEn": "Beef patty, cheddar cheese, pickles, onion and special sauce.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic cheeseburger with pickles and onion",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNoZWVzZWJ1cmdlciUyMHdpdGglMjBwaWNrbGVzJTIwYW5kJTIwb25pb258ZW58MHwwfHx8MTc5NjA3OTk1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bacon_burger",
+          "nameFi": "Bacon Deluxe",
+          "nameEn": "Bacon Deluxe",
+          "descriptionFi": "Naudanlihapihvi, rapea pekoni, cheddar, karamellisoitu sipuli ja BBQ-kastike.",
+          "descriptionEn": "Beef patty, crispy bacon, cheddar, caramelized onion and BBQ sauce.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bacon cheeseburger with bbq sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmFjb24lMjBjaGVlc2VidXJnZXIlMjB3aXRoJTIwYmJxJTIwc2F1Y2V8ZW58MHwwfHx8MTc5NjEwMTU2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vege_burger",
+          "nameFi": "Kasvisburgeri",
+          "nameEn": "Veggie Burger",
+          "descriptionFi": "Mausteinen kasvispihvi, avokado, salaatti ja vegaaninen majoneesi.",
+          "descriptionEn": "Spicy veggie patty, avocado, lettuce and vegan mayo.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "veggie burger with avocado and lettuce",
+          "imageUrl": "https://images.unsplash.com/photo-1520072959219-c595dc870360?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZ2llJTIwYnVyZ2VyJTIwd2l0aCUyMGF2b2NhZG8lMjBhbmQlMjBsZXR0dWNlfGVufDB8MHx8fDE3OTYxMDg3ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy french fries in a basket",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXMlMjBpbiUyMGElMjBiYXNrZXR8ZW58MHwwfHx8MTc5NjA3OTk2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "onion_rings",
+          "nameFi": "Sipulirenkaat",
+          "nameEn": "Onion Rings",
+          "descriptionFi": "Leivitetyt ja rapeaksi paistetut sipulirenkaat.",
+          "descriptionEn": "Breaded and crispy fried onion rings.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy onion rings",
+          "imageUrl": "https://images.unsplash.com/photo-1612487439058-0564e17f761b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwb25pb24lMjByaW5nc3xlbnwwfDB8fHwxNzk2MDc5OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cola",
+          "nameFi": "Cola",
+          "nameEn": "Cola",
+          "descriptionFi": "Kylmä Coca-Cola.",
+          "descriptionEn": "Chilled Coca-Cola.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "glass of cola with ice",
+          "imageUrl": "https://images.unsplash.com/photo-1517959105821-eaf2591984ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjBvZiUyMGNvbGElMjB3aXRoJTIwaWNlfGVufDB8MHx8fDE3OTYwNzk5NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:33:33.969538+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

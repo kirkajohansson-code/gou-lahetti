@@ -1,0 +1,201 @@
+{
+  "id": "osm-1378007287",
+  "slug": "cafe-berry",
+  "osmId": "node/1378007287",
+  "name": "Café Berry",
+  "venueType": "cafe",
+  "descriptionFi": "Café Berry tarjoaa herkullisia kahvihetkiä ja tuoreita lounasannoksia Helsingin sydämessä.",
+  "descriptionEn": "Café Berry offers delicious coffee moments and fresh lunch options in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Annankatu 27",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1676457,
+    "lng": 24.936119
+  },
+  "website": "https://cafeberryhelsinki.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGNhZmUlMjBpbnRlcmlvciUyMGFlc3RoZXRpY3xlbnwwfDB8fHwxNzk2MTIzMTk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.5,
+  "reviewCount": 414,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_brunch",
+      "nameFi": "Aamupala & Brunch",
+      "nameEn": "Breakfast & Brunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast_001",
+          "nameFi": "Avokadoleipä ja kananmuna",
+          "nameEn": "Avocado Toast with Egg",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadomössöä, paistettu kananmuna ja chilihiutaleita.",
+          "descriptionEn": "Toasted sourdough bread, smashed avocado, fried egg, and chili flakes.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast with fried egg",
+          "imageUrl": "https://images.unsplash.com/photo-1613769049987-b31b641f25b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXZvY2FkbyUyMHRvYXN0JTIwd2l0aCUyMGZyaWVkJTIwZWdnfGVufDB8MHx8fDE3OTYxMzIyNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "berry_smoothie_bowl_002",
+          "nameFi": "Marja Smoothie Bowl",
+          "nameEn": "Berry Smoothie Bowl",
+          "descriptionFi": "Sileä marjasmoothie, granolaa, tuoreita marjoja ja siemeniä.",
+          "descriptionEn": "Smooth berry smoothie topped with granola, fresh berries, and seeds.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "berry smoothie bowl with granola",
+          "imageUrl": "https://images.unsplash.com/photo-1654923064926-be7e64267a31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmVycnklMjBzbW9vdGhpZSUyMGJvd2wlMjB3aXRoJTIwZ3Jhbm9sYXxlbnwwfDB8fHwxNzk2MTQxNDI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_salads_003",
+      "nameFi": "Lounas & Salaatit",
+      "nameEn": "Lunch & Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "caesar_salad_004",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta. (Valitse proteiini)",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing. (Choose your protein)",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNhZXNhciUyMHNhbGFkfGVufDB8MHx8fDE3OTYwOTc3NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salmon_sandwich_005",
+          "nameFi": "Lohi-leipä",
+          "nameEn": "Salmon Sandwich",
+          "descriptionFi": "Kylmäsavulohta, tuorejuustoa, tilliä ja kurkkua vaalealla leivällä.",
+          "descriptionEn": "Cold smoked salmon, cream cheese, dill, and cucumber on light bread.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "smoked salmon sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1770324753877-739868ae03c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c21va2VkJTIwc2FsbW9uJTIwc2FuZHdpY2h8ZW58MHwwfHx8MTc5NjE0MTQyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks_006",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "oat_latte_007",
+          "nameFi": "Kauramaito Latte",
+          "nameEn": "Oat Milk Latte",
+          "descriptionFi": "Pehmeä ja kermainen latte valmistettuna laadukkaasta kauramaidosta.",
+          "descriptionEn": "Smooth and creamy latte made with high-quality oat milk.",
+          "priceCents": 520,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oat milk latte art",
+          "imageUrl": "https://images.unsplash.com/photo-1534234757579-8ad69d218ad4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGxhdHRlJTIwYXJ0fGVufDB8MHx8fDE3OTYwOTc2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "fresh_orange_juice_008",
+          "nameFi": "Tuoremehu",
+          "nameEn": "Fresh Orange Juice",
+          "descriptionFi": "Puristettu tuore appelsiinimehu.",
+          "descriptionEn": "Freshly squeezed orange juice.",
+          "priceCents": 480,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh orange juice in glass",
+          "imageUrl": "https://images.unsplash.com/photo-1613478223719-2ab802602423?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBvcmFuZ2UlMjBqdWljZSUyMGluJTIwZ2xhc3N8ZW58MHwwfHx8MTc5NjE0MTQyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T16:10:27.984388+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

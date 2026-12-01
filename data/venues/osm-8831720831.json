@@ -1,0 +1,108 @@
+{
+  "id": "osm-8831720831",
+  "slug": "kukkakauppa-lutukka",
+  "osmId": "node/8831720831",
+  "name": "Kukkakauppa Lutukka",
+  "venueType": "flowers",
+  "descriptionFi": "Kukkakauppa Lutukka tarjoaa kauniita ja tuoreita kukkakimppuja suoraan Helsingin sydämeen.",
+  "descriptionEn": "Flower Shop Lutukka offers beautiful and fresh flower bouquets directly to the heart of Helsinki.",
+  "cuisines": [
+    "flowers"
+  ],
+  "address": "Helsinginkatu 2b",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1874668,
+    "lng": 24.9608146
+  },
+  "website": "https://kukkakauppa24.fi/kukkakauppa-lutukka/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "beautiful flower shop interior",
+  "rating": 4.8,
+  "reviewCount": 252,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-18:00; Sa,Su 09:00-14:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquets",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    },
+    {
+      "id": "plants",
+      "nameFi": "Kasvit ja ruukkukukat",
+      "nameEn": "Plants and Potted Flowers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisätarvikkeet",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": []
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:14:36.923269+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

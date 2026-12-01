@@ -1,0 +1,201 @@
+{
+  "id": "osm-14107073354",
+  "slug": "roots-herttoniemi",
+  "osmId": "node/14107073354",
+  "name": "Roots Herttoniemi",
+  "venueType": "cafe",
+  "descriptionFi": "Roots Herttoniemi tarjoaa laadukkaita kahveja ja herkullisia aamiaisen sekä lounaan klassikoita.",
+  "descriptionEn": "Roots Herttoniemi offers high-quality coffees and delicious breakfast and lunch classics.",
+  "cuisines": [
+    "coffee_shop"
+  ],
+  "address": "Hitsaajankatu 20",
+  "postalCode": "00810",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.193472,
+    "lng": 25.0331126
+  },
+  "website": "http://rootshki.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern cozy cafe interior scandinavia",
+  "rating": 4.6,
+  "reviewCount": 413,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "coffee_drinks",
+      "nameFi": "Kahvit ja juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_classic",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milk coffee.",
+          "priceCents": 490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cappuccino latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "oat_latte",
+          "nameFi": "Kauramaito-latte",
+          "nameEn": "Oat Milk Latte",
+          "descriptionFi": "Paikallinen kauramaito ja täyteläinen espresso.",
+          "descriptionEn": "Local oat milk and rich espresso.",
+          "priceCents": 540,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oat milk latte coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1574343193689-93e01f51291e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGxhdHRlJTIwY29mZmVlfGVufDB8MHx8fDE3OTYwOTA0NjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "breakfast_brunch",
+      "nameFi": "Aamiainen & Brunch",
+      "nameEn": "Breakfast & Brunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa, chiliä ja siemeniä.",
+          "descriptionEn": "Toasted sourdough bread, avocado, chili, and seeds.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast sourdough egg",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "breakfast_bowl",
+          "nameFi": "Aamupalakuppi",
+          "nameEn": "Breakfast Bowl",
+          "descriptionFi": "Tuoretta granolaa, kreikkalaista jogurttia ja marjoja.",
+          "descriptionEn": "Fresh granola, Greek yogurt, and berries.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "yogurt granola berry bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_items",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_classic",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Ham & Cheese Croissant",
+          "descriptionFi": "Rapea croissant täytetty kinkulla ja juustolla.",
+          "descriptionEn": "Flaky croissant filled with ham and cheese.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ham and cheese croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1627915863490-74d51279f87b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aGFtJTIwYW5kJTIwY2hlZXNlJTIwY3JvaXNzYW50fGVufDB8MHx8fDE3OTYxNDE4NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "muffin_blueberry",
+          "nameFi": "Mustikkamuffin",
+          "nameEn": "Blueberry Muffin",
+          "descriptionFi": "Mehevä kotitekoinen mustikkamuffin.",
+          "descriptionEn": "Juicy homemade blueberry muffin.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blueberry muffin",
+          "imageUrl": "https://images.unsplash.com/photo-1607958996333-41aef7caefaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Ymx1ZWJlcnJ5JTIwbXVmZmlufGVufDB8MHx8fDE3OTYwOTc2NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:12:49.653551+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

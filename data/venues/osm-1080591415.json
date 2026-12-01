@@ -1,0 +1,225 @@
+{
+  "id": "osm-1080591415",
+  "slug": "ruyi",
+  "osmId": "node/1080591415",
+  "name": "Ruyi",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja aasialaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Asian flavors from the heart of Helsinki.",
+  "cuisines": [
+    "asian"
+  ],
+  "address": "Itämerenkatu 3",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1637101,
+    "lng": 24.920249
+  },
+  "website": "https://www.hankosushi.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "asian food restaurant aesthetic",
+  "rating": 4.4,
+  "reviewCount": 440,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:30-21:00; Sa,Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pad_thai_shrimp",
+          "nameFi": "Pad Thai katkaravulla",
+          "nameEn": "Pad Thai with Shrimp",
+          "descriptionFi": "Paistettua nuudelia, katkarapuja, kananmunaa, maapähkinöitä ja limettiä.",
+          "descriptionEn": "Stir-fried noodles with shrimp, egg, peanuts, and lime.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pad thai shrimp",
+          "imageUrl": "https://images.unsplash.com/photo-1559314809-0d155014e29e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFkJTIwdGhhaSUyMHNocmltcHxlbnwwfDB8fHwxNzk2MDkwNDk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "red_curry_chicken",
+          "nameFi": "Punainen curry kana",
+          "nameEn": "Red Curry Chicken",
+          "descriptionFi": "Mausteista punaista currykastiketta, kanaa, bambua ja kookosmaitoa. Tarjoillaan riisin kanssa.",
+          "descriptionEn": "Spicy red curry sauce with chicken, bamboo shoots, and coconut milk. Served with rice.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai red curry chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dGhhaSUyMHJlZCUyMGN1cnJ5JTIwY2hpY2tlbnxlbnwwfDB8fHwxNzk2MDkwNDk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vegetable_stir_fry",
+          "nameFi": "Kasviswokki",
+          "nameEn": "Vegetable Stir-fry",
+          "descriptionFi": "Tuoreita kauden vihanneksia ja soijapohjaista kastiketta.",
+          "descriptionEn": "Fresh seasonal vegetables in a soy-based sauce.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable stir fry",
+          "imageUrl": "https://images.unsplash.com/photo-1599297915779-0dadbd376d49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwc3RpciUyMGZyeXxlbnwwfDB8fHwxNzk2MTQ1NzQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spring_rolls",
+          "nameFi": "Kevätrullat",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeita kasvisrullia, tarjoillaan makean chilikastikkeen kanssa.",
+          "descriptionEn": "Crispy vegetable rolls served with sweet chili sauce.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwc3ByaW5nJTIwcm9sbHN8ZW58MHwwfHx8MTc5NjA5MDQ5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_satay",
+          "nameFi": "Kana Satay",
+          "nameEn": "Chicken Satay",
+          "descriptionFi": "Grillattua kanavartasta ja maapähkinäkastiketta.",
+          "descriptionEn": "Grilled chicken skewers with peanut sauce.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken satay skewers",
+          "imageUrl": "https://images.unsplash.com/photo-1696385793103-71f51f6fd3b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMHNhdGF5JTIwc2tld2Vyc3xlbnwwfDB8fHwxNzk2MDkwNDk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mango_sticky_rice",
+          "nameFi": "Mango ja tahmeariisi",
+          "nameEn": "Mango Sticky Rice",
+          "descriptionFi": "Makeaa tahmeariisiä ja tuoretta mangoa kookoskastikkeella.",
+          "descriptionEn": "Sweet sticky rice with fresh mango and coconut sauce.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mango sticky rice",
+          "imageUrl": "https://images.unsplash.com/photo-1711161988375-da7eff032e45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWFuZ28lMjBzdGlja3klMjByaWNlfGVufDB8MHx8fDE3OTYxNDU4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "options_main",
+      "nameFi": "Valinnat",
+      "nameEn": "Options",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "protein_choice",
+          "nameFi": "Valitse proteiini",
+          "nameEn": "Choose protein",
+          "descriptionFi": "Lisää proteiinia tai vaihda tyyppiä.",
+          "descriptionEn": "Add protein or change type.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "protein icon",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:17:21.445605+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

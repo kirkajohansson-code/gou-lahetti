@@ -1,0 +1,254 @@
+{
+  "id": "osm-8860126758",
+  "slug": "streetbeat",
+  "osmId": "node/8860126758",
+  "name": "Streetbeat",
+  "venueType": "fashion",
+  "descriptionFi": "Streetbeat on trendikäs muotiliike ja lifestyle-konsepti Helsingin sydämessä. Valikoimamme keskittyy laadukkaisiin asusteisiin ja uniikkeihin vaatekappaleisiin.",
+  "descriptionEn": "Streetbeat is a trendy fashion and lifestyle concept in the heart of Helsinki. Our selection focuses on high-quality accessories and unique apparel.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Porthaninkatu 9",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1827038,
+    "lng": 24.9525708
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "trendy urban streetwear boutique interior",
+  "rating": 4.5,
+  "reviewCount": 359,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "apparel_001",
+      "nameFi": "Vaatteet",
+      "nameEn": "Apparel",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Oversize Graphic T-Shirt",
+          "nameEn": "Oversize Graphic T-Shirt",
+          "descriptionFi": "Laadukas puuvillapaita trendikkäällä graafisella painatuksella.",
+          "descriptionEn": "High-quality cotton t-shirt with a trendy graphic print.",
+          "priceCents": 3490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oversized graphic streetwear t-shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Urban Hoodie",
+          "nameEn": "Urban Hoodie",
+          "descriptionFi": "Mukava ja tyylikäs huppari rennon katumuodin ystäville.",
+          "descriptionEn": "Comfortable and stylish hoodie for streetwear enthusiasts.",
+          "priceCents": 5990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist urban streetwear hoodie",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Cargo Pants",
+          "nameEn": "Cargo Pants",
+          "descriptionFi": "Kestävämmästä kankaasta valmistetut cargo-housut.",
+          "descriptionEn": "Durable fabric cargo pants with multiple pockets.",
+          "priceCents": 7900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "streetwear cargo pants olive green",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories_002",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Beanie Hat",
+          "nameEn": "Beanie Hat",
+          "descriptionFi": "Tyylikäs pipo, joka sopii kaiken kaveriksi.",
+          "descriptionEn": "A stylish beanie that goes with any outfit.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist streetwear beanie hat",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Canvas Tote Bag",
+          "nameEn": "Canvas Tote Bag",
+          "descriptionFi": "Kestävä kangaskassi päivittäiseen käyttöön.",
+          "descriptionEn": "Durable canvas tote bag for everyday use.",
+          "priceCents": 1990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "aesthetic canvas tote bag",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Statement Cap",
+          "nameEn": "Statement Cap",
+          "descriptionFi": "Lippalakki, joka viimeistelee katutyylisi.",
+          "descriptionEn": "A baseball cap to complete your streetwear look.",
+          "priceCents": 2990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "streetwear baseball cap",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "options_003",
+      "nameFi": "Lisävalinnat",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_001",
+          "nameFi": "Koko / Size",
+          "nameEn": "Size",
+          "descriptionFi": "Valitse haluamasi koko.",
+          "descriptionEn": "Select your preferred size.",
+          "priceCents": 100,
+          "vatRate": 13.5,
+          "imageSearchQuery": "clothing size chart icon",
+          "imageUrl": "https://images.unsplash.com/photo-1560785496-321917f24016?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xvdGhpbmclMjBzaXplJTIwY2hhcnQlMjBpY29ufGVufDB8MHx8fDE3OTYwOTA0NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_group_1",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_s",
+                  "nameFi": "S",
+                  "nameEn": "S",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_m",
+                  "nameFi": "M",
+                  "nameEn": "M",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_l",
+                  "nameFi": "L",
+                  "nameEn": "L",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_xl",
+                  "nameFi": "XL",
+                  "nameEn": "XL",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:18:00.302427+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "osm-1823286836",
+  "slug": "du-dii",
+  "osmId": "node/1823286836",
+  "name": "Du Dii",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja thaimaalaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Thai flavors from the heart of Helsinki.",
+  "cuisines": [
+    "thai"
+  ],
+  "address": "Viides linja 7",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1830878,
+    "lng": 24.9541759
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "thai food restaurant interior",
+  "rating": 4.7,
+  "reviewCount": 96,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo off; Tu-Su 10:30-19:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Alkuperäiset klassikot",
+      "nameEn": "Classic Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Pad Thai",
+          "nameEn": "Pad Thai",
+          "descriptionFi": "Paistettua nuudelia, kananmunaa, tofuja, maapähkinöitä ja tuoretta korianteria.",
+          "descriptionEn": "Stir-fried rice noodles with egg, tofu, peanuts, and fresh coriander.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pad thai noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Thaimaalainen vihreä curry",
+          "nameEn": "Thai Green Curry",
+          "descriptionFi": "Kookosmaitoa, vihreää currytahnaa, bambunversoja ja tuoreita yrttejä. Tarjoillaan riisin kanssa.",
+          "descriptionEn": "Coconut milk, green curry paste, bamboo shoots, and fresh herbs. Served with rice.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai green curry with rice",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Som Tum -Salaatti",
+          "nameEn": "Som Tum Salad",
+          "descriptionFi": "Papaijasalaattia, chiliä, limeä ja maapähkinöitä.",
+          "descriptionEn": "Green papaya salad with chili, lime, and peanuts.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "som tum papaya salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Red Curry Kanalla",
+          "nameEn": "Red Curry with Chicken",
+          "descriptionFi": "Mausteinen punainen curry kanaa, bambunversoja ja kookosmaitoa.",
+          "descriptionEn": "Spicy red curry with chicken, bamboo shoots, and coconut milk.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai red curry chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dGhhaSUyMHJlZCUyMGN1cnJ5JTIwY2hpY2tlbnxlbnwwfDB8fHwxNzk2MDkwNDk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Cashew-kana",
+          "nameEn": "Cashew Chicken",
+          "descriptionFi": "Paistettua kanaa, cashew-pähkinöitä, paprikaa ja sipulia.",
+          "descriptionEn": "Stir-fried chicken with cashew nuts, bell peppers, and onions.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai cashew chicken stir fry",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisätäytteet",
+      "nameEn": "Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Lisää proteiinia",
+          "nameEn": "Extra Protein",
+          "descriptionFi": "Lisää kanaa, tofua tai katkarapuja annokseesi.",
+          "descriptionEn": "Add chicken, tofu, or prawns to your dish.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "raw chicken breast tofu prawns",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:49:54.388053+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

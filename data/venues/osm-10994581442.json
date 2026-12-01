@@ -1,0 +1,249 @@
+{
+  "id": "osm-10994581442",
+  "slug": "global-shop",
+  "osmId": "node/10994581442",
+  "name": "Global shop",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs vaatekauppa Helsingin sydämessä. Tarjoamme kuratoitua muotia ja asusteita.",
+  "descriptionEn": "A stylish fashion boutique in the heart of Helsinki. Offering curated fashion and accessories.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1811622,
+    "lng": 24.9541154
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern boutique storefront helsinki",
+  "rating": 4.5,
+  "reviewCount": 86,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Vaatteet",
+      "nameEn": "Clothing",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Minimalistinen puuvillapaita",
+          "nameEn": "Minimalist Cotton Shirt",
+          "descriptionFi": "Korkealaatuinen ja ajaton valkoinen puuvillapaita.",
+          "descriptionEn": "High-quality and timeless white cotton shirt.",
+          "priceCents": 4500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "white minimalist cotton shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Klassiset farkut",
+          "nameEn": "Classic Denim Jeans",
+          "descriptionFi": "Tyylikkäät tummansiniset farkut, jotka sopivat jokaiseen tilanteeseen.",
+          "descriptionEn": "Stylish dark blue jeans perfect for any occasion.",
+          "priceCents": 7990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dark blue slim fit denim jeans",
+          "imageUrl": "https://images.unsplash.com/photo-1611007724518-5baaa6e24ce5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZGFyayUyMGJsdWUlMjBzbGltJTIwZml0JTIwZGVuaW0lMjBqZWFuc3xlbnwwfDB8fHwxNzk2MTE1OTY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Neulottu villapaita",
+          "nameEn": "Knitted Sweater",
+          "descriptionFi": "Pehmeä ja lämmin neule sesongin vaihteluun.",
+          "descriptionEn": "Soft and warm knit sweater for the changing seasons.",
+          "priceCents": 5900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beige knitted wool sweater",
+          "imageUrl": "https://images.unsplash.com/photo-1491245257527-395e9c480145?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmVpZ2UlMjBrbml0dGVkJTIwd29vbCUyMHN3ZWF0ZXJ8ZW58MHwwfHx8MTc5NjA4MzI3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Kestävä ja tyylikäs musta nahkalompakko.",
+          "descriptionEn": "Durable and stylish black leather wallet.",
+          "priceCents": 3490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "black leather minimalist wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1579014134953-1580d7f123f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmxhY2slMjBsZWF0aGVyJTIwbWluaW1hbGlzdCUyMHdhbGxldHxlbnwwfDB8fHwxNzk2MTM3MzA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Aurinkolasit",
+          "nameEn": "Sunglasses",
+          "descriptionFi": "Modernit aurinkolasit UV-suojalla.",
+          "descriptionEn": "Modern sunglasses with UV protection.",
+          "priceCents": 12000,
+          "vatRate": 13.5,
+          "imageSearchQuery": "stylish black wayfarer sunglasses",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Kehyksen väri",
+              "nameEn": "Frame Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Ruskea",
+                  "nameEn": "Brown",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lahjat",
+      "nameEn": "Gifts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Tuoksukynttilä",
+          "nameEn": "Scented Candle",
+          "descriptionFi": "Luksustuoksuinen kynttilä kotiin.",
+          "descriptionEn": "Luxury scented candle for your home.",
+          "priceCents": 2450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "luxury scented soy candle",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Tuoksu",
+              "nameEn": "Scent",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Laventeli",
+                  "nameEn": "Lavender",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Sandelpuu",
+                  "nameEn": "Sandalwood",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:50:01.887104+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

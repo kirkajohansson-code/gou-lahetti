@@ -1,0 +1,225 @@
+{
+  "id": "osm-13203481655",
+  "slug": "kalinka-2",
+  "osmId": "node/13203481655",
+  "name": "Kalinka",
+  "venueType": "grocery",
+  "descriptionFi": "Kalinka - Tuoreita makuja ja laadukkaita elintarvikkeita.",
+  "descriptionEn": "Kalinka - Fresh flavors and high-quality groceries.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Itäkatu 1-7",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2111025,
+    "lng": 25.0806012
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "grocery store interior aesthetic",
+  "rating": 4.6,
+  "reviewCount": 549,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-20:00; Sa 09:00-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "fresh_produce",
+      "nameFi": "Tuoreet vihannekset ja hedelmät",
+      "nameEn": "Fresh Produce",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Suomalainen mansikka (rasia)",
+          "nameEn": "Finnish Strawberries (box)",
+          "descriptionFi": "Makeita ja mehukkaita suomalaisia mansikoita.",
+          "descriptionEn": "Sweet and juicy Finnish strawberries.",
+          "priceCents": 499,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh strawberries in a box",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Kurkku (kpl)",
+          "nameEn": "Cucumber (pc)",
+          "descriptionFi": "Rapea ja raikas kurkku.",
+          "descriptionEn": "Crispy and fresh cucumber.",
+          "priceCents": 149,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh green cucumber",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dairy_bakery",
+      "nameFi": "Meijerituotteet ja leipomotuotteet",
+      "nameEn": "Dairy & Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Aito kermaviili (200g)",
+          "nameEn": "Authentic Sour Cream (200g)",
+          "descriptionFi": "Perinteinen ja täyteläinen kermaviili.",
+          "descriptionEn": "Traditional and creamy sour cream.",
+          "priceCents": 249,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sour cream container",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Ruisleipä (paketti)",
+          "nameEn": "Rye Bread (pack)",
+          "descriptionFi": "Perinteistä suomalaista tummaa ruisleipää.",
+          "descriptionEn": "Traditional Finnish dark rye bread.",
+          "priceCents": 389,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dark rye bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZGFyayUyMHJ5ZSUyMGJyZWFkJTIwbG9hZnxlbnwwfDB8fHwxNzk2MTMyMzg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "delicatessen",
+      "nameFi": "Herkut ja lisätarvikkeet",
+      "nameEn": "Delicatessen & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Savulohi (100g)",
+          "nameEn": "Smoked Salmon (100g)",
+          "descriptionFi": "Kylmäsavustettua laadukasta lohta.",
+          "descriptionEn": "High-quality cold-smoked salmon.",
+          "priceCents": 549,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sliced smoked salmon",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_slice_size",
+              "nameFi": "Valitse viipaleiden määrä",
+              "nameEn": "Select slice amount",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_100",
+                  "nameFi": "100g",
+                  "nameEn": "100g",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_200",
+                  "nameFi": "200g",
+                  "nameEn": "200g",
+                  "priceDeltaCents": 549,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Pähkinäsekoitus (150g)",
+          "nameEn": "Mixed Nuts (150g)",
+          "descriptionFi": "Erilaisia paahdettuja pähkinöitä.",
+          "descriptionEn": "Assorted roasted nuts.",
+          "priceCents": 429,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mixed roasted nuts",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:36:17.514510+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,256 @@
+{
+  "id": "osm-3258885124",
+  "slug": "gigantti",
+  "osmId": "node/3258885124",
+  "name": "Gigantti",
+  "venueType": "electronics",
+  "descriptionFi": "Gigantti - Elektroniikkatarvikkeet ja pienlaitteet",
+  "descriptionEn": "Gigantti - Electronics accessories and small appliances",
+  "cuisines": [
+    "Electronics"
+  ],
+  "address": "Mannerheimintie 20 B",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1694239,
+    "lng": 24.9382182
+  },
+  "website": "https://www.gigantti.fi/store/gigantti-forum",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "electronics store interior",
+  "rating": 4.6,
+  "reviewCount": 437,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-21:00; Sa 10:00-19:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Äänentoisto",
+      "nameEn": "Audio",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Langattomat vastamelukuulokkeet",
+          "nameEn": "Wireless Noise Cancelling Headphones",
+          "descriptionFi": "Laadukkaat langattomat kuulokkeet tehokkaalla vastamelutoiminnolla.",
+          "descriptionEn": "High-quality wireless headphones with effective noise cancelling.",
+          "priceCents": 18999,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wireless noise cancelling headphones",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Bluetooth-kaiutin",
+          "nameEn": "Bluetooth Speaker",
+          "descriptionFi": "Kannettava ja kestävä kaiutin ulkokäyttöön.",
+          "descriptionEn": "Portable and durable speaker for outdoor use.",
+          "priceCents": 5990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "portable bluetooth speaker",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Tietokone & Tarvikkeet",
+      "nameEn": "Computing & Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Optinen hiiri",
+          "nameEn": "Optical Mouse",
+          "descriptionFi": "Ergonominen langaton hiiri toimistokäyttöön.",
+          "descriptionEn": "Ergonomic wireless mouse for office use.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wireless optical computer mouse",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "USB-C -latauskaapeli (2m)",
+          "nameEn": "USB-C Charging Cable (2m)",
+          "descriptionFi": "Nopeasti lataava ja kestävä kaapeli.",
+          "descriptionEn": "Fast charging and durable cable.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "usb c charging cable",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Pituus",
+              "nameEn": "Length",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "1 metri",
+                  "nameEn": "1 meter",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "2 metriä",
+                  "nameEn": "2 meters",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_3",
+                  "nameFi": "3 metriä",
+                  "nameEn": "3 meters",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Puhelinlisävarusteet",
+      "nameEn": "Phone Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Varavirtalähde",
+          "nameEn": "Power Bank",
+          "descriptionFi": "Kevyt ja tehokas varavirtalähde matkakäyttöön.",
+          "descriptionEn": "Lightweight and powerful power bank for travel.",
+          "priceCents": 3490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "portable power bank",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Kapasiteetti",
+              "nameEn": "Capacity",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "10 000 mAh",
+                  "nameEn": "10 000 mAh",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "20 000 mAh",
+                  "nameEn": "20 000 mAh",
+                  "priceDeltaCents": 1500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Puhelimen suojakuori",
+          "nameEn": "Phone Case",
+          "descriptionFi": "Kestävä suojakuori iskua vastaan.",
+          "descriptionEn": "Durable protective case against impacts.",
+          "priceCents": 1990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "silicone smartphone case",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:45:38.743219+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,240 @@
+{
+  "id": "osm-6986913335",
+  "slug": "roots-vallila",
+  "osmId": "node/6986913335",
+  "name": "Roots Vallila",
+  "venueType": "cafe",
+  "descriptionFi": "Roots Vallila tarjoaa laadukkaita kahveja, tuoreita leivonnaisia ja herkullisia lounasvaihtoehtoja.",
+  "descriptionEn": "Roots Vallila offers high-quality coffees, fresh pastries, and delicious lunch options.",
+  "cuisines": [
+    "coffee_shop"
+  ],
+  "address": "Eurantie 8",
+  "postalCode": "00550",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1955427,
+    "lng": 24.960774
+  },
+  "website": "https://www.rootshki.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern cafe interior aesthetic",
+  "rating": 4.8,
+  "reviewCount": 531,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 08:00-18:30, Sa-Su 10:00-14:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "coffee_and_drinks",
+      "nameFi": "Kahvi ja juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_classic",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi, jossa on täyteläinen maku.",
+          "descriptionEn": "Velvety milk coffee with a rich flavor.",
+          "priceCents": 520,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cappuccino latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "oat_latte",
+          "nameFi": "Kauramaito-latte",
+          "nameEn": "Oat Milk Latte",
+          "descriptionFi": "Suosittu kauramaitopohjainen latte.",
+          "descriptionEn": "Popular oat milk-based latte.",
+          "priceCents": 560,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oat milk latte coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1574343193689-93e01f51291e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGxhdHRlJTIwY29mZmVlfGVufDB8MHx8fDE3OTYwOTA0NjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pastries_and_breakfast",
+      "nameFi": "Leivonnaiset ja aamupala",
+      "nameEn": "Pastries & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "croissant_almond",
+          "nameFi": "Mantelileivonnainen",
+          "nameEn": "Almond Pastry",
+          "descriptionFi": "Rapea ja makea mantelimainen leivonnainen.",
+          "descriptionEn": "Flaky and sweet almond pastry.",
+          "priceCents": 480,
+          "vatRate": 13.5,
+          "imageSearchQuery": "almond croissant pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "avocado_toast",
+          "nameFi": "Avokadoleipä",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa ja chililastuja.",
+          "descriptionEn": "Toasted sourdough bread, avocado, and chili flakes.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast sourdough bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "yogurt_bowl",
+          "nameFi": "Kreikkalainen jogurttikulho",
+          "nameEn": "Greek Yogurt Bowl",
+          "descriptionFi": "Tuoretta jogurttia, granolaa ja marjoja.",
+          "descriptionEn": "Fresh yogurt with granola and berries.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "yogurt bowl granola berries",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lunch_specials",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon_salad",
+          "nameFi": "Lohi-salaatti",
+          "nameEn": "Salmon Salad",
+          "descriptionFi": "Tuoretta lohta, kvinoaa ja sesonkikasviksia.",
+          "descriptionEn": "Fresh salmon, quinoa, and seasonal vegetables.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon quinoa salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra_toppings",
+              "nameFi": "Valitse lisätä",
+              "nameEn": "Choose toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_egg",
+                  "nameFi": "Keitetty kananmuna",
+                  "nameEn": "Boiled egg",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra_avocado",
+                  "nameFi": "Lisää avokado",
+                  "nameEn": "Extra avocado",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "soup_of_the_day",
+          "nameFi": "Päivän keitto",
+          "nameEn": "Soup of the Day",
+          "descriptionFi": "Tarkista päivän keittovaihtoehto.",
+          "descriptionEn": "Check today's soup selection.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy vegetable soup bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:49:47.046873+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

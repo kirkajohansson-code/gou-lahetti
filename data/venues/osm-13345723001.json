@@ -1,0 +1,202 @@
+{
+  "id": "osm-13345723001",
+  "slug": "daruma-kitchen",
+  "osmId": "node/13345723001",
+  "name": "Daruma Kitchen",
+  "venueType": "restaurant",
+  "descriptionFi": "Daruma Kitchen tarjoaa aitoja ja tuoreita japanilaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Daruma Kitchen offers authentic and fresh Japanese flavors in the heart of Helsinki.",
+  "cuisines": [
+    "asian",
+    "japanese"
+  ],
+  "address": "Verkkoneula 6",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1918357,
+    "lng": 24.9806478
+  },
+  "website": "https://www.daruma.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504416285472-eccf03dd31eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8amFwYW5lc2UlMjByZXN0YXVyYW50JTIwaW50ZXJpb3IlMjBhZXN0aGV0aWN8ZW58MHwwfHx8MTc5NjEwODc3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "japanese restaurant interior aesthetic",
+  "rating": 4.5,
+  "reviewCount": 299,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 11:00-21:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Salmon Teriyaki Donburi",
+          "nameEn": "Salmon Teriyaki Donburi",
+          "descriptionFi": "Paistettua lohta teriyakikastikkeessa, tarjoiltuna höyrytetyn riisin, edamamen ja marinoidun kurkun kera.",
+          "descriptionEn": "Pan-seared salmon in teriyaki sauce, served with steamed rice, edamame, and pickled cucumber.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon teriyaki donburi bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Spicy Miso Ramen",
+          "nameEn": "Spicy Miso Ramen",
+          "descriptionFi": "Täyteläinen miso-liemi, nuudelit, keitetty kananmuna, kevätsipuli ja paistettu tofu.",
+          "descriptionEn": "Rich miso broth, noodles, soft boiled egg, spring onion, and fried tofu.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy miso ramen bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Chicken Katsu Curry",
+          "nameEn": "Chicken Katsu Curry",
+          "descriptionFi": "Rapeaksi leivitettyä kananrintaa, japanilaista currykastiketta ja riisiä.",
+          "descriptionEn": "Crispy breaded chicken breast, Japanese curry sauce, and steamed rice.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken katsu curry rice",
+          "imageUrl": "https://images.unsplash.com/photo-1723208841184-3d91ba244c60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMGthdHN1JTIwY3VycnklMjByaWNlfGVufDB8MHx8fDE3OTYxMzIyNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Gyoza (6 kpl)",
+          "nameEn": "Gyoza (6 pcs)",
+          "descriptionFi": "Paistettuja japanilaisia nyyttejä, täytettynä porsaanlihalla ja kaalilla.",
+          "descriptionEn": "Pan-fried Japanese dumplings filled with pork and cabbage.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pork gyoza dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cG9yayUyMGd5b3phJTIwZHVtcGxpbmdzfGVufDB8MHx8fDE3OTYwODcxNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Ebi Tempura",
+          "nameEn": "Ebi Tempura",
+          "descriptionFi": "Rapeaksi friteerattuja jättiläiskatkarapuja.",
+          "descriptionEn": "Crispy deep-fried jumbo prawns.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "shrimp tempura",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Matcha Cheesecake",
+          "nameEn": "Matcha Cheesecake",
+          "descriptionFi": "Pehmeä matcha-tee juustokakku.",
+          "descriptionEn": "Soft matcha green tea cheesecake.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "matcha green tea cheesecake",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:11:50.538529+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/en/fin/helsinki/restaurant/daruma-kitchen",
+  "hasOwnOrdering": false
+}

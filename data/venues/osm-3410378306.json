@@ -1,0 +1,249 @@
+{
+  "id": "osm-3410378306",
+  "slug": "alepa-6",
+  "osmId": "node/3410378306",
+  "name": "Alepa",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja suosittuja elintarvikkeita.",
+  "descriptionEn": "Fresh groceries and popular daily essentials.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Urho Kekkosen katu 1",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1689007,
+    "lng": 24.9321011
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "aleka grocery store storefront",
+  "rating": 4.3,
+  "reviewCount": 366,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Su 06:00-24:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Mejeriat ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "milk_whole_1l",
+          "nameFi": "Valio Täysmaito 1l",
+          "nameEn": "Valio Whole Milk 1l",
+          "descriptionFi": "Tuoretta ja täyteläistä täysmaitoa.",
+          "descriptionEn": "Fresh and creamy whole milk.",
+          "priceCents": 169,
+          "vatRate": 13.5,
+          "imageSearchQuery": "carton of whole milk",
+          "imageUrl": "https://images.unsplash.com/photo-1553301803-768cd4a59b9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FydG9uJTIwb2YlMjB3aG9sZSUyMG1pbGt8ZW58MHwwfHx8MTc5NjEwODc4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "oat_milk_1l",
+          "nameFi": "Oddlygood Kaura-juoma 1l",
+          "nameEn": "Oddlygood Oat Drink 1l",
+          "descriptionFi": "Herkullinen ja kaurapohjainen juoma.",
+          "descriptionEn": "Delicious and oat-based drink.",
+          "priceCents": 249,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oat milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1553301803-768cd4a59b9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b2F0JTIwbWlsayUyMGNhcnRvbnxlbnwwfDB8fHwxNzk2MDk0MTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_and_bread",
+      "nameFi": "Leipä ja leivonnaiset",
+      "nameEn": "Bakery & Bread",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sourdough_bread",
+          "nameFi": "Hapanjuurileipä",
+          "nameEn": "Sourdough Bread",
+          "descriptionFi": "Rapeakuorinen ja täyteläinen hapanjuurileipä.",
+          "descriptionEn": "Crusty and flavorful sourdough bread.",
+          "priceCents": 389,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh sourdough bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1586765501019-cbe3973ef8fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBzb3VyZG91Z2glMjBicmVhZCUyMGxvYWZ8ZW58MHwwfHx8MTc5NjEzMjI5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_plain",
+          "nameFi": "Voileipäcroissant",
+          "nameEn": "Plain Croissant",
+          "descriptionFi": "Leivottu tuoreesta voista.",
+          "descriptionEn": "Baked with fresh butter.",
+          "priceCents": 220,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh golden croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1763207291761-e27bb059d851?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBnb2xkZW4lMjBjcm9pc3NhbnR8ZW58MHwwfHx8MTc5NjEyMzE5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 80,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snacks_and_drinks",
+      "nameFi": "Naposteltavat ja juomat",
+      "nameEn": "Snacks & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "potato_chips_classic",
+          "nameFi": "Lays Perunalastut",
+          "nameEn": "Lay's Potato Chips",
+          "descriptionFi": "Rapeita ja suolaisia perunalastuja.",
+          "descriptionEn": "Crispy and salty potato chips.",
+          "priceCents": 299,
+          "vatRate": 13.5,
+          "imageSearchQuery": "potato chips bag",
+          "imageUrl": "https://images.unsplash.com/photo-1613919113640-25732ec5e61f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cG90YXRvJTIwY2hpcHMlMjBiYWd8ZW58MHwwfHx8MTc5NjE0MTg0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cola_classic_500ml",
+          "nameFi": "Coca-Cola 500ml",
+          "nameEn": "Coca-Cola 500ml",
+          "descriptionFi": "Klassinen virvoitusjuoma.",
+          "descriptionEn": "Classic refreshing soft drink.",
+          "priceCents": 199,
+          "vatRate": 13.5,
+          "imageSearchQuery": "coca cola bottle 500ml",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_temperature",
+              "nameFi": "Lämpötila",
+              "nameEn": "Temperature",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_cold",
+                  "nameFi": "Kylmä",
+                  "nameEn": "Cold",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_room",
+                  "nameFi": "Huoneenlämpöinen",
+                  "nameEn": "Room Temperature",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:46:51.347172+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

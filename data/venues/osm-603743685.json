@@ -1,0 +1,201 @@
+{
+  "id": "osm-603743685",
+  "slug": "manhattan-steak-house",
+  "osmId": "node/603743685",
+  "name": "Manhattan Steak House",
+  "venueType": "restaurant",
+  "descriptionFi": "Manhattan Steak House tarjoaa laadukkaita pihvejä ja klassisia amerikkalaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Manhattan Steak House offers premium steaks and classic American flavors in the heart of Helsinki.",
+  "cuisines": [
+    "steak_house"
+  ],
+  "address": "Eteläesplanadi",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1667476,
+    "lng": 24.9444389
+  },
+  "website": "https://www.manhattansteakhouse.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "luxury steak house interior restaurant",
+  "rating": 4.9,
+  "reviewCount": 123,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:30-23:00; Fr 10:30-24:00; Sa 12:00-24:00; Su 12:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_steaks",
+      "nameFi": "Pihvit",
+      "nameEn": "Steaks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_ribeye",
+          "nameFi": "Ribeye-pihvi",
+          "nameEn": "Ribeye Steak",
+          "descriptionFi": "Mehevä ja mureasti kypsytetty ribeye-pihvi.",
+          "descriptionEn": "Juicy and tenderly aged ribeye steak.",
+          "priceCents": 3490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "grilled ribeye steak",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_fillet",
+          "nameFi": "Fileepihvi",
+          "nameEn": "Filet Mignon",
+          "descriptionFi": "Hienostunut ja erittäin murea naudan fileepihvi.",
+          "descriptionEn": "Sophisticated and extremely tender beef filet mignon.",
+          "priceCents": 4290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "filet mignon steak",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_t_bone",
+          "nameFi": "T-bone pihvi",
+          "nameEn": "T-Bone Steak",
+          "descriptionFi": "Klassinen yhdistelmä entrecôtea ja fileetä.",
+          "descriptionEn": "A classic combination of entrecôte and tenderloin.",
+          "priceCents": 3890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "t-bone steak",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_truffle_fries",
+          "nameFi": "Tryffeliperunat",
+          "nameEn": "Truffle Fries",
+          "descriptionFi": "Rapeita ranskalaisia ja tryffeliöljyä.",
+          "descriptionEn": "Crispy fries with truffle oil.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "truffle fries",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_mashed_potatoes",
+          "nameFi": "Voiperunat",
+          "nameEn": "Mashed Potatoes",
+          "descriptionFi": "Samettista perunamuusia ja runsaasti voita.",
+          "descriptionEn": "Velvety mashed potatoes with plenty of butter.",
+          "priceCents": 690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_manhattan_burger",
+          "nameFi": "Manhattan Burger",
+          "nameEn": "Manhattan Burger",
+          "descriptionFi": "Laadukas naudan jauheliha, cheddar ja pekoni.",
+          "descriptionEn": "Premium beef patty, cheddar, and bacon.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "gourmet cheeseburger",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:55:06.516910+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

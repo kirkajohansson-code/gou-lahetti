@@ -1,0 +1,257 @@
+{
+  "id": "osm-2150004573",
+  "slug": "patisserie-teemu-aura",
+  "osmId": "node/2150004573",
+  "name": "Patisserie Teemu Aura",
+  "venueType": "cafe",
+  "descriptionFi": "Hienostunut patisserie ja kahvila Helsingin sydämessä.",
+  "descriptionEn": "A sophisticated patisserie and cafe in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe",
+    "Patisserie"
+  ],
+  "address": "Fredrikinkatu 19",
+  "postalCode": "00120",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1610618,
+    "lng": 24.9418403
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "elegant cafe interior pastries coffee",
+  "rating": 4.8,
+  "reviewCount": 46,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pastries_sweet",
+      "nameFi": "Leivokset & Makeat",
+      "nameEn": "Pastries & Sweets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Klassinen Ranskalainen Macaron-setti",
+          "nameEn": "Classic French Macaron Set",
+          "descriptionFi": "Kuusi erilaista täytettyä macaronia. Valitse maku.",
+          "descriptionEn": "Six assorted filled macarons. Choose your flavor.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "colorful french macarons",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Karamellisoitu Croissant",
+          "nameEn": "Caramelized Croissant",
+          "descriptionFi": "Rapea, voinen croissant täytetyllä vaniljakiissellä.",
+          "descriptionEn": "Flaky, buttery croissant filled with vanilla custard.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "golden crispy croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Suklaa-Raspberry Tart",
+          "nameEn": "Chocolate Raspberry Tart",
+          "descriptionFi": "Tummaa suklaata ja tuoreita vadelmia.",
+          "descriptionEn": "Dark chocolate and fresh raspberries.",
+          "priceCents": 850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate raspberry tart",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "savory_breakfast",
+      "nameFi": "Suolaiset & Aamiainen",
+      "nameEn": "Savory & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Avokadoleipä & Kananmuna",
+          "nameEn": "Avocado Toast & Egg",
+          "descriptionFi": "Hapanjuurileipää, avokadoa ja paistettu kananmuna.",
+          "descriptionEn": "Sourdough bread, avocado, and a fried egg.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast with egg",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_egg_style",
+              "nameFi": "Kananmunan tyyli",
+              "nameEn": "Egg style",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_egg_fried",
+                  "nameFi": "Paistettu",
+                  "nameEn": "Fried",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_egg_poached",
+                  "nameFi": "Uppomuna",
+                  "nameEn": "Poached",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Kinkku-Juusto Croissant",
+          "nameEn": "Ham & Cheese Croissant",
+          "descriptionFi": "Lämmin croissant täytettyä kinkkua ja emmentalia.",
+          "descriptionEn": "Warm croissant filled with ham and Emmental cheese.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ham and cheese croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Pehmeä ja kermainen maitokahvi.",
+          "descriptionEn": "Smooth and creamy milk coffee.",
+          "priceCents": 480,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cappuccino latte art",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_milk_type",
+              "nameFi": "Maito",
+              "nameEn": "Milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_milk_cow",
+                  "nameFi": "Lehmänmaito",
+                  "nameEn": "Cow milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_milk_oat",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_milk_soy",
+                  "nameFi": "Soijamaito",
+                  "nameEn": "Soy milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T17:31:42.008960+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

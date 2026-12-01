@@ -1,0 +1,264 @@
+{
+  "id": "osm-3465179403",
+  "slug": "kukkakauppa-tellaria",
+  "osmId": "node/3465179403",
+  "name": "Kukkakauppa Tellaria",
+  "venueType": "flowers",
+  "descriptionFi": "Kauniita ja tuoreita kukkia suoraan kukkakauppa Tellarilta.",
+  "descriptionEn": "Beautiful and fresh flowers directly from Flower Shop Tellaria.",
+  "cuisines": [
+    "flowers"
+  ],
+  "address": "Mäkelänkatu 15",
+  "postalCode": "00510",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1926733,
+    "lng": 24.9611404
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "flower shop interior aesthetic",
+  "rating": 4.9,
+  "reviewCount": 377,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Sa 10:00-18:00; Su 10:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquets",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bouquet_001",
+          "nameFi": "Klassinen Ruusuvalikoima",
+          "nameEn": "Classic Rose Selection",
+          "descriptionFi": "Tyylikäs kimppu punaisia ja vaaleanpunaisia ruusuja.",
+          "descriptionEn": "A stylish bouquet of red and pink roses.",
+          "priceCents": 3490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "red and pink rose bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bouquet_002",
+          "nameFi": "Kesäinen Niittykimppu",
+          "nameEn": "Summer Meadow Bouquet",
+          "descriptionFi": "Rento ja värikäs kimppu kauden kukkia.",
+          "descriptionEn": "A relaxed and colorful bouquet of seasonal flowers.",
+          "priceCents": 2890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wildflower meadow bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bouquet_003",
+          "nameFi": "Minimalistinen Valkoinen Kimppu",
+          "nameEn": "Minimalist White Bouquet",
+          "descriptionFi": "Puhdaslinjainen valikoima valkoisia kukkia.",
+          "descriptionEn": "A clean-lined selection of white flowers.",
+          "priceCents": 2990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "white lily and tulip bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "plants",
+      "nameFi": "Huonekasvit",
+      "nameEn": "Houseplants",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "plant_001",
+          "nameFi": "Yksinkertainen viherkasvi",
+          "nameEn": "Simple Green Plant",
+          "descriptionFi": "Tyylikäs ja helppohoitoinen viherkasvi kotiin.",
+          "descriptionEn": "A stylish and easy-to-care-for green plant for your home.",
+          "priceCents": 1990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "monstera deliciosa plant in pot",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "pot_size",
+              "nameFi": "Ruukun koko",
+              "nameEn": "Pot size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 800,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "plant_002",
+          "nameFi": "Kaktussetti",
+          "nameEn": "Cactus Set",
+          "descriptionFi": "Kolme pientä ja sympaattista kaktusta.",
+          "descriptionEn": "Three small and cute cacti.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "small succulent cactus set",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "gifts",
+      "nameFi": "Lahjat",
+      "nameEn": "Gifts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "gift_001",
+          "nameFi": "Suklaalahjapaketti",
+          "nameEn": "Chocolate Gift Box",
+          "descriptionFi": "Laadukas suklaavalikoima kukkien oheen.",
+          "descriptionEn": "A high-quality chocolate selection to go with your flowers.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "luxury chocolate box",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "flavor",
+              "nameFi": "Maku",
+              "nameEn": "Flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "milk",
+                  "nameFi": "Maitosuklaa",
+                  "nameEn": "Milk Chocolate",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "dark",
+                  "nameFi": "Tumma suklaa",
+                  "nameEn": "Dark Chocolate",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gift_002",
+          "nameFi": "Tuoksukynttilä",
+          "nameEn": "Scented Candle",
+          "descriptionFi": "Rentouttava tuoksukynttilä kotiin.",
+          "descriptionEn": "A relaxing scented candle for your home.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "scented soy candle",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:56:46.103786+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

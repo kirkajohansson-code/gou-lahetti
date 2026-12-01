@@ -1,0 +1,249 @@
+{
+  "id": "osm-2274358962",
+  "slug": "korjausompelimo-mabell",
+  "osmId": "node/2274358962",
+  "name": "Korjausompelimo Mabell",
+  "venueType": "fashion",
+  "descriptionFi": "Korjausompelimo Mabell tarjoaa laadukasta vaatehuoltoa ja muokkausta. Tässä on palveluvalikoimamme.",
+  "descriptionEn": "Mabell Tailoring offers high-quality garment repair and alteration services. Here is our service menu.",
+  "cuisines": [
+    "Fashion & Tailoring"
+  ],
+  "address": "Malminkatu 3",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1682281,
+    "lng": 24.9257656
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1753164597544-a2736833357e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dGFpbG9yJTIwc2V3aW5nJTIwbWFjaGluZSUyMHN0dWRpb3xlbnwwfDB8fHwxNzk2MTUzOTc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "tailor sewing machine studio",
+  "rating": 4.5,
+  "reviewCount": 329,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Th 10:00-17:00; Sa 11:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "repair_services",
+      "nameFi": "Korjauspalvelut",
+      "nameEn": "Repair Services",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "hem_repair",
+          "nameFi": "Lahkeen lyhennys",
+          "nameEn": "Hemming Service",
+          "descriptionFi": "Housujen tai hameen lahkeen lyhennys ammattitaidolla.",
+          "descriptionEn": "Professional shortening of trousers or skirts.",
+          "priceCents": 1500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sewing hem trousers",
+          "imageUrl": "https://images.unsplash.com/photo-1497997092403-f091fcf5b6c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2V3aW5nJTIwaGVtJTIwdHJvdXNlcnN8ZW58MHwwfHx8MTc5NjE1Mzk3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "zipper_replacement",
+          "nameFi": "Vetoketjun vaihto",
+          "nameEn": "Zipper Replacement",
+          "descriptionFi": "Uusi laadukas vetoketju takkiin tai housuihin.",
+          "descriptionEn": "New high-quality zipper for jackets or trousers.",
+          "priceCents": 1850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "replacing zipper sewing",
+          "imageUrl": "https://images.unsplash.com/photo-1531376653594-e9bcf0f0c65b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cmVwbGFjaW5nJTIwemlwcGVyJTIwc2V3aW5nfGVufDB8MHx8fDE3OTYxNTM5Nzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "button_repair",
+          "nameFi": "Napin kiinnitys",
+          "nameEn": "Button Repair",
+          "descriptionFi": "Irronneen tai puuttuvan napin ammattimainen kiinnitys.",
+          "descriptionEn": "Professional sewing of a loose or missing button.",
+          "priceCents": 700,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sewing button on shirt",
+          "imageUrl": "https://images.unsplash.com/photo-1568288796918-03e7d93306bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2V3aW5nJTIwYnV0dG9uJTIwb24lMjBzaGlydHxlbnwwfDB8fHwxNzk2MTUzOTc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "alterations",
+      "nameFi": "Muokkaukset",
+      "nameEn": "Alterations",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "waist_adjustment",
+          "nameFi": "Vyötärön muokkaus",
+          "nameEn": "Waist Adjustment",
+          "descriptionFi": "Housujen tai hameen vyötärön koon säätö istuvuuden parantamiseksi.",
+          "descriptionEn": "Adjusting the waist of trousers or skirts for a better fit.",
+          "priceCents": 2400,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tailor adjusting waistline",
+          "imageUrl": "https://images.unsplash.com/photo-1578612818705-688156f8ede5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dGFpbG9yJTIwYWRqdXN0aW5nJTIwd2Fpc3RsaW5lfGVufDB8MHx8fDE3OTYxNTM5ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_adjustment",
+              "nameFi": "Valitse koon muutos",
+              "nameEn": "Select adjustment size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small_adjustment",
+                  "nameFi": "Pieni säätö (-1 koko)",
+                  "nameEn": "Small adjustment (-1 size)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large_adjustment",
+                  "nameFi": "Suuri säätö (-2 kokoa)",
+                  "nameEn": "Large adjustment (-2 sizes)",
+                  "priceDeltaCents": 800,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tapering_service",
+          "nameFi": "Lahkeen kapeneminen",
+          "nameEn": "Tapering Service",
+          "descriptionFi": "Leveiden lahkeiden muuttaminen kapeammiksi (slim fit).",
+          "descriptionEn": "Turning wide legs into a slimmer fit.",
+          "priceCents": 2200,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tapered trousers sewing",
+          "imageUrl": "https://images.unsplash.com/photo-1586216767348-4a1b69ae847d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dGFwZXJlZCUyMHRyb3VzZXJzJTIwc2V3aW5nfGVufDB8MHx8fDE3OTYxNTM5ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "special_orders",
+      "nameFi": "Erikoistyöt",
+      "nameEn": "Special Orders",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "fabric_patch",
+          "nameFi": "Paikkauspalvelu",
+          "nameEn": "Patching Service",
+          "descriptionFi": "Repin tai reiän huomaamaton paikkaus kankaalla.",
+          "descriptionEn": "Discreet fabric patching for rips or holes.",
+          "priceCents": 1200,
+          "vatRate": 13.5,
+          "imageSearchQuery": "invisible fabric patch",
+          "imageUrl": "https://images.unsplash.com/photo-1776047129568-4b0b0a8acfb7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aW52aXNpYmxlJTIwZmFicmljJTIwcGF0Y2h8ZW58MHwwfHx8MTc5NjE1Mzk4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "patch_type",
+              "nameFi": "Valitse paikkaustapa",
+              "nameEn": "Select patch type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "standard_patch",
+                  "nameFi": "Standardi paikkaus",
+                  "nameEn": "Standard patch",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "decorative_patch",
+                  "nameFi": "Koristeellinen paikkaus",
+                  "nameEn": "Decorative patch",
+                  "priceDeltaCents": 500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:39:41.506679+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

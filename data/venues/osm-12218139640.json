@@ -1,0 +1,225 @@
+{
+  "id": "osm-12218139640",
+  "slug": "sopilka",
+  "osmId": "node/12218139640",
+  "name": "Sopilka",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja helposti nautittavia välipaloja keskustan ytimessä.",
+  "descriptionEn": "Fresh groceries and easy snacks in the heart of the city center.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2106083,
+    "lng": 25.0813147
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern grocery store interior",
+  "rating": 4.7,
+  "reviewCount": 82,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_snacks",
+      "nameFi": "Aamupala & Välipalat",
+      "nameEn": "Breakfast & Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kreikkalainen jogurtti ja granola",
+          "nameEn": "Greek yogurt with granola",
+          "descriptionFi": "Paksu kreikkalainen jogurtti ja rapeaa mysliä.",
+          "descriptionEn": "Thick Greek yogurt served with crunchy granola.",
+          "priceCents": 540,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek yogurt with granola bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Tuoreluonnonleipä ja avokado",
+          "nameEn": "Sourdough bread with avocado",
+          "descriptionFi": "Paahdettua hapanjuurileipää ja täyteläistä avokadoa.",
+          "descriptionEn": "Toasted sourdough bread with creamy avocado.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast sourdough",
+          "imageUrl": "https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXZvY2FkbyUyMHRvYXN0JTIwc291cmRvdWdofGVufDB8MHx8fDE3OTYwOTc2NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Hedelmäpussi",
+          "nameEn": "Fruit bag",
+          "descriptionFi": "Valikoima sesongin tuoreita hedelmiä.",
+          "descriptionEn": "A selection of seasonal fresh fruits.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh fruit assortment",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_fruit_type",
+              "nameFi": "Valitse hedelmät",
+              "nameEn": "Select fruits",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1",
+                  "nameFi": "Marjat ja banaanit",
+                  "nameEn": "Berries and bananas",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2",
+                  "nameFi": "Omenat ja päärynät",
+                  "nameEn": "Apples and pears",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ready_meals",
+      "nameFi": "Valmisateriat",
+      "nameEn": "Ready Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kana-pastasalaatti",
+          "nameEn": "Chicken pasta salad",
+          "descriptionFi": "Kylmä pasta, grillattua kanaa ja pestoa.",
+          "descriptionEn": "Cold pasta, grilled chicken, and pesto.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken pasta salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMHBhc3RhJTIwc2FsYWQlMjBib3dsfGVufDB8MHx8fDE3OTYxMzM2NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kasviswrap",
+          "nameEn": "Vegetable wrap",
+          "descriptionFi": "Täyteläinen wrap tuoreilla kasviksilla.",
+          "descriptionEn": "Hearty wrap with fresh vegetables.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable wrap tortilla",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Kylmä purukumi-limonadi",
+          "nameEn": "Cold sparkling lemonade",
+          "descriptionFi": "Raikas ja kupliva sitruunalimonadi.",
+          "descriptionEn": "Refreshing and bubbly lemon lemonade.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "glass of sparkling lemonade",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:25:29.594213+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

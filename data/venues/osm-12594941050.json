@@ -1,0 +1,256 @@
+{
+  "id": "osm-12594941050",
+  "slug": "kahvila-nuotta",
+  "osmId": "node/12594941050",
+  "name": "Kahvila Nuotta",
+  "venueType": "cafe",
+  "descriptionFi": "Kahvila Nuotta tarjoaa laadukkaita kahveja, tuoreita leivonnaisia ja herkullisia lounasannoksia Helsingin sydämessä.",
+  "descriptionEn": "Café Nuotta offers high-quality coffees, fresh pastries, and delicious lunch options in the heart of Helsinki.",
+  "cuisines": [
+    "local"
+  ],
+  "address": "Työpajankatu 8",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1888294,
+    "lng": 24.9765093
+  },
+  "website": "https://ruoka.palmia.fi/fi/ravintola/ravintola/merta/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy aesthetic cafe interior with coffee and pastries",
+  "rating": 4.8,
+  "reviewCount": 521,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:30-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Aamupala & Leivonnaiset",
+      "nameEn": "Breakfast & Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen ja mehevä suomalainen korvapuusti.",
+          "descriptionEn": "A traditional and moist Finnish cinnamon bun.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh cinnamon bun pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kaurapuuro ja marjakeitto",
+          "nameEn": "Oatmeal with Berry Compote",
+          "descriptionFi": "Kermainen kaurapuuro ja tuoretta marjakeitto.",
+          "descriptionEn": "Creamy oatmeal served with fresh berry compote.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oatmeal porridge with berries",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Päivän keitto",
+          "nameEn": "Soup of the Day",
+          "descriptionFi": "Maidontuntuisen täyteläinen päivän keitto. Sisältää leivän.",
+          "descriptionEn": "Rich and creamy soup of the day. Served with bread.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy vegetable soup in a bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1745173257132-a585c3727080?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3JlYW15JTIwdmVnZXRhYmxlJTIwc291cCUyMGluJTIwYSUyMGJvd2x8ZW58MHwwfHx8MTc5NjE1ODg3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Paistettu Halloumi-salaatti",
+          "nameEn": "Fried Halloumi Salad",
+          "descriptionFi": "Tuoretta sesongin salaattia ja rapeaksi paistettua halloumia.",
+          "descriptionEn": "Fresh seasonal salad with crispy fried halloumi cheese.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "halloumi salad with fresh vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Choose dressing",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Balsamicokastike",
+                  "nameEn": "Balsamic dressing",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Kermaviilikastike",
+                  "nameEn": "Sour cream dressing",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Pehmeä ja kermainen maitolatte.",
+          "descriptionEn": "Smooth and creamy milk latte.",
+          "priceCents": 480,
+          "vatRate": 13.5,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1760175445000-0e01e193d1cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGF0dGUlMjBhcnQlMjBjb2ZmZWUlMjBjdXB8ZW58MHwwfHx8MTc5NjEyMzE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Valitse maitotyyppi",
+              "nameEn": "Choose milk type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Tavallinen",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Kauramaito (+0,50 €)",
+                  "nameEn": "Oat milk (+0.50 €)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_3",
+                  "nameFi": "Mantelimaito (+0,50 €)",
+                  "nameEn": "Almond milk (+0.50 €)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Pirtelö",
+          "nameEn": "Smoothie",
+          "descriptionFi": "Tuoreista marjoista ja hedelmistä tehty pirtelö.",
+          "descriptionEn": "Smoothie made from fresh berries and fruits.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "berry smoothie in a glass",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:08:41.752440+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

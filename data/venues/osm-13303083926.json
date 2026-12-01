@@ -1,0 +1,225 @@
+{
+  "id": "osm-13303083926",
+  "slug": "wave-of-flavours",
+  "osmId": "node/13303083926",
+  "name": "Wave of flavours",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja portugalilaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Portuguese flavours from the heart of Helsinki.",
+  "cuisines": [
+    "portuguese"
+  ],
+  "address": "Sturenkatu 28",
+  "postalCode": "00550",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1943147,
+    "lng": 24.9561949
+  },
+  "website": "https://www.waveofflavors.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "portuguese restaurant food platter",
+  "rating": 4.3,
+  "reviewCount": 541,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Su 10:30-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Bacalhau à Brás",
+          "nameEn": "Bacalhau à Brás",
+          "descriptionFi": "Perinteinen portugalilainen klassikko: suolattua turskaa, sipulia, perunaviipaleita ja kananmunaa.",
+          "descriptionEn": "Traditional Portuguese classic: salted cod, onions, thin potato strips, and eggs.",
+          "priceCents": 1790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bacalhau a bras salted cod",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Frango Assado",
+          "nameEn": "Roasted Piri-Piri Chicken",
+          "descriptionFi": "Grillattu kana mausteisella piri-piri-kastikkeella, tarjoillaan riisin ja salaatin kanssa.",
+          "descriptionEn": "Roasted chicken with spicy piri-piri sauce, served with rice and salad.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "portuguese piri piri chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Arroz de Marisco",
+          "nameEn": "Seafood Rice",
+          "descriptionFi": "Mehevä mereneläväriisi, jossa on katkarapuja, simpukoita ja mustekalaa.",
+          "descriptionEn": "Rich seafood rice with prawns, clams, and octopus.",
+          "priceCents": 1950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "portuguese seafood rice arroz de marisco",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Alkupalat",
+      "nameEn": "Appetizers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Pastéis de Bacalhau",
+          "nameEn": "Codfish Croquettes",
+          "descriptionFi": "Rapeita turskakroketteja, jotka on maustettu tuoreilla yrteillä.",
+          "descriptionEn": "Crispy codfish croquettes seasoned with fresh herbs.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pasteis de bacalhau codfish croquettes",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Bolinhos de Bacalhau",
+          "nameEn": "Salted Cod Fritters",
+          "descriptionFi": "Perinteisiä portugalilaisia suolaisen turskan ja perunan täyteisiä.",
+          "descriptionEn": "Traditional Portuguese salted cod and potato fritters.",
+          "priceCents": 850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "portuguese cod fritters",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisätarvikkeet",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_1",
+          "nameFi": "Annoskoko",
+          "nameEn": "Portion Size",
+          "descriptionFi": "Valitse annoksen koko",
+          "descriptionEn": "Select your portion size",
+          "priceCents": 100,
+          "vatRate": 13.5,
+          "imageSearchQuery": "portuguese food portion",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_group_1",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:53:33.882498+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

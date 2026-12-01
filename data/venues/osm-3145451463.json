@@ -1,0 +1,201 @@
+{
+  "id": "osm-3145451463",
+  "slug": "loving-hut",
+  "osmId": "node/3145451463",
+  "name": "Loving Hut",
+  "venueType": "restaurant",
+  "descriptionFi": "Loving Hut tarjoaa herkullisia ja eettisiä vegaanisia makuja ympäri maailman!",
+  "descriptionEn": "Loving Hut offers delicious and ethical vegan flavors from around the world!",
+  "cuisines": [
+    "international"
+  ],
+  "address": "Kolmas linja 17",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1828683,
+    "lng": 24.9484029
+  },
+  "website": "https://www.lovinghut.com/fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "vegan international food spread",
+  "rating": 4.7,
+  "reviewCount": 468,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Fr 11:00-20:30; Sa 12:00-20:30; Su 13:00-20:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "vegan_pad_thai",
+          "nameFi": "Vegaaninen Pad Thai",
+          "nameEn": "Vegan Pad Thai",
+          "descriptionFi": "Paistettua nuudelia, tofua, maapähkinöitä ja tuoreita yrttejä.",
+          "descriptionEn": "Stir-fried noodles with tofu, peanuts, and fresh herbs.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegan pad thai noodles tofu",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vegan_red_curry",
+          "nameFi": "Vegaaninen Punainen Curry",
+          "nameEn": "Vegan Red Curry",
+          "descriptionFi": "Kookosmaitoinen punainen curry vihanneksilla ja jasmiiniriisillä.",
+          "descriptionEn": "Creamy red curry with vegetables and jasmine rice.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegan red curry coconut milk rice",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vegan_burger",
+          "nameFi": "Kasvisburgeri",
+          "nameEn": "Vegan Burger",
+          "descriptionFi": "Mehevä kasvispihvi, vegaaninen juusto ja salaatti briossisämpylässä.",
+          "descriptionEn": "Juicy veggie patty, vegan cheese, and salad in a brioche bun.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegan burger with brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spring_rolls",
+          "nameFi": "Kevätrullat",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeita kasvisrullia makean chilikastikkeen kera.",
+          "descriptionEn": "Crispy vegetable rolls served with sweet chili sauce.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegan spring rolls sweet chili sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "edamame",
+          "nameFi": "Edamame-papu",
+          "nameEn": "Edamame Beans",
+          "descriptionFi": "Höyrytettyjä edamame-papuja merisuolalla.",
+          "descriptionEn": "Steamed edamame beans with sea salt.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "steamed edamame beans",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mango_smoothie",
+          "nameFi": "Mangosmoothie",
+          "nameEn": "Mango Smoothie",
+          "descriptionFi": "Tuoretta mangoa ja kookosmaitoa.",
+          "descriptionEn": "Fresh mango and coconut milk.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mango smoothie coconut milk",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:56:09.820649+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

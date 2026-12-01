@@ -1,0 +1,217 @@
+{
+  "id": "osm-5876209515",
+  "slug": "ella-pizza-kebab",
+  "osmId": "node/5876209515",
+  "name": "Ella Pizza Kebab",
+  "venueType": "restaurant",
+  "descriptionFi": "Ella Pizza Kebab - Klassista pizzaa ja kebabia Helsingin sydämessä.",
+  "descriptionEn": "Ella Pizza Kebab - Classic pizza and kebab in the heart of Helsinki.",
+  "cuisines": [
+    "pizza",
+    "kebab"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2100182,
+    "lng": 25.0857362
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "delicious pizza and kebab platter",
+  "rating": 4.8,
+  "reviewCount": 381,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 10:30-22:00; Su 11:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pizza_pepperoni",
+          "nameFi": "Pepperoni Pizza",
+          "nameEn": "Pepperoni Pizza",
+          "descriptionFi": "Runsaasti pepperonia ja sulatettua mozzarellaa.",
+          "descriptionEn": "Plenty of pepperoni and melted mozzarella.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pepperoni pizza with melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1662938979428-ab8f34fff816?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emElMjB3aXRoJTIwbWVsdGVkJTIwY2hlZXNlfGVufDB8MHx8fDE3OTYxNTg5MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_margherita",
+          "nameFi": "Margherita Pizza",
+          "nameEn": "Margherita Pizza",
+          "descriptionFi": "Klassinen tomaattikastike, mozzarella ja basilika.",
+          "descriptionEn": "Classic tomato sauce, mozzarella, and basil.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMG1hcmdoZXJpdGElMjBwaXp6YXxlbnwwfDB8fHwxNzk2MTE5NTcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_special",
+          "nameFi": "Ella Special",
+          "nameEn": "Ella Special",
+          "descriptionFi": "Kinkkua, ananasta, herkkusieniä ja oliivia.",
+          "descriptionEn": "Ham, pineapple, mushrooms, and olives.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "hawaiian style pizza with ham and pineapple",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "kebab",
+      "nameFi": "Kebabit",
+      "nameEn": "Kebabs",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kebab_roll",
+          "nameFi": "Kebab Rulla",
+          "nameEn": "Kebab Roll",
+          "descriptionFi": "Mehevä kebabliha, salaatti ja kastikkeet tortillaan käärittynä.",
+          "descriptionEn": "Juicy kebab meat, salad, and sauces wrapped in a tortilla.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "doner kebab wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1770065918246-1e0fb62ef24c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZG9uZXIlMjBrZWJhYiUyMHdyYXB8ZW58MHwwfHx8MTc5NjE2MjQ3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kebab_plate",
+          "nameFi": "Kebab Lautanen",
+          "nameEn": "Kebab Plate",
+          "descriptionFi": "Kebablihaa, riisiä, salaattia ja valitsemasi kastikkeet.",
+          "descriptionEn": "Kebab meat, rice, salad, and your choice of sauces.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "doner kebab plate with rice and salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisät",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_cheese",
+          "nameFi": "Lisää juustoa",
+          "nameEn": "Extra Cheese",
+          "descriptionFi": "Lisää reilusti mozzarellaa pizzan päälle.",
+          "descriptionEn": "Add plenty of mozzarella on top of your pizza.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "extra melted mozzarella cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sauce_choice",
+          "nameFi": "Valitse kastike",
+          "nameEn": "Choose Sauce",
+          "descriptionFi": "Valitse suosikkikastikkeet (valkosipuli, chili tai chili-valkosipuli).",
+          "descriptionEn": "Choose your favorite sauces (garlic, chili, or garlic-chili).",
+          "priceCents": 50,
+          "vatRate": 13.5,
+          "imageSearchQuery": "various dipping sauces",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:10:26.666773+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

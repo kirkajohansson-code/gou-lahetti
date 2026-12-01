@@ -1,0 +1,201 @@
+{
+  "id": "osm-12802543701",
+  "slug": "zaitouna-restaurant",
+  "osmId": "node/12802543701",
+  "name": "Zaitouna Restaurant",
+  "venueType": "restaurant",
+  "descriptionFi": "Zaitouna Restaurant tarjoaa aitoja välimerellisiä makuja Helsingin sydämessä.",
+  "descriptionEn": "Zaitouna Restaurant offers authentic Mediterranean flavors in the heart of Helsinki.",
+  "cuisines": [
+    "mediterranean"
+  ],
+  "address": "Verkkosaarenranta 18 B",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1927452,
+    "lng": 24.9832313
+  },
+  "website": "https://zaitouna-restaurant.choiceqr.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "mediterranean restaurant food platter",
+  "rating": 4.3,
+  "reviewCount": 134,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-20:30; Fr 11:00-21:00; Su 12:00-20:00; Sa 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "meze_platter",
+          "nameFi": "Välimerellinen Meze-lautas",
+          "nameEn": "Mediterranean Meze Platter",
+          "descriptionFi": "Valikoima hummusia, baba ganoushia, oliiveja ja pitaleipää.",
+          "descriptionEn": "A selection of hummus, baba ganoush, olives, and pita bread.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mediterranean mezze platter hummus baba ganoush",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "falafel_salad",
+          "nameFi": "Falafel-salaatti",
+          "nameEn": "Falafel Salad",
+          "descriptionFi": "Rapeita falafel-palloja, tuoretta salaattia ja tahinikastiketta.",
+          "descriptionEn": "Crispy falafel balls, fresh salad, and tahini dressing.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "falafel salad with tahini",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "lamb_shish",
+          "nameFi": "Lampaan kebabvartaat",
+          "nameEn": "Lamb Shish Kebab",
+          "descriptionFi": "Mureita lampaanlihavartaita, tarjoillaan riisin ja grillatun vihannesten kanssa.",
+          "descriptionEn": "Tender lamb skewers served with rice and grilled vegetables.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "lamb shish kebab with rice and vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "greek_moussaka",
+          "nameFi": "Kreikkalainen Moussaka",
+          "nameEn": "Greek Moussaka",
+          "descriptionFi": "Perunaa, jauhelihaa ja munakastiketta kerroskerrokselta.",
+          "descriptionEn": "Layers of potato, minced meat, and béchamel sauce.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek moussaka dish",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "grilled_sea_bass",
+          "nameFi": "Grillattu meribassi",
+          "nameEn": "Grilled Sea Bass",
+          "descriptionFi": "Tuoretta meribassia sitruunalla ja yrtteillä.",
+          "descriptionEn": "Fresh sea bass grilled with lemon and herbs.",
+          "priceCents": 2290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "grilled sea bass fillet",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "baklava",
+          "nameFi": "Baklava",
+          "nameEn": "Baklava",
+          "descriptionFi": "Makea leivonnainen pähkinöillä ja hunajalla.",
+          "descriptionEn": "Sweet pastry with nuts and honey syrup.",
+          "priceCents": 850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "baklava pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1598110750624-207050c4f28c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmFrbGF2YSUyMHBhc3RyeXxlbnwwfDB8fHwxNzk2MDk3NjU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:09:38.883821+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

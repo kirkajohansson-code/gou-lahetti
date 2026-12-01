@@ -1,0 +1,201 @@
+{
+  "id": "osm-2070223705",
+  "slug": "vietnamilainen-kotikeittio-com-viet",
+  "osmId": "node/2070223705",
+  "name": "Vietnamilainen Kotikeittiö Cơm Việt",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja vietnamilaisia makuja Helsingin sydämestä. Tuoreita yrttejä, laadukkaita raaka-aineita ja perinteisiä reseptejä.",
+  "descriptionEn": "Authentic Vietnamese flavors from the heart of Helsinki. Fresh herbs, high-quality ingredients, and traditional recipes.",
+  "cuisines": [
+    "vietnamese"
+  ],
+  "address": "Klaavuntie 11",
+  "postalCode": "00910",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2127949,
+    "lng": 25.0969042
+  },
+  "website": "https://www.ravintolacomviet.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1597345637412-9fd611e758f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMGZvb2QlMjBib3dsJTIwcGhvJTIwbm9vZGxlc3xlbnwwfDB8fHwxNzk2MTYyNTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "vietnamese food bowl pho noodles",
+  "rating": 4.3,
+  "reviewCount": 104,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "soup_and_noodles",
+      "nameFi": "Keitot ja nuudelit",
+      "nameEn": "Soups & Noodles",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pho_beef",
+          "nameFi": "Bœuf Phở",
+          "nameEn": "Beef Phở",
+          "descriptionFi": "Perinteinen vietnamilainen naudanlihan nuudelikeitto, jossa on aromikas liemi, tuoreet yrtit ja riisinuudelit.",
+          "descriptionEn": "Traditional Vietnamese beef noodle soup with aromatic broth, fresh herbs, and rice noodles.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese beef pho soup",
+          "imageUrl": "https://images.unsplash.com/photo-1597345637412-9fd611e758f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMGJlZWYlMjBwaG8lMjBzb3VwfGVufDB8MHx8fDE3OTYxNTUyNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vegetable_pho",
+          "nameFi": "Kasvis Phở",
+          "nameEn": "Vegetable Phở",
+          "descriptionFi": "Kasvisliemi, tofu ja sesongin kasvikset. Kevyt ja täyteläinen valinta.",
+          "descriptionEn": "Vegetable broth, tofu, and seasonal vegetables. A light and flavorful choice.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetarian pho noodle soup",
+          "imageUrl": "https://images.unsplash.com/photo-1533787761082-492a5b83e614?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhcmlhbiUyMHBobyUyMG5vb2RsZSUyMHNvdXB8ZW58MHwwfHx8MTc5NjE2MjU2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bun_cha",
+          "nameFi": "Bún Chả",
+          "nameEn": "Bún Chả",
+          "descriptionFi": "Grillattua porsaanlihaa, kylmiä riisinuudeleita, tuoreita yrttejä ja raikkaan hapanimelää kastiketta.",
+          "descriptionEn": "Grilled pork, cold rice noodles, fresh herbs, and a refreshing sweet and sour dipping sauce.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bun cha grilled pork noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1742893368398-128bded9c656?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YnVuJTIwY2hhJTIwZ3JpbGxlZCUyMHBvcmslMjBub29kbGVzfGVufDB8MHx8fDE3OTYxNjI1Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spring_rolls",
+          "nameFi": "Kevätkääryleet",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeita kasviskääryleitä tarjoiltuna mausteisen dippikastikkeen kanssa.",
+          "descriptionEn": "Crispy vegetable spring rolls served with a spicy dipping sauce.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese crispy spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1594020292985-216a72a2c7ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMGNyaXNweSUyMHNwcmluZyUyMHJvbGxzfGVufDB8MHx8fDE3OTYxNTUyNzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "rice_bowls",
+      "nameFi": "Riisikulhot",
+      "nameEn": "Rice Bowls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "com_ga",
+          "nameFi": "Cơm Gà",
+          "nameEn": "Cơm Gà",
+          "descriptionFi": "Paistettua kanaa, jasmiiniriisiä, kurkkua ja mausteista kastiketta.",
+          "descriptionEn": "Roasted chicken, jasmine rice, cucumber, and savory sauce.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese chicken rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1766050587783-1c90751275dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMGNoaWNrZW4lMjByaWNlJTIwYm93bHxlbnwwfDB8fHwxNzk2MTYyNTY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "tofu_rice",
+          "nameFi": "Tofu & Riisi",
+          "nameEn": "Tofu & Rice",
+          "descriptionFi": "Paistettua tofua, vihreitä kasviksia ja jasmiiniriisiä.",
+          "descriptionEn": "Fried tofu, seasonal green vegetables, and jasmine rice.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tofu vegetable rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1546069901-5ec6a79120b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dG9mdSUyMHZlZ2V0YWJsZSUyMHJpY2UlMjBib3dsfGVufDB8MHx8fDE3OTYxNjI1Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:02:48.685571+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-2018446356",
+  "slug": "sushibar-wine-2",
+  "osmId": "node/2018446356",
+  "name": "Sushibar+wine",
+  "venueType": "restaurant",
+  "descriptionFi": "Laadukasta sushia ja hienostuneita viinivalintoja Helsingin sydämessä.",
+  "descriptionEn": "High-quality sushi and sophisticated wine selections in the heart of Helsinki.",
+  "cuisines": [
+    "sushi"
+  ],
+  "address": "Uudenmaankatu 15",
+  "postalCode": "00120",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1644666,
+    "lng": 24.9404945
+  },
+  "website": "https://www.sushibar.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "sushi platter aesthetic restaurant",
+  "rating": 4.2,
+  "reviewCount": 94,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 11:00-22:00; Fr 11:00-21:30; Sa 12:00-21:30; Su off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sushi-rolls",
+      "nameFi": "Sushirullat",
+      "nameEn": "Sushi Rolls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon-avocado-roll",
+          "nameFi": "Lohi-avokadorulla",
+          "nameEn": "Salmon Avocado Roll",
+          "descriptionFi": "Tuoretta lohta ja pehmeää avokadoa.",
+          "descriptionEn": "Fresh salmon and creamy avocado.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon avocado sushi roll",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spicy-tuna-roll",
+          "nameFi": "Spicy Tuna Roll",
+          "nameEn": "Spicy Tuna Roll",
+          "descriptionFi": "Mausteista tonnikalaa ja kevätsipulia.",
+          "descriptionEn": "Spicy tuna and spring onion.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy tuna sushi roll",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "tempura-shrimp-roll",
+          "nameFi": "Tempura-katkarapurulla",
+          "nameEn": "Tempura Shrimp Roll",
+          "descriptionFi": "Rapeaa tempura-katkarapua ja seesaminsiemeniä.",
+          "descriptionEn": "Crispy tempura shrimp and sesame seeds.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tempura shrimp sushi roll",
+          "imageUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "nigiri-sashimi",
+      "nameFi": "Nigiri & Sashimi",
+      "nameEn": "Nigiri & Sashimi",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon-nigiri-set",
+          "nameFi": "Lohi-nigiripala (2 kpl)",
+          "nameEn": "Salmon Nigiri (2 pcs)",
+          "descriptionFi": "Kaksi palaa tuoretta lohi-nigiriä.",
+          "descriptionEn": "Two pieces of fresh salmon nigiri.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon nigiri sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "tuna-sashimi-set",
+          "nameFi": "Tonnikapisashimi (3 kpl)",
+          "nameEn": "Tuna Sashimi (3 pcs)",
+          "descriptionFi": "Kolme palaa laadukasta tonnikapia.",
+          "descriptionEn": "Three pieces of high-quality tuna.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tuna sashimi",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "house-white-wine",
+          "nameFi": "Viinibaarin valkoviini (lasi)",
+          "nameEn": "House White Wine (glass)",
+          "descriptionFi": "Baarimme suosittelema raikas valkoviini.",
+          "descriptionEn": "Our bar's recommended refreshing white wine.",
+          "priceCents": 900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "glass of white wine",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "wine-size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "glass-15cl",
+                  "nameFi": "Lasi (15cl)",
+                  "nameEn": "Glass (15cl)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "bottle-75cl",
+                  "nameFi": "Pullo (75cl)",
+                  "nameEn": "Bottle (75cl)",
+                  "priceDeltaCents": 4500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T17:29:28.984877+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,227 @@
+{
+  "id": "osm-2271981046",
+  "slug": "iki",
+  "osmId": "node/2271981046",
+  "name": "IKI",
+  "venueType": "restaurant",
+  "descriptionFi": "IKI tarjoaa modernia aasialaista fuusiofuusio-keittiötä, jossa yhdistyvät japanilaiset ja korealaiset maut parhaillaan valmistetuista raaka-aineista.",
+  "descriptionEn": "IKI offers modern Asian fusion cuisine, combining Japanese and Korean flavors with high-quality ingredients.",
+  "cuisines": [
+    "japanese",
+    "korean",
+    "regional"
+  ],
+  "address": "Kalevankatu 1",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1682343,
+    "lng": 24.9400712
+  },
+  "website": "https://www.ravintolaiki.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwYXNpYW4lMjBmdXNpb24lMjByZXN0YXVyYW50JTIwaW50ZXJpb3IlMjBhZXN0aGV0aWN8ZW58MHwwfHx8MTc5NjE1Mzk0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern asian fusion restaurant interior aesthetic",
+  "rating": 4.8,
+  "reviewCount": 210,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Salmon Teriyaki Bowl",
+          "nameEn": "Salmon Teriyaki Bowl",
+          "descriptionFi": "Paistettua lohta teriyakikastikkeessa, höyrytettyä riisiä, edamame-papuja ja marinoitua kurkkua.",
+          "descriptionEn": "Pan-seared salmon in teriyaki sauce, steamed rice, edamame beans, and pickled cucumber.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon teriyaki rice bowl edamame",
+          "imageUrl": "https://images.unsplash.com/photo-1604259597308-5321e8e4789c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2FsbW9uJTIwdGVyaXlha2klMjByaWNlJTIwYm93bCUyMGVkYW1hbWV8ZW58MHwwfHx8MTc5NjE1Mzk0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Korean Spicy Beef Bibimbap",
+          "nameEn": "Korean Spicy Beef Bibimbap",
+          "descriptionFi": "Mausteista naudanlihaa, paistettuja vihanneksia, kananmuna ja gochujang-kastike riisipedillä.",
+          "descriptionEn": "Spicy beef, sautéed vegetables, fried egg, and gochujang sauce on a bed of rice.",
+          "priceCents": 1790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean beef bibimbap bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1600289031464-74d374b64991?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a29yZWFuJTIwYmVlZiUyMGJpYmltYmFwJTIwYm93bHxlbnwwfDB8fHwxNzk2MTUzOTQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Miso Ramen",
+          "nameEn": "Miso Ramen",
+          "descriptionFi": "Rikas misoliemi, nuudelit, keitetty kananmuna, kevätsipuli ja bambunversoja.",
+          "descriptionEn": "Rich miso broth, noodles, soft boiled egg, spring onion, and bamboo shoots.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "miso ramen bowl egg spring onion",
+          "imageUrl": "https://images.unsplash.com/photo-1547780543-62be494335cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWlzbyUyMHJhbWVuJTIwYm93bCUyMGVnZyUyMHNwcmluZyUyMG9uaW9ufGVufDB8MHx8fDE3OTYxNTM5NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "small_plates",
+      "nameFi": "Pientuotteet",
+      "nameEn": "Small Plates",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Crispy Gyoza",
+          "nameEn": "Crispy Gyoza",
+          "descriptionFi": "Paistettuja japo-tyylisiä nyyttejä, tarjoillaan dippikastikkeen kera.",
+          "descriptionEn": "Pan-fried Japanese-style dumplings served with dipping sauce.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy pork gyoza dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1638502338747-f7f368214cce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwcG9yayUyMGd5b3phJTIwZHVtcGxpbmdzfGVufDB8MHx8fDE3OTYxNTM5NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Tuna Tataki",
+          "nameEn": "Tuna Tataki",
+          "descriptionFi": "Lievästi paistettua tonnikalaa, seesaminsiemeniä ja ponzu-kastiketta.",
+          "descriptionEn": "Lightly seared tuna, sesame seeds, and ponzu sauce.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tuna tataki sashimi",
+          "imageUrl": "https://images.unsplash.com/photo-1683028013157-e1a5c0d561e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dHVuYSUyMHRhdGFraSUyMHNhc2hpbWl8ZW58MHwwfHx8MTc5NjE1Mzk0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "nameFi": "Lisät",
+      "nameEn": "Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Annoskoko / Portion Size",
+          "nameEn": "Portion Size",
+          "descriptionFi": "Valitse haluamasi annoskoko.",
+          "descriptionEn": "Choose your preferred portion size.",
+          "priceCents": 100,
+          "vatRate": 13.5,
+          "imageSearchQuery": "rice bowl portion icon",
+          "imageUrl": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cmljZSUyMGJvd2wlMjBwb3J0aW9uJTIwaWNvbnxlbnwwfDB8fHwxNzk2MTUzOTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_reg",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_lg",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:39:06.484383+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

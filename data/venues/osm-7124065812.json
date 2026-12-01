@@ -1,0 +1,225 @@
+{
+  "id": "osm-7124065812",
+  "slug": "laura-hyvi-bridal",
+  "osmId": "node/7124065812",
+  "name": "Laura Hyvi bridal",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs morsiuspukukauppa ja muotitalo Helsingin sydämessä.",
+  "descriptionEn": "Elegant bridal boutique and fashion house in the heart of Helsinki.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Kangasalantie 4",
+  "postalCode": "00550",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1959441,
+    "lng": 24.9592912
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "elegant bridal boutique interior",
+  "rating": 4.7,
+  "reviewCount": 210,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bridal_gowns",
+      "nameFi": "Morsiuspuvut",
+      "nameEn": "Bridal Gowns",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Classic Lace Veil",
+          "nameEn": "Classic Lace Veil",
+          "descriptionFi": "Hienostunut pitsihuntu, joka täydentää morsiuspukusi.",
+          "descriptionEn": "A sophisticated lace veil to complement your bridal look.",
+          "priceCents": 8900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "elegant white lace bridal veil",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Silk Satin Gown",
+          "nameEn": "Silk Satin Gown",
+          "descriptionFi": "Ylellinen silkkisatiinipuku ajattomalla leikkauksella.",
+          "descriptionEn": "Luxurious silk satin gown with a timeless silhouette.",
+          "priceCents": 125000,
+          "vatRate": 13.5,
+          "imageSearchQuery": "luxury white silk satin wedding dress",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Boho Chic Dress",
+          "nameEn": "Boho Chic Dress",
+          "descriptionFi": "Rento mutta tyylikäs boheemi tyyli kesähäihin.",
+          "descriptionEn": "Relaxed yet stylish bohemian style for summer weddings.",
+          "priceCents": 45000,
+          "vatRate": 13.5,
+          "imageSearchQuery": "boho chic wedding dress lace",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Pearl Hair Clip",
+          "nameEn": "Pearl Hair Clip",
+          "descriptionFi": "Herkkä helmiäiskoriste kampaukseen.",
+          "descriptionEn": "Delicate pearl ornament for your hairstyle.",
+          "priceCents": 3500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "elegant pearl hair clip accessory",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Crystal Tiara",
+          "nameEn": "Crystal Tiara",
+          "descriptionFi": "Kimalteleva tiara erityiseen päivään.",
+          "descriptionEn": "Sparkling tiara for your special day.",
+          "priceCents": 5900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "luxury crystal bridal tiara",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "alterations",
+      "nameFi": "Muokkaukset",
+      "nameEn": "Alterations",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Hemming Service",
+          "nameEn": "Hemming Service",
+          "descriptionFi": "Puvun helman lyhentäminen istuvuuden varmistamiseksi.",
+          "descriptionEn": "Hemming service to ensure the perfect fit.",
+          "priceCents": 4500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sewing machine tailoring service",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_group_size",
+              "nameFi": "Valitse pituus",
+              "nameEn": "Select length",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1",
+                  "nameFi": "Standardi",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2",
+                  "nameFi": "Extra pitkä",
+                  "nameEn": "Extra long",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:50:16.884958+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

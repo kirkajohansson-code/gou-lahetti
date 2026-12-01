@@ -1,0 +1,256 @@
+{
+  "id": "osm-13529214201",
+  "slug": "salam-foods",
+  "osmId": "node/13529214201",
+  "name": "Salam Foods",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita elintarvikkeita ja päivittäistavaroita.",
+  "descriptionEn": "Fresh groceries and daily essentials.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.213158,
+    "lng": 25.0803841
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "grocery store interior",
+  "rating": 4.3,
+  "reviewCount": 369,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_eggs",
+      "nameFi": "Mejeri tuotteet & Kananmunat",
+      "nameEn": "Dairy & Eggs",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Kananmunat (10 kpl)",
+          "nameEn": "Eggs (10 pcs)",
+          "descriptionFi": "Tuoreet luomukananmunat.",
+          "descriptionEn": "Fresh organic eggs.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pack of fresh eggs",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Klassinen Täysmaito 1L",
+          "nameEn": "Whole Milk 1L",
+          "descriptionFi": "Rasvainen ja täyteläinen maito.",
+          "descriptionEn": "Full-fat and creamy milk.",
+          "priceCents": 189,
+          "vatRate": 13.5,
+          "imageSearchQuery": "milk carton 1 liter",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bakery_and_bread",
+      "nameFi": "Leipä & Leivonnaiset",
+      "nameEn": "Bakery & Bread",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Ruisleipä (viipale)",
+          "nameEn": "Rye Bread (slice)",
+          "descriptionFi": "Perinteistä suomalaista tummaa ruisleipää.",
+          "descriptionEn": "Traditional Finnish dark rye bread.",
+          "priceCents": 120,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dark rye bread slice",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Paistetut Croissantit (2 kpl)",
+          "nameEn": "Baked Croissants (2 pcs)",
+          "descriptionFi": "Voilla leivotut rapeat croissantit.",
+          "descriptionEn": "Buttery and crispy croissants.",
+          "priceCents": 495,
+          "vatRate": 13.5,
+          "imageSearchQuery": "golden croissants",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_group_001",
+              "nameFi": "Valitse täyte",
+              "nameEn": "Choose filling",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_001",
+                  "nameFi": "Ei täytettä",
+                  "nameEn": "No filling",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_002",
+                  "nameFi": "Hillo",
+                  "nameEn": "Jam",
+                  "priceDeltaCents": 80,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_003",
+                  "nameFi": "Juusto",
+                  "nameEn": "Cheese",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vegetables_and_fruit",
+      "nameFi": "Kasvikset & Hedelmät",
+      "nameEn": "Vegetables & Fruit",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Banaani (kpl)",
+          "nameEn": "Banana (pc)",
+          "descriptionFi": "Makea ja energinen välipala.",
+          "descriptionEn": "Sweet and energetic snack.",
+          "priceCents": 55,
+          "vatRate": 13.5,
+          "imageSearchQuery": "single yellow banana",
+          "imageUrl": "https://images.unsplash.com/photo-1605666807892-8c11d020bede?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2luZ2xlJTIweWVsbG93JTIwYmFuYW5hfGVufDB8MHx8fDE3OTYxMzIzMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_group_002",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_004",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_005",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 25,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Kurkku",
+          "nameEn": "Cucumber",
+          "descriptionFi": "Raikas ja mehukas kurkku.",
+          "descriptionEn": "Fresh and juicy cucumber.",
+          "priceCents": 145,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh green cucumber",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:38:27.813933+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

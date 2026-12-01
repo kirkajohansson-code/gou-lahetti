@@ -1,0 +1,225 @@
+{
+  "id": "osm-2423479196",
+  "slug": "preporte",
+  "osmId": "node/2423479196",
+  "name": "Préporté",
+  "venueType": "fashion",
+  "descriptionFi": "Tyylikäs ja kuratoitu vaatevalikoima Helsingin sydämestä.",
+  "descriptionEn": "A curated and stylish fashion selection from the heart of Helsinki.",
+  "cuisines": [
+    "Fashion"
+  ],
+  "address": "Fredrikinkatu 32",
+  "postalCode": "00120",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1653923,
+    "lng": 24.9352741
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1596484552993-aec4311d3381?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMGJvdXRpcXVlJTIwY2xvdGhpbmclMjBzdG9yZSUyMGludGVyaW9yfGVufDB8MHx8fDE3OTYxNTQxMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "minimalist boutique clothing store interior",
+  "rating": 4.5,
+  "reviewCount": 379,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu,Fr 11:00-18:00; We,Th 11:00-19:00; Sa 11:00-16:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Klassikot",
+      "nameEn": "Classics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Minimalistinen puuvillapaita",
+          "nameEn": "Minimalist Cotton Shirt",
+          "descriptionFi": "Ajaton ja laadukas valkoinen puuvillapaita.",
+          "descriptionEn": "Timeless and high-quality white cotton shirt.",
+          "priceCents": 5900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "white minimalist cotton shirt men",
+          "imageUrl": "https://images.unsplash.com/photo-1651761179569-4ba2aa054997?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8d2hpdGUlMjBtaW5pbWFsaXN0JTIwY290dG9uJTIwc2hpcnQlMjBtZW58ZW58MHwwfHx8MTc5NjE1NDExNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Premium Trikoo-paita",
+          "nameEn": "Premium Jersey Tee",
+          "descriptionFi": "Pehmeä ja kestävä peruspaita arkeen.",
+          "descriptionEn": "Soft and durable basic tee for everyday wear.",
+          "priceCents": 3500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "premium heavy cotton t-shirt beige",
+          "imageUrl": "https://images.unsplash.com/photo-1759572095317-3a96f9a98e2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cHJlbWl1bSUyMGhlYXZ5JTIwY290dG9uJTIwdC1zaGlydCUyMGJlaWdlfGVufDB8MHx8fDE3OTYxNTQxMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Linahousut",
+          "nameEn": "Linen Trousers",
+          "descriptionFi": "Kevyet ja hengittävät pellavahousut kesäkäyttöön.",
+          "descriptionEn": "Lightweight and breathable linen trousers for summer.",
+          "priceCents": 8900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beige linen trousers aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1688267224746-8b2bf2c70705?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmVpZ2UlMjBsaW5lbiUyMHRyb3VzZXJzJTIwYWVzdGhldGljfGVufDB8MHx8fDE3OTYxNTQxMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Asusteet",
+      "nameEn": "Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Nahkainen lompakko",
+          "nameEn": "Leather Wallet",
+          "descriptionFi": "Käsintehty minimalistinen nahkalompakko.",
+          "descriptionEn": "Handcrafted minimalist leather wallet.",
+          "priceCents": 4500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist black leather wallet",
+          "imageUrl": "https://images.unsplash.com/photo-1579014134953-1580d7f123f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMGJsYWNrJTIwbGVhdGhlciUyMHdhbGxldHxlbnwwfDB8fHwxNzk2MDgxNzczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Akryylinen neule",
+          "nameEn": "Acrylic Knit Sweater",
+          "descriptionFi": "Lämmin ja tyylikäs neule sesongin väreissä.",
+          "descriptionEn": "Warm and stylish knit sweater in seasonal colors.",
+          "priceCents": 7500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oversized knit sweater aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1643015862949-5c8d15a4242e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b3ZlcnNpemVkJTIwa25pdCUyMHN3ZWF0ZXIlMjBhZXN0aGV0aWN8ZW58MHwwfHx8MTc5NjE1NDExOHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Erikoistuotteet",
+      "nameEn": "Special Editions",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Käsintehty kassi",
+          "nameEn": "Handmade Tote Bag",
+          "descriptionFi": "Kestävä kangaskassi tyylikkäällä logolla.",
+          "descriptionEn": "Durable canvas tote bag with a stylish logo.",
+          "priceCents": 2500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "canvas tote bag minimalist design",
+          "imageUrl": "https://images.unsplash.com/photo-1574365569389-a10d488ca3fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FudmFzJTIwdG90ZSUyMGJhZyUyMG1pbmltYWxpc3QlMjBkZXNpZ258ZW58MHwwfHx8MTc5NjE1NDExOXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Luonnonvalkoinen",
+                  "nameEn": "Off-white",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Musta",
+                  "nameEn": "Black",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:41:59.130993+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

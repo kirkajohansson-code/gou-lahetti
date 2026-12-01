@@ -1,0 +1,249 @@
+{
+  "id": "osm-3670888099",
+  "slug": "k-market",
+  "osmId": "node/3670888099",
+  "name": "K-Market",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja herkkuja suoraan kotiisi.",
+  "descriptionEn": "Fresh groceries and delicacies delivered straight to your door.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Retkeilijänkatu 3",
+  "postalCode": "00980",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2057928,
+    "lng": 25.1209259
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "kmarket grocery store interior",
+  "rating": 4.8,
+  "reviewCount": 507,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 07:00-23:00; Su 09:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_essentials",
+      "nameFi": "Aamupala & Leipä",
+      "nameEn": "Breakfast & Bread",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Paistetut kananmunat (2 kpl)",
+          "nameEn": "Fried eggs (2 pcs)",
+          "descriptionFi": "Kaksi tuoretta kananmunaa paistettuna.",
+          "descriptionEn": "Two fresh eggs fried to your liking.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fried eggs on plate",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Ruisleipä (viipale)",
+          "nameEn": "Rye bread (slice)",
+          "descriptionFi": "Perinteistä suomalaista tummaa ruisleipää.",
+          "descriptionEn": "Traditional Finnish dark rye bread.",
+          "priceCents": 120,
+          "vatRate": 13.5,
+          "imageSearchQuery": "slice of rye bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dairy_and_cold",
+      "nameFi": "Maito & Meijerituotteet",
+      "nameEn": "Dairy & Cold Products",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Aitoklassikko: Täysmaito (1L)",
+          "nameEn": "Full fat milk (1L)",
+          "descriptionFi": "Tuoretta ja täyteläistä täysmaitoa.",
+          "descriptionEn": "Fresh and creamy full-fat milk.",
+          "priceCents": 189,
+          "vatRate": 13.5,
+          "imageSearchQuery": "glass of milk and milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Aamupalan jogurtti",
+          "nameEn": "Breakfast yogurt",
+          "descriptionFi": "Marjainen jogurtti helpolla lusikalla.",
+          "descriptionEn": "Berry yogurt served with a spoon.",
+          "priceCents": 249,
+          "vatRate": 13.5,
+          "imageSearchQuery": "berry yogurt bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_flavor",
+              "nameFi": "Valitse maku",
+              "nameEn": "Select flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_strawberry",
+                  "nameFi": "Mansikka",
+                  "nameEn": "Strawberry",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_blueberry",
+                  "nameFi": "Mustikka",
+                  "nameEn": "Blueberry",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snacks_and_drinks",
+      "nameFi": "Snacks & Juomat",
+      "nameEn": "Snacks & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Suolaiset sipsit",
+          "nameEn": "Salty potato chips",
+          "descriptionFi": "Rapeita ja suolaisia perunalastuja.",
+          "descriptionEn": "Crispy and salty potato chips.",
+          "priceCents": 299,
+          "vatRate": 13.5,
+          "imageSearchQuery": "potato chips in a bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Virvoitusjuoma (330ml)",
+          "nameEn": "Soft drink (330ml)",
+          "descriptionFi": "Kylmä ja raikas virvoitusjuoma.",
+          "descriptionEn": "Cold and refreshing soft drink.",
+          "priceCents": 175,
+          "vatRate": 13.5,
+          "imageSearchQuery": "can of soda",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_small",
+                  "nameFi": "Pieni (330ml)",
+                  "nameEn": "Small (330ml)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Iso (500ml)",
+                  "nameEn": "Large (500ml)",
+                  "priceDeltaCents": 45,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:04:15.602637+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

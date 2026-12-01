@@ -1,0 +1,202 @@
+{
+  "id": "osm-6899787082",
+  "slug": "ismet",
+  "osmId": "node/6899787082",
+  "name": "Ismet",
+  "venueType": "restaurant",
+  "descriptionFi": "Ismet tarjoaa herkullisia pizzaa ja meheviä kebabteitä suoraan Helsingin sydämestä.",
+  "descriptionEn": "Ismet offers delicious pizzas and juicy kebabs straight from the heart of Helsinki.",
+  "cuisines": [
+    "pizza",
+    "kebab"
+  ],
+  "address": "Välimerenkatu 24",
+  "postalCode": "00220",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1577894,
+    "lng": 24.9120669
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "delicious pizza and kebab platter",
+  "rating": 4.8,
+  "reviewCount": 514,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:30-21:00; Sa,Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pizza_margherita",
+          "nameFi": "Pizza Margherita",
+          "nameEn": "Pizza Margherita",
+          "descriptionFi": "Klassinen tomaattikastike, mozzarella ja basilika.",
+          "descriptionEn": "Classic tomato sauce, mozzarella, and basil.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic margherita pizza with basil",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMG1hcmdoZXJpdGElMjBwaXp6YSUyMHdpdGglMjBiYXNpbHxlbnwwfDB8fHwxNzk2MDgzMzA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_pepperoni",
+          "nameFi": "Pizza Pepperoni",
+          "nameEn": "Pizza Pepperoni",
+          "descriptionFi": "Runsaasti pepperonia ja sulatettua juustoa.",
+          "descriptionEn": "Plenty of pepperoni and melted cheese.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pepperoni pizza with melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1662938979428-ab8f34fff816?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emElMjB3aXRoJTIwbWVsdGVkJTIwY2hlZXNlfGVufDB8MHx8fDE3OTYxNTg5MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_special",
+          "nameFi": "Ismet Special",
+          "nameEn": "Ismet Special",
+          "descriptionFi": "Erikoisvalmistettu pizza kinkulla, herkkusienillä ja oliivilla.",
+          "descriptionEn": "Specialty pizza with ham, mushrooms, and olives.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "gourmet pizza with ham and mushrooms",
+          "imageUrl": "https://images.unsplash.com/photo-1717883235373-ef10b2a745a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z291cm1ldCUyMHBpenphJTIwd2l0aCUyMGhhbSUyMGFuZCUyMG11c2hyb29tc3xlbnwwfDB8fHwxNzk2MTU4OTA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "kebabs",
+      "nameFi": "Kebabit",
+      "nameEn": "Kebabs",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kebab_plate",
+          "nameFi": "Kebab-lautasannos",
+          "nameEn": "Kebab Plate",
+          "descriptionFi": "Mehevä kebabliha, riisiä, salaattia ja valkosipulimajoneesia.",
+          "descriptionEn": "Juicy kebab meat, rice, salad, and garlic mayo.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "turkish kebab plate with rice and salad",
+          "imageUrl": "https://images.unsplash.com/photo-1532636875304-0c89119d9b4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dHVya2lzaCUyMGtlYmFiJTIwcGxhdGUlMjB3aXRoJTIwcmljZSUyMGFuZCUyMHNhbGFkfGVufDB8MHx8fDE3OTYwOTQwMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kebab_wrap",
+          "nameFi": "Kebab-rulla",
+          "nameEn": "Kebab Wrap",
+          "descriptionFi": "Kebablihaa, rapeaa salaattia ja kastikkeita tortillalewässä.",
+          "descriptionEn": "Kebab meat, crunchy salad, and sauces in a tortilla wrap.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "doner kebab wrap with salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisät",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_cheese",
+          "nameFi": "Lisäjuusto",
+          "nameEn": "Extra Cheese",
+          "descriptionFi": "Lisää lisää sulatettua juustoa annokseesi.",
+          "descriptionEn": "Add extra melted cheese to your dish.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "melted mozzarella cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1584450086321-06632ca7faa7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWVsdGVkJTIwbW96emFyZWxsYSUyMGNoZWVzZXxlbnwwfDB8fHwxNzk2MTU4ODE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:24:26.472155+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

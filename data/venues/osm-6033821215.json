@@ -195,8 +195,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T04:04:51.411727+00:00",
-  "woltStatus": "not_on_wolt",
+  "woltStatus": "wolt_only",
   "woltCheckMethod": "website_check",
-  "woltUrl": null,
+  "woltUrl": "https://wolt.com/en/fin/tampere/restaurant/tivoli-smrrebrd-l",
   "hasOwnOrdering": false
 }

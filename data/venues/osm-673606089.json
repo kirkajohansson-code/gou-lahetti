@@ -1,0 +1,225 @@
+{
+  "id": "osm-673606089",
+  "slug": "aperitivo-by-alfons",
+  "osmId": "node/673606089",
+  "name": "Aperitivo by Alfons",
+  "venueType": "restaurant",
+  "descriptionFi": "Aperitivo by Alfons tarjoaa aitoja italialaisia makuja Helsingin sydämessä. Nauti laadukkaista raaka-aineista ja rennosta tunnelmasta.",
+  "descriptionEn": "Aperitivo by Alfons offers authentic Italian flavors in the heart of Helsinki. Enjoy high-quality ingredients and a relaxed atmosphere.",
+  "cuisines": [
+    "Italian"
+  ],
+  "address": "Vuorimiehenkatu 18",
+  "postalCode": "00150",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1591172,
+    "lng": 24.9431025
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "italian restaurant interior cozy",
+  "rating": 4.8,
+  "reviewCount": 356,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "antipasti",
+      "nameFi": "Antipasti",
+      "nameEn": "Appetizers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bruschetta_classic",
+          "nameFi": "Klassinen Bruschetta",
+          "nameEn": "Classic Bruschetta",
+          "descriptionFi": "Paahdettua hapanjuurileipää, kypsiä tomaatteja, basilikaa ja laadukasta oliiviöljyä.",
+          "descriptionEn": "Toasted sourdough bread topped with ripe tomatoes, basil, and premium olive oil.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic tomato basil bruschetta",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "burrata_salad",
+          "nameFi": "Burrata-salaatti",
+          "nameEn": "Burrata Salad",
+          "descriptionFi": "Pehmeä burrata-juusto, rucolaa, parmankinkkua ja balsamico-glaseerausta.",
+          "descriptionEn": "Creamy burrata cheese, arugula, prosciutto, and balsamic glaze.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "burrata cheese salad with prosciutto",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "primi_piatti",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "truffle_pasta",
+          "nameFi": "Tryffeli-Pasta",
+          "nameEn": "Truffle Pasta",
+          "descriptionFi": "Tuoretta pastaa, tryffeliöljyä, parmesaania ja parmankinkkua.",
+          "descriptionEn": "Fresh pasta with truffle oil, parmesan, and prosciutto.",
+          "priceCents": 1850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy truffle pasta parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "margherita_pizza",
+          "nameFi": "Margherita Pizza",
+          "nameEn": "Margherita Pizza",
+          "descriptionFi": "Aito napolilainen pizza, tomaattikastike, mozzarella ja tuore basilika.",
+          "descriptionEn": "Authentic Neapolitan pizza with tomato sauce, mozzarella, and fresh basil.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "neapolitan margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "pizza_size",
+              "nameFi": "Valitse koko",
+              "nameEn": "Choose size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "standard",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dolci",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "tiramisu_classic",
+          "nameFi": "Klassinen Tiramisu",
+          "nameEn": "Classic Tiramisu",
+          "descriptionFi": "Erikoisvalmistettu kahvi-maskarpone-jälkiruoka.",
+          "descriptionEn": "Homemade coffee and mascarpone dessert.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "authentic italian tiramisu",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "panna_cotta",
+          "nameFi": "Panna Cotta",
+          "nameEn": "Panna Cotta",
+          "descriptionFi": "Vadelmakuorrutteella tarjoiltu kermainen vaniljapanna cotta.",
+          "descriptionEn": "Creamy vanilla panna cotta with raspberry coulis.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "panna cotta with raspberry sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:03:04.555100+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

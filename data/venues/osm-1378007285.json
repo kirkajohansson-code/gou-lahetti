@@ -1,0 +1,202 @@
+{
+  "id": "osm-1378007285",
+  "slug": "nabi-korean-bbq",
+  "osmId": "node/1378007285",
+  "name": "Nabi Korean BBQ",
+  "venueType": "restaurant",
+  "descriptionFi": "Nabi Korean BBQ tarjoaa aitoja korealaisia grillimakuelämyksiä Helsingin sydämessä.",
+  "descriptionEn": "Nabi Korean BBQ offers authentic Korean grill experiences in the heart of Helsinki.",
+  "cuisines": [
+    "korean",
+    "barbecue"
+  ],
+  "address": "Eerikinkatu 14",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1669068,
+    "lng": 24.9347007
+  },
+  "website": "https://www.nabikoreanbbq.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1708388064672-6536507fdf6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a29yZWFuJTIwYmJxJTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDB8MHx8fDE3OTYxNDEyMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "korean bbq restaurant interior",
+  "rating": 4.8,
+  "reviewCount": 136,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 15:00-22:00; Fr,Sa 15:00-22:00; Su 15:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bulgogi_beef",
+          "nameFi": "Bulgogi Beef",
+          "nameEn": "Bulgogi Beef",
+          "descriptionFi": "Makeasti marinoitua naudanlihaa, paistettu kevätrulla ja kimchi.",
+          "descriptionEn": "Sweet marinated beef, served with spring rolls and kimchi.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef bulgogi korean bbq",
+          "imageUrl": "https://images.unsplash.com/photo-1632558610168-8377309e34c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmVlZiUyMGJ1bGdvZ2klMjBrb3JlYW4lMjBiYnF8ZW58MHwwfHx8MTc5NjE0MTIzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "samgyeopsal_pork",
+          "nameFi": "Samgyeopsal (Porsaan kylki)",
+          "nameEn": "Samgyeopsal (Pork Belly)",
+          "descriptionFi": "Grillattua porsaan kylkeä, tarjoillaan salaatinlehtien ja kastikkeiden kanssa.",
+          "descriptionEn": "Grilled pork belly served with lettuce wraps and dipping sauces.",
+          "priceCents": 1950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "samgyeopsal pork belly korean bbq",
+          "imageUrl": "https://images.unsplash.com/photo-1677029979796-906d97385651?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2FtZ3llb3BzYWwlMjBwb3JrJTIwYmVsbHklMjBrb3JlYW4lMjBiYnF8ZW58MHwwfHx8MTc5NjE0MTIzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bibimbap_vege",
+          "nameFi": "Bibimbap",
+          "nameEn": "Bibimbap",
+          "descriptionFi": "Klassinen korealainen riisikulho vihanneksilla, paistetulla kananmunalla ja gochujang-kastikkeella.",
+          "descriptionEn": "Classic Korean rice bowl with vegetables, fried egg, and gochujang sauce.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bibimbap rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1600289031464-74d374b64991?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmliaW1iYXAlMjByaWNlJTIwYm93bHxlbnwwfDB8fHwxNzk2MTQxMjM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kimchi_side",
+          "nameFi": "Kimchi",
+          "nameEn": "Kimchi",
+          "descriptionFi": "Perinteinen fermentoitu kaalisalaatti.",
+          "descriptionEn": "Traditional fermented cabbage salad.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean kimchi",
+          "imageUrl": "https://images.unsplash.com/photo-1583224964978-2257b960c3d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a29yZWFuJTIwa2ltY2hpfGVufDB8MHx8fDE3OTYxNDEyMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "japchae_noodles",
+          "nameFi": "Japchae",
+          "nameEn": "Japchae",
+          "descriptionFi": "Paistettuja nuudeleita vihanneksilla ja seesamivoilla.",
+          "descriptionEn": "Stir-fried glass noodles with vegetables and sesame oil.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "japchae glass noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1583032015879-e5022cb87c3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8amFwY2hhZSUyMGdsYXNzJTIwbm9vZGxlc3xlbnwwfDB8fHwxNzk2MTQxMjM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "soju_classic",
+          "nameFi": "Soju",
+          "nameEn": "Soju",
+          "descriptionFi": "Perinteinen korealainen riisijuoma.",
+          "descriptionEn": "Traditional Korean rice liquor.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "soju bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1567143768137-1251ad4b85c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c29qdSUyMGJvdHRsZXxlbnwwfDB8fHwxNzk2MTQxMjM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T16:07:19.709681+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

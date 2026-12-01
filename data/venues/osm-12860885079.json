@@ -1,0 +1,201 @@
+{
+  "id": "osm-12860885079",
+  "slug": "meli-cafe-bakery",
+  "osmId": "node/12860885079",
+  "name": "Meli Cafe & Bakery",
+  "venueType": "cafe",
+  "descriptionFi": "Meli Cafe & Bakery tarjoaa aitoja balkanilaisia makuja Helsingin sydämessä. Tuoreita leivonnaisia ja meheviä suolaisia.",
+  "descriptionEn": "Meli Cafe & Bakery offers authentic Balkan flavors in the heart of Helsinki. Fresh pastries and savory delights.",
+  "cuisines": [
+    "balkan"
+  ],
+  "address": "Länsisatamankatu 18",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1588082,
+    "lng": 24.9104742
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "balkan cafe interior aesthetic",
+  "rating": 4.5,
+  "reviewCount": 458,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "balkan_breakfast_pastries",
+      "nameFi": "Aamupala & Leivonnaiset",
+      "nameEn": "Breakfast & Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Burek juustolla",
+          "nameEn": "Burek with Cheese",
+          "descriptionFi": "Perinteinen rapea lehtitaikinapiirakka täytetty suolaisella fetajuustolla.",
+          "descriptionEn": "Traditional crispy phyllo pastry filled with savory feta cheese.",
+          "priceCents": 850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "burek cheese pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Cevapi ja Ajvar",
+          "nameEn": "Cevapi with Ajvar",
+          "descriptionFi": "Grillattuja lihapullia tarjoiltuna tuoreen leivän ja tulisen ajvar-paputahnan kanssa.",
+          "descriptionEn": "Grilled minced meat sausages served with fresh bread and spicy ajvar pepper spread.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cevapcici platter",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Pljeskavica",
+          "nameEn": "Pljeskavica",
+          "descriptionFi": "Suuri ja mehevä balkanilainen jauhelihapihvi.",
+          "descriptionEn": "Large and juicy Balkan-style minced meat patty.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pljeskavica burger",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "balkan_main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Sarma",
+          "nameEn": "Sarma",
+          "descriptionFi": "Haudutettua kaalikäärylettä täytetyllä lihalla ja riisillä.",
+          "descriptionEn": "Slow-cooked cabbage rolls stuffed with minced meat and rice.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "stuffed cabbage rolls sarma",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Gibanica",
+          "nameEn": "Gibanica",
+          "descriptionFi": "Suolainen ja kermaisen täyteläinen juustoleivonnainen.",
+          "descriptionEn": "Savory and creamy cheese pie.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cheese pie gibanica",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "balkan_drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Ayran",
+          "nameEn": "Ayran",
+          "descriptionFi": "Perinteinen suolainen jogurttijuoma.",
+          "descriptionEn": "Traditional savory yogurt drink.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ayran yogurt drink",
+          "imageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:31:39.519307+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

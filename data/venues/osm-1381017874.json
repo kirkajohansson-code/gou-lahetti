@@ -1,0 +1,225 @@
+{
+  "id": "osm-1381017874",
+  "slug": "pikkuparlamentin-kahvila",
+  "osmId": "node/1381017874",
+  "name": "Pikkuparlamentin kahvila",
+  "venueType": "cafe",
+  "descriptionFi": "Pikkuparlamentin kahvila tarjoaa laadukkaita kahveja, tuoreita leivonnaisia ja herkullisia lounasannoksia Helsingin sydämessä.",
+  "descriptionEn": "Pikkuparlamentti Cafe offers high-quality coffees, fresh pastries, and delicious lunch options in the heart of Helsinki.",
+  "cuisines": [
+    "Cafe"
+  ],
+  "address": "Arkadiankatu 3",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1713067,
+    "lng": 24.9344616
+  },
+  "website": "https://www.eduskunta.fi/FI/tietoaeduskunnasta/kansalaisinfo/Sivut/default.aspx",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGNhZmUlMjBpbnRlcmlvciUyMGFlc3RoZXRpY3xlbnwwfDB8fHwxNzk2MTIzMTk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy cafe interior aesthetic",
+  "rating": 4.2,
+  "reviewCount": 124,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "kahvi_ja_juomat",
+      "nameFi": "Kahvi ja juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "latte_kahvi",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi, jossa on täyteläinen maito.",
+          "descriptionEn": "Velvety milk coffee with a rich texture.",
+          "priceCents": 540,
+          "vatRate": 13.5,
+          "imageSearchQuery": "latte art coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1760175445000-0e01e193d1cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGF0dGUlMjBhcnQlMjBjb2ZmZWUlMjBjdXB8ZW58MHwwfHx8MTc5NjEyMzE5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "amerikano",
+          "nameFi": "Americano",
+          "nameEn": "Americano",
+          "descriptionFi": "Tuoretta espressoa ja kuumaa vettä.",
+          "descriptionEn": "Fresh espresso with hot water.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "black americano coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "leivonnaiset",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korvapuusti",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen suomalainen kanelipulla.",
+          "descriptionEn": "Traditional Finnish cinnamon bun.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_juusto",
+          "nameFi": "Juustocrissant",
+          "nameEn": "Cheese Croissant",
+          "descriptionFi": "Lehtevä croissant täytettynä laadukkaalla juustolla.",
+          "descriptionEn": "Flaky croissant filled with high-quality cheese.",
+          "priceCents": 690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cheese croissant pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "lounas",
+      "nameFi": "Lounas",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salaatti_kana",
+          "nameFi": "Kana-avokadosalaatti",
+          "nameEn": "Chicken & Avocado Salad",
+          "descriptionFi": "Tuoretta salaattia, grillattua kanaa ja kypsää avokadoa.",
+          "descriptionEn": "Fresh salad with grilled chicken and ripe avocado.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken avocado salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1646487793655-bbf280273d2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMGF2b2NhZG8lMjBzYWxhZCUyMGJvd2x8ZW58MHwwfHx8MTc5NjA5NDEyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "lisat",
+              "nameFi": "Lisää täytteitä",
+              "nameEn": "Add toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_feta",
+                  "nameFi": "Feta-juusto",
+                  "nameEn": "Feta cheese",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra_muna",
+                  "nameFi": "Keitetty kananmuna",
+                  "nameEn": "Boiled egg",
+                  "priceDeltaCents": 200,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leipavanima",
+          "nameFi": "Kala-leipä",
+          "nameEn": "Salmon Sandwich",
+          "descriptionFi": "Paistettua lohta, tuorejuustoa ja tilliä hapanjuurileivällä.",
+          "descriptionEn": "Pan-seared salmon, cream cheese, and dill on sourdough bread.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon sourdough sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T16:39:53.950138+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

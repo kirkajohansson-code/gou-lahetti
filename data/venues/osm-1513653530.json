@@ -1,0 +1,279 @@
+{
+  "id": "osm-1513653530",
+  "slug": "happy-food-garden",
+  "osmId": "node/1513653530",
+  "name": "Happy Food Garden",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja aasialaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic Asian flavors in the heart of Helsinki.",
+  "cuisines": [
+    "chinese"
+  ],
+  "address": "Kalevankatu",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1663086,
+    "lng": 24.9347188
+  },
+  "website": "https://www.happyfoodgarden.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1592284165799-7971b3029268?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpbmVzZSUyMGZvb2QlMjByZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc5NjEzMjM0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "chinese food restaurant interior",
+  "rating": 4.7,
+  "reviewCount": 432,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-21:00; Sa,Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kanaruoka, jossa on maapähkinöitä, vihanneksia ja chiliä.",
+          "descriptionEn": "Spicy chicken dish with peanuts, vegetables, and chili.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kung pao chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1605704922285-e82455dba38b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a3VuZyUyMHBhbyUyMGNoaWNrZW58ZW58MHwwfHx8MTc5NjEwODc3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Paistetut nuudelit (Vegi)",
+          "nameEn": "Vegetable Fried Noodles",
+          "descriptionFi": "Paistettuja nuudeleita tuoreiden kausivihannesten ja soijakastikkeen kera.",
+          "descriptionEn": "Fried noodles with fresh seasonal vegetables and soy sauce.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable fried noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1585032226651-759b368d7246?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwZnJpZWQlMjBub29kbGVzfGVufDB8MHx8fDE3OTYxNDU2NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Sweet and Sour -katkarapu",
+          "nameEn": "Sweet and Sour Prawns",
+          "descriptionFi": "Klassinen katkarapuruoka ananaksella ja makealla kastikkeella.",
+          "descriptionEn": "Classic prawn dish with pineapple and sweet sauce.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sweet and sour prawns",
+          "imageUrl": "https://images.unsplash.com/photo-1762631934591-8a9bf09e5dfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3dlZXQlMjBhbmQlMjBzb3VyJTIwcHJhd25zfGVufDB8MHx8fDE3OTYxNDU2NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Keitot",
+      "nameEn": "Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Wonton-keitto",
+          "nameEn": "Wonton Soup",
+          "descriptionFi": "Mieto ja täyteläinen keitto osterinmakuisilla wonton-nyyteillä.",
+          "descriptionEn": "Mild and rich soup with savory wonton dumplings.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wonton soup",
+          "imageUrl": "https://images.unsplash.com/photo-1763994685090-c0927ff195d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8d29udG9uJTIwc291cHxlbnwwfDB8fHwxNzk2MTQ1NjcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Hot & Sour -keitto",
+          "nameEn": "Hot and Sour Soup",
+          "descriptionFi": "Mausteinen keitto, jossa on tofua, sieniä ja bambua.",
+          "descriptionEn": "Spicy soup with tofu, mushrooms, and bamboo.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "hot and sour soup",
+          "imageUrl": "https://images.unsplash.com/photo-1527976746453-f363eac4d889?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aG90JTIwYW5kJTIwc291ciUyMHNvdXB8ZW58MHwwfHx8MTc5NjE0NTY3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Riisi",
+          "nameEn": "Steamed Rice",
+          "descriptionFi": "Pehmeää ja höyrytettyä jasmiiniriisiä.",
+          "descriptionEn": "Soft and steamed jasmine rice.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "steamed jasmine rice",
+          "imageUrl": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3RlYW1lZCUyMGphc21pbmUlMjByaWNlfGVufDB8MHx8fDE3OTYxMzIzNDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "opt_1",
+      "nameFi": "Annoskoko",
+      "nameEn": "Portion Size",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_1_1",
+          "nameFi": "Normaali",
+          "nameEn": "Regular",
+          "descriptionFi": "Standardi annoskoko.",
+          "descriptionEn": "Standard portion size.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "none",
+          "imageUrl": "https://images.unsplash.com/photo-1744644569125-be9530d10bba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bm9uZXxlbnwwfDB8fHwxNzk2MTAxNTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "opt_1_2",
+          "nameFi": "Iso annos",
+          "nameEn": "Large",
+          "descriptionFi": "Lisää nälkään!",
+          "descriptionEn": "Extra hungry!",
+          "priceCents": 1850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "none",
+          "imageUrl": "https://images.unsplash.com/photo-1744644569125-be9530d10bba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bm9uZXxlbnwwfDB8fHwxNzk2MTAxNTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "opt_2",
+      "nameFi": "Valitse tulisuus",
+      "nameEn": "Choose spiciness",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_2_1",
+          "nameFi": "Mieto",
+          "nameEn": "Mild",
+          "descriptionFi": "Ei poltetta.",
+          "descriptionEn": "No heat.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "none",
+          "imageUrl": "https://images.unsplash.com/photo-1744644569125-be9530d10bba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bm9uZXxlbnwwfDB8fHwxNzk2MTAxNTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "opt_2_2",
+          "nameFi": "Tulinen",
+          "nameEn": "Spicy",
+          "descriptionFi": "Aito aasialainen polte.",
+          "descriptionEn": "Authentic Asian heat.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "none",
+          "imageUrl": "https://images.unsplash.com/photo-1744644569125-be9530d10bba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bm9uZXxlbnwwfDB8fHwxNzk2MTAxNTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T17:21:14.224215+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

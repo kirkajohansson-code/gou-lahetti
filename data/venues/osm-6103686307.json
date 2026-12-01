@@ -1,0 +1,202 @@
+{
+  "id": "osm-6103686307",
+  "slug": "taco-bell",
+  "osmId": "node/6103686307",
+  "name": "Taco Bell",
+  "venueType": "fast_food",
+  "descriptionFi": "Tervetuloa Taco Bellille! Nauti aidoista Tex-Mex -mauista suoraan Helsingin sydämestä.",
+  "descriptionEn": "Welcome to Taco Bell! Enjoy authentic Tex-Mex flavors delivered straight to your heart of Helsinki.",
+  "cuisines": [
+    "tex-mex",
+    "fast_food"
+  ],
+  "address": "Itäkatu 1-5",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2120632,
+    "lng": 25.0835045
+  },
+  "website": "https://www.tacobell.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "taco bell restaurant interior",
+  "rating": 4.9,
+  "reviewCount": 547,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-21:00; Sa 10:00-22:00; Su 11:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "tacos_burritos",
+      "nameFi": "Taco & Burritot",
+      "nameEn": "Tacos & Burritos",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "beef_soft_taco",
+          "nameFi": "Naudanliha-taco",
+          "nameEn": "Beef Soft Taco",
+          "descriptionFi": "Pehmeä tortilla täytettynä maustetulla naudanlihalla, salaatilla ja juustolla.",
+          "descriptionEn": "Soft tortilla filled with seasoned beef, lettuce, and cheese.",
+          "priceCents": 540,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef soft taco",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_burrito",
+          "nameFi": "Kanaburrito",
+          "nameEn": "Chicken Burrito",
+          "descriptionFi": "Tuhti burrito täytettynä grillatulla kanalla, riisillä ja salsalla.",
+          "descriptionEn": "Hearty burrito filled with grilled chicken, rice, and salsa.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken burrito",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "crunchy_taco",
+          "nameFi": "Rapea taco",
+          "nameEn": "Crunchy Taco",
+          "descriptionFi": "Rapea maissikuori täytettynä klassisilla Tex-Mex -täytteillä.",
+          "descriptionEn": "Crunchy corn shell filled with classic Tex-Mex toppings.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crunchy beef taco",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_nachos",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "nachos_supreme",
+          "nameFi": "Nachos Supreme",
+          "nameEn": "Nachos Supreme",
+          "descriptionFi": "Rapeita nachochipsejä, juustokastiketta, salsaa ja smetanaa.",
+          "descriptionEn": "Crunchy nacho chips topped with cheese sauce, salsa, and sour cream.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nachos supreme",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cheese_quesadilla",
+          "nameFi": "Juustoqueesadilla",
+          "nameEn": "Cheese Quesadilla",
+          "descriptionFi": "Paistettu tortilla täytetty sulalla juustolla.",
+          "descriptionEn": "Toasted tortilla filled with melted cheese.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cheese quesadilla",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "frozen_limeade",
+          "nameFi": "Pakastettu limonaadi",
+          "nameEn": "Frozen Limeade",
+          "descriptionFi": "Raikas ja kylmä limonaadi.",
+          "descriptionEn": "Refreshing and icy limeade.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "frozen limeade drink",
+          "imageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:10:55.846569+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

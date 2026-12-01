@@ -1,0 +1,225 @@
+{
+  "id": "osm-2482697835",
+  "slug": "belge-bar-bistro",
+  "osmId": "node/2482697835",
+  "name": "Belge Bar & Bistro",
+  "venueType": "restaurant",
+  "descriptionFi": "Belge Bar & Bistro tarjoaa rennon tunnelman ja laadukkaat bistro-annokset Helsingin sydämessä.",
+  "descriptionEn": "Belge Bar & Bistro offers a relaxed atmosphere and high-quality bistro dishes in the heart of Helsinki.",
+  "cuisines": [
+    "bistro"
+  ],
+  "address": "Keskuskatu 4",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1691699,
+    "lng": 24.9426109
+  },
+  "website": "https://www.raflaamo.fi/fi/ravintola/helsinki/belge",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy bistro restaurant interior",
+  "rating": 4.8,
+  "reviewCount": 233,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Tu 11:00-22:00; We-Th 11:00-23:00; Fr-Sa 11:00-02:00; Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Belgen Klassikkoburgeri",
+          "nameEn": "Belge Classic Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juustoa, karamellisoitua sipulia ja briossisämpylä.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, caramelized onions, and a brioche bun.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic beef cheeseburger with brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Roku-salaatti",
+          "nameEn": "Roku Salad",
+          "descriptionFi": "Tuoretta salaattia, paistettua kanaa, avokadoa ja balsamico-kastiketta.",
+          "descriptionEn": "Fresh greens, grilled chicken, avocado, and balsamic dressing.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "grilled chicken avocado salad",
+          "imageUrl": "https://images.unsplash.com/photo-1543339308-43e59d6b73a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JpbGxlZCUyMGNoaWNrZW4lMjBhdm9jYWRvJTIwc2FsYWR8ZW58MHwwfHx8MTc5NjA5NDA4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Klassinen Fish & Chips",
+          "nameEn": "Classic Fish & Chips",
+          "descriptionFi": "Friteerattu kala, rapeita ranskalaisia ja remoulade-kastiketta.",
+          "descriptionEn": "Fried fish, crispy french fries, and remoulade sauce.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fish and chips with remoulade",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Pientuotteet & Alkupalat",
+      "nameEn": "Small Plates & Appetizers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Täytetyt Sampat",
+          "nameEn": "Stuffed Mushrooms",
+          "descriptionFi": "Uunissa paistetut herkkusienet valkosipuli-juustotäytteellä.",
+          "descriptionEn": "Baked mushrooms with garlic and cheese filling.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "baked stuffed mushrooms",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Ranskalaiset ja Dippi",
+          "nameEn": "French Fries & Dip",
+          "descriptionFi": "Rapeat ranskalaiset ja tulinen aioli.",
+          "descriptionEn": "Crispy french fries and spicy aioli.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "french fries with aioli dip",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate lava cake and vanilla ice cream.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate lava cake with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1673551490812-eaee2e9bf0ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwbGF2YSUyMGNha2UlMjB3aXRoJTIwdmFuaWxsYSUyMGljZSUyMGNyZWFtfGVufDB8MHx8fDE3OTYxMjMxOTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse lisä",
+              "nameEn": "Choose extra",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Lisää mansikoita (+1,50 €)",
+                  "nameEn": "Add strawberries (+1.50 €)",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Ei lisukkeita",
+                  "nameEn": "No extras",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:42:30.908513+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

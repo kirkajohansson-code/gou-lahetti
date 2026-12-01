@@ -1,0 +1,249 @@
+{
+  "id": "osm-12710224534",
+  "slug": "leipomo-juuri",
+  "osmId": "node/12710224534",
+  "name": "Leipomo Juuri",
+  "venueType": "bakery",
+  "descriptionFi": "Leipomo Juuri - Tuoreet leivonnaiset ja artesaanileivät suoraan uunista.",
+  "descriptionEn": "Leipomo Juuri - Fresh pastries and artisanal breads straight from the oven.",
+  "cuisines": [
+    "Bakery"
+  ],
+  "address": "Hämeentie 111",
+  "postalCode": "00560",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2029522,
+    "lng": 24.967784
+  },
+  "website": "https://www.leipomojuuri.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "artisan bakery interior aesthetic",
+  "rating": 4.9,
+  "reviewCount": 82,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "leivonnaiset",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Karusellin korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Mehevä ja mausteinen perinteinen korvapuusti.",
+          "descriptionEn": "A moist and spicy traditional Finnish cinnamon bun.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish cinnamon bun cardamom",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Sokerikuorrutettu pulla",
+          "nameEn": "Glazed Sweet Bun",
+          "descriptionFi": "Pehmeä pulla makealla sokerikuorrutteella.",
+          "descriptionEn": "Soft bun with a sweet sugar glaze.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sweet glazed bun pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Ruisleipäpulla",
+          "nameEn": "Rye Pastry",
+          "descriptionFi": "Uniikki yhdistelmä ruista ja makeaa täytettä.",
+          "descriptionEn": "A unique combination of rye and sweet filling.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "rye pastry bakery",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "artisaanileivät",
+      "nameFi": "Artisaanileivät",
+      "nameEn": "Artisanal Breads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Hapanjuurileipä",
+          "nameEn": "Sourdough Bread",
+          "descriptionFi": "Pitkään tekeytynyt, rapeakuorinen hapanjuurileipä.",
+          "descriptionEn": "Long-fermented sourdough bread with a crispy crust.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crusty sourdough bread loaf",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Annoskoko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Puolikas",
+                  "nameEn": "Half",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Kokonainen",
+                  "nameEn": "Whole",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Juustoleipä",
+          "nameEn": "Cheese Bread",
+          "descriptionFi": "Suolainen leipä täyteläisellä juustolla.",
+          "descriptionEn": "Savory bread filled with rich cheese.",
+          "priceCents": 620,
+          "vatRate": 13.5,
+          "imageSearchQuery": "savory cheese bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "aamupala",
+      "nameFi": "Aamupala",
+      "nameEn": "Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Aamupalapaketti",
+          "nameEn": "Breakfast Combo",
+          "descriptionFi": "Tuoretta leipää, juustoa ja mehua.",
+          "descriptionEn": "Fresh bread, cheese, and juice.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "breakfast platter bakery",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Valitse juoma",
+              "nameEn": "Select Drink",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "Appelsiinimehu",
+                  "nameEn": "Orange Juice",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "Omenamehu",
+                  "nameEn": "Apple Juice",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:53:18.522593+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

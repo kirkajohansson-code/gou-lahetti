@@ -1,0 +1,202 @@
+{
+  "id": "osm-1378007300",
+  "slug": "simonkatu",
+  "osmId": "node/1378007300",
+  "name": "Simonkatu",
+  "venueType": "restaurant",
+  "descriptionFi": "Moderni kaupunkiravintola Helsingin sydämessä. Tarjoamme laadukkaita lounas- ja päivällisannoksia parhaista raaka-aineista.",
+  "descriptionEn": "A modern urban restaurant in the heart of Helsinki. We serve high-quality lunch and dinner dishes made from the finest ingredients.",
+  "cuisines": [
+    "Modern European",
+    "Bistro"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1690483,
+    "lng": 24.9356581
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwYmlzdHJvJTIwcmVzdGF1cmFudCUyMGludGVyaW9yJTIwYWVzdGhldGljfGVufDB8MHx8fDE3OTYwOTA0Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern bistro restaurant interior aesthetic",
+  "rating": 4.8,
+  "reviewCount": 443,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistettu lohi ja perunamuusi",
+          "nameEn": "Pan-seared Salmon and Mashed Potatoes",
+          "descriptionFi": "Paistettua lohta, samettista perunamuusia, höyrytettyä parsaa ja voikastiketta.",
+          "descriptionEn": "Pan-seared salmon, creamy mashed potatoes, steamed asparagus, and butter sauce.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared salmon with mashed potatoes and asparagus",
+          "imageUrl": "https://images.unsplash.com/photo-1734113436466-135fd98b0abf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFuJTIwc2VhcmVkJTIwc2FsbW9uJTIwd2l0aCUyMG1hc2hlZCUyMHBvdGF0b2VzJTIwYW5kJTIwYXNwYXJhZ3VzfGVufDB8MHx8fDE3OTYxNDE1MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Bistro Burger",
+          "nameEn": "Bistro Burger",
+          "descriptionFi": "Mehevä naudanlihapihvi, cheddar-juustoa, karamellisoitua sipulia ja briossisämpylässä. Tarjoillaan ranskalaisilla.",
+          "descriptionEn": "Juicy beef patty, cheddar cheese, caramelized onions, and brioche bun. Served with fries.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "gourmet beef burger with cheddar and fries",
+          "imageUrl": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z291cm1ldCUyMGJlZWYlMjBidXJnZXIlMjB3aXRoJTIwY2hlZGRhciUyMGFuZCUyMGZyaWVzfGVufDB8MHx8fDE3OTYxNDE1MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Sienirisotto",
+          "nameEn": "Mushroom Risotto",
+          "descriptionFi": "Kermaista risottoa, paistettuja metsäsieniä, parmesaania ja tryffeliöljyä.",
+          "descriptionEn": "Creamy risotto with sautéed wild mushrooms, parmesan, and truffle oil.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy mushroom risotto with truffle oil",
+          "imageUrl": "https://images.unsplash.com/photo-1633964913295-ceb43826e7c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3JlYW15JTIwbXVzaHJvb20lMjByaXNvdHRvJTIwd2l0aCUyMHRydWZmbGUlMjBvaWx8ZW58MHwwfHx8MTc5NjE0MTE1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Caesar-salaatti",
+          "nameEn": "Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja klassista Caesar-kastiketta. (Lisää kanaa +4,90 €)",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and classic Caesar dressing. (Add chicken +4.90 €)",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic caesar salad with parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNhZXNhciUyMHNhbGFkJTIwd2l0aCUyMHBhcm1lc2FufGVufDB8MHx8fDE3OTYwOTA0ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Halloumi-salaatti",
+          "nameEn": "Halloumi Salad",
+          "descriptionFi": "Paistettua halloumi-juustoa, kvinoaa, avokadoa ja tuoreita yrttejä.",
+          "descriptionEn": "Grilled halloumi cheese, quinoa, avocado, and fresh herbs.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "grilled halloumi salad with avocado and quinoa",
+          "imageUrl": "https://images.unsplash.com/photo-1661182260393-a3918d4e8571?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JpbGxlZCUyMGhhbGxvdW1pJTIwc2FsYWQlMjB3aXRoJTIwYXZvY2FkbyUyMGFuZCUyMHF1aW5vYXxlbnwwfDB8fHwxNzk2MTQxNTE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku, jossa on valuva täyte. Tarjoillaan vaniljajäätelön kanssa.",
+          "descriptionEn": "Warm chocolate cake with a molten center. Served with vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate lava cake with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1673551490812-eaee2e9bf0ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwbGF2YSUyMGNha2UlMjB3aXRoJTIwdmFuaWxsYSUyMGljZSUyMGNyZWFtfGVufDB8MHx8fDE3OTYxMjMxOTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T16:11:59.979857+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

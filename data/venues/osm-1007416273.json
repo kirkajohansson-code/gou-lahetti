@@ -1,0 +1,256 @@
+{
+  "id": "osm-1007416273",
+  "slug": "thehuone",
+  "osmId": "node/1007416273",
+  "name": "Théhuone",
+  "venueType": "cafe",
+  "descriptionFi": "Théhuone on viihtyisä teetalo Helsingin sydämessä, tarjoten laadukkaita teelaatuja ja herkullisia leivonnaisia.",
+  "descriptionEn": "Théhuone is a cozy tea house in the heart of Helsinki, offering premium tea varieties and delicious pastries.",
+  "cuisines": [
+    "tea"
+  ],
+  "address": "Eerikinkatu 10",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1671249,
+    "lng": 24.9353408
+  },
+  "website": "https://thehuone.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy tea house cafe interior",
+  "rating": 4.4,
+  "reviewCount": 573,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-19:00; Sa, Su 10:00-17:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "tea_selection",
+      "nameFi": "Teet",
+      "nameEn": "Teas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Premium Matcha Latte",
+          "nameEn": "Premium Matcha Latte",
+          "descriptionFi": "Hienojakoista japanilaista matcha-teetä ja täyteläistä kauramaitoa.",
+          "descriptionEn": "Fine Japanese matcha tea with creamy oat milk.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "matcha latte oat milk",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Earl Grey Classic",
+          "nameEn": "Earl Grey Classic",
+          "descriptionFi": "Klassinen musta tee bergamotin aromilla.",
+          "descriptionEn": "Classic black tea infused with bergamot aroma.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "earl grey tea cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Seasonal Fruit Infusion",
+          "nameEn": "Seasonal Fruit Infusion",
+          "descriptionFi": "Raikas ja luonnollinen hedelmäinen teesekoitus.",
+          "descriptionEn": "A fresh and natural fruity tea blend.",
+          "priceCents": 520,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fruit herbal tea infusion",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pastries",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Klassinen Croissant",
+          "nameEn": "Classic Croissant",
+          "descriptionFi": "Voita täynnä oleva, rapea ja lehtevä ranskalainen croissant.",
+          "descriptionEn": "Buttery, crispy and flaky French croissant.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "golden crispy croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1623334044303-241021148842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwY3Jpc3B5JTIwY3JvaXNzYW50fGVufDB8MHx8fDE3OTYwNzk5NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_001",
+              "nameFi": "Valitse lisäys",
+              "nameEn": "Choose addition",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_001_1",
+                  "nameFi": "Luumuhillo",
+                  "nameEn": "Plum jam",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_001_2",
+                  "nameFi": "Voi",
+                  "nameEn": "Butter",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_001_3",
+                  "nameFi": "Savulohi",
+                  "nameEn": "Smoked salmon",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Sämpylä ja juusto",
+          "nameEn": "Scone & Cheese",
+          "descriptionFi": "Kotitekoinen sämpylä ja pehmeä juustotäyte.",
+          "descriptionEn": "Homemade scone with soft cheese filling.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "scone with cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "brunch",
+      "nameFi": "Aamupala & Brunch",
+      "nameEn": "Breakfast & Brunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Avocado Toast",
+          "nameEn": "Avocado Toast",
+          "descriptionFi": "Paahdettua hapanjuurileipää, avokadoa ja chilihiutaleita.",
+          "descriptionEn": "Toasted sourdough bread, avocado, and chili flakes.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado toast sourdough",
+          "imageUrl": "https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXZvY2FkbyUyMHRvYXN0JTIwc291cmRvdWdofGVufDB8MHx8fDE3OTYwOTc2NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_002",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_002_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_002_2",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 300,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:05:48.203418+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

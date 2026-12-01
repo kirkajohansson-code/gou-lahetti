@@ -1,0 +1,202 @@
+{
+  "id": "osm-11663466604",
+  "slug": "green-factory-vallila",
+  "osmId": "node/11663466604",
+  "name": "Green Factory Vallila",
+  "venueType": "restaurant",
+  "descriptionFi": "Green Factory Vallila tarjoaa tuoreita, laadukkaita ja maukkaita lounas- ja päivällisannoksia Helsingin sydämessä.",
+  "descriptionEn": "Green Factory Vallila offers fresh, high-quality, and delicious lunch and dinner options in the heart of Helsinki.",
+  "cuisines": [
+    "Modern European",
+    "Healthy Casual"
+  ],
+  "address": "Elimäenkatu 5",
+  "postalCode": "00510",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1937223,
+    "lng": 24.9519437
+  },
+  "website": "https://ravintolafactory.com/green-factory-vallila/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern healthy restaurant interior bright",
+  "rating": 4.8,
+  "reviewCount": 598,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-14:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "salads_bowls",
+      "nameFi": "Salaatit ja Kulhot",
+      "nameEn": "Salads & Bowls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Green Factory Signature Bowl",
+          "nameEn": "Green Factory Signature Bowl",
+          "descriptionFi": "Tuoretta kvinoaa, avokadoa, edamamepapuja, kurkkua ja kirsikkatomaatteja chili-limekastikkeella.",
+          "descriptionEn": "Fresh quinoa, avocado, edamame beans, cucumber, and cherry tomatoes with chili-lime dressing.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "healthy quinoa buddha bowl avocado edamame",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Paahdettu Kanapasta",
+          "nameEn": "Roasted Chicken Pasta",
+          "descriptionFi": "Täyteläinen kermainen kastike, paahdettua kanaa ja tuoreita yrttejä.",
+          "descriptionEn": "Creamy sauce with roasted chicken and fresh herbs.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy chicken pasta with herbs",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Glaseerattu Lohi",
+          "nameEn": "Glazed Salmon",
+          "descriptionFi": "Uunissa paistettua lohta, paahdettuja juureksia ja tilli-majoneesia.",
+          "descriptionEn": "Oven-baked salmon with roasted root vegetables and dill mayonnaise.",
+          "priceCents": 1790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "glazed salmon with roasted vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Kasvisburger",
+          "nameEn": "Veggie Burger",
+          "descriptionFi": "Kotitekoinen kasvispihvi, cheddarjuustoa, pikkelöityä punasipulia ja briossisämpylässä.",
+          "descriptionEn": "Homemade veggie patty, cheddar cheese, pickled red onion, and brioche bun.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "veggie burger with brioche bun and cheddar",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks_desserts",
+      "nameFi": "Juomat ja Jälkiruoat",
+      "nameEn": "Drinks & Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Tuore Mehut",
+          "nameEn": "Fresh Juices",
+          "descriptionFi": "Päivän tuorepuristettu hedelmä- ja vihannesmehu.",
+          "descriptionEn": "Freshly squeezed fruit and vegetable juice of the day.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh orange juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1613478223719-2ab802602423?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBvcmFuZ2UlMjBqdWljZSUyMGdsYXNzfGVufDB8MHx8fDE3OTYwOTc2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafudge",
+          "nameEn": "Chocolate Fudge",
+          "descriptionFi": "Täyteläinen ja pehmeä suklaafudge.",
+          "descriptionEn": "Rich and soft chocolate fudge.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate fudge dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:52:49.907852+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,240 @@
+{
+  "id": "osm-473857326",
+  "slug": "pho-asian-aroma",
+  "osmId": "node/473857326",
+  "name": "Phở Asian Aroma",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja vietnamilaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Vietnamese flavors from the heart of Helsinki.",
+  "cuisines": [
+    "Vietnamese"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00550",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1983521,
+    "lng": 24.9625417
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "vietnamese pho noodle soup bowl",
+  "rating": 4.6,
+  "reviewCount": 531,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-20:00; Sa,Su 12:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_pho",
+      "nameFi": "Phở-keitot",
+      "nameEn": "Phở Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_classic_pho",
+          "nameFi": "Perinteinen Phở Beef",
+          "nameEn": "Classic Beef Phở",
+          "descriptionFi": "Aito vietnamilainen nuudelikeitto naudanlihalla, tuoreilla yrteillä ja mausteisella liemellä.",
+          "descriptionEn": "Authentic Vietnamese noodle soup with beef, fresh herbs, and aromatic broth.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef pho noodle soup",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_chicken_pho",
+          "nameFi": "Kana Phở",
+          "nameEn": "Chicken Phở",
+          "descriptionFi": "Mieto ja raikas kanapohjainen nuudelikeitto.",
+          "descriptionEn": "Mild and refreshing chicken-based noodle soup.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken pho noodle soup",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_main",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_bun_cha",
+          "nameFi": "Bún Chả",
+          "nameEn": "Bún Chả",
+          "descriptionFi": "Grillattua porsaanlihaa, riisinuudeleita, tuoreita yrttejä ja suolakurkkua.",
+          "descriptionEn": "Grilled pork, rice noodles, fresh herbs, and pickled cucumber.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bun cha vietnamese pork noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_spring_rolls",
+          "nameFi": "Kevätkääryleet",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeita kasviskääryleitä mausteisella dippikastikkeella.",
+          "descriptionEn": "Crispy vegetable spring rolls with a savory dipping sauce.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_sides",
+      "nameFi": "Lisukkeet & Juomat",
+      "nameEn": "Sides & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_rice",
+          "nameFi": "Jasmine-riisi",
+          "nameEn": "Jasmine Rice",
+          "descriptionFi": "Pehmeää ja tuoksuvaa jasmiiniriisiä.",
+          "descriptionEn": "Soft and fragrant jasmine rice.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "jasmine rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_thai_tea",
+          "nameFi": "Thaimaalainen jäätee",
+          "nameEn": "Thai Iced Tea",
+          "descriptionFi": "Makea ja kermainen thaimaalainen jäätee.",
+          "descriptionEn": "Sweet and creamy Thai iced tea.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai iced tea",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "option_group_protein",
+      "nameFi": "Valitse proteiini",
+      "nameEn": "Choose Protein",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_beef",
+          "nameFi": "Naudanliha",
+          "nameEn": "Beef",
+          "descriptionFi": "Ei lisämaksua",
+          "descriptionEn": "No extra charge",
+          "priceCents": 100,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "opt_tofu",
+          "nameFi": "Tofu",
+          "nameEn": "Tofu",
+          "descriptionFi": "+2,50 €",
+          "descriptionEn": "+2.50 €",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:40:08.900686+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

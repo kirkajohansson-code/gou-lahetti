@@ -1,0 +1,249 @@
+{
+  "id": "osm-2672185975",
+  "slug": "chalupa",
+  "osmId": "node/2672185975",
+  "name": "Chalupa",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja meksikolaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Mexican flavors from the heart of Helsinki.",
+  "cuisines": [
+    "mexican"
+  ],
+  "address": "Mäkelänkatu 28 b",
+  "postalCode": "00510",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1941228,
+    "lng": 24.9567143
+  },
+  "website": "https://chalupa.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "mexican street food tacos burritos",
+  "rating": 4.7,
+  "reviewCount": 562,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-21:00; Sa 12:00-21:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burritos",
+      "nameFi": "Burritot",
+      "nameEn": "Burritos",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "burrito_beef",
+          "nameFi": "Bœuf Burrito",
+          "nameEn": "Beef Burrito",
+          "descriptionFi": "Mehevä naudanliha, riisi, pavut, juusto ja tuore salsa.",
+          "descriptionEn": "Juicy beef, rice, beans, cheese, and fresh salsa.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef burrito mexican",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "burrito_chicken",
+          "nameFi": "Kana Burrito",
+          "nameEn": "Chicken Burrito",
+          "descriptionFi": "Maustettu kana, riisi, pavut, juusto ja guacamole.",
+          "descriptionEn": "Spiced chicken, rice, beans, cheese, and guacamole.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken burrito mexican",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "tacos",
+      "nameFi": "Tacot",
+      "nameEn": "Tacos",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "taco_set_3",
+          "nameFi": "Taco-setti (3 kpl)",
+          "nameEn": "Taco Set (3 pcs)",
+          "descriptionFi": "Kolme pehmeää tortillaa täytettynä mausteisella täytteellä.",
+          "descriptionEn": "Three soft tortillas filled with spicy toppings.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "soft tacos mexican",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "taco_protein",
+              "nameFi": "Valitse proteiini",
+              "nameEn": "Choose protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "taco_beef",
+                  "nameFi": "Naudanliha",
+                  "nameEn": "Beef",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "taco_vege",
+                  "nameFi": "Kasvis (Pavut & Halloumi)",
+                  "nameEn": "Veggie (Beans & Halloumi)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taco_crunchy",
+          "nameFi": "Crunchy Taco",
+          "nameEn": "Crunchy Taco",
+          "descriptionFi": "Rapea maissi-taco täytetyllä salsalla ja juustolla.",
+          "descriptionEn": "Crunchy corn taco filled with salsa and cheese.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "hard shell taco mexican",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "nachos_cheese",
+          "nameFi": "Nachot & Juustokastike",
+          "nameEn": "Nachos & Cheese Sauce",
+          "descriptionFi": "Rapeita nachoja ja lämmintä juustokastiketta.",
+          "descriptionEn": "Crunchy nachos with warm cheese sauce.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nachos with cheese sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "nacho_extra",
+              "nameFi": "Lisää täytteitä",
+              "nameEn": "Add toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_guac",
+                  "nameFi": "Guacamole",
+                  "nameEn": "Guacamole",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra_salsa",
+                  "nameFi": "Salsa",
+                  "nameEn": "Salsa",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "quesadilla_cheese",
+          "nameFi": "Quesadilla",
+          "nameEn": "Quesadilla",
+          "descriptionFi": "Paistettu tortillaleipä täytettynä runsaalla juustolla.",
+          "descriptionEn": "Toasted tortilla filled with plenty of cheese.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cheese quesadilla",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:44:35.184566+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

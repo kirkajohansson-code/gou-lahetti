@@ -1,0 +1,225 @@
+{
+  "id": "osm-1380976598",
+  "slug": "ravintola-kosmos",
+  "osmId": "node/1380976598",
+  "name": "Ravintola Kosmos",
+  "venueType": "restaurant",
+  "descriptionFi": "Ravintola Kosmos tarjoaa parhaat alueelliset maut suoraan ovesi.",
+  "descriptionEn": "Restaurant Kosmos offers the best regional flavors delivered straight to your door.",
+  "cuisines": [
+    "regional"
+  ],
+  "address": "Kalevankatu 3",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1680264,
+    "lng": 24.9397352
+  },
+  "website": "https://www.kosmos.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy restaurant interior with warm lighting",
+  "rating": 4.6,
+  "reviewCount": 189,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:30-00:00; Sa 16:00-00:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kosmoksen artesaanipizza",
+          "nameEn": "Kosmos Artisan Pizza",
+          "descriptionFi": "Käsintehty pohja, erikoistäytteet ja aito italialainen juusto.",
+          "descriptionEn": "Handmade crust, specialty toppings, and authentic Italian cheese.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "artisan pizza with gourmet toppings",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Alueellinen kasvisannos",
+          "nameEn": "Regional Vegetable Dish",
+          "descriptionFi": "Paahdettuja sesongin kasviksia ja kermainen kastike.",
+          "descriptionEn": "Roasted seasonal vegetables with a creamy sauce.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "roasted seasonal vegetables plate",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Lihapullat ja perunamuusi",
+          "nameEn": "Meatballs and Mashed Potatoes",
+          "descriptionFi": "Perinteinen klassikko, joka maistuu kotiin.",
+          "descriptionEn": "A traditional classic that tastes like home.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "swedish meatballs with mashed potatoes and gravy",
+          "imageUrl": "https://images.unsplash.com/photo-1600688685721-852c38f6e8a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3dlZGlzaCUyMG1lYXRiYWxscyUyMHdpdGglMjBtYXNoZWQlMjBwb3RhdG9lcyUyMGFuZCUyMGdyYXZ5fGVufDB8MHx8fDE3OTYwOTQwNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kreikkalainen salaatti",
+          "nameEn": "Greek Salad",
+          "descriptionFi": "Tuoretta fetaa, oliiveja ja raikkaita kasviksia.",
+          "descriptionEn": "Fresh feta, olives, and crisp vegetables.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek salad with feta and olives",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kana-avokadosalaatti",
+          "nameEn": "Chicken Avocado Salad",
+          "descriptionFi": "Grillattua kanaa, kypsää avokadoa ja vinaigrette.",
+          "descriptionEn": "Grilled chicken, ripe avocado, and vinaigrette.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "grilled chicken avocado salad",
+          "imageUrl": "https://images.unsplash.com/photo-1543339308-43e59d6b73a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JpbGxlZCUyMGNoaWNrZW4lMjBhdm9jYWRvJTIwc2FsYWR8ZW58MHwwfHx8MTc5NjA5NDA4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaakakku ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate cake with vanilla ice cream.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate lava cake with ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse lisä",
+              "nameEn": "Choose extra",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Lisää marjoja (+1,50 €)",
+                  "nameEn": "Add berries (+1.50 €)",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Ei lisukkeita",
+                  "nameEn": "No extras",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T16:32:32.615421+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

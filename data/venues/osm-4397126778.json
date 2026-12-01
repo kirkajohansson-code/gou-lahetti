@@ -1,0 +1,226 @@
+{
+  "id": "osm-4397126778",
+  "slug": "pizza-kebab-puotilan-sade",
+  "osmId": "node/4397126778",
+  "name": "Pizza Kebab Puotilan Säde",
+  "venueType": "fast_food",
+  "descriptionFi": "Pizza Kebab Puotila tarjoaa klassisia suomalaisia pikaruokaherkkuja parhaalla laadulla.",
+  "descriptionEn": "Pizza Kebab Puotila offers classic Finnish fast food favorites with high quality.",
+  "cuisines": [
+    "pizza",
+    "fast_food"
+  ],
+  "address": "Puotilan metrokatu 1",
+  "postalCode": "00910",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2145791,
+    "lng": 25.0949024
+  },
+  "website": "https://pizza-online.fi/ravintolat/helsinki/puotilansade",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "pizza kebab fast food restaurant",
+  "rating": 4.5,
+  "reviewCount": 117,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pizza_pepperoni",
+          "nameFi": "Pepperoni Pizza",
+          "nameEn": "Pepperoni Pizza",
+          "descriptionFi": "Mehevä pepperoni-pepperoni ja sulanut juusto.",
+          "descriptionEn": "Juicy pepperoni and melted cheese.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emF8ZW58MHwwfHx8MTc5NjA4MzMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_meat_lovers",
+          "nameFi": "Lihapizza",
+          "nameEn": "Meat Lover's Pizza",
+          "descriptionFi": "Runsaasti kinkkua, jauhelihaa ja salamia.",
+          "descriptionEn": "Plenty of ham, minced meat, and salami.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "meat lovers pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1705286324371-d6a6d9519dc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWVhdCUyMGxvdmVycyUyMHBpenphfGVufDB8MHx8fDE3OTYwOTQwMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_margherita",
+          "nameFi": "Margherita Pizza",
+          "nameEn": "Margherita Pizza",
+          "descriptionFi": "Klassinen tomaattikastike ja mozzarella.",
+          "descriptionEn": "Classic tomato sauce and mozzarella.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "margherita pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWFyZ2hlcml0YSUyMHBpenphfGVufDB8MHx8fDE3OTYxMDUxNjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "kebabs",
+      "nameFi": "Kebabit",
+      "nameEn": "Kebabs",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kebab_roll",
+          "nameFi": "Kebab Rulla",
+          "nameEn": "Kebab Roll",
+          "descriptionFi": "Maustettua lihaa, salaattia ja kastikkeita tortillaan käärittynä.",
+          "descriptionEn": "Spiced meat, salad, and sauces wrapped in a tortilla.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "doner kebab wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1770065918246-1e0fb62ef24c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZG9uZXIlMjBrZWJhYiUyMHdyYXB8ZW58MHwwfHx8MTc5NjE2MjQ3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kebab_plate",
+          "nameFi": "Kebab Lautanen",
+          "nameEn": "Kebab Plate",
+          "descriptionFi": "Kebablihaa, riisiä, salaattia ja valitsemasi kastikkeet.",
+          "descriptionEn": "Kebab meat, rice, salad, and your choice of sauces.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "doner kebab plate with rice",
+          "imageUrl": "https://images.unsplash.com/photo-1777199298385-07e46ccc2004?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZG9uZXIlMjBrZWJhYiUyMHBsYXRlJTIwd2l0aCUyMHJpY2V8ZW58MHwwfHx8MTc5NjExOTU3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Annoskoko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:07:16.834393+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

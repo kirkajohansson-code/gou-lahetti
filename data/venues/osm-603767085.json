@@ -1,0 +1,250 @@
+{
+  "id": "osm-603767085",
+  "slug": "kimchi-bbq-kamppi",
+  "osmId": "node/603767085",
+  "name": "Kimchi BBQ Kamppi",
+  "venueType": "restaurant",
+  "descriptionFi": "Kimchi BBQ Kamppi tarjoaa parhaat korealaiset maut ja tuoreimmat sushit Helsingin sydämessä.",
+  "descriptionEn": "Kimchi BBQ Kamppi offers the best Korean flavors and freshest sushi in the heart of Helsinki.",
+  "cuisines": [
+    "korean",
+    "sushi"
+  ],
+  "address": "Fredrikinkatu 49",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1666427,
+    "lng": 24.9340638
+  },
+  "website": "https://www.kimchibbq.fi/kamppi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "korean bbq and sushi platter",
+  "rating": 4.8,
+  "reviewCount": 49,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:30-15:00,16:00-22:00; Fr 10:30-15:00,16:00-23:00; Sa 12:00-23:00; Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "korean_bowls",
+      "nameFi": "Korealaiset kulhot",
+      "nameEn": "Korean Bowls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bibimbap_beef",
+          "nameFi": "Bibimbap - Naudanliha",
+          "nameEn": "Bibimbap - Beef",
+          "descriptionFi": "Perinteinen korealainen riisikulho, jossa on paistettua naudanlihaa, vihanneksia, kananmuna ja kimchiä.",
+          "descriptionEn": "Traditional Korean rice bowl with stir-fried beef, seasonal vegetables, egg, and kimchi.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef bibimbap bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bulgogi_bowl",
+          "nameFi": "Bulgogi - Naudanliha",
+          "nameEn": "Bulgogi - Beef",
+          "descriptionFi": "Makean ja suolaisen marinoitua naudanlihaa, tarjoillaan riisin ja tuoreiden kasvisten kera.",
+          "descriptionEn": "Sweet and savory marinated beef served with rice and fresh vegetables.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean bulgogi beef bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sushi_rolls",
+      "nameFi": "Sushirullat",
+      "nameEn": "Sushi Rolls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon_avocado_roll",
+          "nameFi": "Lohi & Avokado -maki",
+          "nameEn": "Salmon & Avocado Maki",
+          "descriptionFi": "Tuoretta lohta ja pehmeää avokadoa merileväkääreessä.",
+          "descriptionEn": "Fresh salmon and creamy avocado wrapped in seaweed.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon avocado maki sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spicy_tuna_roll",
+          "nameFi": "Spicy Tuna -maki",
+          "nameEn": "Spicy Tuna Maki",
+          "descriptionFi": "Mausteista tonnikalaa ja kevätsipulia.",
+          "descriptionEn": "Spicy tuna and spring onion.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy tuna maki roll",
+          "imageUrl": "https://images.unsplash.com/photo-1617196035154-1e7e6e28b0db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3BpY3klMjB0dW5hJTIwbWFraSUyMHJvbGx8ZW58MHwwfHx8MTc5NjA4NzE3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_and_extras",
+      "nameFi": "Lisät",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kimchi_side",
+          "nameFi": "Kimchi-lisuke",
+          "nameEn": "Kimchi Side",
+          "descriptionFi": "Hapan ja tulinen korealainen fermentoitu kaali.",
+          "descriptionEn": "Sour and spicy fermented Korean cabbage.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean kimchi side dish",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "portion_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "extra_rice",
+          "nameFi": "Lisäriisi",
+          "nameEn": "Extra Rice",
+          "descriptionFi": "Lisäannos höyryävän kuumaa jasmiiniriisiä.",
+          "descriptionEn": "Extra portion of steaming hot jasmine rice.",
+          "priceCents": 300,
+          "vatRate": 13.5,
+          "imageSearchQuery": "steamed jasmine rice",
+          "imageUrl": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3RlYW1lZCUyMGphc21pbmUlMjByaWNlfGVufDB8MHx8fDE3OTYxMzIzNDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "rice_type",
+              "nameFi": "Riisin tyyppi",
+              "nameEn": "Rice Type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "jasmine",
+                  "nameFi": "Jasmiini",
+                  "nameEn": "Jasmine",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "brown",
+                  "nameFi": "Ruskea riisi",
+                  "nameEn": "Brown Rice",
+                  "priceDeltaCents": 100,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T14:56:05.642459+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

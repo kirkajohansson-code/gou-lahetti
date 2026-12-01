@@ -1,0 +1,201 @@
+{
+  "id": "osm-4324542789",
+  "slug": "emotion-itakeskus",
+  "osmId": "node/4324542789",
+  "name": "Emotion Itäkeskus",
+  "venueType": "beauty",
+  "descriptionFi": "Emotion Itäkeskus tarjoaa laadukkaita kauneudenhoitopalveluita ja ihonhoitotuotteita.",
+  "descriptionEn": "Emotion Itäkeskus offers high-quality beauty treatments and skincare products.",
+  "cuisines": [
+    "Beauty & Wellness"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2138533,
+    "lng": 25.0883878
+  },
+  "website": "https://hok-elanto.fi/toimipaikat/emotion-itakeskus/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "beauty salon aesthetic spa interior",
+  "rating": 4.6,
+  "reviewCount": 541,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "treatments",
+      "nameFi": "Kasvohoito",
+      "nameEn": "Facial Treatments",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "facial_01",
+          "nameFi": "Kosteuttava kasvohoito",
+          "nameEn": "Hydrating Facial",
+          "descriptionFi": "Syväpuhdistus ja kosteutus kuivalle iholle.",
+          "descriptionEn": "Deep cleansing and hydration for dry skin.",
+          "priceCents": 5900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "woman receiving facial treatment spa",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "facial_02",
+          "nameFi": "Anti-age hoito",
+          "nameEn": "Anti-age Treatment",
+          "descriptionFi": "Ikääntymisen merkkejä ehkäisevä ammattilaishoito.",
+          "descriptionEn": "Professional treatment to prevent signs of aging.",
+          "priceCents": 8900,
+          "vatRate": 13.5,
+          "imageSearchQuery": "luxury anti aging facial treatment",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "facial_03",
+          "nameFi": "Pikasädehoito",
+          "nameEn": "Express Glow Facial",
+          "descriptionFi": "Nopea hehkua antava hoito kiireiselle.",
+          "descriptionEn": "A quick glow-boosting treatment for busy schedules.",
+          "priceCents": 3500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "quick facial skin glow",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "skincare_products",
+      "nameFi": "Tuotteet",
+      "nameEn": "Products",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_01",
+          "nameFi": "Rauhoittava seerumi",
+          "nameEn": "Soothing Serum",
+          "descriptionFi": "Herkälle iholle sopiva rauhoittava seerumi.",
+          "descriptionEn": "Soothing serum suitable for sensitive skin.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "skincare serum bottle aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_02",
+          "nameFi": "Yövoide",
+          "nameEn": "Night Cream",
+          "descriptionFi": "Ravinteikas yövoide ihon uudistumiseen.",
+          "descriptionEn": "Nourishing night cream for skin regeneration.",
+          "priceCents": 3200,
+          "vatRate": 13.5,
+          "imageSearchQuery": "luxury night cream jar",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisävalinnat",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "add_01",
+          "nameFi": "Lisää kasvonaamio",
+          "nameEn": "Add Face Mask",
+          "descriptionFi": "Tehosta hoitoa laadukkaalla kasvonaamiolla.",
+          "descriptionEn": "Enhance your treatment with a high-quality face mask.",
+          "priceCents": 1200,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beauty face mask sheet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:07:02.934989+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

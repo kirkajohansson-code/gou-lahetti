@@ -218,8 +218,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T14:26:23.127781+00:00",
-  "woltStatus": "not_on_wolt",
+  "woltStatus": "wolt_only",
   "woltCheckMethod": "website_check",
-  "woltUrl": null,
+  "woltUrl": "https://wolt.com/fi/fin/helsinki/restaurant/dai-ga-log?no_universal_links=true",
   "hasOwnOrdering": false
 }

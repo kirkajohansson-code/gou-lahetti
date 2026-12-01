@@ -1,0 +1,216 @@
+{
+  "id": "osm-4745382422",
+  "slug": "just-vege",
+  "osmId": "node/4745382422",
+  "name": "Just vege",
+  "venueType": "restaurant",
+  "descriptionFi": "Tuoreet ja herkulliset kasvisruoat Helsingin sydämessä.",
+  "descriptionEn": "Fresh and delicious vegetarian dishes in the heart of Helsinki.",
+  "cuisines": [
+    "Vegetarian"
+  ],
+  "address": "Vaasankatu 15",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1884787,
+    "lng": 24.9575655
+  },
+  "website": "https://justvege.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "delicious vegetarian buddha bowl colorful vegetables",
+  "rating": 4.5,
+  "reviewCount": 58,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-23:00; Sa 12:00-23:00; Su 13:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "vege_burger_01",
+          "nameFi": "Kasvisburgeri & Ranskalaiset",
+          "nameEn": "Veggie Burger & Fries",
+          "descriptionFi": "Mehevä kasvoburgeri, aurinkokuivattu tomaatti, avokado ja vegaaninen majoneesi. Tarjoillaan ranskalaisilla.",
+          "descriptionEn": "Juicy veggie burger, sun-dried tomato, avocado, and vegan mayo. Served with fries.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetarian burger with fries and avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "buddha_bowl_01",
+          "nameFi": "Värikäs Buddha-kulho",
+          "nameEn": "Colorful Buddha Bowl",
+          "descriptionFi": "Kinoa, paahdettu tofu, edamame-papuja, marinoitu kurkku ja sesamkastike.",
+          "descriptionEn": "Quinoa, roasted tofu, edamame beans, pickled cucumber, and sesame dressing.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetarian buddha bowl tofu quinoa edamame",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pasta_vege_01",
+          "nameFi": "Kasvis-Pesto Pasta",
+          "nameEn": "Vegetable Pesto Pasta",
+          "descriptionFi": "Tuoretta basilika-pestoa, kirsikkatomaatteja, mozzarellapalloja ja paahdettuja pinjansiemeniä.",
+          "descriptionEn": "Fresh basil pesto, cherry tomatoes, mozzarella balls, and roasted pine nuts.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pasta pesto cherry tomatoes mozzarella",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salad_med_01",
+          "nameFi": "Välimeren salaatti",
+          "nameEn": "Mediterranean Salad",
+          "descriptionFi": "Rucolaa, fetajuustoa, oliiveja, kurkkua ja balsamico-kastiketta.",
+          "descriptionEn": "Arugula, feta cheese, olives, cucumber, and balsamic dressing.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mediterranean salad feta olives arugula",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salad_sweet_01",
+          "nameFi": "Makea Halloumi-salaatti",
+          "nameEn": "Sweet Halloumi Salad",
+          "descriptionFi": "Paistettua halloumi-juustoa, hunajapäärynää, pähkinöitä ja rucolaa.",
+          "descriptionEn": "Fried halloumi cheese, honey pear, nuts, and arugula.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "halloumi salad pear nuts",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_and_extras",
+      "nameFi": "Lisät",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_tofu",
+          "nameFi": "Lisää tofua",
+          "nameEn": "Extra Tofu",
+          "descriptionFi": "Lisää proteiinia annokseesi.",
+          "descriptionEn": "Add more protein to your dish.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cubed tofu",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "extra_avocado",
+          "nameFi": "Lisää avokadoa",
+          "nameEn": "Extra Avocado",
+          "descriptionFi": "Lisää täyteläisyyttä.",
+          "descriptionEn": "Add more creaminess.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sliced avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:59:52.886493+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

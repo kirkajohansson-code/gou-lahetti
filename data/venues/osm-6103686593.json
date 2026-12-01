@@ -1,0 +1,232 @@
+{
+  "id": "osm-6103686593",
+  "slug": "kot",
+  "osmId": "node/6103686593",
+  "name": "kot.",
+  "venueType": "restaurant",
+  "descriptionFi": "Rapeaa ja mehevää paistettua kanaa parhaista paloista.",
+  "descriptionEn": "Crispy and juicy fried chicken made from the best parts.",
+  "cuisines": [
+    "fried_chicken"
+  ],
+  "address": "Itäkatu 1-5",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2107487,
+    "lng": 25.0805522
+  },
+  "website": "https://www.kotkot.world/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "crispy fried chicken bucket",
+  "rating": 4.6,
+  "reviewCount": 592,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "chicken_bucket_6pc",
+          "nameFi": "6 kpl Kana-annos",
+          "nameEn": "6pc Chicken Meal",
+          "descriptionFi": "Kuusi kappaletta rapeaa paistettua kanaa ja ranskalaisia.",
+          "descriptionEn": "Six pieces of crispy fried chicken served with french fries.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy fried chicken with french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_bucket_12pc",
+          "nameFi": "12 kpl Kana-annos",
+          "nameEn": "12pc Chicken Meal",
+          "descriptionFi": "Kahdentoista kappaleen rapea kana-annos ja ranskalaiset.",
+          "descriptionEn": "Twelve pieces of crispy fried chicken served with french fries.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "large bucket of fried chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_burger",
+          "nameFi": "Kana-burgeri",
+          "nameEn": "Chicken Burger",
+          "descriptionFi": "Paistettu kanapihvi, majoneesi ja salaatti sämpylän välissä.",
+          "descriptionEn": "Fried chicken patty, mayo, and lettuce in a bun.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy chicken burger",
+          "imageUrl": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwY2hpY2tlbiUyMGJ1cmdlcnxlbnwwfDB8fHwxNzk2MDc5OTQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "coleslaw",
+          "nameFi": "Coleslaw-salaatti",
+          "nameEn": "Coleslaw",
+          "descriptionFi": "Klassinen kaalisalaatti.",
+          "descriptionEn": "Classic coleslaw.",
+          "priceCents": 490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "coleslaw salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sauces",
+      "nameFi": "Kastikkeet",
+      "nameEn": "Sauces",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_sauce",
+          "nameFi": "Lisäkastike",
+          "nameEn": "Extra Sauce",
+          "descriptionFi": "Valitse suosikkikastikkeestasi.",
+          "descriptionEn": "Choose your favorite sauce.",
+          "priceCents": 150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dipping sauce bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "sauce_selection",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Select sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "garlic_mayo",
+                  "nameFi": "Valkosipulimajoneesi",
+                  "nameEn": "Garlic Mayo",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "spicy_bbq",
+                  "nameFi": "Spicy BBQ",
+                  "nameEn": "Spicy BBQ",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "sweet_chili",
+                  "nameFi": "Sweet Chili",
+                  "nameEn": "Sweet Chili",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:14:59.442362+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

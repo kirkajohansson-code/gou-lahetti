@@ -1,0 +1,249 @@
+{
+  "id": "osm-7826172942",
+  "slug": "leipomomyymala-leipomo-vayrynen",
+  "osmId": "node/7826172942",
+  "name": "Leipomomyymälä Leipomo Väyrynen",
+  "venueType": "bakery",
+  "descriptionFi": "Tuoreet leivonnaiset ja artesaanileivät suoraan uunista.",
+  "descriptionEn": "Fresh pastries and artisan breads straight from the oven.",
+  "cuisines": [
+    "bakery"
+  ],
+  "address": "Työpajankatu 2 rak 1",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1905704,
+    "lng": 24.9705108
+  },
+  "website": "https://www.leipomovayrynen.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "artisan bakery interior",
+  "rating": 4.7,
+  "reviewCount": 176,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 11:00-17:00; Tu-Fr 10:30-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "leivonnaiset",
+      "nameFi": "Leivonnaiset",
+      "nameEn": "Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "korvapuusti_01",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Perinteinen, mehevä korvapuusti runsaalla kanelilla.",
+          "descriptionEn": "Traditional, moist cinnamon bun with plenty of cinnamon.",
+          "priceCents": 380,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish cinnamon bun korvapuusti",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "karjalanpaistinen_01",
+          "nameFi": "Karjalanpiirakka ja munavoi",
+          "nameEn": "Karelian Pastry with Egg Butter",
+          "descriptionFi": "Aito karjalanpiirakka täyteläisellä munavoilla.",
+          "descriptionEn": "Authentic Karelian pastry with rich egg butter.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "karjalanpiirakka munavoi",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "croissant_01",
+          "nameFi": "Voicroissant",
+          "nameEn": "Butter Croissant",
+          "descriptionFi": "Rapea ja voinen ranskalainen croissant.",
+          "descriptionEn": "Crispy and buttery French croissant.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "butter croissant",
+          "imageUrl": "https://images.unsplash.com/photo-1623334044303-241021148842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YnV0dGVyJTIwY3JvaXNzYW50fGVufDB8MHx8fDE3OTYwODMyOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "suolaiset_leivat",
+      "nameFi": "Suolaiset leivät",
+      "nameEn": "Savory Breads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "reikäleipä_01",
+          "nameFi": "Hapanjuurileipä",
+          "nameEn": "Sourdough Bread",
+          "descriptionFi": "Ruispohjainen, hapanjuurella valmistettu artesaanileipä.",
+          "descriptionEn": "Rye-based artisan sourdough bread.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "artisan sourdough rye bread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "viipale_vaihtoehto",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "kokonainen",
+                  "nameFi": "Kokonainen leipä",
+                  "nameEn": "Whole loaf",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "viipale",
+                  "nameFi": "Puolikas leipä",
+                  "nameEn": "Half loaf",
+                  "priceDeltaCents": 300,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pulla_01",
+          "nameFi": "Porkkanakakku",
+          "nameEn": "Carrot Cake",
+          "descriptionFi": "Mehevä porkkanakakku mausteisella kuorrutteella.",
+          "descriptionEn": "Moist carrot cake with spiced frosting.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "carrot cake slice",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "juomat",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kahvi_01",
+          "nameFi": "Suodatinkahvi",
+          "nameEn": "Filter Coffee",
+          "descriptionFi": "Tuoretta ja laadukasta suodatinkahvia.",
+          "descriptionEn": "Fresh and high-quality filter coffee.",
+          "priceCents": 300,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh filter coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1638202518327-956c496a5240?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBmaWx0ZXIlMjBjb2ZmZWUlMjBjdXB8ZW58MHwwfHx8MTc5NjEzMjM4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "maito_vaihtoehto",
+              "nameFi": "Valitse maito",
+              "nameEn": "Choose milk",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "tavallinen",
+                  "nameFi": "Tavallinen",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "kaura",
+                  "nameFi": "Kaura",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:11:28.299068+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

@@ -1,0 +1,202 @@
+{
+  "id": "osm-5673032787",
+  "slug": "henkilostoravintola-ravintola-spora",
+  "osmId": "node/5673032787",
+  "name": "Henkilöstöravintola, ravintola Spora",
+  "venueType": "restaurant",
+  "descriptionFi": "Henkilöstöravintola Spora tarjoaa kodikasta ja laadukasta lounas- sekä päiväruokaa.",
+  "descriptionEn": "Staff restaurant Spora offers cozy and high-quality lunch and daily meals.",
+  "cuisines": [
+    "Finnish",
+    "European"
+  ],
+  "address": "Hämeentie 84-86",
+  "postalCode": "00550",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1951192,
+    "lng": 24.9616401
+  },
+  "website": "https://www.hel.fi/helsinki/fi/kaupunki-ja-hallinto/osallistu-ja-vaikuta/ota-yhteytta/hae-yhteystietoja/toimipistekuvaus?id=8798",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy restaurant interior",
+  "rating": 4.8,
+  "reviewCount": 487,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Päivän lounas",
+      "nameEn": "Daily Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Lohilohikeitto",
+          "nameEn": "Salmon Soup",
+          "descriptionFi": "Samettinen lohilohikeitto tuoreilla tillillä ja perunalla.",
+          "descriptionEn": "Creamy salmon soup with fresh dill and potatoes.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy salmon soup with dill",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Jauhelihakeitto",
+          "nameEn": "Minced Meat Soup",
+          "descriptionFi": "Perinteinen suomalainen jauhelihakeitto vihanneksilla.",
+          "descriptionEn": "Traditional Finnish minced meat soup with vegetables.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish minced meat soup",
+          "imageUrl": "https://images.unsplash.com/photo-1718471342800-a4dbed1b6a57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmlubmlzaCUyMG1pbmNlZCUyMG1lYXQlMjBzb3VwfGVufDB8MHx8fDE3OTYwOTQwNjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvissosekeitto",
+          "nameEn": "Vegetable Puree Soup",
+          "descriptionFi": "Kevyt ja ravitseva kasvissosekeitto.",
+          "descriptionEn": "Light and nutritious vegetable puree soup.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable puree soup",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Lohifilee ja perunamuusi",
+          "nameEn": "Salmon Fillet and Mashed Potatoes",
+          "descriptionFi": "Paistettua lohifileetä, kermainen perunamuusi ja voissa paistetut kasvikset.",
+          "descriptionEn": "Pan-seared salmon fillet, creamy mashed potatoes, and butter-sauteed vegetables.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared salmon fillet with mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Jauheliha ja perunamuusi",
+          "nameEn": "Minced Meat and Mashed Potatoes",
+          "descriptionFi": "Perinteinen jauhelihakastike ja pehmeä perunamuusi.",
+          "descriptionEn": "Traditional minced meat sauce and soft mashed potatoes.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minced meat sauce with mashed potatoes",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Extra Leipä",
+          "nameEn": "Extra Bread",
+          "descriptionFi": "Ruisleipäviipale.",
+          "descriptionEn": "A slice of rye bread.",
+          "priceCents": 150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "rye bread slice",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:47:57.860177+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

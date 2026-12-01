@@ -209,8 +209,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-11-30T22:26:56.588525+00:00",
-  "woltStatus": "not_on_wolt",
+  "woltStatus": "wolt_only",
   "woltCheckMethod": "website_check",
-  "woltUrl": null,
+  "woltUrl": "https://wolt.com/fi/fin/helsinki/restaurant/taqueria-el-rey",
   "hasOwnOrdering": false
 }

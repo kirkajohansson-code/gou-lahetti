@@ -1,0 +1,225 @@
+{
+  "id": "osm-462752387",
+  "slug": "china-flavor",
+  "osmId": "node/462752387",
+  "name": "China Flavor",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja ja maukkaita kiinalaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic and flavorful Chinese tastes from the heart of Helsinki.",
+  "cuisines": [
+    "chinese"
+  ],
+  "address": "Hämeentie 109-111",
+  "postalCode": "00560",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2027476,
+    "lng": 24.9685203
+  },
+  "website": "https://www.chinaflavor.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "authentic chinese food bowl",
+  "rating": 4.7,
+  "reviewCount": 45,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Sa 11:00-18:00; Su 12:00-18:00; Mo-Fr 10:30-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kung_pao_chicken",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kana-annos, jossa on paahdettuja maapähkinöitä, chilipaprikoita ja kastiketta.",
+          "descriptionEn": "Spicy chicken dish with roasted peanuts, chili peppers, and savory sauce.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kung pao chicken with peanuts",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sweet_and_sour_pork",
+          "nameFi": "Makea ja hapan -porsas",
+          "nameEn": "Sweet and Sour Pork",
+          "descriptionFi": "Rapeaksi paistettua porsaanlihaa ananaksella ja värikkäillä kasviksilla.",
+          "descriptionEn": "Crispy fried pork with pineapple and colorful vegetables.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sweet and sour pork with pineapple",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vegetable_stir_fry",
+          "nameFi": "Kasviswokki",
+          "nameEn": "Vegetable Stir-fry",
+          "descriptionFi": "Tuoreita kauden kasviksia ja soijakastiketta. (Vegaaninen)",
+          "descriptionEn": "Fresh seasonal vegetables tossed in soy sauce. (Vegan)",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chinese vegetable stir fry",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "rice_noodles",
+      "nameFi": "Riisi ja nuudelit",
+      "nameEn": "Rice and Noodles",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pad_thai_style_noodles",
+          "nameFi": "Aasialaiset nuudelit",
+          "nameEn": "Asian Style Noodles",
+          "descriptionFi": "Paistettuja nuudeleita, kananmunalla, kasviksilla ja kevätsipulilla.",
+          "descriptionEn": "Fried noodles with egg, vegetables, and spring onions.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fried asian noodles with vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "egg_fried_rice",
+          "nameFi": "Paistettu riisi",
+          "nameEn": "Egg Fried Rice",
+          "descriptionFi": "Klassinen paistettu riisi kananmunalla ja kevätsipulilla.",
+          "descriptionEn": "Classic fried rice with egg and spring onions.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "egg fried rice",
+          "imageUrl": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZWdnJTIwZnJpZWQlMjByaWNlfGVufDB8MHx8fDE3OTYxNDU3NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spring_rolls",
+          "nameFi": "Kevätrullat",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Kaksi rapeaa kevätrullia kasvistäytteellä.",
+          "descriptionEn": "Two crispy spring rolls with vegetable filling.",
+          "priceCents": 690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwdmVnZXRhYmxlJTIwc3ByaW5nJTIwcm9sbHN8ZW58MHwwfHx8MTc5NjA4NzE3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "sauce_choice",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Choose sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "sweet_chili",
+                  "nameFi": "Makea chili",
+                  "nameEn": "Sweet chili",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "soy_sauce",
+                  "nameFi": "Soijakastike",
+                  "nameEn": "Soy sauce",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:39:18.770810+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/fi/fin/helsinki/restaurant/restaurant-china-flavor",
+  "hasOwnOrdering": false
+}

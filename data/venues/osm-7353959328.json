@@ -1,0 +1,225 @@
+{
+  "id": "osm-7353959328",
+  "slug": "faselli",
+  "osmId": "node/7353959328",
+  "name": "Faselli",
+  "venueType": "restaurant",
+  "descriptionFi": "Aito italialainen ravintola Helsingin sydämessä. Tarjoamme artesaanipizzaa ja tuoreita pastaruokia.",
+  "descriptionEn": "Authentic Italian restaurant in the heart of Helsinki. We serve artisanal pizzas and fresh pasta dishes.",
+  "cuisines": [
+    "italian"
+  ],
+  "address": "Helsinginkatu 21",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1871107,
+    "lng": 24.9523827
+  },
+  "website": "https://www.faselli.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1622140739492-f82f386260b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXV0aGVudGljJTIwaXRhbGlhbiUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MTMyNDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "authentic italian restaurant interior",
+  "rating": 4.7,
+  "reviewCount": 648,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Tu-Th 16:00-21:30; Fr 15:00-23:30; Sa 13:00-23:30; Su 13:00-21:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pizza_margherita",
+          "nameFi": "Margherita",
+          "nameEn": "Margherita",
+          "descriptionFi": "Klassinen pizza tomaattikastikkeella, mozzarellalla ja tuoreella basilikalta.",
+          "descriptionEn": "Classic pizza with tomato sauce, mozzarella, and fresh basil.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic margherita pizza basil",
+          "imageUrl": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMG1hcmdoZXJpdGElMjBwaXp6YSUyMGJhc2lsfGVufDB8MHx8fDE3OTYwOTc3NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_diavola",
+          "nameFi": "Diavola",
+          "nameEn": "Diavola",
+          "descriptionFi": "Tulinen pizza salamilla, chilillä ja oliivilla.",
+          "descriptionEn": "Spicy pizza with salami, chili, and olives.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy diavola pizza salami chili",
+          "imageUrl": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3BpY3klMjBkaWF2b2xhJTIwcGl6emElMjBzYWxhbWklMjBjaGlsaXxlbnwwfDB8fHwxNzk2MTM3MzY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pizza_prosciutto",
+          "nameFi": "Prosciutto e Funghi",
+          "nameEn": "Prosciutto e Funghi",
+          "descriptionFi": "Pizza kinkulla ja herkkusienillä.",
+          "descriptionEn": "Pizza with prosciutto and button mushrooms.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "prosciutto and mushroom pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1717883235373-ef10b2a745a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cHJvc2NpdXR0byUyMGFuZCUyMG11c2hyb29tJTIwcGl6emF8ZW58MHwwfHx8MTc5NjEzMjQwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pastas",
+      "nameFi": "Pastat",
+      "nameEn": "Pastas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pasta_carbonara",
+          "nameFi": "Pasta Carbonara",
+          "nameEn": "Pasta Carbonara",
+          "descriptionFi": "Aito italialainen carbonara kananmunalla, pekonilla ja parmesanilla.",
+          "descriptionEn": "Authentic Italian carbonara with egg, guanciale, and parmesan.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "authentic pasta carbonara",
+          "imageUrl": "https://images.unsplash.com/photo-1588013273468-315fd88ea34c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXV0aGVudGljJTIwcGFzdGElMjBjYXJib25hcmF8ZW58MHwwfHx8MTc5NjA4Nzk1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pasta_pesto",
+          "nameFi": "Pesto Genovese",
+          "nameEn": "Pesto Genovese",
+          "descriptionFi": "Tuoretta basilika-pestoa, pinjansiemeniä ja parmesaania.",
+          "descriptionEn": "Fresh basil pesto, pine nuts, and parmesan.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pasta pesto genovese basil",
+          "imageUrl": "https://images.unsplash.com/photo-1605590955562-be1a5fda4161?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFzdGElMjBwZXN0byUyMGdlbm92ZXNlJTIwYmFzaWx8ZW58MHwwfHx8MTc5NjEzMjQwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salad_caprese",
+          "nameFi": "Caprese-salaatti",
+          "nameEn": "Caprese Salad",
+          "descriptionFi": "Mozzarellaa, tomaattia, basilikaa ja laadukasta oliiviöljyä.",
+          "descriptionEn": "Mozzarella, tomato, basil, and high-quality olive oil.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "caprese salad mozzarella tomato basil",
+          "imageUrl": "https://images.unsplash.com/photo-1595587870672-c79b47875c6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcmVzZSUyMHNhbGFkJTIwbW96emFyZWxsYSUyMHRvbWF0byUyMGJhc2lsfGVufDB8MHx8fDE3OTYxMzI0MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "salad_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_regular",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 350,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:10:27.574012+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/en/fin/helsinki/restaurant/faselli-italian-street-food?utm_source=googlemapreserved&amp;utm_campaign=faselli-italian-street-food",
+  "hasOwnOrdering": false
+}

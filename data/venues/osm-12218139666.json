@@ -1,0 +1,241 @@
+{
+  "id": "osm-12218139666",
+  "slug": "mala-master",
+  "osmId": "node/12218139666",
+  "name": "Mala Master",
+  "venueType": "restaurant",
+  "descriptionFi": "Mala Master tarjoaa aitoja ja tulisia kiinalaisia hotpot-elämyksiä Helsingin sydämessä.",
+  "descriptionEn": "Mala Master offers authentic and spicy Chinese hotpot experiences in the heart of Helsinki.",
+  "cuisines": [
+    "hotpot",
+    "chinese"
+  ],
+  "address": "Itäkatu 1-7",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.210657,
+    "lng": 25.081865
+  },
+  "website": "https://malamaster.online",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "chinese hotpot table setting",
+  "rating": 4.4,
+  "reviewCount": 480,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-20:00; Sa-Su 12:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "hotpot_sets",
+      "nameFi": "Hotpot-setit",
+      "nameEn": "Hotpot Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "classic_mala_hotpot",
+          "nameFi": "Klassinen Mala Hotpot",
+          "nameEn": "Classic Mala Hotpot",
+          "descriptionFi": "Tulinen Mala-liemi, sisältää valikoiman lihanpaloja, kasviksia ja nuudeleita.",
+          "descriptionEn": "Spicy Mala broth, includes a selection of meat slices, vegetables, and noodles.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chinese mala hotpot spicy broth",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mild_mushroom_hotpot",
+          "nameFi": "Mieto Sienihotpot",
+          "nameEn": "Mild Mushroom Hotpot",
+          "descriptionFi": "Mieto ja täyteläinen sieniliemi, täydellinen miedomman maun ystävälle.",
+          "descriptionEn": "Mild and rich mushroom broth, perfect for those who prefer less spice.",
+          "priceCents": 2190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mushroom hotpot soup",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "small_plates",
+      "nameFi": "Lisukkeet ja alkupalat",
+      "nameEn": "Sides and Appetizers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mapo_tofu",
+          "nameFi": "Mapo Tofu",
+          "nameEn": "Mapo Tofu",
+          "descriptionFi": "Tulinen tofu-annos jauhelihalla ja mausteisella kastikkeella.",
+          "descriptionEn": "Spicy tofu dish with minced meat and aromatic sauce.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mapo tofu chinese dish",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "fried_rice",
+          "nameFi": "Paistettu riisi",
+          "nameEn": "Fried Rice",
+          "descriptionFi": "Aasialaisittain maustettu paistettu riisi kasviksilla.",
+          "descriptionEn": "Asian-style fried rice with vegetables.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chinese fried rice",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "jasmine_tea",
+          "nameFi": "Jasmiinitee",
+          "nameEn": "Jasmine Tea",
+          "descriptionFi": "Aito ja aromaattinen jasmiinitee.",
+          "descriptionEn": "Authentic and aromatic jasmine tea.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "jasmine tea cup",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "china_cola",
+          "nameFi": "China Cola",
+          "nameEn": "China Cola",
+          "descriptionFi": "Klassinen virvoitusjuoma.",
+          "descriptionEn": "Classic soft drink.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cola glass bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1594971475674-6a97f8fe8c2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29sYSUyMGdsYXNzJTIwYm90dGxlfGVufDB8MHx8fDE3OTYxMDE1NjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "hotpot_customization",
+      "nameFi": "Valitse liemi",
+      "nameEn": "Choose your broth",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spicy_mala",
+          "nameFi": "Tulinen Mala",
+          "nameEn": "Spicy Mala",
+          "descriptionFi": "Erittäin tulinen ja mausteinen.",
+          "descriptionEn": "Very spicy and numbing.",
+          "priceCents": 100,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chili pepper",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "savory_bone",
+          "nameFi": "Lihaliemi",
+          "nameEn": "Bone Broth",
+          "descriptionFi": "Mieto ja täyteläinen.",
+          "descriptionEn": "Mild and rich.",
+          "priceCents": 100,
+          "vatRate": 13.5,
+          "imageSearchQuery": "soup bone",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:28:36.751523+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,264 @@
+{
+  "id": "osm-4457054396",
+  "slug": "megaelain",
+  "osmId": "node/4457054396",
+  "name": "Megaeläin",
+  "venueType": "pets",
+  "descriptionFi": "Laadukkaita lemmikkitarvikkeita ja herkkupaloja kaikille karvaisille ystäville.",
+  "descriptionEn": "High-quality pet supplies and treats for all your furry friends.",
+  "cuisines": [
+    "Pets"
+  ],
+  "address": "Itäkatu 1-7",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2117251,
+    "lng": 25.0835821
+  },
+  "website": "https://www.megaelain.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "pet supplies store interior",
+  "rating": 4.8,
+  "reviewCount": 299,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 10:00-20:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_treats",
+      "nameFi": "Kissan herkut",
+      "nameEn": "Cat Treats",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cat_treat_1",
+          "nameFi": "Lohipalat - Premium",
+          "nameEn": "Salmon Bites - Premium",
+          "descriptionFi": "Kuivattuja, luonnollisia lohipaloja herkkusuulle.",
+          "descriptionEn": "Dried, natural salmon bites for the gourmet cat.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dried salmon cat treats",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cat_treat_2",
+          "nameFi": "Kanatäyte-purkki",
+          "nameEn": "Chicken Pate Can",
+          "descriptionFi": "Pehmeä kanapata, joka sopii erinomaisesti lisukkeeksi.",
+          "descriptionEn": "Soft chicken pate, perfect as a topper.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wet cat food chicken pate",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cat_treat_3",
+          "nameFi": "Kissanminttu-pussi",
+          "nameEn": "Catnip Pouch",
+          "descriptionFi": "Luonnollista kissanminttua leikkisyyden lisäämiseksi.",
+          "descriptionEn": "Natural catnip for extra playtime fun.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "catnip herb",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni (20g)",
+                  "nameEn": "Small (20g)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Suuri (50g)",
+                  "nameEn": "Large (50g)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dog_food",
+      "nameFi": "Koiranruoka",
+      "nameEn": "Dog Food",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "dog_food_1",
+          "nameFi": "Naudanliha & Riisi -Säkki",
+          "nameEn": "Beef & Rice Bag",
+          "descriptionFi": "Ravintorikas kuivaruoka aikuisille koirille.",
+          "descriptionEn": "Nutritious dry food for adult dogs.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "premium dog food beef and rice",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "dog_food_2",
+          "nameFi": "Yksittäinen puruluu",
+          "nameEn": "Single Dental Bone",
+          "descriptionFi": "Puhdistava ja suun terveyttä edistävä puruluu.",
+          "descriptionEn": "Cleaning and dental health promoting chew bone.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dog dental chew bone",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "flavor_selection",
+              "nameFi": "Valitse maku",
+              "nameEn": "Select flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "beef",
+                  "nameFi": "Naudanliha",
+                  "nameEn": "Beef",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "lamb",
+                  "nameFi": "Karitsanliha",
+                  "nameEn": "Lamb",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toys",
+      "nameFi": "Lelut",
+      "nameEn": "Toys",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "toy_1",
+          "nameFi": "Interaktiivinen hiiri",
+          "nameEn": "Interactive Mouse Toy",
+          "descriptionFi": "Älykäs lelu, joka liikkuu itsestään.",
+          "descriptionEn": "Smart toy that moves on its own.",
+          "priceCents": 1850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "interactive cat toy mouse",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "toy_2",
+          "nameFi": "Pureskeluaita",
+          "nameEn": "Chew Rope",
+          "descriptionFi": "Kestävä köysilelu koirille.",
+          "descriptionEn": "Durable rope toy for dogs.",
+          "priceCents": 1200,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dog rope toy",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:07:50.466630+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

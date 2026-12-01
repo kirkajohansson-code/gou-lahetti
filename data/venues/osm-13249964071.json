@@ -1,0 +1,225 @@
+{
+  "id": "osm-13249964071",
+  "slug": "apteekki-kompassi",
+  "osmId": "node/13249964071",
+  "name": "Apteekki Kompassi",
+  "venueType": "pharmacy",
+  "descriptionFi": "Apteekki Kompassi tarjoaa laajan valikoiman lääkkeitä, terveydenhuoltotuotteita ja päivittäistavaroita.",
+  "descriptionEn": "Apteekki Kompassi offers a wide selection of medicines, healthcare products, and daily essentials.",
+  "cuisines": [
+    "pharmacy"
+  ],
+  "address": "Tyynylaavantie 5",
+  "postalCode": "00980",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2081136,
+    "lng": 25.1446343
+  },
+  "website": "https://apteekkikompassi.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern pharmacy interior",
+  "rating": 4.5,
+  "reviewCount": 358,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 10:00-18:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_meds",
+      "nameFi": "Lääkkeet ja ensiapu",
+      "nameEn": "Medicines & First Aid",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_001",
+          "nameFi": "Parasetamol 500mg (20 kpl)",
+          "nameEn": "Paracetamol 500mg (20 pcs)",
+          "descriptionFi": "Tehokas kipuun ja kuumeeseen.",
+          "descriptionEn": "Effective for pain and fever relief.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "paracetamol blister pack",
+          "imageUrl": "https://images.unsplash.com/photo-1588718889344-f7bd7a565d20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFyYWNldGFtb2wlMjBibGlzdGVyJTIwcGFja3xlbnwwfDB8fHwxNzk2MTE5NTY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_002",
+          "nameFi": "Särkylääke (Esim. Ibuprofen)",
+          "nameEn": "Painkiller (e.g. Ibuprofen)",
+          "descriptionFi": "Tulehduskipulääke kivun lievitykseen.",
+          "descriptionEn": "Anti-inflammatory pain reliever.",
+          "priceCents": 850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ibuprofen medicine box",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_003",
+          "nameFi": "Laastari - Eri koot",
+          "nameEn": "Adhesive Bandages - Various sizes",
+          "descriptionFi": "Suojaa pieniä haavoja.",
+          "descriptionEn": "Protects small wounds.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "adhesive bandages",
+          "imageUrl": "https://images.unsplash.com/photo-1609840534277-88833ef3ddeb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YWRoZXNpdmUlMjBiYW5kYWdlc3xlbnwwfDB8fHwxNzk2MTE5NTY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_hygiene",
+      "nameFi": "Hygienia ja hyvinvointi",
+      "nameEn": "Hygiene & Wellness",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_004",
+          "nameFi": "Käsineet (Nitriili)",
+          "nameEn": "Gloves (Nitrile)",
+          "descriptionFi": "Kertakäyttöiset suojakäsineet.",
+          "descriptionEn": "Disposable protective gloves.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blue nitrile gloves box",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_005",
+          "nameFi": "Desinfiointiaine",
+          "nameEn": "Hand Sanitizer",
+          "descriptionFi": "Tehokas käsidesi.",
+          "descriptionEn": "Effective hand sanitizer.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "hand sanitizer bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1583947582886-f40ec95dd752?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aGFuZCUyMHNhbml0aXplciUyMGJvdHRsZXxlbnwwfDB8fHwxNzk2MTE5NTY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_daily",
+      "nameFi": "Päivittäistavarat",
+      "nameEn": "Daily Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_006",
+          "nameFi": "Paperinen nenäliina (Pakkaus)",
+          "nameEn": "Facial Tissues (Pack)",
+          "descriptionFi": "Pehmeät nenäliinat.",
+          "descriptionEn": "Soft facial tissues.",
+          "priceCents": 290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "box of facial tissues",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:36:46.311646+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

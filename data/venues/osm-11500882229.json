@@ -1,0 +1,242 @@
+{
+  "id": "osm-11500882229",
+  "slug": "k-market-7",
+  "osmId": "node/11500882229",
+  "name": "K-Market",
+  "venueType": "grocery",
+  "descriptionFi": "Tuoreita päivittäistavaroita ja helposti nautittavia välipaloja.",
+  "descriptionEn": "Fresh groceries and easy-to-eat snacks.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Porthaninkatu 2",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1813867,
+    "lng": 24.9494035
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1604719312566-8912e9227c6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ay1tYXJrZXQlMjBncm9jZXJ5JTIwc3RvcmUlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MTMyMzI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "k-market grocery store interior",
+  "rating": 4.9,
+  "reviewCount": 155,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-23:00; Sa 09:00-23:00; Su 10:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "breakfast_snacks",
+      "nameFi": "Aamupala ja välipalat",
+      "nameEn": "Breakfast & Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Maisterin kaurapuuro purkki",
+          "nameEn": "Oatmeal porridge jar",
+          "descriptionFi": "Herkullinen ja täyttävä kaurapuuro valmiina nautittavaksi.",
+          "descriptionEn": "Delicious and filling oatmeal porridge ready to eat.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "oatmeal porridge jar",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Aamupalan jogurtti mansikka",
+          "nameEn": "Strawberry breakfast yogurt",
+          "descriptionFi": "Sileä ja raikas mansikkajogurtti.",
+          "descriptionEn": "Smooth and refreshing strawberry yogurt.",
+          "priceCents": 189,
+          "vatRate": 13.5,
+          "imageSearchQuery": "strawberry yogurt cup",
+          "imageUrl": "https://images.unsplash.com/photo-1550594645-25c5bd703258?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3RyYXdiZXJyeSUyMHlvZ3VydCUyMGN1cHxlbnwwfDB8fHwxNzk2MTEyMzY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_003",
+          "nameFi": "Tumma suklaapatukka",
+          "nameEn": "Dark chocolate bar",
+          "descriptionFi": "Laadukas 70 % tumma suklaa.",
+          "descriptionEn": "High quality 70% dark chocolate.",
+          "priceCents": 249,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dark chocolate bar",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "ready_meals",
+      "nameFi": "Valmisateriat",
+      "nameEn": "Ready Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_004",
+          "nameFi": "Lohikeitto",
+          "nameEn": "Salmon soup",
+          "descriptionFi": "Kermainen ja täyteläinen lohikeitto.",
+          "descriptionEn": "Creamy and rich salmon soup.",
+          "priceCents": 699,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy salmon soup bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1678007698628-0c214c4ef18e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3JlYW15JTIwc2FsbW9uJTIwc291cCUyMGJvd2x8ZW58MHwwfHx8MTc5NjA4MzIxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_standard",
+                  "nameFi": "Normaali",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Iso annos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Kana-riisiruis",
+          "nameEn": "Chicken and rice meal",
+          "descriptionFi": "Helppo ja nopea lounas: kanaa ja riisiä.",
+          "descriptionEn": "Easy and quick lunch: chicken and rice.",
+          "priceCents": 549,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken and rice meal box",
+          "imageUrl": "https://images.unsplash.com/photo-1772693471187-6e7d364f99ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMGFuZCUyMHJpY2UlMjBtZWFsJTIwYm94fGVufDB8MHx8fDE3OTYwODMyMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "beverages",
+      "nameFi": "Juomat",
+      "nameEn": "Beverages",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Appelsiinimehu",
+          "nameEn": "Orange juice",
+          "descriptionFi": "100 % puristettua appelsiinimehua.",
+          "descriptionEn": "100% pressed orange juice.",
+          "priceCents": 299,
+          "vatRate": 13.5,
+          "imageSearchQuery": "orange juice glass",
+          "imageUrl": "https://images.unsplash.com/photo-1613478223719-2ab802602423?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8b3JhbmdlJTIwanVpY2UlMjBnbGFzc3xlbnwwfDB8fHwxNzk2MDc5OTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_temp",
+              "nameFi": "Lämpötila",
+              "nameEn": "Temperature",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_cold",
+                  "nameFi": "Kylmänä",
+                  "nameEn": "Chilled",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:52:29.899938+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

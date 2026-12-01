@@ -1,0 +1,233 @@
+{
+  "id": "osm-5416330921",
+  "slug": "noah-cafe",
+  "osmId": "node/5416330921",
+  "name": "Noah Cafe",
+  "venueType": "cafe",
+  "descriptionFi": "Noah Cafe tarjoaa herkullisia vietnamilaisia makuja ja laadukasta kahvia Helsingin sydämessä.",
+  "descriptionEn": "Noah Cafe offers delicious Vietnamese flavors and high-quality coffee in the heart of Helsinki.",
+  "cuisines": [
+    "coffee_shop",
+    "vietnamese"
+  ],
+  "address": "Hämeentie 30",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.183548,
+    "lng": 24.9584184
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y296eSUyMGNhZmUlMjBpbnRlcmlvciUyMHdpdGglMjBjb2ZmZWUlMjBhbmQlMjB2aWV0bmFtZXNlJTIwZm9vZHxlbnwwfDB8fHwxNzk2MTU1MzQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "cozy cafe interior with coffee and vietnamese food",
+  "rating": 4.6,
+  "reviewCount": 131,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_pho",
+      "nameFi": "Pho-keitot",
+      "nameEn": "Pho Soups",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_pho_beef",
+          "nameFi": "Perinteinen Phở Bò",
+          "nameEn": "Traditional Pho Bo",
+          "descriptionFi": "Aito vietnamilainen naudanlihaköhke, jossa on runsaasti yrttejä ja nuudeleita.",
+          "descriptionEn": "Authentic Vietnamese beef noodle soup with fresh herbs and rice noodles.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese beef pho noodle soup",
+          "imageUrl": "https://images.unsplash.com/photo-1597345637412-9fd611e758f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMGJlZWYlMjBwaG8lMjBub29kbGUlMjBzb3VwfGVufDB8MHx8fDE3OTYxNTUzNDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_pho_tofu",
+          "nameFi": "Kasvis-Pho",
+          "nameEn": "Vegetarian Pho",
+          "descriptionFi": "Mausteinen kasvisliemi, tofu ja tuoreet vihannekset.",
+          "descriptionEn": "Spicy vegetable broth with tofu and fresh vegetables.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetarian pho noodle soup tofu",
+          "imageUrl": "https://images.unsplash.com/photo-1605311572312-a926afe51604?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhcmlhbiUyMHBobyUyMG5vb2RsZSUyMHNvdXAlMjB0b2Z1fGVufDB8MHx8fDE3OTYxNTUzNDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_banhmi",
+      "nameFi": "Bánh Mì -leivät",
+      "nameEn": "Banh Mi Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_banhmi_pork",
+          "nameFi": "Bánh Mì -porsaanliha",
+          "nameEn": "Banh Mi Pork",
+          "descriptionFi": "Rapea patonki täytettynä porsaalla, pikkeloiduilla vihanneksilla ja korianterilla.",
+          "descriptionEn": "Crispy baguette filled with pork, pickled vegetables, and cilantro.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese banh mi pork sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1627309302198-09a50ae1b209?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMGJhbmglMjBtaSUyMHBvcmslMjBzYW5kd2ljaHxlbnwwfDB8fHwxNzk2MTU1MzQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_banhmi_chicken",
+          "nameFi": "Bánh Mì -kana",
+          "nameEn": "Banh Mi Chicken",
+          "descriptionFi": "Maustettua kanaa, pikkelöityä retikkaa ja tuoreita yrttejä.",
+          "descriptionEn": "Marinated chicken with pickled radish and fresh herbs.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vietnamese chicken banh mi sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1627309302198-09a50ae1b209?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmlldG5hbWVzZSUyMGNoaWNrZW4lMjBiYW5oJTIwbWklMjBzYW5kd2ljaHxlbnwwfDB8fHwxNzk2MTU1MzUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_coffee",
+      "nameFi": "Kahvi ja Juomat",
+      "nameEn": "Coffee & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_latte",
+          "nameFi": "Latte",
+          "nameEn": "Latte",
+          "descriptionFi": "Samettinen maitokahvi.",
+          "descriptionEn": "Smooth milk coffee.",
+          "priceCents": 490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cappuccino latte coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1506372023823-741c83b836fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2FwcHVjY2lubyUyMGxhdHRlJTIwY29mZmVlJTIwY3VwfGVufDB8MHx8fDE3OTYwOTQxMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_milk_type",
+              "nameFi": "Valitse maito",
+              "nameEn": "Select milk",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_oat",
+                  "nameFi": "Kauramaito",
+                  "nameEn": "Oat milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_soy",
+                  "nameFi": "Soijamaito",
+                  "nameEn": "Soy milk",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_oat_extra",
+                  "nameFi": "Kauramaito (Lisä)",
+                  "nameEn": "Oat milk (Extra)",
+                  "priceDeltaCents": 50,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_iced_coffee",
+          "nameFi": "Iced Coffee",
+          "nameEn": "Iced Coffee",
+          "descriptionFi": "Virkistävä kylmä kahvi.",
+          "descriptionEn": "Refreshing iced coffee.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "iced coffee glass",
+          "imageUrl": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aWNlZCUyMGNvZmZlZSUyMGdsYXNzfGVufDB8MHx8fDE3OTYxNTUzNTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:02:31.613084+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

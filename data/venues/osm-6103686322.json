@@ -1,0 +1,225 @@
+{
+  "id": "osm-6103686322",
+  "slug": "xs-lelut",
+  "osmId": "node/6103686322",
+  "name": "XS Lelut",
+  "venueType": "toys",
+  "descriptionFi": "Laadukkaita leluja ja lahjaideoita kaikenikäisille!",
+  "descriptionEn": "High-quality toys and gift ideas for all ages!",
+  "cuisines": [
+    "toys"
+  ],
+  "address": "Itäkatu 1-5",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2119467,
+    "lng": 25.0825952
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "toy store interior",
+  "rating": 4.4,
+  "reviewCount": 267,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-20:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_1",
+      "nameFi": "Lego ja rakennussarjat",
+      "nameEn": "Lego and Building Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Lego Technic -Autosarja",
+          "nameEn": "Lego Technic Car Set",
+          "descriptionFi": "Haastava ja palkitseva rakennussarja pienille insinööreille.",
+          "descriptionEn": "A challenging and rewarding building set for little engineers.",
+          "priceCents": 5490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "lego technic car set",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Peruspalikat (100 kpl)",
+          "nameEn": "Basic Bricks (100 pcs)",
+          "descriptionFi": "Värikäs kokoelma peruspalikoita luovaan leikkiin.",
+          "descriptionEn": "A colorful collection of basic bricks for creative play.",
+          "priceCents": 1990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "colorful plastic building bricks",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_2",
+      "nameFi": "Pehmolelut",
+      "nameEn": "Plush Toys",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Pehmeä Jänis",
+          "nameEn": "Soft Bunny Plush",
+          "descriptionFi": "Erittäin pehmeä ja halattava jänisystävä.",
+          "descriptionEn": "An extremely soft and huggable bunny friend.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cute white plush bunny",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Dinosaurus-pehmolelu",
+          "nameEn": "Dinosaur Plush Toy",
+          "descriptionFi": "Söpö T-Rex, joka sopii täydellisesti nukkumiseen.",
+          "descriptionEn": "A cute T-Rex, perfect for sleeping.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "green dinosaur plush toy",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_group_1",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_1",
+                  "nameFi": "Vihreä",
+                  "nameEn": "Green",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_2",
+                  "nameFi": "Sininen",
+                  "nameEn": "Blue",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "category_3",
+      "nameFi": "Lautapelit",
+      "nameEn": "Board Games",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Strategiapeli: Valtakunta",
+          "nameEn": "Strategy Game: Kingdom",
+          "descriptionFi": "Jännittävä strategiapeli koko perheelle.",
+          "descriptionEn": "An exciting strategy game for the whole family.",
+          "priceCents": 3490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "board game kingdom strategy",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Klassinen Shakkipeli",
+          "nameEn": "Classic Chess Set",
+          "descriptionFi": "Tyylikäs puinen shakkilauta.",
+          "descriptionEn": "Elegant wooden chess set.",
+          "priceCents": 2990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wooden chess set",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:11:54.546584+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

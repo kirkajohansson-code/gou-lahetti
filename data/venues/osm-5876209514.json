@@ -1,0 +1,225 @@
+{
+  "id": "osm-5876209514",
+  "slug": "musti-ja-mirri",
+  "osmId": "node/5876209514",
+  "name": "Musti ja Mirri",
+  "venueType": "pets",
+  "descriptionFi": "Laadukkaita lemmikkitarvikkeita ja herkkupaloja suoraan kotiovellesi.",
+  "descriptionEn": "High-quality pet supplies and treats delivered straight to your door.",
+  "cuisines": [
+    "Pets"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2098299,
+    "lng": 25.0859625
+  },
+  "website": "https://www.mustijamirri.fi/helsinki-easton",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cute cat and dog with pet supplies",
+  "rating": 4.4,
+  "reviewCount": 425,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-21:00; Sa 09:00-18:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_treats",
+      "nameFi": "Kissan herkut",
+      "nameEn": "Cat Treats",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "cat_treat_1",
+          "nameFi": "Lohiheipala kissa",
+          "nameEn": "Salmon Treat for Cats",
+          "descriptionFi": "Mehevä ja proteiinipitoinen lohenpala herkkusuulle.",
+          "descriptionEn": "A juicy and protein-rich salmon piece for gourmet cats.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dried salmon cat treat",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "cat_treat_2",
+          "nameFi": "Kanapallot",
+          "nameEn": "Chicken Bites",
+          "descriptionFi": "Pieniä ja helppoja kanaherkkuja.",
+          "descriptionEn": "Small and easy chicken bites.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken cat treats",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dog_food",
+      "nameFi": "Koiranruoka",
+      "nameEn": "Dog Food",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "dog_food_1",
+          "nameFi": "Premium Naudanlihapuuro",
+          "nameEn": "Premium Beef Stew",
+          "descriptionFi": "Ravintorikas ja pehmeä puuro aikuisille koirille.",
+          "descriptionEn": "Nutritious and soft stew for adult dogs.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wet dog food beef",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "dog_food_2",
+          "nameFi": "Kananliha & Kasvikset",
+          "nameEn": "Chicken & Vegetables",
+          "descriptionFi": "Tasapainoinen ateria kanasta ja tuoreista kasviksista.",
+          "descriptionEn": "A balanced meal made of chicken and fresh vegetables.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken vegetable dog food",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "toys_accessories",
+      "nameFi": "Lelut ja tarvikkeet",
+      "nameEn": "Toys & Accessories",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "toy_1",
+          "nameFi": "Interaktiivinen hiiri",
+          "nameEn": "Interactive Mouse Toy",
+          "descriptionFi": "Viihdyttävä lelu kissojen metsästysviettiä varten.",
+          "descriptionEn": "An entertaining toy for cats' hunting instinct.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cat interactive toy mouse",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "toy_2",
+          "nameFi": "Purulelu koiralle",
+          "nameEn": "Chew Toy for Dogs",
+          "descriptionFi": "Kestävä luonnonkumi purulelu hampaiden terveyteen.",
+          "descriptionEn": "Durable natural rubber chew toy for dental health.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dog rubber chew toy",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "size_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "size_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 300,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:10:12.243611+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

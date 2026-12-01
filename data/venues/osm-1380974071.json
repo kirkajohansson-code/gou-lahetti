@@ -1,0 +1,201 @@
+{
+  "id": "osm-1380974071",
+  "slug": "korea-bowl",
+  "osmId": "node/1380974071",
+  "name": "Korea Bowl",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja korealaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic Korean flavors in the heart of Helsinki.",
+  "cuisines": [
+    "korean"
+  ],
+  "address": "Urho Kekkosen katu 1",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1692096,
+    "lng": 24.9334771
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "korean food bowl bibimbap kimchi",
+  "rating": 4.8,
+  "reviewCount": 622,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bibimbap_bowl",
+          "nameFi": "Bibimbap-kulho",
+          "nameEn": "Bibimbap Bowl",
+          "descriptionFi": "Riisiä, vihanneksia, paistettua naudanlihaa ja kananmunaa gochujang-kastikkeella.",
+          "descriptionEn": "Rice, vegetables, sautéed beef, and an egg with gochujang sauce.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean bibimbap beef bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bulgogi_rice",
+          "nameFi": "Bulgogi-riisikulho",
+          "nameEn": "Bulgogi Rice Bowl",
+          "descriptionFi": "Makeaa ja suolaista marinoitua naudanlihaa, tarjoillaan riisin ja tuoreiden kasvisten kera.",
+          "descriptionEn": "Sweet and savory marinated beef served with rice and fresh vegetables.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean beef bulgogi rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kimchi_fried_rice",
+          "nameFi": "Kimchi-paistettu riisi",
+          "nameEn": "Kimchi Fried Rice",
+          "descriptionFi": "Mausteista kimchiä, paistettua riisiä ja paistettu kananmuna.",
+          "descriptionEn": "Spicy kimchi, fried rice, and a fried egg.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean kimchi fried rice egg",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kimchi_side",
+          "nameFi": "Kotitekoinen Kimchi",
+          "nameEn": "Homemade Kimchi",
+          "descriptionFi": "Perinteinen fermentoitu kaalilisuke.",
+          "descriptionEn": "Traditional fermented cabbage side dish.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean kimchi side dish",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mandu_dumplings",
+          "nameFi": "Mandu-nyytit",
+          "nameEn": "Mandu Dumplings",
+          "descriptionFi": "Korealaisia höyrytetyille nyytteille täytettynä lihan ja kasvisten sekoituksella.",
+          "descriptionEn": "Korean steamed dumplings filled with a meat and vegetable mix.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean steamed mandu dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "barley_tea",
+          "nameFi": "Ohratee",
+          "nameEn": "Barley Tea",
+          "descriptionFi": "Kylmänä tai lämpimänä tarjoiltava perinteinen korealainen juoma.",
+          "descriptionEn": "Traditional Korean drink served cold or warm.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean barley tea glass",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T16:31:04.661263+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

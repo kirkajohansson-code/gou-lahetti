@@ -1,0 +1,201 @@
+{
+  "id": "osm-12554702499",
+  "slug": "wasabi-sushi",
+  "osmId": "node/12554702499",
+  "name": "Wasabi Sushi",
+  "venueType": "restaurant",
+  "descriptionFi": "Tuoretta ja laadukasta sushia Helsingin sydämestä.",
+  "descriptionEn": "Fresh and high-quality sushi from the heart of Helsinki.",
+  "cuisines": [
+    "sushi"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.209646,
+    "lng": 25.085506
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "sushi platter assortment professional food photography",
+  "rating": 4.4,
+  "reviewCount": 481,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "maki-rolls",
+      "nameFi": "Maki-rullat",
+      "nameEn": "Maki Rolls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon-avocado-maki",
+          "nameFi": "Lohi-avokadorulla",
+          "nameEn": "Salmon Avocado Roll",
+          "descriptionFi": "Klassinen lohi ja pehmeä avokado.",
+          "descriptionEn": "Classic salmon and creamy avocado.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon avocado maki roll",
+          "imageUrl": "https://images.unsplash.com/photo-1635526910429-051cf1ed127e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2FsbW9uJTIwYXZvY2FkbyUyMG1ha2klMjByb2xsfGVufDB8MHx8fDE3OTYwODcxNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spicy-tuna-maki",
+          "nameFi": "Spicy Tuna Maki",
+          "nameEn": "Spicy Tuna Maki",
+          "descriptionFi": "Mausteinen tonnikala ja kevätsipuli.",
+          "descriptionEn": "Spicy tuna and spring onion.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy tuna maki roll",
+          "imageUrl": "https://images.unsplash.com/photo-1617196035154-1e7e6e28b0db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3BpY3klMjB0dW5hJTIwbWFraSUyMHJvbGx8ZW58MHwwfHx8MTc5NjA4NzE3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "tempura-shrimp-maki",
+          "nameFi": "Tempura-katkarapumaki",
+          "nameEn": "Tempura Shrimp Maki",
+          "descriptionFi": "Rapea tempura-katkarapu ja kastike.",
+          "descriptionEn": "Crispy tempura shrimp and sauce.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tempura shrimp maki roll",
+          "imageUrl": "https://images.unsplash.com/photo-1554502078-ef0fc409efce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dGVtcHVyYSUyMHNocmltcCUyMG1ha2klMjByb2xsfGVufDB8MHx8fDE3OTYwODcxNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "nigiri-sets",
+      "nameFi": "Nigiri-setit",
+      "nameEn": "Nigiri Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon-nigiri-set",
+          "nameFi": "Lohi-nigiri (2 kpl)",
+          "nameEn": "Salmon Nigiri (2 pcs)",
+          "descriptionFi": "Tuoretta lohta riisin päällä.",
+          "descriptionEn": "Fresh salmon on top of rice.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon nigiri sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1583623025817-d180a2221d0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2FsbW9uJTIwbmlnaXJpJTIwc3VzaGl8ZW58MHwwfHx8MTc5NjEzMzc0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salmon-nigiri-set-large",
+          "nameFi": "Lohi-nigiri (4 kpl)",
+          "nameEn": "Salmon Nigiri (4 pcs)",
+          "descriptionFi": "Suurempi annos tuoretta lohi-nigiriä.",
+          "descriptionEn": "Larger portion of fresh salmon nigiri.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon nigiri sushi large portion",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "edamame-beans",
+          "nameFi": "Edamame-pavluat",
+          "nameEn": "Edamame Beans",
+          "descriptionFi": "Suolattuja edamame-papuja.",
+          "descriptionEn": "Salted edamame beans.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "edamame beans bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:32:38.402093+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

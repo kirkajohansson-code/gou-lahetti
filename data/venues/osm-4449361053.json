@@ -1,0 +1,225 @@
+{
+  "id": "osm-4449361053",
+  "slug": "hanami-street-kitchen",
+  "osmId": "node/4449361053",
+  "name": "Hanami Street Kitchen",
+  "venueType": "restaurant",
+  "descriptionFi": "Hanami Street Kitchen tarjoaa aitoja japanilaisia katuruokaelämyksiä Helsingin sydämessä.",
+  "descriptionEn": "Hanami Street Kitchen offers authentic Japanese street food experiences in the heart of Helsinki.",
+  "cuisines": [
+    "japanese"
+  ],
+  "address": "Sturenkatu 31",
+  "postalCode": "00550",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.19455,
+    "lng": 24.9574745
+  },
+  "website": "https://www.hanamiravintola.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "japanese street food ramen sushi bowl",
+  "rating": 4.5,
+  "reviewCount": 357,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-22:00; Sa,Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "mains_ramen",
+      "nameFi": "Ramen-kulhot",
+      "nameEn": "Ramen Bowls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "ramen_shoyu",
+          "nameFi": "Shoyu Ramen",
+          "nameEn": "Shoyu Ramen",
+          "descriptionFi": "Klassinen soijapohjainen liemi, nuudelit, keitetty kananmuna, bambunversoja ja kevätsipulia.",
+          "descriptionEn": "Classic soy-based broth, noodles, soft-boiled egg, bamboo shoots, and spring onions.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "shoyu ramen bowl egg bamboo",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "ramen_miso",
+          "nameFi": "Miso Ramen",
+          "nameEn": "Miso Ramen",
+          "descriptionFi": "Rikas misoliemi, nuudelit, paistettu tofu, maissi ja nori-merilevä.",
+          "descriptionEn": "Rich miso broth, noodles, fried tofu, corn, and nori seaweed.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "miso ramen tofu corn",
+          "imageUrl": "https://images.unsplash.com/photo-1546069901-55d1670321aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWlzbyUyMHJhbWVuJTIwdG9mdSUyMGNvcm58ZW58MHwwfHx8MTc5NjA5NDA0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains_donburi",
+      "nameFi": "Donburi & Bowls",
+      "nameEn": "Donburi & Bowls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon_don",
+          "nameFi": "Salmon Donburi",
+          "nameEn": "Salmon Donburi",
+          "descriptionFi": "Riisikulho tuoreella lohelicuvalla, avokadolla ja majoneesilla.",
+          "descriptionEn": "Rice bowl topped with fresh salmon sashimi, avocado, and mayo.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon donburi rice bowl avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "katsu_curry",
+          "nameFi": "Chicken Katsu Curry",
+          "nameEn": "Chicken Katsu Curry",
+          "descriptionFi": "Paneroitu kananrinta, japanilainen currykastike ja riisi.",
+          "descriptionEn": "Crispy breaded chicken breast, Japanese curry sauce, and rice.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken katsu curry rice",
+          "imageUrl": "https://images.unsplash.com/photo-1723208841184-3d91ba244c60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMGthdHN1JTIwY3VycnklMjByaWNlfGVufDB8MHx8fDE3OTYxMzIyNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_small",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "gyoza_set",
+          "nameFi": "Gyoza-setti",
+          "nameEn": "Gyoza Set",
+          "descriptionFi": "Viisi kappaletta paistettuja japanilaisia lihatäytteisiä dumplingeja.",
+          "descriptionEn": "Five pieces of pan-fried Japanese meat dumplings.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "japanese gyoza dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1638502338747-f7f368214cce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8amFwYW5lc2UlMjBneW96YSUyMGR1bXBsaW5nc3xlbnwwfDB8fHwxNzk2MDk0MDUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "sauce_choice",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Choose sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "soy_sauce",
+                  "nameFi": "Soijakastike",
+                  "nameEn": "Soy sauce",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "spicy_mayo",
+                  "nameFi": "Spicy Mayo",
+                  "nameEn": "Spicy Mayo",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edamame",
+          "nameFi": "Edamame",
+          "nameEn": "Edamame",
+          "descriptionFi": "Höyrytettyjä soijapapuja merisuolalla.",
+          "descriptionEn": "Steamed edamame beans with sea salt.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "edamame beans salt",
+          "imageUrl": "https://images.unsplash.com/photo-1611810174991-5cdd99a2c6b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZWRhbWFtZSUyMGJlYW5zJTIwc2FsdHxlbnwwfDB8fHwxNzk2MDk0MDUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:46:49.511225+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

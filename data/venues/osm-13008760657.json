@@ -1,0 +1,225 @@
+{
+  "id": "osm-13008760657",
+  "slug": "tuiku-design",
+  "osmId": "node/13008760657",
+  "name": "Tuiku design",
+  "venueType": "flowers",
+  "descriptionFi": "Tuiku Design - Kauniita kukkia ja elämyksiä Helsingin sydämessä.",
+  "descriptionEn": "Tuiku Design - Beautiful flowers and experiences in the heart of Helsinki.",
+  "cuisines": [
+    "Flowers"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2188725,
+    "lng": 25.1064647
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "aesthetic flower shop interior",
+  "rating": 4.6,
+  "reviewCount": 151,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquet_category",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Flower Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Tuiku Seasonal Bouquet",
+          "nameEn": "Tuiku Seasonal Bouquet",
+          "descriptionFi": "Kukkakauppamme kauden kauneimmat kukat huolellisesti koottuna.",
+          "descriptionEn": "Our florist's selection of the season's most beautiful flowers, carefully arranged.",
+          "priceCents": 3490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "seasonal flower bouquet aesthetic",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Minimalist White Rose",
+          "nameEn": "Minimalist White Rose",
+          "descriptionFi": "Tyylikäs ja ajaton valkoinen ruusu -kimppu.",
+          "descriptionEn": "A stylish and timeless white rose bouquet.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "white roses bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Wildflower Mix",
+          "nameEn": "Wildflower Mix",
+          "descriptionFi": "Luonnonläheinen ja rento niittykukkien sekoitus.",
+          "descriptionEn": "A natural and relaxed mix of meadow flowers.",
+          "priceCents": 2990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wildflower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "plant_category",
+      "nameFi": "Huonekasvit",
+      "nameEn": "Houseplants",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Monstera Deliciosa",
+          "nameEn": "Monstera Deliciosa",
+          "descriptionFi": "Suosittu ja näyttävä viherkasvi kotiisi.",
+          "descriptionEn": "A popular and striking green plant for your home.",
+          "priceCents": 2800,
+          "vatRate": 13.5,
+          "imageSearchQuery": "monstera deliciosa plant in pot",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Succulent Trio",
+          "nameEn": "Succulent Trio",
+          "descriptionFi": "Kolme erilaista mehikasvia tyylikkäässä ruukussa.",
+          "descriptionEn": "Three different succulents in a stylish pot.",
+          "priceCents": 1990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "succulent arrangement in pot",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "gift_category",
+      "nameFi": "Lahjapaketit",
+      "nameEn": "Gift Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Birthday Surprise Box",
+          "nameEn": "Birthday Surprise Box",
+          "descriptionFi": "Kukkakimppu ja pieni lahja pakettina.",
+          "descriptionEn": "A flower bouquet and a small gift set.",
+          "priceCents": 4500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "flower and gift box set",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 1000,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:34:29.131417+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

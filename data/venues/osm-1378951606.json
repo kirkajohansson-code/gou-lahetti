@@ -1,0 +1,202 @@
+{
+  "id": "osm-1378951606",
+  "slug": "mcdonald-s-2",
+  "osmId": "node/1378951606",
+  "name": "McDonald's",
+  "venueType": "fast_food",
+  "descriptionFi": "McDonald's Helsinki Fredrikinkatu",
+  "descriptionEn": "McDonald's Helsinki Fredrikinkatu",
+  "cuisines": [
+    "fast_food",
+    "burger"
+  ],
+  "address": "Fredrikinkatu 48",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.168996,
+    "lng": 24.9300413
+  },
+  "website": "https://www.mcdonalds.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1781543824992-559591db8a93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWNkb25hbGRzJTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDB8MHx8fDE3OTYxNDIxODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "mcdonalds restaurant interior",
+  "rating": 4.5,
+  "reviewCount": 324,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "24/7",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "big_mac",
+          "nameFi": "Big Mac",
+          "nameEn": "Big Mac",
+          "descriptionFi": "Klassinen McDonald's-annos: kaksi pihviä, erikoiskastike, salaattia ja juustoa.",
+          "descriptionEn": "The classic McDonald's icon: two beef patties, special sauce, lettuce, and cheese.",
+          "priceCents": 589,
+          "vatRate": 13.5,
+          "imageSearchQuery": "big mac burger",
+          "imageUrl": "https://images.unsplash.com/photo-1548946522-4a313e8972a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmlnJTIwbWFjJTIwYnVyZ2VyfGVufDB8MHx8fDE3OTYwNzk5NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "quarter_pounder",
+          "nameFi": "Quarter Pounder with Cheese",
+          "nameEn": "Quarter Pounder with Cheese",
+          "descriptionFi": "Mehevä naudanlihapihvi, juustoa ja sipulia.",
+          "descriptionEn": "Juicy beef patty with cheese and onions.",
+          "priceCents": 549,
+          "vatRate": 13.5,
+          "imageSearchQuery": "quarter pounder with cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1562823319-5e43e2022493?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cXVhcnRlciUyMHBvdW5kZXIlMjB3aXRoJTIwY2hlZXNlfGVufDB8MHx8fDE3OTYwNzk5NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mcchicken",
+          "nameFi": "McChicken",
+          "nameEn": "McChicken",
+          "descriptionFi": "Rapea kanapihvi majoneesilla ja salaatilla.",
+          "descriptionEn": "Crispy chicken patty with mayonnaise and lettuce.",
+          "priceCents": 469,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mcdonalds mcchicken",
+          "imageUrl": "https://images.unsplash.com/photo-1650374635206-3e45282e9360?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWNkb25hbGRzJTIwbWNjaGlja2VufGVufDB8MHx8fDE3OTYwNzk5NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries_medium",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Kultaiset ja rapeat ranskalaiset.",
+          "descriptionEn": "Golden and crispy french fries.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mcdonalds french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1552895638-f7fe08d2f7d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWNkb25hbGRzJTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_nuggets",
+          "nameFi": "Chicken McNuggets",
+          "nameEn": "Chicken McNuggets",
+          "descriptionFi": "6 kappaletta rapeaa kananlihaa.",
+          "descriptionEn": "6 pieces of crispy chicken.",
+          "priceCents": 429,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mcdonalds chicken nuggets",
+          "imageUrl": "https://images.unsplash.com/photo-1661000415330-c1794119eeab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWNkb25hbGRzJTIwY2hpY2tlbiUyMG51Z2dldHN8ZW58MHwwfHx8MTc5NjA3OTk1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "coca_cola",
+          "nameFi": "Coca-Cola",
+          "nameEn": "Coca-Cola",
+          "descriptionFi": "Keskikokoinen virvoitusjuoma.",
+          "descriptionEn": "Medium sized soft drink.",
+          "priceCents": 289,
+          "vatRate": 13.5,
+          "imageSearchQuery": "coca cola cup",
+          "imageUrl": "https://images.unsplash.com/photo-1621687564000-2495018ee08b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29jYSUyMGNvbGElMjBjdXB8ZW58MHwwfHx8MTc5NjE0MjE4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T16:23:06.148176+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

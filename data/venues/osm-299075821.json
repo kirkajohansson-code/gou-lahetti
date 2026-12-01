@@ -1,0 +1,225 @@
+{
+  "id": "osm-299075821",
+  "slug": "k-market",
+  "osmId": "node/299075821",
+  "name": "K-Market",
+  "venueType": "grocery",
+  "descriptionFi": "K-Market Sturenkatu tarjoaa tuoreita päivittäistavaroita ja nopeita välipaloja.",
+  "descriptionEn": "K-Market Sturenkatu offers fresh groceries and quick snacks.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Sturenkatu 40",
+  "postalCode": "00550",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1962572,
+    "lng": 24.9600835
+  },
+  "website": "https://www.k-ruoka.fi/kauppa/k-market-sture",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "k supermarket storefront",
+  "rating": 4.7,
+  "reviewCount": 329,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:00-23:00; Sa 08:00-23:00; Su 10:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Päivittäistavarat",
+      "nameEn": "Groceries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_1",
+          "nameFi": "Sulatejuusto (200g)",
+          "nameEn": "Processed cheese (200g)",
+          "descriptionFi": "Pehmeä ja täyteläinen juusto leivän päälle.",
+          "descriptionEn": "Soft and creamy cheese for your bread.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sliced processed cheese pack",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_2",
+          "nameFi": "Täysmaito (1 litra)",
+          "nameEn": "Whole milk (1 liter)",
+          "descriptionFi": "Tuoretta ja luonnollisen täyteläistä maitoa.",
+          "descriptionEn": "Fresh and naturally creamy milk.",
+          "priceCents": 159,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh whole milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1553301803-768cd4a59b9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjB3aG9sZSUyMG1pbGslMjBjYXJ0b258ZW58MHwwfHx8MTc5NjE0MTg0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Valmisruoat ja välipalat",
+      "nameEn": "Ready meals & Snacks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_3",
+          "nameFi": "Kana-pastasalaatti",
+          "nameEn": "Chicken pasta salad",
+          "descriptionFi": "Ruokaisa ja nopea lounasvaihtoehto.",
+          "descriptionEn": "A hearty and quick lunch option.",
+          "priceCents": 649,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken pasta salad container",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_4",
+          "nameFi": "Bagel ja tuorejuusto",
+          "nameEn": "Bagel with cream cheese",
+          "descriptionFi": "Tuore bagel täyteläisellä tuorejuustolla.",
+          "descriptionEn": "Fresh bagel with creamy cream cheese.",
+          "priceCents": 495,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bagel with cream cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse lisäys",
+              "nameEn": "Choose topping",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Lohi",
+                  "nameEn": "Salmon",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Kinkku",
+                  "nameEn": "Ham",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Juomat",
+      "nameEn": "Beverages",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_5",
+          "nameFi": "Appelsiinimehu (1l)",
+          "nameEn": "Orange juice (1l)",
+          "descriptionFi": "Puristettua ja raikasta appelsiinimehua.",
+          "descriptionEn": "Pressed and refreshing orange juice.",
+          "priceCents": 289,
+          "vatRate": 13.5,
+          "imageSearchQuery": "orange juice bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_6",
+          "nameFi": "Virvoitusjuoma (500ml)",
+          "nameEn": "Soft drink (500ml)",
+          "descriptionFi": "Kylmä ja kupliva virvoitusjuoma.",
+          "descriptionEn": "Cold and bubbly soft drink.",
+          "priceCents": 249,
+          "vatRate": 13.5,
+          "imageSearchQuery": "soda can",
+          "imageUrl": "https://images.unsplash.com/photo-1696739696220-8d2e27465662?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c29kYSUyMGNhbnxlbnwwfDB8fHwxNzk2MTU0MDExfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:37:59.075759+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

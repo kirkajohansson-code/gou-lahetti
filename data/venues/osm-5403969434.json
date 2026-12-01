@@ -1,0 +1,201 @@
+{
+  "id": "osm-5403969434",
+  "slug": "thai-o-cha-sornainen",
+  "osmId": "node/5403969434",
+  "name": "Thai O'Cha Sörnäinen",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja thaimaalaisia makuja Sörnäisen sydämessä.",
+  "descriptionEn": "Authentic Thai flavors in the heart of Sörnäinen.",
+  "cuisines": [
+    "thai"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1874718,
+    "lng": 24.9568029
+  },
+  "website": "https://www.ocharestaurant.com/the-cafe",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1506781961370-37a89d6b3095?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dGhhaSUyMGZvb2QlMjBzdHJlZXQlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2MTU1MzI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "thai food street photography",
+  "rating": 4.5,
+  "reviewCount": 641,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-22:00; Sa,Su 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "curry_classics",
+      "nameFi": "Curryt",
+      "nameEn": "Curry Classics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "thai_green_curry",
+          "nameFi": "Thaimaalainen vihreä curry",
+          "nameEn": "Thai Green Curry",
+          "descriptionFi": "Tulinen vihreä curry, kookosmaito, bambunversoja ja tuoretta basilikaa.",
+          "descriptionEn": "Spicy green curry with coconut milk, bamboo shoots, and fresh basil.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai green curry coconut milk",
+          "imageUrl": "https://images.unsplash.com/photo-1720949579179-b4d04403f548?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dGhhaSUyMGdyZWVuJTIwY3VycnklMjBjb2NvbnV0JTIwbWlsa3xlbnwwfDB8fHwxNzk2MTU1MzI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "thai_red_curry",
+          "nameFi": "Thaimaalainen punainen curry",
+          "nameEn": "Thai Red Curry",
+          "descriptionFi": "Runsaasti mausteinen punainen curry ja tuoreet kasvikset.",
+          "descriptionEn": "Rich and spicy red curry with fresh vegetables.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai red curry vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dGhhaSUyMHJlZCUyMGN1cnJ5JTIwdmVnZXRhYmxlc3xlbnwwfDB8fHwxNzk2MTU1MzMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "noodles_and_rice",
+      "nameFi": "Nuudelit ja riisi",
+      "nameEn": "Noodles & Rice",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "pad_thai",
+          "nameFi": "Pad Thai",
+          "nameEn": "Pad Thai",
+          "descriptionFi": "Paistettuja riisinuudeleita, tamarindikastiketta, maapähkinöitä ja kananmunaa.",
+          "descriptionEn": "Stir-fried rice noodles with tamarind sauce, peanuts, and egg.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "authentic pad thai noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1585032226651-759b368d7246?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXV0aGVudGljJTIwcGFkJTIwdGhhaSUyMG5vb2RsZXN8ZW58MHwwfHx8MTc5NjE1NTMzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "thai_basil_stirfry",
+          "nameFi": "Pad Krapow",
+          "nameEn": "Pad Krapow",
+          "descriptionFi": "Tulinen jauheliha-basilikapaistos ja paistettu kananmuna.",
+          "descriptionEn": "Spicy minced meat stir-fry with basil and fried egg.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pad krapow basil minced meat",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "spring_rolls",
+          "nameFi": "Kevätrullat",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Rapeita kasvisrullia, tarjoillaan makean chilikastikkeen kanssa.",
+          "descriptionEn": "Crispy vegetable spring rolls served with sweet chili sauce.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dGhhaSUyMHZlZ2V0YWJsZSUyMHNwcmluZyUyMHJvbGxzfGVufDB8MHx8fDE3OTYxNTUzMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_satay",
+          "nameFi": "Kana Satay",
+          "nameEn": "Chicken Satay",
+          "descriptionFi": "Grillattua kanavartasta ja maapähkinäkastiketta.",
+          "descriptionEn": "Grilled chicken skewers with peanut sauce.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken satay skewers peanut sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1696385793103-71f51f6fd3b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMHNhdGF5JTIwc2tld2VycyUyMHBlYW51dCUyMHNhdWNlfGVufDB8MHx8fDE3OTYxNTUzMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:02:12.873617+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

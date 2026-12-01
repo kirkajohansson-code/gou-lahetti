@@ -1,0 +1,225 @@
+{
+  "id": "osm-11775681305",
+  "slug": "koto-bento",
+  "osmId": "node/11775681305",
+  "name": "KOTO BENTO",
+  "venueType": "restaurant",
+  "descriptionFi": "Tuoreet ja laadukkaat japanilaiset bento-annokset ja sushit.",
+  "descriptionEn": "Fresh and high-quality Japanese bento boxes and sushi.",
+  "cuisines": [
+    "japanese"
+  ],
+  "address": "Annikanlaituri 1",
+  "postalCode": "00810",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1849347,
+    "lng": 25.0284798
+  },
+  "website": "https://kotobento.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "japanese bento box aesthetic",
+  "rating": 4.3,
+  "reviewCount": 75,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bento_boxes",
+      "nameFi": "Bento-boksit",
+      "nameEn": "Bento Boxes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon_teriyaki_bento",
+          "nameFi": "Lohi-Teriyaki Bento",
+          "nameEn": "Salmon Teriyaki Bento",
+          "descriptionFi": "Paistettua lohta teriyakikastikkeella, riisiä, edamame-papuja ja salaattia.",
+          "descriptionEn": "Pan-seared salmon with teriyaki sauce, rice, edamame beans, and salad.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon teriyaki bento box",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "chicken_katsu_bento",
+          "nameFi": "Kana Katsu Bento",
+          "nameEn": "Chicken Katsu Bento",
+          "descriptionFi": "Rapeaksi leivitettyä kanaa, riisiä, raastettua kaalia ja kastiketta.",
+          "descriptionEn": "Crispy breaded chicken, rice, shredded cabbage, and sauce.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken katsu bento box",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "veggie_tofu_bento",
+          "nameFi": "Tofu & Kasvis Bento",
+          "nameEn": "Tofu & Veggie Bento",
+          "descriptionFi": "Paistettua tofua, sesamikahvella maustettua kasviksia ja riisiä.",
+          "descriptionEn": "Fried tofu, seasonal vegetables with sesame dressing, and rice.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tofu vegetable bento box",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sushi_rolls",
+      "nameFi": "Sushi-rullat",
+      "nameEn": "Sushi Rolls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "salmon_avocado_roll",
+          "nameFi": "Lohi-Avokadorulla",
+          "nameEn": "Salmon Avocado Roll",
+          "descriptionFi": "Tuoretta lohta ja pehmeää avokadoa nori-merilevässä.",
+          "descriptionEn": "Fresh salmon and creamy avocado wrapped in nori seaweed.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon avocado sushi roll",
+          "imageUrl": "https://images.unsplash.com/photo-1635526910429-051cf1ed127e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2FsbW9uJTIwYXZvY2FkbyUyMHN1c2hpJTIwcm9sbHxlbnwwfDB8fHwxNzk2MTA4Nzc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "spicy_tuna_roll",
+          "nameFi": "Spicy Tuna Roll",
+          "nameEn": "Spicy Tuna Roll",
+          "descriptionFi": "Mausteista tonnikalaa ja kurkkua.",
+          "descriptionEn": "Spicy tuna and cucumber.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy tuna sushi roll",
+          "imageUrl": "https://images.unsplash.com/photo-1617196035154-1e7e6e28b0db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3BpY3klMjB0dW5hJTIwc3VzaGklMjByb2xsfGVufDB8MHx8fDE3OTYxMDg3NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "miso_soup",
+          "nameFi": "Miso-keitto",
+          "nameEn": "Miso Soup",
+          "descriptionFi": "Perinteinen japanilainen miso-keitto.",
+          "descriptionEn": "Traditional Japanese miso soup.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "miso soup bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1680137248903-7af5d51a3350?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWlzbyUyMHNvdXAlMjBib3dsfGVufDB8MHx8fDE3OTYwODcxNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "extra_toppings",
+              "nameFi": "Lisää täytteitä",
+              "nameEn": "Extra toppings",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "extra_tofu",
+                  "nameFi": "Lisää tofua",
+                  "nameEn": "Extra tofu",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                },
+                {
+                  "id": "extra_egg",
+                  "nameFi": "Lisää kananmunaa",
+                  "nameEn": "Extra egg",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:06:48.343006+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

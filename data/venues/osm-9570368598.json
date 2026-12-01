@@ -1,0 +1,225 @@
+{
+  "id": "osm-9570368598",
+  "slug": "foody",
+  "osmId": "node/9570368598",
+  "name": "Foody",
+  "venueType": "restaurant",
+  "descriptionFi": "Tuoreet välimerelliset maut suoraan keittiöstämme.",
+  "descriptionEn": "Fresh Mediterranean flavors straight from our kitchen.",
+  "cuisines": [
+    "mediterranean"
+  ],
+  "address": "Linnanrakentajantie 2",
+  "postalCode": "00880",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1943012,
+    "lng": 25.0331703
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1554998171-89445e31c52b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWVkaXRlcnJhbmVhbiUyMGZvb2QlMjBwbGF0dGVyJTIwYWVzdGhldGljfGVufDB8MHx8fDE3OTYxNTg5ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "mediterranean food platter aesthetic",
+  "rating": 4.9,
+  "reviewCount": 297,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:30-14:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starter_med",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Hummus & Pita",
+          "nameEn": "Hummus & Pita",
+          "descriptionFi": "Samettista kikhernehummusta, oliiviöljyä ja tuoretta pitaleipää.",
+          "descriptionEn": "Creamy chickpea hummus, olive oil, and fresh pita bread.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "hummus and pita bread plate",
+          "imageUrl": "https://images.unsplash.com/photo-1603133872497-f29809b750bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aHVtbXVzJTIwYW5kJTIwcGl0YSUyMGJyZWFkJTIwcGxhdGV8ZW58MHwwfHx8MTc5NjE1ODk4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Kreikkalainen salaatti",
+          "nameEn": "Greek Salad",
+          "descriptionFi": "Tuoreita kasviksia, fetajuustoa, oliiveja ja oreganoa.",
+          "descriptionEn": "Fresh vegetables, feta cheese, olives, and oregano.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "greek salad with feta and olives",
+          "imageUrl": "https://images.unsplash.com/photo-1682617666455-3a80f4e58840?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JlZWslMjBzYWxhZCUyMHdpdGglMjBmZXRhJTIwYW5kJTIwb2xpdmVzfGVufDB8MHx8fDE3OTYxNTUyNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_med",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Paistettu Halloumi-annos",
+          "nameEn": "Grilled Halloumi Plate",
+          "descriptionFi": "Paistettua halloumi-juustoa, grillattuja kasviksia ja quinoaa.",
+          "descriptionEn": "Grilled halloumi cheese, roasted vegetables, and quinoa.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "grilled halloumi cheese with vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1598511796432-32663d0875bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z3JpbGxlZCUyMGhhbGxvdW1pJTIwY2hlZXNlJTIwd2l0aCUyMHZlZ2V0YWJsZXN8ZW58MHwwfHx8MTc5NjE1ODk4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Välimerellinen meriahven",
+          "nameEn": "Mediterranean Sea Bass",
+          "descriptionFi": "Paistettua meriahvenfilettä sitruunalla ja yrttikastikkeella.",
+          "descriptionEn": "Pan-seared sea bass fillet with lemon and herb sauce.",
+          "priceCents": 2290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared sea bass fillet",
+          "imageUrl": "https://images.unsplash.com/photo-1773739685848-a46fb41ae4f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFuJTIwc2VhcmVkJTIwc2VhJTIwYmFzcyUyMGZpbGxldHxlbnwwfDB8fHwxNzk2MTU4OTgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_005",
+          "nameFi": "Falafel-annos",
+          "nameEn": "Falafel Plate",
+          "descriptionFi": "Rapeita falafel-palloja, tahinia ja raikasta salaattia.",
+          "descriptionEn": "Crispy falafel balls, tahini, and fresh salad.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "falafel plate with tahini sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1786174045057-89e6449f47d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmFsYWZlbCUyMHBsYXRlJTIwd2l0aCUyMHRhaGluaSUyMHNhdWNlfGVufDB8MHx8fDE3OTYxNTg5ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "dessert_med",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_006",
+          "nameFi": "Baklava",
+          "nameEn": "Baklava",
+          "descriptionFi": "Perinteinen siirappinen leivonnainen pähkinöillä.",
+          "descriptionEn": "Traditional syrup-soaked pastry with nuts.",
+          "priceCents": 850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "baklava dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1598110750624-207050c4f28c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmFrbGF2YSUyMGRlc3NlcnR8ZW58MHwwfHx8MTc5NjE1ODk4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size_baklava",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_baklava_2pc",
+                  "nameFi": "2 kpl",
+                  "nameEn": "2 pieces",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_baklava_4pc",
+                  "nameFi": "4 kpl",
+                  "nameEn": "4 pieces",
+                  "priceDeltaCents": 600,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:03:05.019189+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,249 @@
+{
+  "id": "osm-2935892657",
+  "slug": "vii-voan",
+  "osmId": "node/2935892657",
+  "name": "Vii-Voan",
+  "venueType": "grocery",
+  "descriptionFi": "Vii-Voa tarjoaa laadukkaita päivittäistavaroita ja herkkuja suoraan kotiovellesi.",
+  "descriptionEn": "Vii-Voa offers high-quality groceries and delicacies delivered straight to your door.",
+  "cuisines": [
+    "Grocery"
+  ],
+  "address": "Hämeentie 3",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1807907,
+    "lng": 24.9529589
+  },
+  "website": "https://www.viivoan.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern grocery store interior aesthetic",
+  "rating": 4.2,
+  "reviewCount": 406,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Aamiaistarvikkeet",
+      "nameEn": "Breakfast Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Tuoreluonnon jogurtti 1kg",
+          "nameEn": "Fresh Natural Yogurt 1kg",
+          "descriptionFi": "Pehmeä ja täyteläinen luonnonjogurtti.",
+          "descriptionEn": "Smooth and creamy natural yogurt.",
+          "priceCents": 549,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh natural yogurt in bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Paistetut kananmunat (3 kpl)",
+          "nameEn": "Fried Eggs (3 pcs)",
+          "descriptionFi": "Kolme täydellisesti paistettua kananmunaa.",
+          "descriptionEn": "Three perfectly fried eggs.",
+          "priceCents": 490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "three fried eggs on plate",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Herkut ja leivät",
+      "nameEn": "Delicacies & Breads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Ruisleipäviipaleet",
+          "nameEn": "Rye Bread Slices",
+          "descriptionFi": "Perinteistä suomalaista tummaa ruisleipää.",
+          "descriptionEn": "Traditional Finnish dark rye bread.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dark rye bread slices",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Suolainen juustoleipä",
+          "nameEn": "Savory Cheese Sandwich",
+          "descriptionFi": "Täyteläinen juustoleipä tuoreilla kasviksilla.",
+          "descriptionEn": "Rich cheese sandwich with fresh vegetables.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cheese sandwich with vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse leipätyyppi",
+              "nameEn": "Select bread type",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Ruisleipä",
+                  "nameEn": "Rye Bread",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Vaalea leipä",
+                  "nameEn": "White Bread",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Juomat",
+      "nameEn": "Beverages",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Maito 1,5% (1 litra)",
+          "nameEn": "Milk 1.5% (1 liter)",
+          "descriptionFi": "Tuoretta maitoa.",
+          "descriptionEn": "Fresh milk.",
+          "priceCents": 189,
+          "vatRate": 13.5,
+          "imageSearchQuery": "milk carton 1 liter",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Appelsiinimehu",
+          "nameEn": "Orange Juice",
+          "descriptionFi": "100% puristettua appelsiinimehua.",
+          "descriptionEn": "100% pressed orange juice.",
+          "priceCents": 345,
+          "vatRate": 13.5,
+          "imageSearchQuery": "glass of orange juice",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_2",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_2_1",
+                  "nameFi": "0,5 l",
+                  "nameEn": "0.5 l",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_2_2",
+                  "nameFi": "1,0 l",
+                  "nameEn": "1.0 l",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:55:56.382975+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,249 @@
+{
+  "id": "osm-11716782894",
+  "slug": "keliapuoti",
+  "osmId": "node/11716782894",
+  "name": "Keliapuoti",
+  "venueType": "grocery",
+  "descriptionFi": "Keliapuoti tarjoaa tuoreita ja laadukkaita päivittäistavaroita ja herkkuja keskustan ytimessä.",
+  "descriptionEn": "Keliapuoti offers fresh and high-quality groceries and delicacies in the heart of the city center.",
+  "cuisines": [
+    "grocery"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1801138,
+    "lng": 24.9511331
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "small modern grocery store storefront",
+  "rating": 4.3,
+  "reviewCount": 557,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "dairy_and_breakfast",
+      "nameFi": "Mejeriasta ja aamupala",
+      "nameEn": "Dairy & Breakfast",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Luomumaito 1L",
+          "nameEn": "Organic Milk 1L",
+          "descriptionFi": "Tuoretta ja luonnonmukaista täysmaitoa.",
+          "descriptionEn": "Fresh and organic whole milk.",
+          "priceCents": 245,
+          "vatRate": 13.5,
+          "imageSearchQuery": "organic whole milk carton",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Aamupalan jogurttipakkaus",
+          "nameEn": "Breakfast Yogurt Pack",
+          "descriptionFi": "Marjainen ja täyteläinen jogurtti.",
+          "descriptionEn": "Berry-flavored and creamy yogurt.",
+          "priceCents": 389,
+          "vatRate": 13.5,
+          "imageSearchQuery": "berry yogurt bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_yogurt_size",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_size_small",
+                  "nameFi": "Pieni (200g)",
+                  "nameEn": "Small (200g)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_size_large",
+                  "nameFi": "Iso (500g)",
+                  "nameEn": "Large (500g)",
+                  "priceDeltaCents": 120,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bakery_and_bread",
+      "nameFi": "Leipomotuotteet",
+      "nameEn": "Bakery",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Ruisleipä (viipale)",
+          "nameEn": "Rye Bread (slice)",
+          "descriptionFi": "Perinteistä suomalaista tummaa ruisleipää.",
+          "descriptionEn": "Traditional Finnish dark rye bread.",
+          "priceCents": 120,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dark rye bread slice",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Korvapuusti",
+          "nameEn": "Cinnamon Bun",
+          "descriptionFi": "Pehmeä ja mausteinen kanelipulla.",
+          "descriptionEn": "Soft and spicy cinnamon bun.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "swedish cinnamon bun",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "fresh_produce",
+      "nameFi": "Hedelmät ja vihannekset",
+      "nameEn": "Fresh Produce",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Banaani (kpl)",
+          "nameEn": "Banana (pc)",
+          "descriptionFi": "Makea ja kypsä banaani.",
+          "descriptionEn": "Sweet and ripe banana.",
+          "priceCents": 65,
+          "vatRate": 13.5,
+          "imageSearchQuery": "single ripe banana",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Avokado",
+          "nameEn": "Avocado",
+          "descriptionFi": "Täyteläinen ja pehmeä avokado.",
+          "descriptionEn": "Rich and creamy avocado.",
+          "priceCents": 189,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_ripeness",
+              "nameFi": "Kypsyysaste",
+              "nameEn": "Ripeness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_ripe",
+                  "nameFi": "Valmis syötäväksi",
+                  "nameEn": "Ready to eat",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_hard",
+                  "nameFi": "Hieman kovempi",
+                  "nameEn": "Slightly firmer",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:55:07.134040+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

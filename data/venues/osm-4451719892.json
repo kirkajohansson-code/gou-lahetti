@@ -1,0 +1,233 @@
+{
+  "id": "osm-4451719892",
+  "slug": "humu-z-doners",
+  "osmId": "node/4451719892",
+  "name": "Humu'z & Döners",
+  "venueType": "fast_food",
+  "descriptionFi": "Humu'z & Döners tarjoaa aitoja Lähi-idän makuja Helsingin sydämessä. Tuoretta döneriä, meheviä kebabia ja täyteläisiä falfelia.",
+  "descriptionEn": "Humu'z & Döners offers authentic Middle Eastern flavors in the heart of Helsinki. Fresh döner, juicy kebab, and flavorful falafel.",
+  "cuisines": [
+    "middle_eastern",
+    "fast_food"
+  ],
+  "address": "Itäkatu 1-7",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2116487,
+    "lng": 25.0828194
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "middle eastern street food platter",
+  "rating": 4.9,
+  "reviewCount": 63,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_doner_kebab",
+      "nameFi": "Döner & Kebab",
+      "nameEn": "Döner & Kebab",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_classic_doner",
+          "nameFi": "Klassinen Döner",
+          "nameEn": "Classic Döner",
+          "descriptionFi": "Mehevä dönerliha, tuoreet salaatit ja kastike leivän välissä.",
+          "descriptionEn": "Juicy döner meat, fresh salads and sauce in bread.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic turkish doner kebab sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_chicken_kebab_plate",
+          "nameFi": "Kanakebab-annos",
+          "nameEn": "Chicken Kebab Plate",
+          "descriptionFi": "Maustettua kanatertaa, riisiä, salaattia ja valitsemasi kastikkeen.",
+          "descriptionEn": "Seasoned chicken kebab, rice, salad and your choice of sauce.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken kebab plate with rice and salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_falafel_vegetarian",
+      "nameFi": "Falafel & Kasvis",
+      "nameEn": "Falafel & Vegetarian",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_falafel_wrap",
+          "nameFi": "Falafel-rulla",
+          "nameEn": "Falafel Wrap",
+          "descriptionFi": "Rapeita falafelpalloja, hummusia, kurkkua ja tomaattia.",
+          "descriptionEn": "Crispy falafel balls, hummus, cucumber and tomato.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "falafel wrap with hummus and vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_veggie_plate",
+          "nameFi": "Falafel-annos",
+          "nameEn": "Falafel Plate",
+          "descriptionFi": "Falafelpalloja, hummusta, taboulehia ja tuoretta pitaa.",
+          "descriptionEn": "Falafel balls, hummus, tabbouleh and fresh pita.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "falafel platter with hummus and tabbouleh",
+          "imageUrl": "https://images.unsplash.com/photo-1786174045057-89e6449f47d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZmFsYWZlbCUyMHBsYXR0ZXIlMjB3aXRoJTIwaHVtbXVzJTIwYW5kJTIwdGFiYm91bGVofGVufDB8MHx8fDE3OTYwOTc2NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_sides_extras",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_french_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_extra_sauce",
+          "nameFi": "Extra-kastike",
+          "nameEn": "Extra Sauce",
+          "descriptionFi": "Valitse suosikkikastikkeestasi.",
+          "descriptionEn": "Choose your favorite sauce.",
+          "priceCents": 150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "garlic sauce dip",
+          "imageUrl": "https://images.unsplash.com/photo-1612192666307-8dbd0c8a535a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2FybGljJTIwc2F1Y2UlMjBkaXB8ZW58MHwwfHx8MTc5NjE2MjQ4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_sauce_type",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Choose sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_garlic",
+                  "nameFi": "Valkosipuli",
+                  "nameEn": "Garlic",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_chili",
+                  "nameFi": "Chili",
+                  "nameEn": "Chili",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_yogurt",
+                  "nameFi": "Jugurtti",
+                  "nameEn": "Yogurt",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:07:32.535239+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

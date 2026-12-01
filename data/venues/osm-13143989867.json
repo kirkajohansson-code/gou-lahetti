@@ -1,0 +1,201 @@
+{
+  "id": "osm-13143989867",
+  "slug": "mian",
+  "osmId": "node/13143989867",
+  "name": "Mian",
+  "venueType": "restaurant",
+  "descriptionFi": "Mian tarjoaa aitoja ja maukkaita aasialaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Mian offers authentic and delicious Asian flavors in the heart of Helsinki.",
+  "cuisines": [
+    "asian"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1944306,
+    "lng": 25.032596
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "asian fusion restaurant interior aesthetic",
+  "rating": 4.6,
+  "reviewCount": 134,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Pad Thai -katkarapu",
+          "nameEn": "Pad Thai with Prawns",
+          "descriptionFi": "Klassinen thaimaalainen nuudeliruoka katkaravuilla, maapähkinärouheella ja limellä.",
+          "descriptionEn": "Classic Thai stir-fried rice noodles with prawns, crushed peanuts, and lime.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pad thai prawns",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Red Curry -kana",
+          "nameEn": "Red Curry with Chicken",
+          "descriptionFi": "Tulinen punainen curry-kastike, kanaa, bambunversoja ja jasmiiniriisiä.",
+          "descriptionEn": "Spicy red curry sauce with chicken, bamboo shoots, and jasmine rice.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai red curry chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dGhhaSUyMHJlZCUyMGN1cnJ5JTIwY2hpY2tlbnxlbnwwfDB8fHwxNzk2MDkwNDk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Gyoza-nyytit",
+          "nameEn": "Gyoza Dumplings",
+          "descriptionFi": "Paistettuja aasialaisia nyyttejä, täytettynä porsaanlihalla ja kevätsipulilla.",
+          "descriptionEn": "Pan-fried Asian dumplings filled with pork and spring onion.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pork gyoza dumplings",
+          "imageUrl": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cG9yayUyMGd5b3phJTIwZHVtcGxpbmdzfGVufDB8MHx8fDE3OTYwODcxNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Edamame-pavut",
+          "nameEn": "Edamame Beans",
+          "descriptionFi": "Höyrytettyjä soijapapuja merisuolalla.",
+          "descriptionEn": "Steamed edamame beans with sea salt.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "edamame beans salt",
+          "imageUrl": "https://images.unsplash.com/photo-1611810174991-5cdd99a2c6b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZWRhbWFtZSUyMGJlYW5zJTIwc2FsdHxlbnwwfDB8fHwxNzk2MDk0MDUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Spring Rolls",
+          "nameEn": "Vegetable Spring Rolls",
+          "descriptionFi": "Rapeita kasvisrullia, tarjoillaan makean chilikastikkeen kanssa.",
+          "descriptionEn": "Crispy vegetable spring rolls served with sweet chili sauce.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZXRhYmxlJTIwc3ByaW5nJTIwcm9sbHN8ZW58MHwwfHx8MTc5NjA5MDQ5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisät",
+      "nameEn": "Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Lisää riisiä",
+          "nameEn": "Extra Rice",
+          "descriptionFi": "Lisäannos pehmeää jasmiiniriisiä.",
+          "descriptionEn": "Extra portion of soft jasmine rice.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "jasmine rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:11:23.158444+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "osm-673606093",
+  "slug": "lappi-ravintola",
+  "osmId": "node/673606093",
+  "name": "Lappi ravintola",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja pohjoisen makuja Helsingin sydämessä. Tarjoilemme perinteisiä Lapin raaka-aineita modernilla otteella.",
+  "descriptionEn": "Authentic flavors of the North in the heart of Helsinki. We serve traditional Lappish ingredients with a modern twist.",
+  "cuisines": [
+    "Regional"
+  ],
+  "address": "Annankatu 22",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.166753,
+    "lng": 24.9368036
+  },
+  "website": "http://www.lappires.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "lapland restaurant interior cozy wooden decor",
+  "rating": 4.3,
+  "reviewCount": 333,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 16:00-22:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "poronkäristys_01",
+          "nameFi": "Perinteinen poronkäristys",
+          "nameEn": "Traditional Sautéed Reindeer",
+          "descriptionFi": "Mieto poronkäristys, perunamuusi, paistetut kävykarpalot ja suolakurkku.",
+          "descriptionEn": "Sautéed reindeer served with mashed potatoes, fried lingonberries, and pickled cucumber.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sautéed reindeer mashed potatoes lingonberries",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "lapin_kala_02",
+          "nameFi": "Paistettu siika",
+          "nameEn": "Pan-fried Whitefish",
+          "descriptionFi": "Paistettua siikaa, voikastiketta, uusia perunoita ja tilliä.",
+          "descriptionEn": "Pan-fried whitefish with butter sauce, new potatoes, and dill.",
+          "priceCents": 2150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan fried whitefish new potatoes dill",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "poronlihapullat_03",
+          "nameFi": "Poronlihapullat",
+          "nameEn": "Reindeer Meatballs",
+          "descriptionFi": "Meheviä poronlihapullia, kermaviilikastike ja paistettu kirsikkatomaatti.",
+          "descriptionEn": "Juicy reindeer meatballs with sour cream sauce and roasted cherry tomatoes.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "reindeer meatballs cream sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_and_extras",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_sauce_04",
+          "nameFi": "Lisäkastike",
+          "nameEn": "Extra Sauce",
+          "descriptionFi": "Valitse suosikkisi: kermaviili tai voikastike.",
+          "descriptionEn": "Choose your favorite: sour cream or butter sauce.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bowl of creamy sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "poronleipä_05",
+          "nameFi": "Lappilainen marjapiirakka",
+          "nameEn": "Lappish Berry Pie",
+          "descriptionFi": "Lämpimä mustikkapiirakka ja vaniljajäätelö.",
+          "descriptionEn": "Warm blueberry pie served with vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blueberry pie vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "poronleipä_06",
+          "nameFi": "Leipäjuusto",
+          "nameEn": "Squeaky Cheese",
+          "descriptionFi": "Paistettua leipäjuustoa ja lakritsihilloa.",
+          "descriptionEn": "Fried squeaky cheese with licorice jam.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fried leipäjuusto licorice jam",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:03:20.022049+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

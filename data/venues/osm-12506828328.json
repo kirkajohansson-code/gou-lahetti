@@ -1,0 +1,201 @@
+{
+  "id": "osm-12506828328",
+  "slug": "al-nakha",
+  "osmId": "node/12506828328",
+  "name": "Al Nakha",
+  "venueType": "restaurant",
+  "descriptionFi": "Al Nakha tarjoaa aitoja ja maukkaita Lähi-idän makuja Helsingin sydämessä.",
+  "descriptionEn": "Al Nakha offers authentic and delicious Middle Eastern flavors in the heart of Helsinki.",
+  "cuisines": [
+    "Middle Eastern"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2129945,
+    "lng": 25.0807143
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "middle eastern food platter hummus falafel",
+  "rating": 4.5,
+  "reviewCount": 134,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Su 10:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Falafel-annos",
+          "nameEn": "Falafel Platter",
+          "descriptionFi": "Rapeita falafel-palloja, hummusta, tuoretta salaattia ja pitaleipää.",
+          "descriptionEn": "Crispy falafel balls, hummus, fresh salad, and pita bread.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "falafel platter with hummus and salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Shakshuka",
+          "nameEn": "Shakshuka",
+          "descriptionFi": "Mausteinen tomaatti-paprikakastike ja kananmunia, tarjoillaan leivän kanssa.",
+          "descriptionEn": "Spicy tomato and bell pepper sauce with eggs, served with bread.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "shakshuka eggs in tomato sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1793691240569-530fdba5e74a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c2hha3NodWthJTIwZWdncyUyMGluJTIwdG9tYXRvJTIwc2F1Y2V8ZW58MHwwfHx8MTc5NjA5NzY1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kana Shawarma",
+          "nameEn": "Chicken Shawarma",
+          "descriptionFi": "Maustettua kanaa, valkosipulikastiketta ja tuoreita kasviksia.",
+          "descriptionEn": "Spiced chicken, garlic sauce, and fresh vegetables.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken shawarma wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Hummus & Pita",
+          "nameEn": "Hummus & Pita",
+          "descriptionFi": "Samettista kikhernehummusta ja lämmintä pitaleipää.",
+          "descriptionEn": "Creamy chickpea hummus and warm pita bread.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "hummus with pita bread",
+          "imageUrl": "https://images.unsplash.com/photo-1591299177061-2151e53fcaea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aHVtbXVzJTIwd2l0aCUyMHBpdGElMjBicmVhZHxlbnwwfDB8fHwxNzk2MTU0MDg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Tabbouleh-salaatti",
+          "nameEn": "Tabbouleh Salad",
+          "descriptionFi": "Perinteinen persiljapohjainen salaatti, jossa on bulgur-viljaa ja tomaattia.",
+          "descriptionEn": "Traditional parsley salad with bulgur and tomato.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tabbouleh salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Baklava",
+          "nameEn": "Baklava",
+          "descriptionFi": "Makea leivonnainen pähkinöillä ja hunajalla.",
+          "descriptionEn": "Sweet pastry with nuts and honey.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "baklava pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1598110750624-207050c4f28c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmFrbGF2YSUyMHBhc3RyeXxlbnwwfDB8fHwxNzk2MDk3NjU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:29:52.194556+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

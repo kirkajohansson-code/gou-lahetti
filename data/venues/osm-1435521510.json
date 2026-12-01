@@ -1,0 +1,201 @@
+{
+  "id": "osm-1435521510",
+  "slug": "cortana-express",
+  "osmId": "node/1435521510",
+  "name": "Cortana express",
+  "venueType": "restaurant",
+  "descriptionFi": "Cortana Express tarjoaa herkullisia, tuoreista raaka-aineista valmistettuja pizzoja ja klassikoita suoraan ovesi.",
+  "descriptionEn": "Cortana Express offers delicious pizzas and classics made from fresh ingredients delivered straight to your door.",
+  "cuisines": [
+    "pizza"
+  ],
+  "address": "Meri-Rastilan kuja 2",
+  "postalCode": "00980",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2040194,
+    "lng": 25.11935
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1542834369-f10ebf06d3e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8aXRhbGlhbiUyMHBpenphJTIwcmVzdGF1cmFudCUyMGFlc3RoZXRpY3xlbnwwfDB8fHwxNzk2MTYyNDg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "italian pizza restaurant aesthetic",
+  "rating": 4.5,
+  "reviewCount": 91,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Su 11:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Cortana Margherita",
+          "nameEn": "Cortana Margherita",
+          "descriptionFi": "Klassinen italialainen pizza: tomaattikastike, mozzarella ja basilika.",
+          "descriptionEn": "Classic Italian pizza: tomato sauce, mozzarella, and basil.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "margherita pizza with basil",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWFyZ2hlcml0YSUyMHBpenphJTIwd2l0aCUyMGJhc2lsfGVufDB8MHx8fDE3OTYwOTQwMzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Pepperoni Deluxe",
+          "nameEn": "Pepperoni Deluxe",
+          "descriptionFi": "Runsaasti pepperonia, mozzarellaa ja mausteista tomaattikastiketta.",
+          "descriptionEn": "Plenty of pepperoni, mozzarella, and spicy tomato sauce.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pepperoni pizza",
+          "imageUrl": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emF8ZW58MHwwfHx8MTc5NjA4MzMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Vegetarian Garden",
+          "nameEn": "Vegetarian Garden",
+          "descriptionFi": "Tuoreita kasviksia, oliiveja, sipulia ja mozzarellaa.",
+          "descriptionEn": "Fresh vegetables, olives, onion, and mozzarella.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "veggie pizza with olives and vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1576458088443-04a19bb13da6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8dmVnZ2llJTIwcGl6emElMjB3aXRoJTIwb2xpdmVzJTIwYW5kJTIwdmVnZXRhYmxlc3xlbnwwfDB8fHwxNzk2MTYyNDg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Valkosipulidippi",
+          "nameEn": "Garlic Dip",
+          "descriptionFi": "Kermainen valkosipulidippi pizzan kaveriksi.",
+          "descriptionEn": "Creamy garlic dip to accompany your pizza.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "garlic sauce dip",
+          "imageUrl": "https://images.unsplash.com/photo-1612192666307-8dbd0c8a535a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Z2FybGljJTIwc2F1Y2UlMjBkaXB8ZW58MHwwfHx8MTc5NjE2MjQ4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Mozzarella sticks",
+          "nameEn": "Mozzarella sticks",
+          "descriptionFi": "Rapeaksi paistetut juustotikut.",
+          "descriptionEn": "Crispy fried mozzarella sticks.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mozzarella sticks",
+          "imageUrl": "https://images.unsplash.com/photo-1734774924912-dcbb467f8599?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW96emFyZWxsYSUyMHN0aWNrc3xlbnwwfDB8fHwxNzk2MTM3MzE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Coca-Cola 0.5l",
+          "nameEn": "Coca-Cola 0.5l",
+          "descriptionFi": "Kylmä Coca-Cola.",
+          "descriptionEn": "Chilled Coca-Cola.",
+          "priceCents": 290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "coca cola bottle 0.5l",
+          "imageUrl": "https://images.unsplash.com/photo-1579043211935-4a68024a1ff4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29jYSUyMGNvbGElMjBib3R0bGUlMjAwLjVsfGVufDB8MHx8fDE3OTYxMTIzNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:01:26.375247+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

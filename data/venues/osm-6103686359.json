@@ -1,0 +1,201 @@
+{
+  "id": "osm-6103686359",
+  "slug": "verso",
+  "osmId": "node/6103686359",
+  "name": "Verso",
+  "venueType": "flowers",
+  "descriptionFi": "Kaunis ja raikas kukkakauppa Helsingin sydämessä.",
+  "descriptionEn": "A beautiful and fresh flower shop in the heart of Helsinki.",
+  "cuisines": [
+    "flowers"
+  ],
+  "address": "Itäkatu 1-5",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2109966,
+    "lng": 25.0814314
+  },
+  "website": "https://kukkakauppaverso.ekukka.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "aesthetic flower shop interior",
+  "rating": 4.4,
+  "reviewCount": 559,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-20:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquets",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bouquet_001",
+          "nameFi": "Klassinen Ruusu",
+          "nameEn": "Classic Rose Bouquet",
+          "descriptionFi": "Tyylikäs ja ajaton kimppu punaisia ruusuja.",
+          "descriptionEn": "A stylish and timeless bouquet of red roses.",
+          "priceCents": 2990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "red rose bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bouquet_002",
+          "nameFi": "Kesäkukkien iloa",
+          "nameEn": "Summer Joy Bouquet",
+          "descriptionFi": "Värikäs ja pirteä sekoitus kauden kukkia.",
+          "descriptionEn": "A colorful and cheerful mix of seasonal flowers.",
+          "priceCents": 2450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "colorful seasonal flower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1531120364508-a6b656c3e78d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29sb3JmdWwlMjBzZWFzb25hbCUyMGZsb3dlciUyMGJvdXF1ZXR8ZW58MHwwfHx8MTc5NjEzMjM2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bouquet_003",
+          "nameFi": "Minimalistinen valkoinen",
+          "nameEn": "Minimalist White",
+          "descriptionFi": "Elegantti valkoisten kukkien ja eukalyptuksen yhdistelmä.",
+          "descriptionEn": "An elegant combination of white flowers and eucalyptus.",
+          "priceCents": 2700,
+          "vatRate": 13.5,
+          "imageSearchQuery": "white flower bouquet eucalyptus",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "plants",
+      "nameFi": "Huonekasvit",
+      "nameEn": "Houseplants",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "plant_001",
+          "nameFi": "Viherkasvi: Monstera",
+          "nameEn": "Houseplant: Monstera",
+          "descriptionFi": "Suosittu ja näyttävä viherkasvi kotiin.",
+          "descriptionEn": "A popular and striking green plant for your home.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "monstera deliciosa plant",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "plant_002",
+          "nameFi": "Pieni kaktus",
+          "nameEn": "Small Cactus",
+          "descriptionFi": "Helppohoitoinen kaktus kauniissa ruukussa.",
+          "descriptionEn": "An easy-to-care-for cactus in a beautiful pot.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "small cactus in pot",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "add_on_001",
+          "nameFi": "Kukkakortti",
+          "nameEn": "Flower Card",
+          "descriptionFi": "Lisää mukaan henkilökohtainen viesti.",
+          "descriptionEn": "Add a personal message.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blank greeting card",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:13:29.868975+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

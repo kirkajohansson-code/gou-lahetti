@@ -1,0 +1,225 @@
+{
+  "id": "osm-5920088557",
+  "slug": "tanner",
+  "osmId": "node/5920088557",
+  "name": "Tanner",
+  "venueType": "restaurant",
+  "descriptionFi": "Tanner European Bistro - tunnelmallinen eurooppalainen keittiö Helsingin sydämessä.",
+  "descriptionEn": "Tanner European Bistro - a cozy European kitchen in the heart of Helsinki.",
+  "cuisines": [
+    "european"
+  ],
+  "address": "Hämeentie 11",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1831925,
+    "lng": 24.9587931
+  },
+  "website": "https://ravintolatanner.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy european restaurant interior",
+  "rating": 4.6,
+  "reviewCount": 616,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo,Tu 08:30-24:00; We,Th 08:30-01:00, Fr 08:30-02:00, Sa 10:00-02:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistettu lohi ja uusi peruna",
+          "nameEn": "Pan-seared Salmon and New Potatoes",
+          "descriptionFi": "Paistettua lohta, uusia perunoita, voikastetta ja tilliä.",
+          "descriptionEn": "Pan-seared salmon, new potatoes, butter sauce, and dill.",
+          "priceCents": 2290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared salmon with new potatoes and dill",
+          "imageUrl": "https://images.unsplash.com/photo-1707576517985-a2e912cca325?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFuJTIwc2VhcmVkJTIwc2FsbW9uJTIwd2l0aCUyMG5ldyUyMHBvdGF0b2VzJTIwYW5kJTIwZGlsbHxlbnwwfDB8fHwxNzk2MDkwNDc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Klassinen Caesar-salaatti",
+          "nameEn": "Classic Caesar Salad",
+          "descriptionFi": "Romainesalaattia, krutonkeja, parmesaania ja Caesar-kastiketta. Valitse proteiini.",
+          "descriptionEn": "Romaine lettuce, croutons, parmesan, and Caesar dressing. Choose your protein.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic caesar salad with parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGNhZXNhciUyMHNhbGFkJTIwd2l0aCUyMHBhcm1lc2FufGVufDB8MHx8fDE3OTYwOTA0ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_caesar_protein",
+              "nameFi": "Valitse proteiini",
+              "nameEn": "Choose protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_chicken",
+                  "nameFi": "Grillattu kana",
+                  "nameEn": "Grilled chicken",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_shrimp",
+                  "nameFi": "Katkarapu",
+                  "nameEn": "Shrimp",
+                  "priceDeltaCents": 650,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Pinaattirisotto",
+          "nameEn": "Spinach Risotto",
+          "descriptionFi": "Samettista risottoa, tuoretta pinaattia ja parmesaania.",
+          "descriptionEn": "Creamy risotto with fresh spinach and parmesan.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy spinach risotto parmesan",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Ranskalaiset perunat",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ranskalaiset ja dippikastike.",
+          "descriptionEn": "Crispy french fries with dipping sauce.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Vihanneslisuke",
+          "nameEn": "Seasonal Vegetables",
+          "descriptionFi": "Päivän tuoreet sesongin vihannekset.",
+          "descriptionEn": "Fresh seasonal vegetables of the day.",
+          "priceCents": 650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "steamed seasonal vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Suklaafondant",
+          "nameEn": "Chocolate Fondant",
+          "descriptionFi": "Lämmin suklaafondant ja vaniljajäätelö.",
+          "descriptionEn": "Warm chocolate fondant with vanilla ice cream.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chocolate fondant with vanilla ice cream",
+          "imageUrl": "https://images.unsplash.com/photo-1673551490812-eaee2e9bf0ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwZm9uZGFudCUyMHdpdGglMjB2YW5pbGxhJTIwaWNlJTIwY3JlYW18ZW58MHwwfHx8MTc5NjA5MDQ4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:03:50.046126+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

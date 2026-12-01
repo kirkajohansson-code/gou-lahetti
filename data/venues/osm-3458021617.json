@@ -1,0 +1,249 @@
+{
+  "id": "osm-3458021617",
+  "slug": "flea",
+  "osmId": "node/3458021617",
+  "name": "Flea",
+  "venueType": "toys",
+  "descriptionFi": "Flea on tunnelmallinen lelukauppa, josta löydät parhaat vintage- ja retrolelut.",
+  "descriptionEn": "Flea is a charming toy store where you can find the best vintage and retro toys.",
+  "cuisines": [
+    "toys"
+  ],
+  "address": "Sturenkatu 40",
+  "postalCode": "00550",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.196558,
+    "lng": 24.9606317
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "vintage toy store aesthetic",
+  "rating": 4.3,
+  "reviewCount": 292,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:00-18:00; Sa 10:00-16:00; Su 11:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "vintage-lelut",
+      "nameFi": "Vintage-lelut",
+      "nameEn": "Vintage Toys",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-1",
+          "nameFi": "Retro Puinen Auto",
+          "nameEn": "Retro Wooden Car",
+          "descriptionFi": "Klassinen, käsintehty puinen leluauto.",
+          "descriptionEn": "A classic, handmade wooden toy car.",
+          "priceCents": 2450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vintage wooden toy car",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item-2",
+          "nameFi": "Retro Tetris-peli",
+          "nameEn": "Retro Tetris Game",
+          "descriptionFi": "Klassinen käsilelu 80-luvun tunnelmalla.",
+          "descriptionEn": "Classic handheld game with an 80s vibe.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vintage handheld tetris game",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item-3",
+          "nameFi": "Nallekarhu (Vintage)",
+          "nameEn": "Teddy Bear (Vintage)",
+          "descriptionFi": "Pehmeä ja rakas vanha ystävä.",
+          "descriptionEn": "A soft and beloved old friend.",
+          "priceCents": 3200,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vintage teddy bear",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "keräilykohteet",
+      "nameFi": "Keräilykohteet",
+      "nameEn": "Collectibles",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-4",
+          "nameFi": "Retro Figuuri",
+          "nameEn": "Retro Action Figure",
+          "descriptionFi": "Harvinainen keräilyfiguuri.",
+          "descriptionEn": "A rare collectible action figure.",
+          "priceCents": 4500,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vintage action figure",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option-1",
+              "nameFi": "Kunto",
+              "nameEn": "Condition",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt-1-1",
+                  "nameFi": "Hyvä",
+                  "nameEn": "Good",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt-1-2",
+                  "nameFi": "Uudenveroinen",
+                  "nameEn": "Mint Condition",
+                  "priceDeltaCents": 1500,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item-5",
+          "nameFi": "Muovinen Rakennussarja",
+          "nameEn": "Plastic Building Set",
+          "descriptionFi": "Retro rakennussarja lapsen mielikuvitukselle.",
+          "descriptionEn": "Retro building set for a child's imagination.",
+          "priceCents": 2990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vintage plastic building blocks",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pienet-löydöt",
+      "nameFi": "Pienet löydöt",
+      "nameEn": "Small Finds",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item-6",
+          "nameFi": "Pinni-lelu",
+          "nameEn": "Miniature Toy",
+          "descriptionFi": "Pieni ja suloinen lisä kokoelmaan.",
+          "descriptionEn": "A small and cute addition to your collection.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "miniature vintage toy",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option-2",
+              "nameFi": "Valitse väri",
+              "nameEn": "Select Color",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt-2-1",
+                  "nameFi": "Punainen",
+                  "nameEn": "Red",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt-2-2",
+                  "nameFi": "Sininen",
+                  "nameEn": "Blue",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:45:19.209368+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

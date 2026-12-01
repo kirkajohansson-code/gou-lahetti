@@ -1,0 +1,225 @@
+{
+  "id": "osm-868818402",
+  "slug": "hietalahden-apteekki",
+  "osmId": "node/868818402",
+  "name": "Hietalahden apteekki",
+  "venueType": "pharmacy",
+  "descriptionFi": "Hietalahden apteekki tarjoaa apua päivittäisiin tarpeisiisi. Valikoimastamme löydät reseptivapaat lääkkeet, ensiaputuotteet ja hyvinvointitarvikkeet.",
+  "descriptionEn": "Hietalahti Pharmacy provides assistance for your daily needs. Our selection includes over-the-counter medicines, first aid products, and wellness supplies.",
+  "cuisines": [
+    "Pharmacy"
+  ],
+  "address": "Hietalahdenranta 5-7",
+  "postalCode": "00120",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1613165,
+    "lng": 24.930053
+  },
+  "website": "https://www.hietalahdenapteekki.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern pharmacy interior",
+  "rating": 4.2,
+  "reviewCount": 646,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-21:00; Sa 09:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "painrelief",
+      "nameFi": "Kivunlievitys",
+      "nameEn": "Pain Relief",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "ibuprofen-400",
+          "nameFi": "Ibuprofeeni 400 mg",
+          "nameEn": "Ibuprofen 400 mg",
+          "descriptionFi": "Tehokas kipulääke ja tulehduskipulääke.",
+          "descriptionEn": "Effective pain reliever and anti-inflammatory medication.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ibuprofen blister pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "paracetamol-500",
+          "nameFi": "Parasetamoli 500 mg",
+          "nameEn": "Paracetamol 500 mg",
+          "descriptionFi": "Käytetään kuumeen ja lievän kivun hoitoon.",
+          "descriptionEn": "Used for the treatment of fever and mild pain.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "paracetamol tablets",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "firstaid",
+      "nameFi": "Ensiapu",
+      "nameEn": "First Aid",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "plasters-pack",
+          "nameFi": "Laastipaketti",
+          "nameEn": "Plaster Pack",
+          "descriptionFi": "Erilaisia laastareita pieniin haavoihin.",
+          "descriptionEn": "Various plasters for minor wounds.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "adhesive bandages pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "disinfectant-spray",
+          "nameFi": "Desinfiointiaine spray",
+          "nameEn": "Disinfectant Spray",
+          "descriptionFi": "Nopeasti vaikuttava desinfiointiaine iholle.",
+          "descriptionEn": "Fast-acting disinfectant for the skin.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "hand sanitizer spray bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "wellness",
+      "nameFi": "Hyvinvointi",
+      "nameEn": "Wellness",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "vitamin-c-effervescent",
+          "nameFi": "C-vitamiini poretabletti",
+          "nameEn": "Vitamin C Effervescent Tablet",
+          "descriptionFi": "Vitaminiinilisä imeytyy nopeasti.",
+          "descriptionEn": "Vitamin supplement that absorbs quickly.",
+          "priceCents": 620,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vitamin c effervescent tablets",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "quantity",
+              "nameFi": "Pakkauskoko",
+              "nameEn": "Pack Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "10pcs",
+                  "nameFi": "10 kpl",
+                  "nameEn": "10 pcs",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "30pcs",
+                  "nameFi": "30 kpl",
+                  "nameEn": "30 pcs",
+                  "priceDeltaCents": 1200,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "handcream",
+          "nameFi": "Käsivoide",
+          "nameEn": "Hand Cream",
+          "descriptionFi": "Rauhoittava ja kosteuttava käsivoide.",
+          "descriptionEn": "Soothing and moisturizing hand cream.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "moisturizing hand cream tube",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:04:20.729009+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

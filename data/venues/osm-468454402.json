@@ -1,0 +1,226 @@
+{
+  "id": "osm-468454402",
+  "slug": "arcada-studerandekar-ask",
+  "osmId": "node/468454402",
+  "name": "Arcada studerandekår (ASK)",
+  "venueType": "restaurant",
+  "descriptionFi": "Arcadan opiskelijaravintola tarjoaa edullisia ja täyttäviä lounasvaihtoehtoja opiskelijoille ja vierailijoille.",
+  "descriptionEn": "Arcada student restaurant offers affordable and filling lunch options for students and visitors.",
+  "cuisines": [
+    "Finnish",
+    "Casual Dining"
+  ],
+  "address": "Toukolankatu 11",
+  "postalCode": "00560",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2022496,
+    "lng": 24.9684118
+  },
+  "website": "https://www.asken.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern student cafeteria interior",
+  "rating": 4.6,
+  "reviewCount": 258,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Lounaat",
+      "nameEn": "Lunch",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Pihvi ja perunamuusi",
+          "nameEn": "Beef patty with mashed potatoes",
+          "descriptionFi": "Mehevä naudanlihapihvi, pehmeä perunamuusi ja paistetut kasvikset.",
+          "descriptionEn": "Juicy beef patty, creamy mashed potatoes, and sautéed vegetables.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef patty mashed potatoes vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kana-pastasalaatti",
+          "nameEn": "Chicken pasta salad",
+          "descriptionFi": "Kylmä pastasalaatti grillatulla kanalla, pesto-kastikkeella ja kirsikkatomaateilla.",
+          "descriptionEn": "Cold pasta salad with grilled chicken, pesto sauce, and cherry tomatoes.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken pasta salad pesto",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvissosekeitto",
+          "nameEn": "Vegetable cream soup",
+          "descriptionFi": "Kauden tuoreista kasviksista valmistettu täyteläinen sosekeitto.",
+          "descriptionEn": "Rich cream soup made from seasonal fresh vegetables.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy vegetable soup",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Päivän erikoisuudet",
+      "nameEn": "Daily Specials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Lohikeitto",
+          "nameEn": "Salmon soup",
+          "descriptionFi": "Perinteistä suomalaista lohikeittoa kermalla ja tillillä.",
+          "descriptionEn": "Traditional Finnish salmon soup with cream and dill.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "finnish salmon soup dill",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Halloumi-hampurilainen",
+          "nameEn": "Halloumi burger",
+          "descriptionFi": "Paistettu halloumi-juusto, avokado ja briossisämpylä.",
+          "descriptionEn": "Fried halloumi cheese, avocado, and brioche bun.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "halloumi burger avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Annoskoko",
+              "nameEn": "Portion size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Normaali",
+                  "nameEn": "Regular",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Herkkuannos",
+                  "nameEn": "Large portion",
+                  "priceDeltaCents": 250,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Appelsiinimehu",
+          "nameEn": "Orange juice",
+          "descriptionFi": "Tuorepuristettu appelsiinimehu.",
+          "descriptionEn": "Freshly squeezed orange juice.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "glass of orange juice",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:39:52.240636+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

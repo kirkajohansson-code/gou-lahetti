@@ -1,0 +1,265 @@
+{
+  "id": "osm-12036678203",
+  "slug": "kiinalainen-kauppa",
+  "osmId": "node/12036678203",
+  "name": "Kiinalainen Kauppa",
+  "venueType": "grocery",
+  "descriptionFi": "Aitoja aasialaisia makuja ja laadukkaita elintarvikkeita suoraan kotiovellesi.",
+  "descriptionEn": "Authentic Asian flavors and high-quality groceries delivered straight to your door.",
+  "cuisines": [
+    "Chinese",
+    "Grocery"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1872367,
+    "lng": 24.9611861
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1781579239593-c76d875c55cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXNpYW4lMjBncm9jZXJ5JTIwc3RvcmUlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MTMzNjk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "asian grocery store interior",
+  "rating": 4.4,
+  "reviewCount": 306,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "ready_meals",
+      "nameFi": "Valmisruoat",
+      "nameEn": "Ready Meals",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "dim_sum_set",
+          "nameFi": "Dim Sum -setti (6 kpl)",
+          "nameEn": "Dim Sum Set (6 pcs)",
+          "descriptionFi": "Valikoima erilaisia höyrytettyjä nyyttejä ja dumplingeja.",
+          "descriptionEn": "A selection of various steamed dumplings and buns.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "dim sum dumplings assortment",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kung_pao_chicken",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kanaruoka, jossa on maapähkinöitä ja kuivattua chiliä.",
+          "descriptionEn": "Spicy chicken dish with peanuts and dried chili.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kung pao chicken rice bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "vegetable_stir_fry",
+          "nameFi": "Kasviswokki",
+          "nameEn": "Vegetable Stir-fry",
+          "descriptionFi": "Tuoreita kauden vihanneksia soijakastikkeessa.",
+          "descriptionEn": "Fresh seasonal vegetables in soy sauce.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable stir fry asian style",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pantry_essentials",
+      "nameFi": "Kuivatuotteet",
+      "nameEn": "Pantry Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "jasmine_rice_1kg",
+          "nameFi": "Jasmiiniriisi (1kg)",
+          "nameEn": "Jasmine Rice (1kg)",
+          "descriptionFi": "Pitkäjyväistä, tuoksuvaa ja laadukasta jasmiiniriisiä.",
+          "descriptionEn": "Long-grain, fragrant and high-quality jasmine rice.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "jasmine rice bag",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "soy_sauce_premium",
+          "nameFi": "Premium Soijakastike",
+          "nameEn": "Premium Soy Sauce",
+          "descriptionFi": "Aito aasialainen soijakastike ruoan maustamiseen.",
+          "descriptionEn": "Authentic Asian soy sauce for seasoning.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "soy sauce bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1582581720432-de83a98176ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c295JTIwc2F1Y2UlMjBib3R0bGV8ZW58MHwwfHx8MTc5NjEzMzY5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "snacks_drinks",
+      "nameFi": "Snacks & Juomat",
+      "nameEn": "Snacks & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "lychee_drink",
+          "nameFi": "Lychee-juoma",
+          "nameEn": "Lychee Drink",
+          "descriptionFi": "Makea ja raikas hedelmäjuoma.",
+          "descriptionEn": "Sweet and refreshing fruit drink.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "lychee canned drink",
+          "imageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "330ml",
+                  "nameEn": "330ml",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "500ml",
+                  "nameEn": "500ml",
+                  "priceDeltaCents": 80,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prawn_crackers",
+          "nameFi": "Katkarapulastit",
+          "nameEn": "Prawn Crackers",
+          "descriptionFi": "Rapeita ja suolaisia aasialaisia snackseja.",
+          "descriptionEn": "Crispy and salty Asian snacks.",
+          "priceCents": 380,
+          "vatRate": 13.5,
+          "imageSearchQuery": "prawn crackers snack",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "spiciness",
+              "nameFi": "Mausteisuus",
+              "nameEn": "Spiciness",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "original",
+                  "nameFi": "Alkuperäinen",
+                  "nameEn": "Original",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "spicy",
+                  "nameFi": "Tulinen",
+                  "nameEn": "Spicy",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:57:34.318352+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

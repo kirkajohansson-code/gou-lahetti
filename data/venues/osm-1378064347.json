@@ -1,0 +1,201 @@
+{
+  "id": "osm-1378064347",
+  "slug": "swad-nepal",
+  "osmId": "node/1378064347",
+  "name": "Swad Nepal",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja nepalalaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Authentic Nepalese flavors in the heart of Helsinki.",
+  "cuisines": [
+    "nepalese"
+  ],
+  "address": "Lapinlahdenkatu 17",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1670067,
+    "lng": 24.927555
+  },
+  "website": "https://www.swadnepal.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1589778655375-3e622a9fc91c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bmVwYWxlc2UlMjBmb29kJTIwcGxhdHRlciUyMG1vbW9zJTIwY3Vycnl8ZW58MHwwfHx8MTc5NjE0MTY2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "nepalese food platter momos curry",
+  "rating": 4.6,
+  "reviewCount": 247,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Su 10:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "momos",
+      "nameFi": "Momot (Nyytit)",
+      "nameEn": "Momos (Dumplings)",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "momo_veg",
+          "nameFi": "Kasvismomot",
+          "nameEn": "Vegetable Momos",
+          "descriptionFi": "Höyrytettyjä kasvisnyyttejä mausteisella kastikkeella.",
+          "descriptionEn": "Steamed vegetable dumplings served with spicy sauce.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nepalese vegetable momos",
+          "imageUrl": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bmVwYWxlc2UlMjB2ZWdldGFibGUlMjBtb21vc3xlbnwwfDB8fHwxNzk2MTMzNzg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "momo_chicken",
+          "nameFi": "Kanamomot",
+          "nameEn": "Chicken Momos",
+          "descriptionFi": "Meheviä kananyyttejä, maustettu perinteisellä nepalaisella sekoituksella.",
+          "descriptionEn": "Juicy chicken dumplings seasoned with traditional Nepalese spices.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nepalese chicken momos",
+          "imageUrl": "https://images.unsplash.com/photo-1660808600062-defd9cc275d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bmVwYWxlc2UlMjBjaGlja2VuJTIwbW9tb3N8ZW58MHwwfHx8MTc5NjEzMzc4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_courses",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mutton_curry",
+          "nameFi": "Mutton Curry",
+          "nameEn": "Mutton Curry",
+          "descriptionFi": "Hitaasti haudutettua lammasta ja aromaattisia mausteita.",
+          "descriptionEn": "Slow-cooked mutton with aromatic Nepalese spices.",
+          "priceCents": 1690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nepalese mutton curry",
+          "imageUrl": "https://images.unsplash.com/photo-1710091691802-7dedb8af9a77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bmVwYWxlc2UlMjBtdXR0b24lMjBjdXJyeXxlbnwwfDB8fHwxNzk2MTQxNjY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "dal_bhat",
+          "nameFi": "Dal Bhat",
+          "nameEn": "Dal Bhat",
+          "descriptionFi": "Nepalin kansallisruoka: linssimuhennosta, riisiä ja vihanneksia.",
+          "descriptionEn": "Nepal's national dish: lentil soup, rice, and seasonal vegetables.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "nepalese dal bhat set",
+          "imageUrl": "https://images.unsplash.com/photo-1756821753226-c0fc88056cf7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bmVwYWxlc2UlMjBkYWwlMjBiaGF0JTIwc2V0fGVufDB8MHx8fDE3OTYxMzM3ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "naan_bread",
+          "nameFi": "Naan-leipä",
+          "nameEn": "Naan Bread",
+          "descriptionFi": "Tuoretta, pehmeää naan-leipää.",
+          "descriptionEn": "Fresh, soft naan bread.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh naan bread",
+          "imageUrl": "https://images.unsplash.com/photo-1655979284091-eea0e93405ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJlc2glMjBuYWFuJTIwYnJlYWR8ZW58MHwwfHx8MTc5NjE0MTMyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "rice_portion",
+          "nameFi": "Riisiannos",
+          "nameEn": "Rice Portion",
+          "descriptionFi": "Lisäriisi annoksen kaveriksi.",
+          "descriptionEn": "Extra portion of steamed rice.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "steamed basmati rice",
+          "imageUrl": "https://images.unsplash.com/photo-1586201375761-83865001e31c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3RlYW1lZCUyMGJhc21hdGklMjByaWNlfGVufDB8MHx8fDE3OTYxNDEzMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T16:14:29.316083+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

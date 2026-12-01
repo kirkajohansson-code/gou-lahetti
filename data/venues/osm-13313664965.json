@@ -1,0 +1,280 @@
+{
+  "id": "osm-13313664965",
+  "slug": "greenfinch",
+  "osmId": "node/13313664965",
+  "name": "Greenfinch",
+  "venueType": "restaurant",
+  "descriptionFi": "Greenfinch tarjoaa modernia ja laadukasta lounas- ja päivällisruokaa Helsingin sydämessä.",
+  "descriptionEn": "Greenfinch offers modern and high-quality lunch and dinner dishes in the heart of Helsinki.",
+  "cuisines": [
+    "Modern European",
+    "Casual Dining"
+  ],
+  "address": "Porkkalankatu 36",
+  "postalCode": "00180",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1635095,
+    "lng": 24.9054493
+  },
+  "website": "https://www.greenfinch.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1667388968964-4aa652df0a9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwcmVzdGF1cmFudCUyMGludGVyaW9yJTIwY296eSUyMGxpZ2h0aW5nfGVufDB8MHx8fDE3OTYxMTU5NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "modern restaurant interior cozy lighting",
+  "rating": 4.3,
+  "reviewCount": 544,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo 08:00-14:30;Tu-Fr 08:00-18:00;Sa-Su off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistettu lohi ja uunijuurekset",
+          "nameEn": "Pan-seared Salmon with Roasted Root Vegetables",
+          "descriptionFi": "Mehevä lohifilee, paahdetut juurekset ja tillikastike.",
+          "descriptionEn": "Juicy salmon fillet, roasted root vegetables, and dill sauce.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared salmon with roasted vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1560717845-968823efbee1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFuJTIwc2VhcmVkJTIwc2FsbW9uJTIwd2l0aCUyMHJvYXN0ZWQlMjB2ZWdldGFibGVzfGVufDB8MHx8fDE3OTYwOTQwNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Greenfinch Burger",
+          "nameEn": "Greenfinch Burger",
+          "descriptionFi": "Naudanlihapihvi, cheddarjuusto, karamellisoitu sipuli ja briossisämpylä.",
+          "descriptionEn": "Beef patty, cheddar cheese, caramelized onion, and brioche bun.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "gourmet beef cheeseburger brioche bun",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kasvispesto Pasta",
+          "nameEn": "Vegetable Pesto Pasta",
+          "descriptionFi": "Tuoretta basilikaa, pinjansiemeniä ja paahdettuja kasviksia.",
+          "descriptionEn": "Fresh basil, pine nuts, and roasted vegetables.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pesto pasta with roasted vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Kauan Halloumi-salaatti",
+          "nameEn": "Halloumi Salad",
+          "descriptionFi": "Paistettua halloumi-juustoa, kvinoaa, avokadoa ja kirsikkatomaatteja.",
+          "descriptionEn": "Fried halloumi cheese, quinoa, avocado, and cherry tomatoes.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "halloumi salad with avocado and quinoa",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Kana-Caesar",
+          "nameEn": "Chicken Caesar Salad",
+          "descriptionFi": "Grillattua kanaa, romainesalaattia, krutonkeja ja caesar-kastiketta.",
+          "descriptionEn": "Grilled chicken, romaine lettuce, croutons, and caesar dressing.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken caesar salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier_size",
+      "nameFi": "Annoskoko",
+      "nameEn": "Portion Size",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mod_1",
+          "nameFi": "Normaali",
+          "nameEn": "Regular",
+          "descriptionFi": "Standard portion",
+          "descriptionEn": "Standard portion",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mod_2",
+          "nameFi": "Suuri",
+          "nameEn": "Large",
+          "descriptionFi": "Extra large portion",
+          "descriptionEn": "Extra large portion",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier_toppings",
+      "nameFi": "Valitse täytteet",
+      "nameEn": "Choose Toppings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mod_3",
+          "nameFi": "Lisää pekonia",
+          "nameEn": "Add Bacon",
+          "descriptionFi": "Rapeaa pekonia",
+          "descriptionEn": "Crispy bacon",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mod_4",
+          "nameFi": "Lisää avokadoa",
+          "nameEn": "Add Avocado",
+          "descriptionFi": "Tuoretta avokadoa",
+          "descriptionEn": "Fresh avocado",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:33:24.728922+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,202 @@
+{
+  "id": "osm-12035356753",
+  "slug": "sorkan-rinkula",
+  "osmId": "node/12035356753",
+  "name": "Sörkan Rinkula",
+  "venueType": "fast_food",
+  "descriptionFi": "Sörkan Rinkula tarjoaa kaupungin parhaat, tuoreet ja täyteläiset bagel-annokset.",
+  "descriptionEn": "Sörkan Rinkula offers the city's best, fresh, and flavorful bagel creations.",
+  "cuisines": [
+    "bagel",
+    "fast_food"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1871125,
+    "lng": 24.9663162
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "fresh bagel breakfast platter",
+  "rating": 4.7,
+  "reviewCount": 222,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:00-15:00; Sa 10:00-15:00; Su 11:00-15:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bagel_classics",
+      "nameFi": "Bagel-klassikot",
+      "nameEn": "Bagel Classics",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bagel_salmon",
+          "nameFi": "Lohi & Cream Cheese",
+          "nameEn": "Salmon & Cream Cheese",
+          "descriptionFi": "Tuoretta lohta, tuorejuustoa, sipulia ja kapriksia.",
+          "descriptionEn": "Fresh salmon, cream cheese, onion, and capers.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon cream cheese bagel",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bagel_avocado",
+          "nameFi": "Avokado & Kananmuna",
+          "nameEn": "Avocado & Egg",
+          "descriptionFi": "Kypsää avokadoa, paistettu kananmuna ja chilihiutaleita.",
+          "descriptionEn": "Ripe avocado, fried egg, and chili flakes.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "avocado egg bagel",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bagel_breakfast_club",
+          "nameFi": "Aamupalaklubi",
+          "nameEn": "Breakfast Club",
+          "descriptionFi": "Kinkkua, juustoa, kananmunaa ja salaattia.",
+          "descriptionEn": "Ham, cheese, egg, and lettuce.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "breakfast bagel ham egg cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "bagel_specialties",
+      "nameFi": "Erikoiset Bagelit",
+      "nameEn": "Specialty Bagels",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bagel_bbq_chicken",
+          "nameFi": "BBQ-kana",
+          "nameEn": "BBQ Chicken",
+          "descriptionFi": "Grillattua kanaa, BBQ-kastiketta, majoneesia ja pikkelöityä punasipulia.",
+          "descriptionEn": "Grilled chicken, BBQ sauce, mayo, and pickled red onion.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bbq chicken bagel",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bagel_vege_delight",
+          "nameFi": "Kasvisdeliteetti",
+          "nameEn": "Veggie Delight",
+          "descriptionFi": "Halloumi-juustoa, pestoa, tomaattia ja rucolaa.",
+          "descriptionEn": "Halloumi cheese, pesto, tomato, and arugula.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "halloumi pesto bagel",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_and_extras",
+      "nameFi": "Lisät",
+      "nameEn": "Sides & Extras",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_cheese",
+          "nameFi": "Lisää juustoa",
+          "nameEn": "Extra Cheese",
+          "descriptionFi": "Lisää suolaista juustoa annoksesi päälle.",
+          "descriptionEn": "Add extra salty cheese to your order.",
+          "priceCents": 150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sliced cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:57:15.699021+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

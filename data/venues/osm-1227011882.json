@@ -1,0 +1,225 @@
+{
+  "id": "osm-1227011882",
+  "slug": "toolon-apteekki",
+  "osmId": "node/1227011882",
+  "name": "Töölön apteekki",
+  "venueType": "pharmacy",
+  "descriptionFi": "Tervetuloa Töölön apteekkiin. Tarjoamme nopean toimituksen päivittäisiin tarpeisiisi.",
+  "descriptionEn": "Welcome to Töölön apteekki. We offer fast delivery for your daily essentials.",
+  "cuisines": [
+    "Pharmacy"
+  ],
+  "address": "Kampinkuja 2",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1683525,
+    "lng": 24.930792
+  },
+  "website": "https://www.toolonapteekki.fi",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "modern pharmacy interior",
+  "rating": 4.3,
+  "reviewCount": 77,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-21:00; Sa 10:00-18:00; Su 12:00-18:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_first_aid",
+      "nameFi": "Ensiapu ja haavanhoito",
+      "nameEn": "First Aid & Wound Care",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_plaster_pack",
+          "nameFi": "Laastipaketti (erikokoiset)",
+          "nameEn": "Plaster Assortment",
+          "descriptionFi": "Monipuolinen valikoima erilaisia laastareita pieniin haavoihin.",
+          "descriptionEn": "A versatile selection of various plasters for minor wounds.",
+          "priceCents": 540,
+          "vatRate": 13.5,
+          "imageSearchQuery": "assorted adhesive bandages",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_disinfectant",
+          "nameFi": "Desinfiointiaine (spray)",
+          "nameEn": "Disinfectant Spray",
+          "descriptionFi": "Tehokas desinfiointiaine ihon ja pintojen puhdistukseen.",
+          "descriptionEn": "Effective disinfectant for skin and surface cleaning.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "hand sanitizer spray bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_wellness",
+      "nameFi": "Hyvinvointi ja vitamiinit",
+      "nameEn": "Wellness & Vitamins",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_vitamin_c",
+          "nameFi": "C-vitamiini (effervescent)",
+          "nameEn": "Vitamin C Effervescent Tablets",
+          "descriptionFi": "Kuplatabletteja imeytymisen tehostamiseksi.",
+          "descriptionEn": "Effervescent tablets for enhanced absorption.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vitamin c effervescent tablets",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_hand_cream",
+          "nameFi": "Rauhoittava käsivoide",
+          "nameEn": "Soothing Hand Cream",
+          "descriptionFi": "Lidamistava voide kuiville ja ärtyneille käsille.",
+          "descriptionEn": "Moisturizing cream for dry and irritated hands.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "moisturizing hand cream tube",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_hygiene",
+      "nameFi": "Hygienia",
+      "nameEn": "Hygiene",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_face_mask",
+          "nameFi": "Kasvomaski (3 kpl)",
+          "nameEn": "Face Masks (3 pack)",
+          "descriptionFi": "Suojaavia kasvomaskeja päivittäiseen käyttöön.",
+          "descriptionEn": "Protective face masks for daily use.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "blue surgical face masks",
+          "imageUrl": "https://images.unsplash.com/photo-1614290501125-d72aeb735c10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Ymx1ZSUyMHN1cmdpY2FsJTIwZmFjZSUyMG1hc2tzfGVufDB8MHx8fDE3OTYxMTk1Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size",
+              "nameFi": "Koko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "option_standard",
+                  "nameFi": "Standard",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "option_large",
+                  "nameFi": "Suuri",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_wet_wipes",
+          "nameFi": "Desinfioivat pyyhkeet",
+          "nameEn": "Disinfectant Wipes",
+          "descriptionFi": "Puhdistavia kosteuspyyhkeitä pinnoille.",
+          "descriptionEn": "Cleaning wet wipes for surfaces.",
+          "priceCents": 390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "disinfectant wet wipes pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:06:43.262446+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/fi/fin/helsinki/venue/tln-apteekki",
+  "hasOwnOrdering": true
+}

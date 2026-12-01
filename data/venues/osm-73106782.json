@@ -1,0 +1,202 @@
+{
+  "id": "osm-73106782",
+  "slug": "subway",
+  "osmId": "node/73106782",
+  "name": "Subway",
+  "venueType": "fast_food",
+  "descriptionFi": "Tuoreet ja täyteläiset Subway-sandwichit toimitettuna suoraan kotiovellesi.",
+  "descriptionEn": "Fresh and delicious Subway sandwiches delivered straight to your door.",
+  "cuisines": [
+    "fast_food",
+    "sandwich"
+  ],
+  "address": "Vuotie 45",
+  "postalCode": "00980",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2074119,
+    "lng": 25.1451304
+  },
+  "website": "https://www.subway.fi/fi/ravintolat/helsinki/helsinki-columbus",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "subway sandwich shop storefront",
+  "rating": 4.6,
+  "reviewCount": 95,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 08:00-21:30; Sa 10:00-21:00; Su 11:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_sandwiches",
+      "nameFi": "Sandwichit",
+      "nameEn": "Sandwiches",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_subway_tuna",
+          "nameFi": "Tuna Melt Sandwich",
+          "nameEn": "Tuna Melt Sandwich",
+          "descriptionFi": "Klassinen tonnikalapastatäytteinen sandwich sulatetulla juustolla.",
+          "descriptionEn": "Classic tuna salad sandwich with melted cheese.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "subway tuna melt sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_subway_chicken",
+          "nameFi": "Chicken Teriyaki Sandwich",
+          "nameEn": "Chicken Teriyaki Sandwich",
+          "descriptionFi": "Mehevää kanaa teriyakikastikkeella ja tuoreilla kasviksilla.",
+          "descriptionEn": "Juicy chicken with teriyaki sauce and fresh vegetables.",
+          "priceCents": 940,
+          "vatRate": 13.5,
+          "imageSearchQuery": "subway chicken teriyaki sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_subway_meat_lovers",
+          "nameFi": "Meat Lovers Sandwich",
+          "nameEn": "Meat Lovers Sandwich",
+          "descriptionFi": "Runsas valikoima erilaisia lihatuotteita täyteläisenä kokonaisuutena.",
+          "descriptionEn": "A hearty selection of various meat products.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "subway meat lovers sandwich",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_salads",
+      "nameFi": "Salaatit",
+      "nameEn": "Salads",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_subway_salad_chicken",
+          "nameFi": "Chicken Salad",
+          "nameEn": "Chicken Salad",
+          "descriptionFi": "Tuoretta salaattia ja kanaa täyteläisellä kastikkeella.",
+          "descriptionEn": "Fresh salad and chicken with a creamy dressing.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "subway chicken salad bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_subway_salad_veggie",
+          "nameFi": "Veggie Delite Salad",
+          "nameEn": "Veggie Delite Salad",
+          "descriptionFi": "Raikas ja kevyt kasvissalaatti kauden vihanneksilla.",
+          "descriptionEn": "Fresh and light veggie salad with seasonal vegetables.",
+          "priceCents": 720,
+          "vatRate": 13.5,
+          "imageSearchQuery": "subway veggie salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_sides",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_subway_cookies",
+          "nameFi": "Subway-keksi",
+          "nameEn": "Subway Cookie",
+          "descriptionFi": "Pehmeä ja uunista otettu suklaakeksi.",
+          "descriptionEn": "Soft and freshly baked chocolate chip cookie.",
+          "priceCents": 290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "subway chocolate chip cookie",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:54:48.659099+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

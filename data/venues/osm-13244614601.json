@@ -1,0 +1,256 @@
+{
+  "id": "osm-13244614601",
+  "slug": "mcdonald-s",
+  "osmId": "node/13244614601",
+  "name": "McDonald's",
+  "venueType": "fast_food",
+  "descriptionFi": "Nauti klassisista burgereista ja herkullisista lisukkeista.",
+  "descriptionEn": "Enjoy classic burgers and delicious sides.",
+  "cuisines": [
+    "fast_food"
+  ],
+  "address": "Tyynenmerenkatu 9",
+  "postalCode": "00220",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1566657,
+    "lng": 24.9216391
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1552895638-f7fe08d2f7d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWNkb25hbGRzJTIwYnVyZ2VyJTIwbWVhbHxlbnwwfDB8fHwxNzk2MDg3MTY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "mcdonalds burger meal",
+  "rating": 4.6,
+  "reviewCount": 347,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "24/7",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "big_mac",
+          "nameFi": "Big Mac",
+          "nameEn": "Big Mac",
+          "descriptionFi": "Klassinen McDonald's-ikoni: kaksi pihviä, erikoiskastike, salaattia ja juustoa.",
+          "descriptionEn": "The classic McDonald's icon: two patties, special sauce, lettuce, and cheese.",
+          "priceCents": 589,
+          "vatRate": 13.5,
+          "imageSearchQuery": "big mac burger",
+          "imageUrl": "https://images.unsplash.com/photo-1548946522-4a313e8972a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YmlnJTIwbWFjJTIwYnVyZ2VyfGVufDB8MHx8fDE3OTYwNzk5NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "quarter_pounder",
+          "nameFi": "Quarter Pounder with Cheese",
+          "nameEn": "Quarter Pounder with Cheese",
+          "descriptionFi": "Mehevä naudanlihapihvi, juusto ja sipuli.",
+          "descriptionEn": "Juicy beef patty, cheese, and onions.",
+          "priceCents": 549,
+          "vatRate": 13.5,
+          "imageSearchQuery": "quarter pounder with cheese burger",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mcchicken",
+          "nameFi": "McChicken",
+          "nameEn": "McChicken",
+          "descriptionFi": "Rapea kananlihapihvi majoneesilla ja salaatilla.",
+          "descriptionEn": "Crispy chicken patty with mayonnaise and lettuce.",
+          "priceCents": 449,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mcdonalds mcchicken",
+          "imageUrl": "https://images.unsplash.com/photo-1650374635206-3e45282e9360?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWNkb25hbGRzJTIwbWNjaGlja2VufGVufDB8MHx8fDE3OTYwNzk5NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "french_fries",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Kultaiset ja rapeat ranskalaiset.",
+          "descriptionEn": "Golden and crispy french fries.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mcdonalds french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1552895638-f7fe08d2f7d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWNkb25hbGRzJTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "size_selection",
+              "nameFi": "Annoskoko",
+              "nameEn": "Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "small",
+                  "nameFi": "Pieni",
+                  "nameEn": "Small",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "medium",
+                  "nameFi": "Keskikokoinen",
+                  "nameEn": "Medium",
+                  "priceDeltaCents": 80,
+                  "isDefault": false
+                },
+                {
+                  "id": "large",
+                  "nameFi": "Iso",
+                  "nameEn": "Large",
+                  "priceDeltaCents": 160,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chicken_nuggets",
+          "nameFi": "McNuggets",
+          "nameEn": "McNuggets",
+          "descriptionFi": "6 kappaletta rapeaa kananlihaa.",
+          "descriptionEn": "6 pieces of crispy chicken.",
+          "priceCents": 429,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mcdonalds chicken nuggets",
+          "imageUrl": "https://images.unsplash.com/photo-1661000415330-c1794119eeab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWNkb25hbGRzJTIwY2hpY2tlbiUyMG51Z2dldHN8ZW58MHwwfHx8MTc5NjA3OTk1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "sauce_selection",
+              "nameFi": "Valitse kastike",
+              "nameEn": "Select sauce",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "barbecue",
+                  "nameFi": "BBQ-kastike",
+                  "nameEn": "BBQ Sauce",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "sweet_n_sour",
+                  "nameFi": "Sweet & Sour",
+                  "nameEn": "Sweet & Sour Sauce",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "coke",
+          "nameFi": "Coca-Cola",
+          "nameEn": "Coca-Cola",
+          "descriptionFi": "Kylmä ja virkistävä klassikko.",
+          "descriptionEn": "Cold and refreshing classic.",
+          "priceCents": 299,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mcdonalds coca cola",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:32:36.643118+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

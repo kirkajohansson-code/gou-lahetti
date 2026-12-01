@@ -1,0 +1,251 @@
+{
+  "id": "osm-13198191260",
+  "slug": "luckiefun-s-sushibuffet-2",
+  "osmId": "node/13198191260",
+  "name": "Luckiefun's Sushibuffet",
+  "venueType": "restaurant",
+  "descriptionFi": "Nauti laadukkaasta sushibuffetista suoraan kotiovellesi!",
+  "descriptionEn": "Enjoy our high-quality sushi buffet delivered straight to your door!",
+  "cuisines": [
+    "japanese",
+    "sushi",
+    "buffet"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.208116,
+    "lng": 25.1442105
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1514190051997-0f6f39ca5cde?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3VzaGklMjBwbGF0dGVyJTIwYnVmZmV0JTIwcmVzdGF1cmFudHxlbnwwfDB8fHwxNzk2MTU4OTk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "sushi platter buffet restaurant",
+  "rating": 4.8,
+  "reviewCount": 508,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 10:30-21:00; Sa 11:00-21:00; Su 12:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "buffet_sets",
+      "nameFi": "Sushibuffet-setit",
+      "nameEn": "Sushi Buffet Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "buffet_classic_15",
+          "nameFi": "Classic Sushi Buffet (15 kpl)",
+          "nameEn": "Classic Sushi Buffet (15 pcs)",
+          "descriptionFi": "Valikoima suosituimpia nigirejä ja maki-rolleja.",
+          "descriptionEn": "A selection of our most popular nigiri and maki rolls.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "assorted sushi maki nigiri platter",
+          "imageUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "buffet_premium_25",
+          "nameFi": "Premium Sushi Buffet (25 kpl)",
+          "nameEn": "Premium Sushi Buffet (25 pcs)",
+          "descriptionFi": "Runsas valikoima laadukkaita kalaa ja erikoismakeja.",
+          "descriptionEn": "A generous selection of premium fish and special maki rolls.",
+          "priceCents": 2890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "premium sushi platter deluxe",
+          "imageUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "maki_rolls",
+      "nameFi": "Maki-rullat",
+      "nameEn": "Maki Rolls",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "maki_salmon_avocado",
+          "nameFi": "Lohi & Avocado Maki",
+          "nameEn": "Salmon & Avocado Maki",
+          "descriptionFi": "Tuoretta lohta ja pehmeää avokadoa.",
+          "descriptionEn": "Fresh salmon and creamy avocado.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "salmon avocado maki sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "maki_spicy_tuna",
+          "nameFi": "Spicy Tuna Maki",
+          "nameEn": "Spicy Tuna Maki",
+          "descriptionFi": "Mausteinen tonnikala ja kevätsipuli.",
+          "descriptionEn": "Spicy tuna and spring onion.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "spicy tuna maki sushi",
+          "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_drinks",
+      "nameFi": "Lisätuotteet & Juomat",
+      "nameEn": "Sides & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_edamame",
+          "nameFi": "Edamame-pavut",
+          "nameEn": "Edamame Beans",
+          "descriptionFi": "Suolattuja höyrytettyjä edamame-papuja.",
+          "descriptionEn": "Salted steamed edamame beans.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "steamed edamame beans",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "spice_level",
+              "nameFi": "Mausteisuus",
+              "nameEn": "Spice Level",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "spice_none",
+                  "nameFi": "Ei mausteita",
+                  "nameEn": "No spice",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "spice_wasabi",
+                  "nameFi": "Lisää wasabia",
+                  "nameEn": "Add extra wasabi",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "drink_green_tea",
+          "nameFi": "Vihreä tee",
+          "nameEn": "Green Tea",
+          "descriptionFi": "Kuuma tai kylmä vihreä tee.",
+          "descriptionEn": "Hot or iced green tea.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "japanese green tea cup",
+          "imageUrl": "https://images.unsplash.com/photo-1606377695906-236fdfcef767?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8amFwYW5lc2UlMjBncmVlbiUyMHRlYSUyMGN1cHxlbnwwfDB8fHwxNzk2MDk0MDUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "temp_choice",
+              "nameFi": "Lämpötila",
+              "nameEn": "Temperature",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "temp_hot",
+                  "nameFi": "Kuuma",
+                  "nameEn": "Hot",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "temp_cold",
+                  "nameFi": "Kylmä",
+                  "nameEn": "Cold",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:36:02.564766+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

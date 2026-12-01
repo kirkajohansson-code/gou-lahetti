@@ -1,0 +1,202 @@
+{
+  "id": "osm-2213149019",
+  "slug": "hermannin-pizza",
+  "osmId": "node/2213149019",
+  "name": "Hermannin Pizza",
+  "venueType": "fast_food",
+  "descriptionFi": "Hermannin Pizza tarjoaa kaupungin parhaat kebabit ja täyteläiset pizzat suoraan Hermannin sydämestä.",
+  "descriptionEn": "Hermannin Pizza offers the city's best kebabs and hearty pizzas, straight from the heart of Kallio.",
+  "cuisines": [
+    "fast_food",
+    "kebab"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00550",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1947551,
+    "lng": 24.9665342
+  },
+  "website": "https://www.hermanninpizza.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "delicious kebab platter and pizza on wooden table",
+  "rating": 4.4,
+  "reviewCount": 587,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "kebab_platters",
+      "nameFi": "Kebabit",
+      "nameEn": "Kebabs",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Kebab annos",
+          "nameEn": "Kebab Platter",
+          "descriptionFi": "Mehevää kebablihaa, ranskalaisia, salaattia ja valitsemasi kastikkeet.",
+          "descriptionEn": "Juicy kebab meat, french fries, salad and your choice of sauces.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "turkish kebab platter with fries and salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Kebab tortilla",
+          "nameEn": "Kebab Wrap",
+          "descriptionFi": "Kebablihaa, salaattia ja kastikkeita kätevästi tortillaan käärittynä.",
+          "descriptionEn": "Kebab meat, salad and sauces conveniently wrapped in a tortilla.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "doner kebab wrap",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "pizzas",
+      "nameFi": "Pizzat",
+      "nameEn": "Pizzas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Pepperoni Pizza",
+          "nameEn": "Pepperoni Pizza",
+          "descriptionFi": "Runsas pepperoni, mozzarella ja tomaattikastike.",
+          "descriptionEn": "Generous pepperoni, mozzarella and tomato sauce.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pepperoni pizza with melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1662938979428-ab8f34fff816?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGVwcGVyb25pJTIwcGl6emElMjB3aXRoJTIwbWVsdGVkJTIwY2hlZXNlfGVufDB8MHx8fDE3OTYxNTg5MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Margherita Pizza",
+          "nameEn": "Margherita Pizza",
+          "descriptionFi": "Klassikko: tomaattikastike, mozzarella ja basilika.",
+          "descriptionEn": "A classic: tomato sauce, mozzarella and basil.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "margherita pizza with basil leaves",
+          "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_5",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwZnJlbmNoJTIwZnJpZXN8ZW58MHwwfHx8MTc5NjA3OTk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Mozzarellatikut",
+          "nameEn": "Mozzarella Sticks",
+          "descriptionFi": "Juustoiset ja rapeat mozzarellatikut.",
+          "descriptionEn": "Cheesy and crispy mozzarella sticks.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fried mozzarella sticks",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:44:17.076878+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": true
+}

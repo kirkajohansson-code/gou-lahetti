@@ -1,0 +1,216 @@
+{
+  "id": "osm-648218674",
+  "slug": "syvasen-kukka",
+  "osmId": "node/648218674",
+  "name": "Syväsen Kukka",
+  "venueType": "flowers",
+  "descriptionFi": "Syväsen Kukka - kauniita kukkia ja vihreitä suoraan sydämeen.",
+  "descriptionEn": "Syväsen Kukka - beautiful flowers and greenery straight to your heart.",
+  "cuisines": [
+    "flowers"
+  ],
+  "address": "Porthaninkatu 10",
+  "postalCode": "00530",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.182998,
+    "lng": 24.9525126
+  },
+  "website": "http://www.kukkakauppa.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "beautiful flower bouquet aesthetic",
+  "rating": 4.2,
+  "reviewCount": 216,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "bouquets",
+      "nameFi": "Kukkakimput",
+      "nameEn": "Bouquets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bouquet_seasonal_mix",
+          "nameFi": "Vuodenajan kukkakimppu",
+          "nameEn": "Seasonal Flower Bouquet",
+          "descriptionFi": "Kukkakauppamme suosituin valikoima, joka vaihtelee sesongin mukaan.",
+          "descriptionEn": "Our most popular selection, varying according to the season.",
+          "priceCents": 3490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "colorful seasonal flower bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1531120364508-a6b656c3e78d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y29sb3JmdWwlMjBzZWFzb25hbCUyMGZsb3dlciUyMGJvdXF1ZXR8ZW58MHwwfHx8MTc5NjEzMjM2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bouquet_white_romantic",
+          "nameFi": "Valkoinen romantiikka",
+          "nameEn": "White Romance",
+          "descriptionFi": "Tyylikäs ja ajaton valkoinen kukkakimppu valkoisilla ruusuilla ja eukalyptuksella.",
+          "descriptionEn": "A stylish and timeless white bouquet with white roses and eucalyptus.",
+          "priceCents": 4200,
+          "vatRate": 13.5,
+          "imageSearchQuery": "white roses and eucalyptus bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1573849420595-c72f78fd9661?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8d2hpdGUlMjByb3NlcyUyMGFuZCUyMGV1Y2FseXB0dXMlMjBib3VxdWV0fGVufDB8MHx8fDE3OTYxMzIzNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bouquet_wildflower",
+          "nameFi": "Niittykukkia",
+          "nameEn": "Wildflower Mix",
+          "descriptionFi": "Luonnollinen ja rento kimppu niittykukkia.",
+          "descriptionEn": "A natural and relaxed bouquet of wildflowers.",
+          "priceCents": 2800,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wildflower meadow bouquet",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "plants",
+      "nameFi": "Huonekasvit",
+      "nameEn": "Houseplants",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "plant_monstera",
+          "nameFi": "Monstera Deliciosa",
+          "nameEn": "Monstera Deliciosa",
+          "descriptionFi": "Suosittu ja näyttävä viherkasvi kotiin.",
+          "descriptionEn": "A popular and striking green plant for your home.",
+          "priceCents": 2990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "monstera deliciosa plant in pot",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "plant_succulent_set",
+          "nameFi": "Mehitähtikokoelma",
+          "nameEn": "Succulent Collection",
+          "descriptionFi": "Kolme erilaista pientä mehikasvia kauniissa ruukuissa.",
+          "descriptionEn": "Three different small succulents in beautiful pots.",
+          "priceCents": 1990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "small succulent plants in pots",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "add_ons",
+      "nameFi": "Lisätuotteet",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_card",
+          "nameFi": "Onnittelukortti",
+          "nameEn": "Greeting Card",
+          "descriptionFi": "Lisää mukaan pieni kortti viestillä.",
+          "descriptionEn": "Add a small card with a message.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "minimalist greeting card",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "option_size",
+          "nameFi": "Valitse koko",
+          "nameEn": "Select Size",
+          "descriptionFi": "Valitse kimpun koko.",
+          "descriptionEn": "Select the bouquet size.",
+          "priceCents": 1000,
+          "vatRate": 13.5,
+          "imageSearchQuery": "flower size comparison",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:47:16.288153+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

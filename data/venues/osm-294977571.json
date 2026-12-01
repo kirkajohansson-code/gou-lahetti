@@ -1,0 +1,250 @@
+{
+  "id": "osm-294977571",
+  "slug": "hesburger",
+  "osmId": "node/294977571",
+  "name": "Hesburger",
+  "venueType": "fast_food",
+  "descriptionFi": "Hesburger - Tuoreita burgereita ja klassikoita",
+  "descriptionEn": "Hesburger - Fresh burgers and classics",
+  "cuisines": [
+    "fast_food",
+    "burger"
+  ],
+  "address": "Vuotie 45",
+  "postalCode": "00980",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.207468,
+    "lng": 25.1446367
+  },
+  "website": "https://www.hesburger.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "hesburger restaurant storefront",
+  "rating": 4.6,
+  "reviewCount": 473,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 09:30-21:00; Sa 10:00-20:30; Su 11:00-20:30",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "burgers_category",
+      "nameFi": "Burgerit",
+      "nameEn": "Burgers",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Classic Burger",
+          "nameEn": "Classic Burger",
+          "descriptionFi": "Klassinen hampurilainen, jossa on naudanlihapihvi, salaattia ja kastiketta.",
+          "descriptionEn": "Classic hamburger with beef patty, lettuce, and sauce.",
+          "priceCents": 549,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic beef cheeseburger",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2xhc3NpYyUyMGJlZWYlMjBjaGVlc2VidXJnZXJ8ZW58MHwwfHx8MTc5NjA3OTk0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Cheeseburger",
+          "nameEn": "Cheeseburger",
+          "descriptionFi": "Mehevä naudanlihapihvi ja sulanut juusto.",
+          "descriptionEn": "Juicy beef patty and melted cheese.",
+          "priceCents": 649,
+          "vatRate": 13.5,
+          "imageSearchQuery": "juicy cheeseburger with melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Chicken Burger",
+          "nameEn": "Chicken Burger",
+          "descriptionFi": "Rapea kanarilli ja salaatti.",
+          "descriptionEn": "Crispy grilled chicken and lettuce.",
+          "priceCents": 699,
+          "vatRate": 13.5,
+          "imageSearchQuery": "crispy chicken burger",
+          "imageUrl": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwY2hpY2tlbiUyMGJ1cmdlcnxlbnwwfDB8fHwxNzk2MDc5OTQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_category",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Ranskalaiset",
+          "nameEn": "French Fries",
+          "descriptionFi": "Rapeat ja suolaiset ranskalaiset.",
+          "descriptionEn": "Crispy and salted french fries.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "golden crispy french fries",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Nuggetit",
+          "nameEn": "Nuggets",
+          "descriptionFi": "6 kpl rapeaa kananugettia.",
+          "descriptionEn": "6 pieces of crispy chicken nuggets.",
+          "priceCents": 499,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken nuggets",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks_category",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Coca-Cola",
+          "nameEn": "Coca-Cola",
+          "descriptionFi": "0.5l kylmä Coca-Cola.",
+          "descriptionEn": "0.5l cold Coca-Cola.",
+          "priceCents": 299,
+          "vatRate": 13.5,
+          "imageSearchQuery": "glass of coca cola with ice",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier_size_category",
+      "nameFi": "Valitse koko",
+      "nameEn": "Select size",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mod_1",
+          "nameFi": "Isompi annos",
+          "nameEn": "Large size",
+          "descriptionFi": "Lisää kokoa annokseen.",
+          "descriptionEn": "Increase the portion size.",
+          "priceCents": 150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "large portion icon",
+          "imageUrl": "https://images.unsplash.com/photo-1792648628208-556758018332?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGFyZ2UlMjBwb3J0aW9uJTIwaWNvbnxlbnwwfDB8fHwxNzk2MTQ1NzQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier_topping_category",
+      "nameFi": "Lisätä täytteet",
+      "nameEn": "Extra toppings",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mod_2",
+          "nameFi": "Lisää juustoa",
+          "nameEn": "Extra cheese",
+          "descriptionFi": "Lisää extra sulanut juusto.",
+          "descriptionEn": "Add extra melted cheese.",
+          "priceCents": 80,
+          "vatRate": 13.5,
+          "imageSearchQuery": "extra cheese slice",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:57:26.241830+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "chain_registry",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

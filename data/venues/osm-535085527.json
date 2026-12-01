@@ -242,8 +242,8 @@
   ],
   "dataSource": "osm+generated",
   "updatedAt": "2026-12-01T13:41:14.435420+00:00",
-  "woltStatus": "not_on_wolt",
+  "woltStatus": "wolt_only",
   "woltCheckMethod": "website_check",
-  "woltUrl": null,
+  "woltUrl": "https://wolt.com/fi/fin/helsinki/restaurant/sisdelicafe-tripla",
   "hasOwnOrdering": false
 }

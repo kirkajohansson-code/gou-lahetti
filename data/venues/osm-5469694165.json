@@ -1,0 +1,249 @@
+{
+  "id": "osm-5469694165",
+  "slug": "jiahe-asian-market",
+  "osmId": "node/5469694165",
+  "name": "Jiahe Asian Market",
+  "venueType": "grocery",
+  "descriptionFi": "Jiahe Asian Market tarjoaa laajan valikoiman aitoja aasialaisia elintarvikkeita ja erikoisraaka-aineita suoraan kotiisi.",
+  "descriptionEn": "Jiahe Asian Market offers a wide selection of authentic Asian groceries and specialty ingredients delivered straight to your door.",
+  "cuisines": [
+    "Asian Grocery"
+  ],
+  "address": "Miina Sillanpään katu 7",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.179956,
+    "lng": 24.9541676
+  },
+  "website": "https://m.facebook.com/jiaheasianmarket/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1781579239593-c76d875c55cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YXNpYW4lMjBncm9jZXJ5JTIwc3RvcmUlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk2MTMzNjk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "asian grocery store interior",
+  "rating": 4.9,
+  "reviewCount": 330,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Su 12:00-18:00; Sa 09:00-18:00; Mo-Fr 09:00-20:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "category_noodles_1",
+      "nameFi": "Nuudelit ja Pasta",
+      "nameEn": "Noodles & Pasta",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_001",
+          "nameFi": "Paistettu Udon-nuudeli",
+          "nameEn": "Fried Udon Noodles",
+          "descriptionFi": "Mehevä ja täyteläinen aasialainen nuudeliannos.",
+          "descriptionEn": "A savory and hearty Asian noodle dish.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fried udon noodles bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1553621043-f607bfbf6640?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8ZnJpZWQlMjB1ZG9uJTIwbm9vZGxlcyUyMGJvd2x8ZW58MHwwfHx8MTc5NjE1NTM2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_002",
+          "nameFi": "Ramen-nuudelijauhe",
+          "nameEn": "Ramen Noodle Pack",
+          "descriptionFi": "Nopea ja maukas ramen-keitto.",
+          "descriptionEn": "Quick and delicious ramen noodle soup.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "ramen noodle bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1591814468924-caf88d1232e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cmFtZW4lMjBub29kbGUlMjBib3dsfGVufDB8MHx8fDE3OTYxNTUzNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_sauces_2",
+      "nameFi": "Kastikkeet ja Mausteet",
+      "nameEn": "Sauces & Spices",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_003",
+          "nameFi": "Sriracha-chilikastike",
+          "nameEn": "Sriracha Chili Sauce",
+          "descriptionFi": "Tulinen ja aromaattinen kastike.",
+          "descriptionEn": "Spicy and aromatic chili sauce.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sriracha chili sauce bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1757800501694-9397326e083e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c3JpcmFjaGElMjBjaGlsaSUyMHNhdWNlJTIwYm90dGxlfGVufDB8MHx8fDE3OTYxNTUzNjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_004",
+          "nameFi": "Soijakastike (Premium)",
+          "nameEn": "Premium Soy Sauce",
+          "descriptionFi": "Aito ja laadukas aasialainen soijakastike.",
+          "descriptionEn": "Authentic and high-quality Asian soy sauce.",
+          "priceCents": 380,
+          "vatRate": 13.5,
+          "imageSearchQuery": "soy sauce bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1582581720432-de83a98176ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c295JTIwc2F1Y2UlMjBib3R0bGV8ZW58MHwwfHx8MTc5NjEzMzY5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "category_snacks_3",
+      "nameFi": "Snacks ja Juomat",
+      "nameEn": "Snacks & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_005",
+          "nameFi": "Matcha-tee",
+          "nameEn": "Matcha Green Tea",
+          "descriptionFi": "Hienojakoista ja laadukasta vihreää matchateetä.",
+          "descriptionEn": "Fine and high-quality matcha green tea powder.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "matcha green tea powder",
+          "imageUrl": "https://images.unsplash.com/photo-1566373049939-704ea187ef98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bWF0Y2hhJTIwZ3JlZW4lMjB0ZWElMjBwb3dkZXJ8ZW58MHwwfHx8MTc5NjE1NTM2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_size_1",
+              "nameFi": "Pakkauskoko",
+              "nameEn": "Package Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_small",
+                  "nameFi": "50g",
+                  "nameEn": "50g",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_large",
+                  "nameFi": "100g",
+                  "nameEn": "100g",
+                  "priceDeltaCents": 750,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "item_006",
+          "nameFi": "Riisikakut",
+          "nameEn": "Rice Crackers",
+          "descriptionFi": "Rapeita ja suolaisia aasialaisia riisikakkuja.",
+          "descriptionEn": "Crispy and savory Asian rice crackers.",
+          "priceCents": 320,
+          "vatRate": 13.5,
+          "imageSearchQuery": "japanese rice crackers",
+          "imageUrl": "https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "option_flavor_1",
+              "nameFi": "Maku",
+              "nameEn": "Flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_seaweed",
+                  "nameFi": "Merilevä",
+                  "nameEn": "Seaweed",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_wasabi",
+                  "nameFi": "Wasabi",
+                  "nameEn": "Wasabi",
+                  "priceDeltaCents": 200,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:02:49.391351+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

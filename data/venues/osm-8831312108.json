@@ -1,0 +1,265 @@
+{
+  "id": "osm-8831312108",
+  "slug": "fast-food-dakar",
+  "osmId": "node/8831312108",
+  "name": "Fast Food Dakar",
+  "venueType": "restaurant",
+  "descriptionFi": "Fast Food Dakar tarjoaa autenttisia ja maukkaita länsiafrikkalaisia makuja Helsingin sydämessä.",
+  "descriptionEn": "Fast Food Dakar offers authentic and delicious West African flavors in the heart of Helsinki.",
+  "cuisines": [
+    "West African",
+    "Fast Food"
+  ],
+  "address": "Kulmavuorenkatu 4",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1883507,
+    "lng": 24.9649018
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "west african food platter",
+  "rating": 4.3,
+  "reviewCount": 411,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 17:30-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "thieboudienne_001",
+          "nameFi": "Thieboudienne (Kalariisi)",
+          "nameEn": "Thieboudienne (Fish & Rice)",
+          "descriptionFi": "Senegaliläinen kansallisruoka: maustettua riisiä, kalaa, kasviksia ja tomaattikastiketta.",
+          "descriptionEn": "Senegalese national dish: seasoned rice, fish, vegetables, and tomato sauce.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "senegalese thieboudienne fish rice",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mafé_002",
+          "nameFi": "Mafé (Maapähkinäkastike)",
+          "nameEn": "Mafé (Peanut Stew)",
+          "descriptionFi": "Kermaista maapähkinäkastiketta, kanaa ja höyrytettyjä kasviksia.",
+          "descriptionEn": "Creamy peanut stew with chicken and steamed vegetables.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "african mafé chicken peanut stew",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "yassa_003",
+          "nameFi": "Yassa Chicken",
+          "nameEn": "Yassa Chicken",
+          "descriptionFi": "Sitruunainen ja sipulinen kanaannos, tarjoillaan riisin kanssa.",
+          "descriptionEn": "Lemon and onion marinated chicken served with rice.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "senegalese yassa chicken rice",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "plantain_004",
+          "nameFi": "Paistetut keitoplantainit",
+          "nameEn": "Fried Plantains",
+          "descriptionFi": "Makeita, paistettuja kypsiä banaaneja.",
+          "descriptionEn": "Sweet, fried ripe plantains.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fried sweet plantains",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "alloco_005",
+          "nameFi": "Alloco",
+          "nameEn": "Alloco",
+          "descriptionFi": "Afrikkalainen katuruoka: paistettuja plantain-paloja.",
+          "descriptionEn": "African street food: fried plantain chunks.",
+          "priceCents": 690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "alloco fried plantains",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bissap_006",
+          "nameFi": "Bissap (Hibiskusjuoma)",
+          "nameEn": "Bissap (Hibiscus Juice)",
+          "descriptionFi": "Perinteinen, raikas punainen hibiskusjuoma.",
+          "descriptionEn": "Traditional, refreshing red hibiscus juice.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "hibiscus bissap drink",
+          "imageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier_group_size",
+      "nameFi": "Valitse annoskoko",
+      "nameEn": "Select Portion Size",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "size_regular",
+          "nameFi": "Normaali",
+          "nameEn": "Regular",
+          "descriptionFi": "Standard annoskoko",
+          "descriptionEn": "Standard portion",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "size_large",
+          "nameFi": "Isompi annos",
+          "nameEn": "Large Portion",
+          "descriptionFi": "Lisää täyttävyyttä!",
+          "descriptionEn": "More satisfying!",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier_group_extra_veg",
+      "nameFi": "Lisää kasviksia",
+      "nameEn": "Extra Vegetables",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "extra_veg_standard",
+          "nameFi": "Lisää höyrytettyjä kasviksia",
+          "nameEn": "Extra Steamed Vegetables",
+          "descriptionFi": "Lisää tuoreita kasviksia annokseen.",
+          "descriptionEn": "Add fresh vegetables to your dish.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:12:19.121227+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

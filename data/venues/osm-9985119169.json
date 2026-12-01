@@ -1,0 +1,233 @@
+{
+  "id": "osm-9985119169",
+  "slug": "diwan-bagdad",
+  "osmId": "node/9985119169",
+  "name": "Diwan Bagdad",
+  "venueType": "bakery",
+  "descriptionFi": "Diwan Bagdad tarjoaa aitoja ja tuoreita leivonnaisia ja meze-tyylisiä herkkuja.",
+  "descriptionEn": "Diwan Bagdad offers authentic and fresh pastries and meze-style delicacies.",
+  "cuisines": [
+    "Bakery",
+    "Middle Eastern"
+  ],
+  "address": "Kastelholmantie 2",
+  "postalCode": "00900",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.213386,
+    "lng": 25.0812047
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "middle eastern bakery pastries spread",
+  "rating": 4.4,
+  "reviewCount": 369,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "pastries_sweet",
+      "nameFi": "Makeat leivonnaiset",
+      "nameEn": "Sweet Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "baklava_pistachio",
+          "nameFi": "Pistaasi-baklava",
+          "nameEn": "Pistachio Baklava",
+          "descriptionFi": "Rapeaa ja hunajainen leivonnainen täyteläisellä pistaasipähkinällä.",
+          "descriptionEn": "Crispy and honey-soaked pastry filled with rich pistachio nuts.",
+          "priceCents": 850,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pistachio baklava honey",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "date_cake",
+          "nameFi": "Taatelikakku",
+          "nameEn": "Date Cake",
+          "descriptionFi": "Mehevä ja luonnollisen makea taatelikakku.",
+          "descriptionEn": "Moist and naturally sweet date cake.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "date cake slice",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "savory_bakery",
+      "nameFi": "Suolaiset leivonnaiset",
+      "nameEn": "Savory Pastries",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "fatayer_cheese",
+          "nameFi": "Juustofatayer",
+          "nameEn": "Cheese Fatayer",
+          "descriptionFi": "Perinteinen kolmionmuotoinen leivonnainen täyteläisellä juustoseoksella.",
+          "descriptionEn": "Traditional triangular pastry filled with a rich cheese blend.",
+          "priceCents": 690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cheese fatayer pastry",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "zaatar_manakish",
+          "nameFi": "Zaatar-manakish",
+          "nameEn": "Zaatar Manakish",
+          "descriptionFi": "Mausteinen ja aromaattinen zaatar-leipä.",
+          "descriptionEn": "Spiced and aromatic zaatar flatbread.",
+          "priceCents": 750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "zaatar manakish flatbread",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "turkish_coffee",
+          "nameFi": "Turkkilainen kahvi",
+          "nameEn": "Turkish Coffee",
+          "descriptionFi": "Perinteinen, vahva ja aromaattinen kahvi.",
+          "descriptionEn": "Traditional, strong and aromatic coffee.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "turkish coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "sugar_level",
+              "nameFi": "Sokerin määrä",
+              "nameEn": "Sugar level",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "no_sugar",
+                  "nameFi": "Ei sokeria",
+                  "nameEn": "No sugar",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "little_sugar",
+                  "nameFi": "Vähän sokeria",
+                  "nameEn": "Little sugar",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "sweet",
+                  "nameFi": "Makea",
+                  "nameEn": "Sweet",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mint_tea",
+          "nameFi": "Minttutee",
+          "nameEn": "Mint Tea",
+          "descriptionFi": "Tuoretta minttua sisältävä lämmin tee.",
+          "descriptionEn": "Warm tea infused with fresh mint.",
+          "priceCents": 400,
+          "vatRate": 13.5,
+          "imageSearchQuery": "mint tea glass",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:18:02.915716+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

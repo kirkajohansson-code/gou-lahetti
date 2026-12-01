@@ -1,0 +1,241 @@
+{
+  "id": "osm-7463777118",
+  "slug": "taqueria-lopez-y-lopez",
+  "osmId": "node/7463777118",
+  "name": "Taqueria Lopez y Lopez",
+  "venueType": "fast_food",
+  "descriptionFi": "Aitoja meksikolaisia makuja Helsingin sydämestä. Tuoreet raaka-aineet ja rehellinen mausteisuus.",
+  "descriptionEn": "Authentic Mexican flavors from the heart of Helsinki. Fresh ingredients and bold spices.",
+  "cuisines": [
+    "mexican",
+    "fast_food"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1901824,
+    "lng": 24.9719998
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "mexican street food tacos platter",
+  "rating": 4.6,
+  "reviewCount": 320,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "tacos",
+      "nameFi": "Tacos",
+      "nameEn": "Tacos",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "taco_beef_classic",
+          "nameFi": "Klasinen Naudanliha-Taco",
+          "nameEn": "Classic Beef Taco",
+          "descriptionFi": "Mehevä naudanliha, tuore salsa, korianteri ja lime.",
+          "descriptionEn": "Juicy beef, fresh salsa, cilantro, and lime.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef taco with cilantro and lime",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "taco_chicken_lime",
+          "nameFi": "Limellä maustettu Kana-Taco",
+          "nameEn": "Lime Chicken Taco",
+          "descriptionFi": "Hitaasti haudutettua kanaa, avokadoa ja creme fraichea.",
+          "descriptionEn": "Slow-cooked chicken, avocado, and creme fraiche.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken taco with avocado",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "burritos",
+      "nameFi": "Burritos",
+      "nameEn": "Burritos",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "burrito_carnitas",
+          "nameFi": "Carnitas Burrito",
+          "nameEn": "Carnitas Burrito",
+          "descriptionFi": "Rapeaksi paistettua porsaanlihaa, riisiä, papuja ja juustoa.",
+          "descriptionEn": "Crispy pulled pork, rice, beans, and cheese.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "carnitas burrito with rice and beans",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "burrito_veggie",
+          "nameFi": "Kasvis-Burrito",
+          "nameEn": "Veggie Burrito",
+          "descriptionFi": "Paistettuja kasviksia, mustapapuja, maissia ja guacamolea.",
+          "descriptionEn": "Sautéed vegetables, black beans, corn, and guacamole.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetarian burrito with guacamole",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_nachos",
+          "nameFi": "Nachot Lopez",
+          "nameEn": "Lopez Nachos",
+          "descriptionFi": "Rapeita nachoja, sulatejuustoa ja jalapenoja.",
+          "descriptionEn": "Crispy nachos with melted cheese and jalapeños.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "loaded nachos with melted cheese",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "side_guacamole",
+          "nameFi": "Tuore Guacamole",
+          "nameEn": "Fresh Guacamole",
+          "descriptionFi": "Käsintehtyä täyteläistä avokadotäytettä.",
+          "descriptionEn": "Handmade creamy avocado dip.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh guacamole dip",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "option_extra_sauce",
+      "nameFi": "Valitse kastike",
+      "nameEn": "Choose sauce",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sauce_spicy",
+          "nameFi": "Tulinen Salsa",
+          "nameEn": "Spicy Salsa",
+          "descriptionFi": "Lisää potkua annokseesi.",
+          "descriptionEn": "Add some kick to your meal.",
+          "priceCents": 150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "red spicy salsa",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "sauce_sourcream",
+          "nameFi": "Creme Fraiche",
+          "nameEn": "Creme Fraiche",
+          "descriptionFi": "Viilentävä lisä.",
+          "descriptionEn": "A cooling addition.",
+          "priceCents": 150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sour cream",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:10:44.146993+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

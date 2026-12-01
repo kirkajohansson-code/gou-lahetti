@@ -1,0 +1,240 @@
+{
+  "id": "osm-12218139655",
+  "slug": "soju-bar",
+  "osmId": "node/12218139655",
+  "name": "Soju Bar",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja korealaisia makuja Helsingin sydämestä. Soju Bar tarjoaa modernia korealaiskatu ruokaa ja tunnelmallisia juomia.",
+  "descriptionEn": "Authentic Korean flavors from the heart of Helsinki. Soju Bar offers modern Korean street food and atmospheric drinks.",
+  "cuisines": [
+    "korean"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2121195,
+    "lng": 25.0831506
+  },
+  "website": "https://www.thesojubar.com/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "korean street food spread soju",
+  "rating": 4.8,
+  "reviewCount": 79,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bulgogi_bibimbap",
+          "nameFi": "Bulgogi Bibimbap",
+          "nameEn": "Bulgogi Bibimbap",
+          "descriptionFi": "Paistettua naudanlihaa, tuoreita vihanneksia, paistettua kananmunaa ja mausteista gochujang-kastiketta riisipedillä.",
+          "descriptionEn": "Marinated beef bulgogi, fresh vegetables, fried egg, and spicy gochujang sauce served on a bed of rice.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bulgogi bibimbap bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "korean_fried_chicken",
+          "nameFi": "Korealainen paistettu kana",
+          "nameEn": "Korean Fried Chicken",
+          "descriptionFi": "Rapeaksi paistettua kanaa makean ja tulisen kastikkeen saattelemana. (6 kpl)",
+          "descriptionEn": "Crispy fried chicken glazed in a sweet and spicy sauce. (6 pcs)",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean fried chicken wings",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "japchae",
+          "nameFi": "Japchae",
+          "nameEn": "Japchae",
+          "descriptionFi": "Paistettua nuudelisalaattia, jossa on seesaminsiemeniä, vihanneksia ja seesamiöljyä.",
+          "descriptionEn": "Stir-fried glass noodles with vegetables, sesame seeds, and sesame oil.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "japchae glass noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1583032015879-e5022cb87c3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8amFwY2hhZSUyMGdsYXNzJTIwbm9vZGxlc3xlbnwwfDB8fHwxNzk2MTQxMjM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "small_plates",
+      "nameFi": "Pientuotteet",
+      "nameEn": "Small Plates",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kimchi_pancake",
+          "nameFi": "Kimchi-lettu",
+          "nameEn": "Kimchi Pancake",
+          "descriptionFi": "Rapea korealainen lettu, joka on maustettu hapatetulla kimchillä.",
+          "descriptionEn": "Savory and crispy Korean pancake flavored with fermented kimchi.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kimchi pancake",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kimbap",
+          "nameFi": "Kimbap",
+          "nameEn": "Kimbap",
+          "descriptionFi": "Korealainen riisirulla, jossa on täytteenä kurkkua, porkkanaa ja marinoitua kananmunaa.",
+          "descriptionEn": "Korean seaweed rice rolls filled with cucumber, carrot, and pickled egg.",
+          "priceCents": 1090,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kimbap rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "soju_classic",
+          "nameFi": "Soju (Original)",
+          "nameEn": "Soju (Original)",
+          "descriptionFi": "Perinteinen korealainen riisijuoma.",
+          "descriptionEn": "Traditional Korean rice liquor.",
+          "priceCents": 600,
+          "vatRate": 13.5,
+          "imageSearchQuery": "soju bottle glass",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "soju_size",
+              "nameFi": "Valitse koko",
+              "nameEn": "Select size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "single_shot",
+                  "nameFi": "Yksi annos",
+                  "nameEn": "Single shot",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "bottle",
+                  "nameFi": "Pullo",
+                  "nameEn": "Bottle",
+                  "priceDeltaCents": 1800,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "barley_tea",
+          "nameFi": "Ohratie",
+          "nameEn": "Barley Tea",
+          "descriptionFi": "Kylmää ja virkistävää korealaiselle aterialle sopivaa teetä.",
+          "descriptionEn": "Chilled and refreshing barley tea, perfect with your meal.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean barley tea iced",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:27:09.650785+00:00",
+  "woltStatus": "wolt_only",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/en/fin/helsinki/restaurant/the-soju-bar?srsltid=afmboorz6obndmlk6vqvnmhyx8yxzcrwkzwq1qnqf8fvwumq7icvgmiu",
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,225 @@
+{
+  "id": "osm-9663354817",
+  "slug": "tandoori-villa",
+  "osmId": "node/9663354817",
+  "name": "Tandoori Villa",
+  "venueType": "restaurant",
+  "descriptionFi": "Tandoori Villa tarjoaa aitoja intialaisia makuja Sörnäisten sydämessä.",
+  "descriptionEn": "Tandoori Villa offers authentic Indian flavors in the heart of Sörnäinen.",
+  "cuisines": [
+    "Indian"
+  ],
+  "address": "Sörnäistenlaituri 3",
+  "postalCode": "00540",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1851076,
+    "lng": 24.983768
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "indian food platter spices",
+  "rating": 4.5,
+  "reviewCount": 403,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starter_cat",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Samosa-annos",
+          "nameEn": "Samosa Trio",
+          "descriptionFi": "Kolme rapeaa maustettua samosaa, tarjoillaan chutneylla.",
+          "descriptionEn": "Three crispy spiced samosas served with chutney.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vegetable samosa with chutney",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Paneer Tikka",
+          "nameEn": "Paneer Tikka",
+          "descriptionFi": "Marinoituja paneer-juustokuutioita uunissa.",
+          "descriptionEn": "Marinated paneer cheese cubes roasted in tandoor oven.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "paneer tikka masala appetizer",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "main_cat",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_3",
+          "nameFi": "Butter Chicken",
+          "nameEn": "Butter Chicken",
+          "descriptionFi": "Klassinen kermainen kana kastike, valmistettu voilla ja tomaatilla.",
+          "descriptionEn": "Classic creamy chicken curry made with butter and tomato.",
+          "priceCents": 1590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "butter chicken curry",
+          "imageUrl": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8YnV0dGVyJTIwY2hpY2tlbiUyMGN1cnJ5fGVufDB8MHx8fDE3OTYwOTc3MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_4",
+          "nameFi": "Lamb Rogan Josh",
+          "nameEn": "Lamb Rogan Josh",
+          "descriptionFi": "Hitaasti haudutettua lammasta aromikkaassa kastikkeessa.",
+          "descriptionEn": "Slow-cooked lamb in a rich, aromatic gravy.",
+          "priceCents": 1790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "lamb rogan josh curry",
+          "imageUrl": "https://images.unsplash.com/photo-1710091691780-c7eb0dc50cf8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8bGFtYiUyMHJvZ2FuJTIwam9zaCUyMGN1cnJ5fGVufDB8MHx8fDE3OTYwOTc3MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Palak Paneer",
+          "nameEn": "Palak Paneer",
+          "descriptionFi": "Paneer-juustoa ja pinaattikastiketta.",
+          "descriptionEn": "Paneer cheese in a delicious spinach sauce.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "palak paneer spinach curry",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "side_cat",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Naan-leipä",
+          "nameEn": "Naan Bread",
+          "descriptionFi": "Tuoretta ja pehmeää naan-leipää.",
+          "descriptionEn": "Fresh and soft naan bread.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "indian garlic naan bread",
+          "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_1",
+              "nameFi": "Valitse maku",
+              "nameEn": "Choose flavor",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_1_1",
+                  "nameFi": "Tavallinen",
+                  "nameEn": "Plain",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_1_2",
+                  "nameFi": "Valkosipuli",
+                  "nameEn": "Garlic",
+                  "priceDeltaCents": 150,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:03:34.009497+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

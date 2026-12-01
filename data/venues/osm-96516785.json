@@ -1,0 +1,223 @@
+{
+  "id": "osm-96516785",
+  "slug": "rituals",
+  "osmId": "node/96516785",
+  "name": "Rituals",
+  "venueType": "beauty",
+  "descriptionFi": "Rituals - Kauneuden ja hyvinvoinnin lahja sinulle.",
+  "descriptionEn": "Rituals - A gift of beauty and well-being for you.",
+  "cuisines": [],
+  "address": "Itäkatu 1-5",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2113539,
+    "lng": 25.0816404
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "rituals cosmetics luxury products",
+  "rating": 4.3,
+  "reviewCount": 98,
+  "deliveryFeeCents": 190,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "body_care",
+      "nameFi": "Vartalonhoito",
+      "nameEn": "Body Care",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "body_cream_rituals",
+          "nameFi": "The Ritual of Sakura - Vartalovoide",
+          "nameEn": "The Ritual of Sakura - Body Cream",
+          "descriptionFi": "Pehmeä ja kosteuttava vartalovoide, joka tuoksuu kirsikankukkien loistossa.",
+          "descriptionEn": "A soft and moisturizing body cream infused with the scent of cherry blossoms.",
+          "priceCents": 2890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "rituals sakura body cream",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "body_scrub_rituals",
+          "nameFi": "The Ritual of Sakura - Vartalokuorinta",
+          "nameEn": "The Ritual of Sakura - Body Scrub",
+          "descriptionFi": "Kuoriva vartalokuorinta, joka tekee ihosta silkkisen pehmeän.",
+          "descriptionEn": "An exfoliating body scrub that leaves your skin silky smooth.",
+          "priceCents": 3290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "rituals sakura body scrub",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "home_scent",
+      "nameFi": "Tuoksut kotiin",
+      "nameEn": "Home Scents",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "scented_candle_rituals",
+          "nameFi": "The Ritual of Jing - Tuoksukynttilä",
+          "nameEn": "The Ritual of Jing - Scented Candle",
+          "descriptionFi": "Luo rauhoittava tunnelma kotiisi kukkaisella ja puun tuoksulla.",
+          "descriptionEn": "Create a calming atmosphere in your home with floral and woody notes.",
+          "priceCents": 2490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "rituals scented candle",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "room_spray_rituals",
+          "nameFi": "The Ritual of Sakura - Huonetuoksu",
+          "nameEn": "The Ritual of Sakura - Room Spray",
+          "descriptionFi": "Raikas huonetuoksu, joka tuo kevään tunnelman huoneeseen.",
+          "descriptionEn": "A fresh room spray that brings the feeling of spring to your room.",
+          "priceCents": 1990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "rituals room spray",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "gift_sets",
+      "nameFi": "Lahjasetit",
+      "nameEn": "Gift Sets",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "gift_set_sakura",
+          "nameFi": "Sakura Hyvinvointipaketti",
+          "nameEn": "Sakura Wellness Set",
+          "descriptionFi": "Upea lahjapaketti, joka sisältää parhaat Sakura-sarjan tuotteet.",
+          "descriptionEn": "A beautiful gift set containing the best products from the Sakura series.",
+          "priceCents": 5490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "rituals gift set sakura",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "gift_wrap",
+              "nameFi": "Paketointi",
+              "nameEn": "Packaging",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "standard",
+                  "nameFi": "Standardi",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "gift_wrap_premium",
+                  "nameFi": "Premium lahjapaperi (+3,90 €)",
+                  "nameEn": "Premium Gift Wrap (+3.90 €)",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hand_cream_rituals",
+          "nameFi": "The Ritual of Ayurveda - Käsivoide",
+          "nameEn": "The Ritual of Ayurveda - Hand Cream",
+          "descriptionFi": "Ravitseva käsivoide kuiville käsille.",
+          "descriptionEn": "Nourishing hand cream for dry hands.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "rituals ayurveda hand cream",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:56:36.126987+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

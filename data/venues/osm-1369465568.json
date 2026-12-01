@@ -1,0 +1,217 @@
+{
+  "id": "osm-1369465568",
+  "slug": "casa-largo",
+  "osmId": "node/1369465568",
+  "name": "Casa Largo",
+  "venueType": "restaurant",
+  "descriptionFi": "Casa Largo tarjoaa herkullisia välimerellisiä makuja sydämessä Helsinkiä.",
+  "descriptionEn": "Casa Largo offers delicious Mediterranean flavors in the heart of Helsinki.",
+  "cuisines": [
+    "Mediterranean",
+    "Italian"
+  ],
+  "address": "Asemanaukio 2",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1703163,
+    "lng": 24.9390984
+  },
+  "website": "https://www.raflaamo.fi/fi/helsinki/casa-largo",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "cozy mediterranean restaurant interior",
+  "rating": 4.4,
+  "reviewCount": 262,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 30,
+  "priceRange": 2,
+  "openingHoursRaw": "We,Th 12:00-24:00, Fr,Sa 12:00-02:00, Su-Tu 12:00-23:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "starters",
+      "nameFi": "Alkupalat",
+      "nameEn": "Starters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bruschetta_classic",
+          "nameFi": "Klassinen Bruschetta",
+          "nameEn": "Classic Bruschetta",
+          "descriptionFi": "Paahdettua hapanjuurileipää, tomaattia, basilikaa ja valkosipulia.",
+          "descriptionEn": "Toasted sourdough bread with tomatoes, basil, and garlic.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "classic tomato bruschetta",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "calamari_fritti",
+          "nameFi": "Friteeratut kalmarit",
+          "nameEn": "Fried Calamari",
+          "descriptionFi": "Rapeaksi paistetut kalmarit ja sitruunamajoneesi.",
+          "descriptionEn": "Crispy fried calamari served with lemon mayonnaise.",
+          "priceCents": 1350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fried calamari rings",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "lasagna_classica",
+          "nameFi": "Lasagne Classica",
+          "nameEn": "Classic Lasagna",
+          "descriptionFi": "Hitaasti haudutettua bolognesekastiketta, kermaista bechamelia ja parmesaania.",
+          "descriptionEn": "Slow-cooked bolognese sauce, creamy béchamel, and parmesan.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "homemade beef lasagna",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "salmon_fillet",
+          "nameFi": "Paistettu lohi",
+          "nameEn": "Pan-seared Salmon",
+          "descriptionFi": "Paistettua lohifilettä, uunijuureksia ja voikastiketta.",
+          "descriptionEn": "Pan-seared salmon fillet with roasted root vegetables and butter sauce.",
+          "priceCents": 1890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pan seared salmon with vegetables",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "truffle_pasta",
+          "nameFi": "Tryffelpasta",
+          "nameEn": "Truffle Pasta",
+          "descriptionFi": "Tuoretta pastaa, tryffeliöljyä, parmesaania ja parmankurkkuja.",
+          "descriptionEn": "Fresh pasta with truffle oil, parmesan, and toasted pine nuts.",
+          "priceCents": 1750,
+          "vatRate": 13.5,
+          "imageSearchQuery": "creamy truffle pasta",
+          "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "nameFi": "Jälkiruoat",
+      "nameEn": "Desserts",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "tiramisu_homemade",
+          "nameFi": "Itsetehty Tiramisu",
+          "nameEn": "Homemade Tiramisu",
+          "descriptionFi": "Perinteinen italialainen jälkiruoka mascarpone-kermalla.",
+          "descriptionEn": "Traditional Italian dessert with mascarpone cream.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tiramisu dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "panna_cotta",
+          "nameFi": "Marja Panna Cotta",
+          "nameEn": "Berry Panna Cotta",
+          "descriptionFi": "Samettinen vaniljapanna cotta ja metsämarjakastike.",
+          "descriptionEn": "Velvety vanilla panna cotta with wild berry sauce.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "berry panna cotta",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:07:14.990427+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

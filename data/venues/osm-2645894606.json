@@ -1,0 +1,201 @@
+{
+  "id": "osm-2645894606",
+  "slug": "tiny-food-s",
+  "osmId": "node/2645894606",
+  "name": "Tiny Food's",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja aasialaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Asian flavors from the heart of Helsinki.",
+  "cuisines": [
+    "chinese"
+  ],
+  "address": "Tallinnanaukio 1 B",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2095487,
+    "lng": 25.0773483
+  },
+  "website": "https://hunanxiaochifang.de.mikecrm.com/Hti4h9H",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1710508787399-e3dc878838a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpbmVzZSUyMGZvb2QlMjBzdGlyJTIwZnJ5JTIwYm93bHxlbnwwfDB8fHwxNzk2MTYyNjA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "chinese food stir fry bowl",
+  "rating": 4.6,
+  "reviewCount": 127,
+  "deliveryFeeCents": 390,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Courses",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Paistetut nuudelit ja kana",
+          "nameEn": "Fried Noodles with Chicken",
+          "descriptionFi": "Mausteiset nuudelit, kanaa, kasviksia ja soijakastiketta.",
+          "descriptionEn": "Spicy noodles with chicken, vegetables, and soy sauce.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chinese chicken fried noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Sweet & Sour Kana",
+          "nameEn": "Sweet & Sour Chicken",
+          "descriptionFi": "Rapeaa kanaa, ananasta ja paprikaa makeassa kastikkeessa.",
+          "descriptionEn": "Crispy chicken, pineapple, and bell peppers in sweet sauce.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "sweet and sour chicken chinese food",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Kung Pao -kana",
+          "nameEn": "Kung Pao Chicken",
+          "descriptionFi": "Tulinen kana, maapähkinöitä ja chiliä.",
+          "descriptionEn": "Spicy chicken with peanuts and chili.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kung pao chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1605704922285-e82455dba38b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a3VuZyUyMHBhbyUyMGNoaWNrZW58ZW58MHwwfHx8MTc5NjEwODc3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Riisiannokset",
+      "nameEn": "Rice Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Paistettu riisi",
+          "nameEn": "Egg Fried Rice",
+          "descriptionFi": "Klassinen paistettu riisi kananmunalla ja kevätsipulilla.",
+          "descriptionEn": "Classic fried rice with egg and spring onions.",
+          "priceCents": 1190,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chinese egg fried rice",
+          "imageUrl": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpbmVzZSUyMGVnZyUyMGZyaWVkJTIwcmljZXxlbnwwfDB8fHwxNzk2MTYyNDIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Veggies & Tofu",
+          "nameEn": "Vegetable & Tofu Stir-fry",
+          "descriptionFi": "Tuoreita sesongnin kasviksia ja rapeaa tofua.",
+          "descriptionEn": "Fresh seasonal vegetables and crispy tofu.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tofu vegetable stir fry",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisukkeet",
+      "nameEn": "Sides",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_6",
+          "nameFi": "Spring Rollit",
+          "nameEn": "Spring Rolls",
+          "descriptionFi": "Kaksi rapeaa kasvisrullaa.",
+          "descriptionEn": "Two crispy vegetable spring rolls.",
+          "priceCents": 690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chinese spring rolls",
+          "imageUrl": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8Y2hpbmVzZSUyMHNwcmluZyUyMHJvbGxzfGVufDB8MHx8fDE3OTYxNjI0MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:03:30.619642+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

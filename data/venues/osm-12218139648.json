@@ -1,0 +1,227 @@
+{
+  "id": "osm-12218139648",
+  "slug": "diwan-bagdad-sweet-s",
+  "osmId": "node/12218139648",
+  "name": "Diwan Bagdad Sweet's",
+  "venueType": "cafe",
+  "descriptionFi": "Diwan Bagdad Sweet's tarjoaa aitoja ja herkullisia Lähi-idän makeisia ja kahvilan herkkuja Helsingin sydämessä.",
+  "descriptionEn": "Diwan Bagdad Sweet's offers authentic and delicious Middle Eastern sweets and cafe treats in the heart of Helsinki.",
+  "cuisines": [
+    "Middle Eastern",
+    "Cafe",
+    "Desserts"
+  ],
+  "address": "Helsinki keskusta",
+  "postalCode": "00930",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.2109869,
+    "lng": 25.0812212
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "middle eastern sweets baklava tea cafe",
+  "rating": 4.7,
+  "reviewCount": 93,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": null,
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "sweets_baklava",
+      "nameFi": "Makeat Herkut",
+      "nameEn": "Sweet Treats",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "baklava_assorted",
+          "nameFi": "Valikoima Baklavat",
+          "nameEn": "Assorted Baklava",
+          "descriptionFi": "Perinteinen valikoima rapeita, siirappisia pähkinäleivonnaisia.",
+          "descriptionEn": "A traditional selection of crispy, syrup-soaked nut pastries.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "assorted baklava tray",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "kunafa_cheese",
+          "nameFi": "Kunafa",
+          "nameEn": "Kunafa",
+          "descriptionFi": "Lämmin ja juustoinen perinteinen jälkiruoka siirapilla.",
+          "descriptionEn": "Warm and cheesy traditional dessert with sweet syrup.",
+          "priceCents": 950,
+          "vatRate": 13.5,
+          "imageSearchQuery": "kunafa cheese dessert",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "maamoul_dates",
+          "nameFi": "Maamoul-keksit",
+          "nameEn": "Maamoul Cookies",
+          "descriptionFi": "Pähkinä- ja taatikatäytteiset perinteiset keksit.",
+          "descriptionEn": "Traditional cookies filled with nut and date paste.",
+          "priceCents": 790,
+          "vatRate": 13.5,
+          "imageSearchQuery": "maamoul date cookies",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks_coffee_tea",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "turkish_coffee",
+          "nameFi": "Turkkilainen Kahvi",
+          "nameEn": "Turkish Coffee",
+          "descriptionFi": "Vahva ja aromaattinen perinteinen kahvi.",
+          "descriptionEn": "Strong and aromatic traditional coffee.",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "turkish coffee cup",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "mint_tea",
+          "nameFi": "Minttutee",
+          "nameEn": "Mint Tea",
+          "descriptionFi": "Tuoreesta mintusta valmistettu lämmin tee.",
+          "descriptionEn": "Warm tea made from fresh mint.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "moroccan mint tea glass",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "specialty_platters",
+      "nameFi": "Tarjoilut",
+      "nameEn": "Platters",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "sweet_platter_large",
+          "nameFi": "Makeiden Herkkujen Tarjoilulautanen",
+          "nameEn": "Sweet Delights Platter",
+          "descriptionFi": "Suuri valikoima erilaisia makeita herkkuja jaettavaksi.",
+          "descriptionEn": "A large selection of various sweet treats to share.",
+          "priceCents": 2890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "middle eastern dessert platter",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "platter_size",
+              "nameFi": "Annoskoko",
+              "nameEn": "Platter Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "platter_standard",
+                  "nameFi": "Standard",
+                  "nameEn": "Standard",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "platter_extra",
+                  "nameFi": "Extra Suuri",
+                  "nameEn": "Extra Large",
+                  "priceDeltaCents": 850,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T22:25:47.650135+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

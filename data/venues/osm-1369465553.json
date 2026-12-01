@@ -1,0 +1,225 @@
+{
+  "id": "osm-1369465553",
+  "slug": "steissin-apteekki",
+  "osmId": "node/1369465553",
+  "name": "Steissin Apteekki",
+  "venueType": "pharmacy",
+  "descriptionFi": "Steissin Apteekki tarjoaa nopean toimituksen päivittäisiin tarpeisiisi. Valikoimamme sisältää lääkkeitä, hygienia- ja terveydenhoitotuotteita sekä nopeasti loppuvan päivittäistavaran.",
+  "descriptionEn": "Steissin Apteekki provides fast delivery for your daily needs. Our selection includes medicines, hygiene and healthcare products, as well as essential everyday items.",
+  "cuisines": [
+    "pharmacy"
+  ],
+  "address": "Elielinaukio 3",
+  "postalCode": "00100",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1717338,
+    "lng": 24.940702
+  },
+  "website": "https://www.steissinapteekki.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "pharmacy interior modern",
+  "rating": 4.4,
+  "reviewCount": 124,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 15,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 07:30-18:00; Sa 10:00-16:00; Su off",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_medicines_hygiene",
+      "nameFi": "Lääkkeet ja hygienia",
+      "nameEn": "Medicines & Hygiene",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_paracetamol",
+          "nameFi": "Parasetamoli 500mg (20 kpl)",
+          "nameEn": "Paracetamol 500mg (20 pcs)",
+          "descriptionFi": "Kipulääke ja kuumelääke.",
+          "descriptionEn": "Pain reliever and fever reducer.",
+          "priceCents": 690,
+          "vatRate": 13.5,
+          "imageSearchQuery": "paracetamol blister pack",
+          "imageUrl": "https://images.unsplash.com/photo-1588718889344-f7bd7a565d20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8cGFyYWNldGFtb2wlMjBibGlzdGVyJTIwcGFja3xlbnwwfDB8fHwxNzk2MTE5NTY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_handsanitizer",
+          "nameFi": "Käsihuuhde 50ml",
+          "nameEn": "Hand Sanitizer 50ml",
+          "descriptionFi": "Tehokas käsidesi taskukokoista.",
+          "descriptionEn": "Effective hand sanitizer in a travel size.",
+          "priceCents": 349,
+          "vatRate": 13.5,
+          "imageSearchQuery": "small hand sanitizer bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1588270498832-55b4b95449a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c21hbGwlMjBoYW5kJTIwc2FuaXRpemVyJTIwYm90dGxlfGVufDB8MHx8fDE3OTYxMDg3NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_first_aid",
+      "nameFi": "Ensiapu",
+      "nameEn": "First Aid",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_plasters",
+          "nameFi": "Laastarisetti (erikokoisia)",
+          "nameEn": "Plaster Assortment",
+          "descriptionFi": "Eri kokoisia laastareita haavojen suojaamiseen.",
+          "descriptionEn": "Assorted plaster sizes for wound protection.",
+          "priceCents": 420,
+          "vatRate": 13.5,
+          "imageSearchQuery": "adhesive bandages assortment",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "prod_disinfectant",
+          "nameFi": "Haavapuhdistusaine",
+          "nameEn": "Wound Disinfectant",
+          "descriptionFi": "Desinfioiva aine haavojen puhdistukseen.",
+          "descriptionEn": "Disinfectant solution for cleaning wounds.",
+          "priceCents": 590,
+          "vatRate": 13.5,
+          "imageSearchQuery": "wound antiseptic spray",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_daily_essentials",
+      "nameFi": "Päivittäistavarat",
+      "nameEn": "Daily Essentials",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "prod_tissue_pack",
+          "nameFi": "Nenäliinapakkaus",
+          "nameEn": "Tissue Pack",
+          "descriptionFi": "Pehmeät nenäliinat.",
+          "descriptionEn": "Soft facial tissues.",
+          "priceCents": 250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pocket tissue pack",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_size",
+              "nameFi": "Pakkauskoko",
+              "nameEn": "Pack Size",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_single",
+                  "nameFi": "Yksittäinen",
+                  "nameEn": "Single pack",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_multi",
+                  "nameFi": "3 kpl pakkaus",
+                  "nameEn": "3 pack",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prod_vitamin_c",
+          "nameFi": "C-vitamiini tabletit",
+          "nameEn": "Vitamin C Tablets",
+          "descriptionFi": "Vahvistaa vastustuskykyä.",
+          "descriptionEn": "Boosts your immune system.",
+          "priceCents": 890,
+          "vatRate": 13.5,
+          "imageSearchQuery": "vitamin c tablets bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T15:06:59.409041+00:00",
+  "woltStatus": "wolt_and_own_site",
+  "woltCheckMethod": "website_check",
+  "woltUrl": "https://wolt.com/fi/fin/helsinki/venue/steissin-apteekki?srsltid=aycx9vl202c51eith3lcys4ataj77xp0kakapxteg0pjwfm_q32qicsx",
+  "hasOwnOrdering": true
+}

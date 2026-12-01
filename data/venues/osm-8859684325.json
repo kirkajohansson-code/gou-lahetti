@@ -1,0 +1,202 @@
+{
+  "id": "osm-8859684325",
+  "slug": "mama-s-empanadas",
+  "osmId": "node/8859684325",
+  "name": "Mama's Empanadas",
+  "venueType": "cafe",
+  "descriptionFi": "Aitoja latinalaisamerikkalaisia empanadoja ja herkullisia lisukkeita.",
+  "descriptionEn": "Authentic Latin American empanadas and delicious sides.",
+  "cuisines": [
+    "Cafe",
+    "Latin American"
+  ],
+  "address": "Vaasankatu 11",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1884594,
+    "lng": 24.9585096
+  },
+  "website": null,
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "empanadas platter aesthetic",
+  "rating": 4.6,
+  "reviewCount": 649,
+  "deliveryFeeCents": 0,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 25,
+  "estimatedDeliveryMax": 35,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Sa 12:00-22:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "empanadas_main",
+      "nameFi": "Empanadat",
+      "nameEn": "Empanadas",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "emp_beef",
+          "nameFi": "Naudanliha-empanada",
+          "nameEn": "Beef Empanada",
+          "descriptionFi": "Perinteinen täyte: hitaasti haudutettua naudanlihaa, sipulia ja mausteita.",
+          "descriptionEn": "Traditional filling: slow-cooked beef, onions, and spices.",
+          "priceCents": 1250,
+          "vatRate": 13.5,
+          "imageSearchQuery": "beef empanada",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "emp_chicken",
+          "nameFi": "Kana-empanada",
+          "nameEn": "Chicken Empanada",
+          "descriptionFi": "Mehevä kana täyteläisellä kastikkeella ja mausteilla.",
+          "descriptionEn": "Juicy chicken with rich sauce and spices.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chicken empanada",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "emp_cheese_corn",
+          "nameFi": "Juusto & Maissi-empanada",
+          "nameEn": "Cheese & Corn Empanada",
+          "descriptionFi": "Vegetaarinen klassikko: sulavaa juustoa ja makeaa maissia.",
+          "descriptionEn": "Vegetarian classic: melted cheese and sweet corn.",
+          "priceCents": 1050,
+          "vatRate": 13.5,
+          "imageSearchQuery": "cheese and corn empanada",
+          "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "sides_category",
+      "nameFi": "Lisukkeet & Juomat",
+      "nameEn": "Sides & Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "side_guacamole",
+          "nameFi": "Guacamole-dippi",
+          "nameEn": "Guacamole Dip",
+          "descriptionFi": "Tuoretta avokadodippiä.",
+          "descriptionEn": "Fresh avocado dip.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "fresh guacamole dip",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "drink_agua",
+          "nameFi": "Agua Fresca",
+          "nameEn": "Agua Fresca",
+          "descriptionFi": "Raikas hedelmävesi (kysy päivän makuja).",
+          "descriptionEn": "Refreshing fruit water (ask for today's flavors).",
+          "priceCents": 450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "agua fresca fruit water",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "modifier_category",
+      "nameFi": "Muokkaa annostasi",
+      "nameEn": "Customize your order",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "mod_extra_sauce",
+          "nameFi": "Lisää kastike",
+          "nameEn": "Extra sauce",
+          "descriptionFi": "Valitse suosikkikastikkeeksi Chimichurri tai Salsa Roja.",
+          "descriptionEn": "Choose your favorite sauce: Chimichurri or Salsa Roja.",
+          "priceCents": 150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "chimichurri sauce",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T20:17:26.281879+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "heuristic",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

@@ -1,0 +1,247 @@
+{
+  "id": "osm-1734300492",
+  "slug": "tuk-tuk",
+  "osmId": "node/1734300492",
+  "name": "Tuk Tuk",
+  "venueType": "restaurant",
+  "descriptionFi": "Aitoja thaimaalaisia makuja Helsingin sydämestä.",
+  "descriptionEn": "Authentic Thai flavors from the heart of Helsinki.",
+  "cuisines": [
+    "thai"
+  ],
+  "address": "Vaasankatu 19",
+  "postalCode": "00500",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.1884812,
+    "lng": 24.9564424
+  },
+  "website": "https://www.facebook.com/Tuk-Tuk-thai-cuisine-105081149535550/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+  "coverImageSearchQuery": "thai food street photography",
+  "rating": 4.7,
+  "reviewCount": 92,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Fr 11:00-21:00; Sa,Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "cat_1",
+      "nameFi": "Suosikit",
+      "nameEn": "Favorites",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_1",
+          "nameFi": "Pad Thai",
+          "nameEn": "Pad Thai",
+          "descriptionFi": "Paistettua nuudelia, kananmunaa, tofuun, maapähkinöitä ja limettiä.",
+          "descriptionEn": "Stir-fried rice noodles with egg, tofu, peanuts, and lime.",
+          "priceCents": 1450,
+          "vatRate": 13.5,
+          "imageSearchQuery": "pad thai noodles",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_2",
+          "nameFi": "Thaimaalainen vihreä curry",
+          "nameEn": "Thai Green Curry",
+          "descriptionFi": "Kookosmaitoa, vihreää currytahnaa, bambunversoja ja kanaa.",
+          "descriptionEn": "Coconut milk, green curry paste, bamboo shoots, and chicken.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai green curry chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_3",
+          "nameFi": "Som Tum -salaatti",
+          "nameEn": "Som Tum Salad",
+          "descriptionFi": "Papaijasalaattia, chiliä, valkosipulia ja limeä.",
+          "descriptionEn": "Green papaya salad with chili, garlic, and lime.",
+          "priceCents": 1290,
+          "vatRate": 13.5,
+          "imageSearchQuery": "som tum papaya salad",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_2",
+      "nameFi": "Alkuperäiset maut",
+      "nameEn": "Authentic Flavors",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "item_4",
+          "nameFi": "Red Curry",
+          "nameEn": "Red Curry",
+          "descriptionFi": "Tulinen punainen curry kookosmaidolla ja kasviksilla.",
+          "descriptionEn": "Spicy red curry with coconut milk and vegetables.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai red curry",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_5",
+          "nameFi": "Tom Yum -keitto",
+          "nameEn": "Tom Yum Soup",
+          "descriptionFi": "Mausteinen ja hapan katkarapukeitto.",
+          "descriptionEn": "Spicy and sour shrimp soup.",
+          "priceCents": 1150,
+          "vatRate": 13.5,
+          "imageSearchQuery": "tom yum soup shrimp",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "item_6",
+          "nameFi": "Basil Chicken",
+          "nameEn": "Basil Chicken",
+          "descriptionFi": "Paistettua kanaa ja tuoretta basilikaa riisin kanssa.",
+          "descriptionEn": "Stir-fried chicken with fresh basil served with rice.",
+          "priceCents": 1390,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai basil chicken rice",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "cat_3",
+      "nameFi": "Lisätään",
+      "nameEn": "Add-ons",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "opt_1",
+          "nameFi": "Valitse proteiini",
+          "nameEn": "Choose protein",
+          "descriptionFi": "Lisää annokseen kanaa, tofua tai katkarapuja.",
+          "descriptionEn": "Add chicken, tofu, or shrimp to your dish.",
+          "priceCents": 350,
+          "vatRate": 13.5,
+          "imageSearchQuery": "thai protein options",
+          "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": [
+            {
+              "id": "opt_group_1",
+              "nameFi": "Proteiini",
+              "nameEn": "Protein",
+              "minSelect": 0,
+              "maxSelect": 1,
+              "options": [
+                {
+                  "id": "opt_val_1",
+                  "nameFi": "Kana",
+                  "nameEn": "Chicken",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_val_2",
+                  "nameFi": "Tofu",
+                  "nameEn": "Tofu",
+                  "priceDeltaCents": 0,
+                  "isDefault": false
+                },
+                {
+                  "id": "opt_val_3",
+                  "nameFi": "Katkaravut",
+                  "nameEn": "Shrimp",
+                  "priceDeltaCents": 450,
+                  "isDefault": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T19:48:39.595439+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}

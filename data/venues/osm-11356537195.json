@@ -1,0 +1,201 @@
+{
+  "id": "osm-11356537195",
+  "slug": "chingu-bbq",
+  "osmId": "node/11356537195",
+  "name": "Chingu BBQ",
+  "venueType": "restaurant",
+  "descriptionFi": "Aito korealainen BBQ-elämys Helsingin sydämessä.",
+  "descriptionEn": "Authentic Korean BBQ experience in the heart of Helsinki.",
+  "cuisines": [
+    "korean"
+  ],
+  "address": "Tukkutorinkuja 2",
+  "postalCode": "00580",
+  "city": "Helsinki",
+  "coordinates": {
+    "lat": 60.189915,
+    "lng": 24.976382
+  },
+  "website": "https://chingu.fi/",
+  "logoUrl": null,
+  "coverImageUrl": "https://images.unsplash.com/photo-1708388064672-6536507fdf6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a29yZWFuJTIwYmJxJTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDB8MHx8fDE3OTYxNDEyMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "coverImageSearchQuery": "korean bbq restaurant interior",
+  "rating": 4.4,
+  "reviewCount": 389,
+  "deliveryFeeCents": 290,
+  "minOrderCents": 1000,
+  "estimatedDeliveryMin": 20,
+  "estimatedDeliveryMax": 45,
+  "priceRange": 2,
+  "openingHoursRaw": "Mo-Th 10:30-21:00; Fr 10:30-23:00; Sa 11:00-23:00; Su 12:00-21:00",
+  "openingHours": [
+    {
+      "day": "mon",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "tue",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "wed",
+      "open": "10:30",
+      "close": "21:30",
+      "closed": false
+    },
+    {
+      "day": "thu",
+      "open": "10:30",
+      "close": "22:00",
+      "closed": false
+    },
+    {
+      "day": "fri",
+      "open": "10:30",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sat",
+      "open": "11:00",
+      "close": "23:00",
+      "closed": false
+    },
+    {
+      "day": "sun",
+      "open": "12:00",
+      "close": "21:00",
+      "closed": false
+    }
+  ],
+  "isOpen": true,
+  "categories": [
+    {
+      "id": "main_dishes",
+      "nameFi": "Pääruoat",
+      "nameEn": "Main Dishes",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "bulgogi_beef",
+          "nameFi": "Bulgogi Beef",
+          "nameEn": "Bulgogi Beef",
+          "descriptionFi": "Makea ja suolainen marinoitu naudanliha, tarjoillaan riisin ja pikkelöityjen vihannesten kanssa.",
+          "descriptionEn": "Sweet and savory marinated beef, served with rice and pickled vegetables.",
+          "priceCents": 1650,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean bulgogi beef bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "bibimbap_vege",
+          "nameFi": "Bibimbap (Kasvis)",
+          "nameEn": "Bibimbap (Vegetarian)",
+          "descriptionFi": "Klassinen korealainen riisikulho täytettynä tuoreilla kasviksilla, paistetulla munalla ja gochujang-kastikkeella.",
+          "descriptionEn": "Classic Korean rice bowl topped with fresh vegetables, a fried egg, and gochujang sauce.",
+          "priceCents": 1490,
+          "vatRate": 13.5,
+          "imageSearchQuery": "bibimbap bowl vegetable",
+          "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": true,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "dakgalbi_chicken",
+          "nameFi": "Dakgalbi",
+          "nameEn": "Dakgalbi",
+          "descriptionFi": "Mausteinen ja mehukas kana-kasviswokki.",
+          "descriptionEn": "Spicy and juicy chicken and vegetable stir-fry.",
+          "priceCents": 1550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean dakgalbi spicy chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "small_plates",
+      "nameFi": "Sivuruoat",
+      "nameEn": "Small Plates",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "kimchi_side",
+          "nameFi": "Kimchi",
+          "nameEn": "Kimchi",
+          "descriptionFi": "Perinteinen fermentoitu kaalilisuke.",
+          "descriptionEn": "Traditional fermented cabbage side dish.",
+          "priceCents": 550,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean kimchi",
+          "imageUrl": "https://images.unsplash.com/photo-1583224964978-2257b960c3d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8a29yZWFuJTIwa2ltY2hpfGVufDB8MHx8fDE3OTYxNDEyMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        },
+        {
+          "id": "pajeon_pancake",
+          "nameFi": "Pajeon",
+          "nameEn": "Pajeon",
+          "descriptionFi": "Korealainen kevätsipulileipä.",
+          "descriptionEn": "Korean savory scallion pancake.",
+          "priceCents": 990,
+          "vatRate": 13.5,
+          "imageSearchQuery": "korean scallion pancake pajeon",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nameFi": "Juomat",
+      "nameEn": "Drinks",
+      "descriptionFi": null,
+      "sortOrder": 0,
+      "items": [
+        {
+          "id": "soju_original",
+          "nameFi": "Soju",
+          "nameEn": "Soju",
+          "descriptionFi": "Perinteinen korealainen riisijuoma.",
+          "descriptionEn": "Traditional Korean rice liquor.",
+          "priceCents": 600,
+          "vatRate": 13.5,
+          "imageSearchQuery": "soju bottle",
+          "imageUrl": "https://images.unsplash.com/photo-1567143768137-1251ad4b85c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ5NTU2fDB8MXxzZWFyY2h8MXx8c29qdSUyMGJvdHRsZXxlbnwwfDB8fHwxNzk2MTQxMjM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "dietaryTags": [],
+          "isPopular": false,
+          "isAvailable": true,
+          "optionGroups": []
+        }
+      ]
+    }
+  ],
+  "dataSource": "osm+generated",
+  "updatedAt": "2026-12-01T21:05:59.545381+00:00",
+  "woltStatus": "not_on_wolt",
+  "woltCheckMethod": "website_check",
+  "woltUrl": null,
+  "hasOwnOrdering": false
+}
