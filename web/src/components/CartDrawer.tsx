@@ -132,7 +132,7 @@ export function CartDrawer() {
                   setConfirmedOrderId(null);
                   setIsCartOpen(false);
                 }}
-                className="mt-6 rounded-xl bg-[#ff6b00] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#e55a00]"
+                className="mt-6 rounded-xl bg-[#003da5] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#002b75]"
               >
                 Palaa selaamaan
               </button>
@@ -164,7 +164,7 @@ export function CartDrawer() {
                             .join(", ")}
                         </p>
                       )}
-                      <p className="mt-1 text-sm font-semibold text-[#ff6b00]">
+                      <p className="mt-1 text-sm font-semibold text-[#003da5]">
                         {formatEur(ci.unitPriceCents * ci.quantity)}
                       </p>
                     </div>
@@ -204,7 +204,7 @@ export function CartDrawer() {
                     required
                     value={address}
                     onChange={(e) => setAddress(e.target.value)}
-                    className="w-full rounded-lg border border-gray-200 px-3 py-2 text-sm focus:border-[#ff6b00] focus:outline-none"
+                    className="w-full rounded-lg border border-gray-200 px-3 py-2 text-sm focus:border-[#003da5] focus:outline-none"
                   />
                 </div>
                 <div>
@@ -216,7 +216,7 @@ export function CartDrawer() {
                     value={notes}
                     onChange={(e) => setNotes(e.target.value)}
                     placeholder="Esim. Ovikoodi 1234, jätä ovelle"
-                    className="w-full rounded-lg border border-gray-200 px-3 py-2 text-sm focus:border-[#ff6b00] focus:outline-none"
+                    className="w-full rounded-lg border border-gray-200 px-3 py-2 text-sm focus:border-[#003da5] focus:outline-none"
                   />
                 </div>
 
@@ -238,7 +238,7 @@ export function CartDrawer() {
                         onClick={() => setPaymentMethod(m.id)}
                         className={`rounded-lg border px-2 py-2 text-xs font-semibold transition ${
                           paymentMethod === m.id
-                            ? "border-[#ff6b00] bg-[#fff3e8] text-[#e55a00]"
+                            ? "border-[#003da5] bg-[#e8f0fe] text-[#002b75]"
                             : "border-gray-200 text-gray-700 hover:bg-gray-50"
                         }`}
                       >
@@ -259,7 +259,7 @@ export function CartDrawer() {
                           required
                           value={mobilePayPhone}
                           onChange={(e) => setMobilePayPhone(e.target.value)}
-                          className="w-full rounded-lg border border-gray-200 bg-white px-3 py-1.5 text-sm focus:border-[#ff6b00] focus:outline-none"
+                          className="w-full rounded-lg border border-gray-200 bg-white px-3 py-1.5 text-sm focus:border-[#003da5] focus:outline-none"
                         />
                         <p className="mt-1.5 text-[11px] text-gray-500">
                           Hyväksy maksu MobilePay-sovelluksessa tilauksen lähettämisen jälkeen.
@@ -292,7 +292,7 @@ export function CartDrawer() {
                             required
                             value={cardNumber}
                             onChange={(e) => setCardNumber(e.target.value)}
-                            className="w-full rounded-lg border border-gray-200 bg-white px-3 py-1.5 font-mono text-sm focus:border-[#ff6b00] focus:outline-none"
+                            className="w-full rounded-lg border border-gray-200 bg-white px-3 py-1.5 font-mono text-sm focus:border-[#003da5] focus:outline-none"
                           />
                         </div>
                         <div className="grid grid-cols-2 gap-2">
@@ -305,7 +305,7 @@ export function CartDrawer() {
                               required
                               value={cardExpiry}
                               onChange={(e) => setCardExpiry(e.target.value)}
-                              className="w-full rounded-lg border border-gray-200 bg-white px-3 py-1.5 font-mono text-sm focus:border-[#ff6b00] focus:outline-none"
+                              className="w-full rounded-lg border border-gray-200 bg-white px-3 py-1.5 font-mono text-sm focus:border-[#003da5] focus:outline-none"
                             />
                           </div>
                           <div>
@@ -317,7 +317,7 @@ export function CartDrawer() {
                               required
                               value={cardCvc}
                               onChange={(e) => setCardCvc(e.target.value)}
-                              className="w-full rounded-lg border border-gray-200 bg-white px-3 py-1.5 font-mono text-sm focus:border-[#ff6b00] focus:outline-none"
+                              className="w-full rounded-lg border border-gray-200 bg-white px-3 py-1.5 font-mono text-sm focus:border-[#003da5] focus:outline-none"
                             />
                           </div>
                         </div>
@@ -368,7 +368,7 @@ export function CartDrawer() {
               type="submit"
               form="checkout-form"
               disabled={submitting}
-              className="w-full rounded-xl bg-[#ff6b00] py-3.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#e55a00] disabled:opacity-60"
+              className="w-full rounded-xl bg-[#003da5] py-3.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#002b75] disabled:opacity-60"
             >
               {submitting
                 ? "Lähetetään tilausta..."

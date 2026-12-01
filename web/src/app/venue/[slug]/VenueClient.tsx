@@ -24,7 +24,7 @@ export function VenueClient({ slug }: { slug: string }) {
           </h1>
           <Link
             href="/"
-            className="mt-4 inline-flex items-center gap-2 rounded-xl bg-[#ff6b00] px-5 py-2.5 text-sm font-semibold text-white"
+            className="mt-4 inline-flex items-center gap-2 rounded-xl bg-[#003da5] px-5 py-2.5 text-sm font-semibold text-white"
           >
             <ArrowLeft className="h-4 w-4" />
             Takaisin etusivulle
@@ -107,7 +107,7 @@ export function VenueClient({ slug }: { slug: string }) {
                 onClick={() => setActiveCategory(cat.id)}
                 className={`shrink-0 rounded-full px-4 py-1.5 text-sm font-semibold transition ${
                   activeCategory === cat.id
-                    ? "bg-[#fff3e8] text-[#e55a00]"
+                    ? "bg-[#e8f0fe] text-[#002b75]"
                     : "text-gray-700 hover:bg-gray-100"
                 }`}
               >
@@ -122,7 +122,7 @@ export function VenueClient({ slug }: { slug: string }) {
               value={menuSearch}
               onChange={(e) => setMenuSearch(e.target.value)}
               placeholder={`Etsi myymälästä ${venue.name}...`}
-              className="w-full rounded-full border border-gray-200 bg-gray-100/80 py-1.5 pl-9 pr-3 text-xs text-gray-900 placeholder:text-gray-500 focus:border-[#ff6b00] focus:bg-white focus:outline-none"
+              className="w-full rounded-full border border-gray-200 bg-gray-100/80 py-1.5 pl-9 pr-3 text-xs text-gray-900 placeholder:text-gray-500 focus:border-[#003da5] focus:bg-white focus:outline-none"
             />
           </div>
         </div>
@@ -151,11 +151,11 @@ export function VenueClient({ slug }: { slug: string }) {
                     key={item.id}
                     type="button"
                     onClick={() => setActiveItem(item)}
-                    className="group relative flex items-stretch justify-between gap-3 rounded-2xl border border-gray-200/70 bg-white p-4 text-left shadow-xs transition hover:border-[#ff6b00]/40 hover:shadow-md"
+                    className="group relative flex items-stretch justify-between gap-3 rounded-2xl border border-gray-200/70 bg-white p-4 text-left shadow-xs transition hover:border-[#003da5]/40 hover:shadow-md"
                   >
                     <div className="flex min-w-0 flex-1 flex-col justify-between pr-1">
                       <div>
-                        <h3 className="line-clamp-1 text-sm font-bold text-gray-900 group-hover:text-[#ff6b00]">
+                        <h3 className="line-clamp-1 text-sm font-bold text-gray-900 group-hover:text-[#003da5]">
                           {item.nameFi}
                         </h3>
                         <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-gray-500">
@@ -163,7 +163,7 @@ export function VenueClient({ slug }: { slug: string }) {
                         </p>
                       </div>
                       <div className="mt-3 flex items-center gap-2">
-                        <span className="text-sm font-semibold text-[#ff6b00]">
+                        <span className="text-sm font-semibold text-[#003da5]">
                           {formatEur(item.priceCents)}
                         </span>
                         {item.dietaryTags.slice(0, 2).map((tag) => (
@@ -185,7 +185,7 @@ export function VenueClient({ slug }: { slug: string }) {
                           className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                         />
                       )}
-                      <span className="absolute right-1 top-1 flex h-7 w-7 items-center justify-center rounded-lg bg-[#fff3e8] text-[#ff6b00] shadow-xs transition group-hover:bg-[#ff6b00] group-hover:text-white">
+                      <span className="absolute right-1 top-1 flex h-7 w-7 items-center justify-center rounded-lg bg-[#e8f0fe] text-[#003da5] shadow-xs transition group-hover:bg-[#003da5] group-hover:text-white">
                         <Plus className="h-4 w-4" />
                       </span>
                     </div>

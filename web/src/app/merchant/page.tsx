@@ -253,7 +253,7 @@ export default function MerchantPortalPage() {
       <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
         <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
           <div>
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#ff6b00]">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#003da5]">
               <ChefHat className="h-4 w-4" />
               <span>Gou Kauppiasportaali & Keittiötabletti</span>
             </div>
@@ -266,7 +266,7 @@ export default function MerchantPortalPage() {
             <select
               value={selectedVenueId}
               onChange={(e) => setSelectedVenueId(e.target.value)}
-              className="max-w-xs rounded-xl border border-gray-200 bg-white px-3.5 py-2 text-sm font-semibold text-gray-800 shadow-xs focus:border-[#ff6b00] focus:outline-none"
+              className="max-w-xs rounded-xl border border-gray-200 bg-white px-3.5 py-2 text-sm font-semibold text-gray-800 shadow-xs focus:border-[#003da5] focus:outline-none"
             >
               {allVenues.slice(0, 60).map((v) => (
                 <option key={v.id} value={v.id}>
@@ -281,7 +281,7 @@ export default function MerchantPortalPage() {
                 onClick={() => setTab("kitchen")}
                 className={`rounded-lg px-3.5 py-1.5 text-xs font-bold transition ${
                   tab === "kitchen"
-                    ? "bg-[#ff6b00] text-white"
+                    ? "bg-[#003da5] text-white"
                     : "text-gray-600 hover:bg-gray-100"
                 }`}
               >
@@ -292,7 +292,7 @@ export default function MerchantPortalPage() {
                 onClick={() => setTab("campaigns")}
                 className={`rounded-lg px-3.5 py-1.5 text-xs font-bold transition ${
                   tab === "campaigns"
-                    ? "bg-[#ff6b00] text-white"
+                    ? "bg-[#003da5] text-white"
                     : "text-gray-600 hover:bg-gray-100"
                 }`}
               >
@@ -303,7 +303,7 @@ export default function MerchantPortalPage() {
                 onClick={() => setTab("ai")}
                 className={`flex items-center gap-1 rounded-lg px-3.5 py-1.5 text-xs font-bold transition ${
                   tab === "ai"
-                    ? "bg-[#ff6b00] text-white"
+                    ? "bg-[#003da5] text-white"
                     : "text-gray-600 hover:bg-gray-100"
                 }`}
               >
@@ -338,7 +338,7 @@ export default function MerchantPortalPage() {
                   </p>
                   <p className="mt-2 text-sm text-gray-800">{o.itemsSummary}</p>
                   <div className="mt-3 flex items-center justify-between border-t border-gray-100 pt-3">
-                    <span className="text-sm font-bold text-[#ff6b00]">
+                    <span className="text-sm font-bold text-[#003da5]">
                       {formatEur(o.totalCents)}
                     </span>
                     <button
@@ -346,7 +346,7 @@ export default function MerchantPortalPage() {
                       onClick={() => advanceOrder(o.id)}
                       className={`rounded-xl px-3.5 py-1.5 text-xs font-bold text-white transition ${
                         o.status === "new"
-                          ? "bg-[#ff6b00] hover:bg-[#e55a00]"
+                          ? "bg-[#003da5] hover:bg-[#002b75]"
                           : o.status === "preparing"
                             ? "bg-amber-500 hover:bg-amber-600"
                             : "bg-emerald-600"
@@ -367,7 +367,7 @@ export default function MerchantPortalPage() {
             <div className="space-y-4 lg:col-span-2">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <h2 className="flex items-center gap-2 text-lg font-extrabold text-gray-900">
-                  <UtensilsCrossed className="h-5 w-5 text-[#ff6b00]" />
+                  <UtensilsCrossed className="h-5 w-5 text-[#003da5]" />
                   <span>Pikamuutos: Loppu tänään & hinnat</span>
                 </h2>
               </div>
@@ -381,17 +381,17 @@ export default function MerchantPortalPage() {
                   value={newDishName}
                   onChange={(e) => setNewDishName(e.target.value)}
                   placeholder="Lisää uusi annos nopeasti..."
-                  className="flex-1 rounded-xl border border-gray-200 px-3 py-2 text-sm focus:border-[#ff6b00] focus:outline-none"
+                  className="flex-1 rounded-xl border border-gray-200 px-3 py-2 text-sm focus:border-[#003da5] focus:outline-none"
                 />
                 <input
                   type="text"
                   value={newDishPrice}
                   onChange={(e) => setNewDishPrice(e.target.value)}
-                  className="w-24 rounded-xl border border-gray-200 px-3 py-2 text-sm font-semibold focus:border-[#ff6b00] focus:outline-none"
+                  className="w-24 rounded-xl border border-gray-200 px-3 py-2 text-sm font-semibold focus:border-[#003da5] focus:outline-none"
                 />
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-1 rounded-xl bg-[#ff6b00] px-4 py-2 text-xs font-bold text-white hover:bg-[#e55a00]"
+                  className="inline-flex items-center gap-1 rounded-xl bg-[#003da5] px-4 py-2 text-xs font-bold text-white hover:bg-[#002b75]"
                 >
                   <Plus className="h-4 w-4" />
                   <span>Lisää</span>
@@ -498,7 +498,7 @@ export default function MerchantPortalPage() {
                   key={c.id}
                   className={`rounded-2xl border p-5 shadow-xs transition ${
                     active
-                      ? "border-[#ff6b00] bg-[#fff3e8]/40"
+                      ? "border-[#003da5] bg-[#e8f0fe]/40"
                       : "border-gray-200 bg-white"
                   }`}
                 >
@@ -509,7 +509,7 @@ export default function MerchantPortalPage() {
                     </span>
                     <Flame
                       className={`h-5 w-5 ${
-                        active ? "text-[#ff6b00]" : "text-gray-300"
+                        active ? "text-[#003da5]" : "text-gray-300"
                       }`}
                     />
                   </div>
@@ -522,7 +522,7 @@ export default function MerchantPortalPage() {
                     onClick={() => toggleCampaign(c.id)}
                     className={`mt-4 w-full rounded-xl py-2 text-xs font-bold transition ${
                       active
-                        ? "bg-[#ff6b00] text-white"
+                        ? "bg-[#003da5] text-white"
                         : "border border-gray-200 bg-white text-gray-700 hover:bg-gray-50"
                     }`}
                   >
@@ -538,7 +538,7 @@ export default function MerchantPortalPage() {
         {tab === "ai" && (
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
             <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-xs">
-              <div className="flex items-center gap-2 text-[#ff6b00]">
+              <div className="flex items-center gap-2 text-[#003da5]">
                 <Sparkles className="h-5 w-5" />
                 <h2 className="text-lg font-extrabold text-gray-900">
                   Tekoälyavusteinen menun päivitys (Gemma 4)
@@ -549,8 +549,8 @@ export default function MerchantPortalPage() {
                 hinnat alle — Gemma 4 jäsentää muutokset valmiiksi luonnokseksi.
               </p>
 
-              <label className="mt-4 flex cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-gray-300 bg-gray-50 p-6 text-center transition hover:border-[#ff6b00]">
-                <Camera className="h-8 w-8 text-[#ff6b00]" />
+              <label className="mt-4 flex cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-gray-300 bg-gray-50 p-6 text-center transition hover:border-[#003da5]">
+                <Camera className="h-8 w-8 text-[#003da5]" />
                 <span className="mt-2 text-sm font-bold text-gray-800">
                   {aiFileName
                     ? `Valittu kuva: ${aiFileName}`
@@ -578,14 +578,14 @@ export default function MerchantPortalPage() {
                   rows={4}
                   value={aiRawText}
                   onChange={(e) => setAiRawText(e.target.value)}
-                  className="w-full rounded-xl border border-gray-200 p-3 text-sm focus:border-[#ff6b00] focus:outline-none"
+                  className="w-full rounded-xl border border-gray-200 p-3 text-sm focus:border-[#003da5] focus:outline-none"
                 />
               </div>
 
               <button
                 type="button"
                 onClick={runAiMenuParse}
-                className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#ff6b00] py-3 text-sm font-bold text-white shadow-sm hover:bg-[#e55a00]"
+                className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#003da5] py-3 text-sm font-bold text-white shadow-sm hover:bg-[#002b75]"
               >
                 <Sparkles className="h-4 w-4" />
                 <span>Lue muutokset luonnokseksi</span>
@@ -620,14 +620,14 @@ export default function MerchantPortalPage() {
                         className="flex items-center justify-between rounded-xl border border-gray-100 bg-gray-50 p-3"
                       >
                         <div>
-                          <span className="rounded bg-[#fff3e8] px-1.5 py-0.5 text-[10px] font-bold uppercase text-[#e55a00]">
+                          <span className="rounded bg-[#e8f0fe] px-1.5 py-0.5 text-[10px] font-bold uppercase text-[#002b75]">
                             Uusi annos
                           </span>
                           <p className="mt-1 text-sm font-bold text-gray-900">
                             {d.nameFi}
                           </p>
                         </div>
-                        <span className="text-sm font-extrabold text-[#ff6b00]">
+                        <span className="text-sm font-extrabold text-[#003da5]">
                           {formatEur(d.newPriceCents)}
                         </span>
                       </div>

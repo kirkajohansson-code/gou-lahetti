@@ -64,7 +64,7 @@ export default function CouriersPage() {
       <Navbar />
 
       {/* Hero */}
-      <section className="bg-gradient-to-br from-[#ff6b00] to-[#e55a00] py-16 text-white">
+      <section className="bg-gradient-to-br from-[#003da5] to-[#002b75] py-16 text-white">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2">
           <div>
             <span className="inline-block rounded-full bg-white/15 px-3 py-1 text-xs font-bold uppercase tracking-wider">
@@ -81,7 +81,7 @@ export default function CouriersPage() {
             <div className="mt-6 flex flex-wrap gap-3">
               <a
                 href="#hakemus"
-                className="rounded-xl bg-white px-6 py-3 text-sm font-bold text-[#e55a00] shadow-sm transition hover:bg-gray-50"
+                className="rounded-xl bg-white px-6 py-3 text-sm font-bold text-[#002b75] shadow-sm transition hover:bg-gray-50"
               >
                 Hae lähetiksi nyt
               </a>
@@ -120,7 +120,7 @@ export default function CouriersPage() {
                   onClick={() => setVehicle(id)}
                   className={`flex flex-col items-center gap-1.5 rounded-xl border p-3 text-xs font-bold transition ${
                     vehicle === id
-                      ? "border-[#ff6b00] bg-[#fff3e8] text-[#e55a00]"
+                      ? "border-[#003da5] bg-[#e8f0fe] text-[#002b75]"
                       : "border-gray-200 text-gray-600 hover:bg-gray-50"
                   }`}
                 >
@@ -133,7 +133,7 @@ export default function CouriersPage() {
             <div className="mt-6">
               <div className="flex justify-between text-sm font-bold">
                 <span>Tunnit viikossa</span>
-                <span className="text-[#ff6b00]">{hoursPerWeek} h / vko</span>
+                <span className="text-[#003da5]">{hoursPerWeek} h / vko</span>
               </div>
               <input
                 type="range"
@@ -142,7 +142,7 @@ export default function CouriersPage() {
                 step={5}
                 value={hoursPerWeek}
                 onChange={(e) => setHoursPerWeek(Number(e.target.value))}
-                className="mt-2 w-full accent-[#ff6b00]"
+                className="mt-2 w-full accent-[#003da5]"
               />
             </div>
 
@@ -155,7 +155,7 @@ export default function CouriersPage() {
               </div>
               <div>
                 <p className="text-xs font-medium text-gray-500">Kuukaudessa</p>
-                <p className="text-2xl font-extrabold text-[#ff6b00]">
+                <p className="text-2xl font-extrabold text-[#003da5]">
                   ~{monthlyEur} €
                 </p>
               </div>
@@ -196,7 +196,7 @@ export default function CouriersPage() {
               key={title}
               className="rounded-2xl border border-gray-200/80 p-6 shadow-xs"
             >
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#fff3e8] text-[#ff6b00]">
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#e8f0fe] text-[#003da5]">
                 <Icon className="h-5 w-5" />
               </div>
               <h3 className="mt-4 text-lg font-bold text-gray-900">{title}</h3>
@@ -239,7 +239,7 @@ export default function CouriersPage() {
                     value={fullName}
                     onChange={(e) => setFullName(e.target.value)}
                     placeholder="Matti Meikäläinen"
-                    className="w-full rounded-xl border border-gray-200 px-3.5 py-2.5 text-sm focus:border-[#ff6b00] focus:outline-none"
+                    className="w-full rounded-xl border border-gray-200 px-3.5 py-2.5 text-sm focus:border-[#003da5] focus:outline-none"
                   />
                 </div>
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -253,7 +253,7 @@ export default function CouriersPage() {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="matti@esimerkki.fi"
-                      className="w-full rounded-xl border border-gray-200 px-3.5 py-2.5 text-sm focus:border-[#ff6b00] focus:outline-none"
+                      className="w-full rounded-xl border border-gray-200 px-3.5 py-2.5 text-sm focus:border-[#003da5] focus:outline-none"
                     />
                   </div>
                   <div>
@@ -266,7 +266,7 @@ export default function CouriersPage() {
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder="+358 40 123 4567"
-                      className="w-full rounded-xl border border-gray-200 px-3.5 py-2.5 text-sm focus:border-[#ff6b00] focus:outline-none"
+                      className="w-full rounded-xl border border-gray-200 px-3.5 py-2.5 text-sm focus:border-[#003da5] focus:outline-none"
                     />
                   </div>
                 </div>
@@ -277,7 +277,7 @@ export default function CouriersPage() {
                   <select
                     value={city}
                     onChange={(e) => setCity(e.target.value)}
-                    className="w-full rounded-xl border border-gray-200 bg-white px-3.5 py-2.5 text-sm focus:border-[#ff6b00] focus:outline-none"
+                    className="w-full rounded-xl border border-gray-200 bg-white px-3.5 py-2.5 text-sm focus:border-[#003da5] focus:outline-none"
                   >
                     <option value="Helsinki">Helsinki</option>
                     <option value="Espoo">Espoo</option>
@@ -290,7 +290,7 @@ export default function CouriersPage() {
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="w-full rounded-xl bg-[#ff6b00] py-3.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#e55a00] disabled:opacity-60"
+                  className="w-full rounded-xl bg-[#003da5] py-3.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#002b75] disabled:opacity-60"
                 >
                   {submitting ? "Lähetetään..." : "Lähetä hakemus"}
                 </button>
