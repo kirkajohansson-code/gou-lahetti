@@ -56,12 +56,25 @@ export function VenueClient({ slug }: { slug: string }) {
             <ArrowLeft className="h-3.5 w-3.5" />
             Kaikki toimipaikat
           </Link>
-          <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
-            {venue.name}
-          </h1>
-          <p className="mt-1 max-w-2xl text-sm text-white/90">
-            {venue.descriptionFi}
-          </p>
+          <div className="flex items-center gap-4">
+            {venue.logoUrl && (
+              <div className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-white/40 bg-white p-2 shadow-lg">
+                <img
+                  src={venue.logoUrl}
+                  alt={`${venue.name} logo`}
+                  className="max-h-full max-w-full object-contain"
+                />
+              </div>
+            )}
+            <div className="min-w-0">
+              <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
+                {venue.name}
+              </h1>
+              <p className="mt-1 max-w-2xl text-sm text-white/90">
+                {venue.descriptionFi}
+              </p>
+            </div>
+          </div>
           <div className="mt-3 flex flex-wrap items-center gap-4 text-xs font-medium text-white/90">
             <span className="flex items-center gap-1">
               <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
