@@ -76,10 +76,28 @@ const INITIAL_COURIERS: CourierRecord[] = [
   },
 ];
 
+const VENUE_TYPE_LABELS: Record<string, string> = {
+  restaurant: "Ravintolat",
+  fast_food: "Pikaruoka",
+  cafe: "Kahvilat",
+  bakery: "Leipomot",
+  grocery: "Päivittäistavarat",
+  pharmacy: "Apteekit",
+  beauty: "Kauneus",
+  pets: "Lemmikit",
+  electronics: "Elektroniikka",
+  toys: "Lelut & lapset",
+  home: "Koti & DIY",
+  flowers: "Kukat",
+  fashion: "Vaatteet",
+};
+
 export default function AdminDashboardPage() {
   const [tab, setTab] = useState<"venues" | "couriers" | "marketing">("venues");
   const [venues, setVenues] = useState<Venue[]>(() => getLocalVenues());
   const [venueQuery, setVenueQuery] = useState("");
+  const [selectedType, setSelectedType] = useState<string>("all");
+  const [selectedCity, setSelectedCity] = useState<string>("all");
   const [gapFilter, setGapFilter] = useState<
     "all" | "not_on_wolt" | "wolt_and_own_site" | "wolt_only"
   >("not_on_wolt");
@@ -117,16 +135,34 @@ export default function AdminDashboardPage() {
     [couriers]
   );
 
+  const typeCounts = useMemo(() => {
+    const map: Record<string, number> = {};
+    for (const v of venues) {
+      map[v.venueType] = (map[v.venueType] ?? 0) + 1;
+    }
+    return Object.entries(map).sort((a, b) => b[1] - a[1]);
+  }, [venues]);
+
   const filteredVenues = useMemo(() => {
     const q = venueQuery.trim().toLowerCase();
-    if (!q) return venues;
-    return venues.filter(
-      (v) =>
-        v.name.toLowerCase().includes(q) ||
-        v.address.toLowerCase().includes(q) ||
-        v.venueType.toLowerCase().includes(q)
-    );
-  }, [venues, venueQuery]);
+    return venues
+      .filter((v) => {
+        if (selectedType !== "all" && v.venueType !== selectedType) return false;
+        if (selectedCity !== "all" && v.city !== selectedCity) return false;
+        if (!q) return true;
+        return (
+          v.name.toLowerCase().includes(q) ||
+          v.address.toLowerCase().includes(q) ||
+          v.venueType.toLowerCase().includes(q) ||
+          v.city.toLowerCase().includes(q)
+        );
+      })
+      .sort((a, b) => {
+        const typeCmp = a.venueType.localeCompare(b.venueType, "fi");
+        if (typeCmp !== 0) return typeCmp;
+        return a.name.localeCompare(b.name, "fi");
+      });
+  }, [venues, venueQuery, selectedType, selectedCity]);
 
   const updateVenueWoltStatus = (
     id: string,
@@ -151,17 +187,26 @@ export default function AdminDashboardPage() {
 
   const gapFilteredVenues = useMemo(() => {
     const q = venueQuery.trim().toLowerCase();
-    return venues.filter((v) => {
-      const status = v.woltStatus ?? "not_on_wolt";
-      if (gapFilter !== "all" && status !== gapFilter) return false;
-      if (!q) return true;
-      return (
-        v.name.toLowerCase().includes(q) ||
-        v.address.toLowerCase().includes(q) ||
-        v.venueType.toLowerCase().includes(q)
-      );
-    });
-  }, [venues, gapFilter, venueQuery]);
+    return venues
+      .filter((v) => {
+        const status = v.woltStatus ?? "not_on_wolt";
+        if (gapFilter !== "all" && status !== gapFilter) return false;
+        if (selectedType !== "all" && v.venueType !== selectedType) return false;
+        if (selectedCity !== "all" && v.city !== selectedCity) return false;
+        if (!q) return true;
+        return (
+          v.name.toLowerCase().includes(q) ||
+          v.address.toLowerCase().includes(q) ||
+          v.venueType.toLowerCase().includes(q) ||
+          v.city.toLowerCase().includes(q)
+        );
+      })
+      .sort((a, b) => {
+        const typeCmp = a.venueType.localeCompare(b.venueType, "fi");
+        if (typeCmp !== 0) return typeCmp;
+        return a.name.localeCompare(b.name, "fi");
+      });
+  }, [venues, gapFilter, venueQuery, selectedType, selectedCity]);
 
   const exportLeadsCsv = () => {
     const headers = [
@@ -342,22 +387,66 @@ export default function AdminDashboardPage() {
 
         {/* Venues Tab */}
         {tab === "venues" && (
-          <div className="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-xs">
-            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-gray-200 p-4">
-              <h2 className="text-lg font-bold text-gray-900">
-                Ravintoloiden ja kauppojen hallinta
-              </h2>
-              <div className="relative w-full max-w-xs">
-                <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-400" />
-                <input
-                  type="search"
-                  value={venueQuery}
-                  onChange={(e) => setVenueQuery(e.target.value)}
-                  placeholder="Suodata nimellä tai osoitteella..."
-                  className="w-full rounded-lg border border-gray-200 py-1.5 pl-9 pr-3 text-sm focus:border-[#003da5] focus:outline-none"
-                />
-              </div>
+          <div className="space-y-4">
+            {/* Industry / vertical filter pills */}
+            <div className="flex flex-wrap items-center gap-2 rounded-2xl border border-gray-200 bg-white p-3.5 shadow-xs">
+              <button
+                type="button"
+                onClick={() => setSelectedType("all")}
+                className={`rounded-full px-3 py-1 text-xs font-bold transition ${
+                  selectedType === "all"
+                    ? "bg-[#003da5] text-white"
+                    : "bg-gray-100 text-gray-700 hover:bg-gray-200"
+                }`}
+              >
+                Kaikki toimialat ({venues.length})
+              </button>
+              {typeCounts.map(([type, count]) => (
+                <button
+                  key={type}
+                  type="button"
+                  onClick={() => setSelectedType(type)}
+                  className={`rounded-full px-3 py-1 text-xs font-bold transition ${
+                    selectedType === type
+                      ? "bg-[#003da5] text-white"
+                      : "bg-gray-100 text-gray-700 hover:bg-gray-200"
+                  }`}
+                >
+                  {VENUE_TYPE_LABELS[type] ?? type} ({count})
+                </button>
+              ))}
             </div>
+
+            <div className="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-xs">
+              <div className="flex flex-wrap items-center justify-between gap-3 border-b border-gray-200 p-4">
+                <h2 className="text-lg font-bold text-gray-900">
+                  Yritykset toimialoittain ({filteredVenues.length})
+                </h2>
+                <div className="flex flex-wrap items-center gap-2">
+                  <select
+                    value={selectedCity}
+                    onChange={(e) => setSelectedCity(e.target.value)}
+                    className="rounded-lg border border-gray-200 bg-white px-3 py-1.5 text-sm font-semibold text-gray-700"
+                  >
+                    <option value="all">Kaikki kaupungit</option>
+                    <option value="Helsinki">Helsinki</option>
+                    <option value="Espoo">Espoo</option>
+                    <option value="Vantaa">Vantaa</option>
+                    <option value="Turku">Turku</option>
+                    <option value="Tampere">Tampere</option>
+                  </select>
+                  <div className="relative w-56">
+                    <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-400" />
+                    <input
+                      type="search"
+                      value={venueQuery}
+                      onChange={(e) => setVenueQuery(e.target.value)}
+                      placeholder="Hae nimellä tai osoitteella..."
+                      className="w-full rounded-lg border border-gray-200 py-1.5 pl-9 pr-3 text-sm focus:border-[#003da5] focus:outline-none"
+                    />
+                  </div>
+                </div>
+              </div>
 
             <div className="overflow-x-auto">
               <table className="w-full text-left text-sm">
@@ -383,10 +472,14 @@ export default function AdminDashboardPage() {
                         <td className="px-4 py-3 font-semibold text-gray-900">
                           {v.name}
                         </td>
-                        <td className="px-4 py-3 capitalize text-gray-600">
-                          {v.venueType}
+                        <td className="px-4 py-3">
+                          <span className="rounded-md bg-[#e8f0fe] px-2 py-0.5 text-xs font-bold text-[#003da5]">
+                            {VENUE_TYPE_LABELS[v.venueType] ?? v.venueType}
+                          </span>
                         </td>
-                        <td className="px-4 py-3 text-gray-600">{v.address}</td>
+                        <td className="px-4 py-3 text-gray-600">
+                          {v.address}, {v.city}
+                        </td>
                         <td className="px-4 py-3 text-gray-700">{itemCount}</td>
                         <td className="px-4 py-3 text-gray-700">
                           {v.deliveryFeeCents === 0
@@ -427,6 +520,7 @@ export default function AdminDashboardPage() {
                   })}
                 </tbody>
               </table>
+            </div>
             </div>
           </div>
         )}
