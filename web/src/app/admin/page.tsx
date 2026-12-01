@@ -19,7 +19,12 @@ import {
   Utensils,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
-import { formatEur, getLocalVenues } from "@/lib/venues";
+import {
+  formatEur,
+  getHelsinkiDistrict,
+  getLocalVenues,
+  HELSINKI_DISTRICTS,
+} from "@/lib/venues";
 import type { Venue } from "@/types/schema";
 
 interface CourierRecord {
@@ -98,6 +103,7 @@ export default function AdminDashboardPage() {
   const [venueQuery, setVenueQuery] = useState("");
   const [selectedType, setSelectedType] = useState<string>("all");
   const [selectedCity, setSelectedCity] = useState<string>("all");
+  const [selectedDistrict, setSelectedDistrict] = useState<string>("all");
   const [gapFilter, setGapFilter] = useState<
     "all" | "not_on_wolt" | "wolt_and_own_site" | "wolt_only"
   >("not_on_wolt");
@@ -149,6 +155,13 @@ export default function AdminDashboardPage() {
       .filter((v) => {
         if (selectedType !== "all" && v.venueType !== selectedType) return false;
         if (selectedCity !== "all" && v.city !== selectedCity) return false;
+        if (
+          selectedCity === "Helsinki" &&
+          selectedDistrict !== "all" &&
+          getHelsinkiDistrict(v) !== selectedDistrict
+        ) {
+          return false;
+        }
         if (!q) return true;
         return (
           v.name.toLowerCase().includes(q) ||
@@ -193,6 +206,13 @@ export default function AdminDashboardPage() {
         if (gapFilter !== "all" && status !== gapFilter) return false;
         if (selectedType !== "all" && v.venueType !== selectedType) return false;
         if (selectedCity !== "all" && v.city !== selectedCity) return false;
+        if (
+          selectedCity === "Helsinki" &&
+          selectedDistrict !== "all" &&
+          getHelsinkiDistrict(v) !== selectedDistrict
+        ) {
+          return false;
+        }
         if (!q) return true;
         return (
           v.name.toLowerCase().includes(q) ||
@@ -780,7 +800,10 @@ export default function AdminDashboardPage() {
                 <div className="flex flex-wrap items-center gap-2">
                   <select
                     value={selectedCity}
-                    onChange={(e) => setSelectedCity(e.target.value)}
+                    onChange={(e) => {
+                      setSelectedCity(e.target.value);
+                      setSelectedDistrict("all");
+                    }}
                     className="rounded-lg border border-gray-200 bg-white px-3 py-1.5 text-sm font-semibold text-gray-700 focus:border-[#003da5] focus:outline-none"
                   >
                     <option value="all">Kaikki kaupungit</option>
@@ -790,6 +813,20 @@ export default function AdminDashboardPage() {
                     <option value="Turku">Turku</option>
                     <option value="Tampere">Tampere</option>
                   </select>
+                  {selectedCity === "Helsinki" && (
+                    <select
+                      value={selectedDistrict}
+                      onChange={(e) => setSelectedDistrict(e.target.value)}
+                      className="rounded-lg border border-[#003da5]/40 bg-[#e8f0fe] px-3 py-1.5 text-sm font-semibold text-[#003da5] focus:border-[#003da5] focus:outline-none"
+                    >
+                      <option value="all">Kaikki kaupunginosat</option>
+                      {HELSINKI_DISTRICTS.map((d) => (
+                        <option key={d} value={d}>
+                          {d}
+                        </option>
+                      ))}
+                    </select>
+                  )}
                   <input
                     type="search"
                     value={venueQuery}

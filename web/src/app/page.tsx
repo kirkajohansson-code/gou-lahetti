@@ -4,7 +4,13 @@ import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { ChevronRight, Clock, LayoutGrid, List, SlidersHorizontal, Star, Truck } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
-import { fetchVenues, formatEur, getLocalVenues } from "@/lib/venues";
+import {
+  fetchVenues,
+  formatEur,
+  getHelsinkiDistrict,
+  getLocalVenues,
+  HELSINKI_DISTRICTS,
+} from "@/lib/venues";
 import type { Venue, VenueType } from "@/types/schema";
 
 const VENUE_TYPE_TABS: {
@@ -75,6 +81,7 @@ export default function HomePage() {
   const [venues, setVenues] = useState<Venue[]>(() => getLocalVenues());
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedCity, setSelectedCity] = useState<string>("Kaikki");
+  const [selectedDistrict, setSelectedDistrict] = useState<string>("Kaikki");
   const [selectedType, setSelectedType] = useState<"all" | VenueType>("all");
   const [selectedCuisine, setSelectedCuisine] = useState<string | null>(null);
   const [onlyOpen, setOnlyOpen] = useState(false);
@@ -100,6 +107,13 @@ export default function HomePage() {
     return venues
       .filter((v) => {
         if (selectedCity !== "Kaikki" && v.city !== selectedCity) return false;
+        if (
+          selectedCity === "Helsinki" &&
+          selectedDistrict !== "Kaikki" &&
+          getHelsinkiDistrict(v) !== selectedDistrict
+        ) {
+          return false;
+        }
         if (selectedType !== "all" && v.venueType !== selectedType) return false;
         if (selectedCuisine && !v.cuisines.includes(selectedCuisine))
           return false;
@@ -128,7 +142,7 @@ export default function HomePage() {
         if (sortBy === "rating") return b.rating - a.rating;
         return b.reviewCount - a.reviewCount;
       });
-  }, [venues, searchQuery, selectedCity, selectedType, selectedCuisine, onlyOpen, onlyFreeDelivery, sortBy]);
+  }, [venues, searchQuery, selectedCity, selectedDistrict, selectedType, selectedCuisine, onlyOpen, onlyFreeDelivery, sortBy]);
 
   return (
     <div className="min-h-screen bg-white">
@@ -178,7 +192,10 @@ export default function HomePage() {
               <button
                 key={city}
                 type="button"
-                onClick={() => setSelectedCity(city)}
+                onClick={() => {
+                  setSelectedCity(city);
+                  setSelectedDistrict("Kaikki");
+                }}
                 className={`rounded-full px-3.5 py-1.5 text-xs font-extrabold transition ${selectedCity === city
                   ? "bg-[#ffd100] text-[#002b75] shadow-xs"
                   : "bg-white/15 text-white hover:bg-white/25"
@@ -188,6 +205,36 @@ export default function HomePage() {
               </button>
             ))}
           </div>
+
+          {selectedCity === "Helsinki" && (
+            <div className="mt-3 flex flex-wrap gap-1.5 border-t border-white/15 pt-3">
+              <button
+                type="button"
+                onClick={() => setSelectedDistrict("Kaikki")}
+                className={`rounded-full px-3 py-1 text-[11px] font-bold transition ${
+                  selectedDistrict === "Kaikki"
+                    ? "bg-white text-[#002b75]"
+                    : "bg-black/20 text-white/90 hover:bg-black/30"
+                }`}
+              >
+                Kaikki kaupunginosat
+              </button>
+              {HELSINKI_DISTRICTS.map((d) => (
+                <button
+                  key={d}
+                  type="button"
+                  onClick={() => setSelectedDistrict(d)}
+                  className={`rounded-full px-3 py-1 text-[11px] font-bold transition ${
+                    selectedDistrict === d
+                      ? "bg-white text-[#002b75]"
+                      : "bg-black/20 text-white/90 hover:bg-black/30"
+                  }`}
+                >
+                  {d}
+                </button>
+              ))}
+            </div>
+          )}
         </section>
 
         {/* Suositut ravintolat - Wolt-style brand logo strip */}

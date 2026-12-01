@@ -3,6 +3,41 @@ import { db, isFirebaseConfigured } from "./firebase";
 import type { CartItem, Venue } from "@/types/schema";
 import localVenues from "@/data/venues.json";
 
+export const HELSINKI_DISTRICTS = [
+  "Kamppi & Keskusta",
+  "Punavuori & Ullanlinna",
+  "Kallio & Sörnäinen",
+  "Töölö & Meilahti",
+  "Pasila & Vallila",
+  "Kruununhaka & Katajanokka",
+  "Kalasatama & Herttoniemi",
+  "Lauttasaari",
+] as const;
+
+export function getHelsinkiDistrict(venue: Venue): string | null {
+  if (venue.city !== "Helsinki") return null;
+  const pc = (venue.postalCode || "").trim();
+  if (["00120", "00140", "00150"].includes(pc)) return "Punavuori & Ullanlinna";
+  if (["00500", "00530"].includes(pc)) return "Kallio & Sörnäinen";
+  if (["00250", "00260", "00270"].includes(pc)) return "Töölö & Meilahti";
+  if (["00240", "00510", "00520", "00550"].includes(pc)) return "Pasila & Vallila";
+  if (["00130", "00160", "00170"].includes(pc)) return "Kruununhaka & Katajanokka";
+  if (["00540", "00580", "00800", "00810"].includes(pc)) return "Kalasatama & Herttoniemi";
+  if (["00200", "00210"].includes(pc)) return "Lauttasaari";
+  if (["00100", "00180"].includes(pc)) return "Kamppi & Keskusta";
+
+  // Coordinate fallback for OSM nodes missing postcode
+  const { lat, lng } = venue.coordinates;
+  if (lng < 24.90) return "Lauttasaari";
+  if (lat > 60.178 && lng >= 24.972) return "Kalasatama & Herttoniemi";
+  if (lat > 60.177 && lng >= 24.944) return "Kallio & Sörnäinen";
+  if (lat > 60.190 && lng >= 24.925) return "Pasila & Vallila";
+  if (lat > 60.174 && lng < 24.944) return "Töölö & Meilahti";
+  if (lat < 60.166 && lng < 24.950) return "Punavuori & Ullanlinna";
+  if (lng >= 24.950) return "Kruununhaka & Katajanokka";
+  return "Kamppi & Keskusta";
+}
+
 export function formatEur(cents: number): string {
   const euros = (cents / 100).toFixed(2).replace(".", ",");
   return `${euros} €`;
