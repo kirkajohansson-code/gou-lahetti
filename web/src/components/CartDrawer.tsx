@@ -1,12 +1,11 @@
 "use client";
 
 import React, { useState } from "react";
-import { addDoc, collection } from "firebase/firestore";
 import { CheckCircle2, Minus, Plus, ShoppingBag, X } from "lucide-react";
 import { useCart } from "@/context/CartContext";
 import { useLiveOrders } from "@/context/LiveOrdersContext";
 import { calculateVatBreakdown, formatEur } from "@/lib/venues";
-import { db, isFirebaseConfigured } from "@/lib/firebase";
+import { apiFetch, isApiConfigured } from "@/lib/apiClient";
 import type { Order } from "@/types/schema";
 
 export function CartDrawer() {
@@ -86,8 +85,15 @@ export function CartDrawer() {
         totalCents,
       });
       let orderId = liveOrder.code;
-      if (isFirebaseConfigured && db) {
-        await addDoc(collection(db, "orders"), order);
+      if (isApiConfigured) {
+        const res = await apiFetch("/api/orders", {
+          method: "POST",
+          body: JSON.stringify(order),
+        });
+        if (res.ok) {
+          const saved = await res.json();
+          if (saved.code) orderId = saved.code;
+        }
       }
       setConfirmedOrderId(orderId);
       clearCart();

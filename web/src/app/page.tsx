@@ -13,21 +13,21 @@ const VENUE_TYPE_TABS: {
   emoji: string;
   bg: string;
 }[] = [
-  { id: "all", label: "Kaikki", emoji: "✨", bg: "bg-sky-50" },
-  { id: "restaurant", label: "Ravintolat", emoji: "🍝", bg: "bg-amber-50" },
-  { id: "fast_food", label: "Pikaruoka", emoji: "🍔", bg: "bg-orange-50" },
-  { id: "grocery", label: "Päivittäistavarat", emoji: "🥑", bg: "bg-lime-50" },
-  { id: "pharmacy", label: "Apteekit & terveys", emoji: "💊", bg: "bg-rose-50" },
-  { id: "cafe", label: "Kahvilat", emoji: "☕", bg: "bg-stone-100" },
-  { id: "bakery", label: "Leipomot", emoji: "🥐", bg: "bg-yellow-50" },
-  { id: "beauty", label: "Kauneus", emoji: "🧴", bg: "bg-purple-50" },
-  { id: "pets", label: "Lemmikit", emoji: "🐾", bg: "bg-orange-50" },
-  { id: "electronics", label: "Elektroniikka", emoji: "🎧", bg: "bg-indigo-50" },
-  { id: "toys", label: "Lelut & lapset", emoji: "🧸", bg: "bg-pink-50" },
-  { id: "home", label: "Koti & DIY", emoji: "🪴", bg: "bg-emerald-50" },
-  { id: "flowers", label: "Kukat", emoji: "💐", bg: "bg-green-50" },
-  { id: "fashion", label: "Vaatteet", emoji: "👕", bg: "bg-cyan-50" },
-];
+    { id: "all", label: "Kaikki", emoji: "✨", bg: "bg-sky-50" },
+    { id: "restaurant", label: "Ravintolat", emoji: "🍝", bg: "bg-amber-50" },
+    { id: "fast_food", label: "Pikaruoka", emoji: "🍔", bg: "bg-orange-50" },
+    { id: "grocery", label: "Päivittäistavarat", emoji: "🥑", bg: "bg-lime-50" },
+    { id: "pharmacy", label: "Apteekit & terveys", emoji: "💊", bg: "bg-rose-50" },
+    { id: "cafe", label: "Kahvilat", emoji: "☕", bg: "bg-stone-100" },
+    { id: "bakery", label: "Leipomot", emoji: "🥐", bg: "bg-yellow-50" },
+    { id: "beauty", label: "Kauneus", emoji: "🧴", bg: "bg-purple-50" },
+    { id: "pets", label: "Lemmikit", emoji: "🐾", bg: "bg-orange-50" },
+    { id: "electronics", label: "Elektroniikka", emoji: "🎧", bg: "bg-indigo-50" },
+    { id: "toys", label: "Lelut & lapset", emoji: "🧸", bg: "bg-pink-50" },
+    { id: "home", label: "Koti & DIY", emoji: "🪴", bg: "bg-emerald-50" },
+    { id: "flowers", label: "Kukat", emoji: "💐", bg: "bg-green-50" },
+    { id: "fashion", label: "Vaatteet", emoji: "👕", bg: "bg-cyan-50" },
+  ];
 
 const CITIES = ["Kaikki", "Helsinki", "Espoo", "Vantaa", "Turku", "Tampere"] as const;
 
@@ -143,22 +143,20 @@ export default function HomePage() {
                 <button
                   type="button"
                   onClick={() => setDeliveryMode("delivery")}
-                  className={`rounded-full px-4 py-1.5 text-xs font-extrabold transition ${
-                    deliveryMode === "delivery"
-                      ? "bg-[#ffd100] text-[#002b75] shadow-xs"
-                      : "text-white hover:bg-white/10"
-                  }`}
+                  className={`rounded-full px-4 py-1.5 text-xs font-extrabold transition ${deliveryMode === "delivery"
+                    ? "bg-[#ffd100] text-[#002b75] shadow-xs"
+                    : "text-white hover:bg-white/10"
+                    }`}
                 >
                   Kotiinkuljetus
                 </button>
                 <button
                   type="button"
                   onClick={() => setDeliveryMode("pickup")}
-                  className={`rounded-full px-4 py-1.5 text-xs font-extrabold transition ${
-                    deliveryMode === "pickup"
-                      ? "bg-[#ffd100] text-[#002b75] shadow-xs"
-                      : "text-white hover:bg-white/10"
-                  }`}
+                  className={`rounded-full px-4 py-1.5 text-xs font-extrabold transition ${deliveryMode === "pickup"
+                    ? "bg-[#ffd100] text-[#002b75] shadow-xs"
+                    : "text-white hover:bg-white/10"
+                    }`}
                 >
                   Nouto
                 </button>
@@ -181,11 +179,10 @@ export default function HomePage() {
                 key={city}
                 type="button"
                 onClick={() => setSelectedCity(city)}
-                className={`rounded-full px-3.5 py-1.5 text-xs font-extrabold transition ${
-                  selectedCity === city
-                    ? "bg-[#ffd100] text-[#002b75] shadow-xs"
-                    : "bg-white/15 text-white hover:bg-white/25"
-                }`}
+                className={`rounded-full px-3.5 py-1.5 text-xs font-extrabold transition ${selectedCity === city
+                  ? "bg-[#ffd100] text-[#002b75] shadow-xs"
+                  : "bg-white/15 text-white hover:bg-white/25"
+                  }`}
               >
                 {city}
               </button>
@@ -262,20 +259,18 @@ export default function HomePage() {
                 className="group flex w-20 shrink-0 flex-col items-center gap-1.5 text-center"
               >
                 <div
-                  className={`flex h-16 w-16 items-center justify-center rounded-2xl text-2xl transition ${tab.bg} ${
-                    active
-                      ? "ring-2 ring-[#003da5] ring-offset-2"
-                      : "group-hover:scale-105"
-                  }`}
+                  className={`flex h-16 w-16 items-center justify-center rounded-2xl text-2xl transition ${tab.bg} ${active
+                    ? "ring-2 ring-[#003da5] ring-offset-2"
+                    : "group-hover:scale-105"
+                    }`}
                 >
                   {tab.emoji}
                 </div>
                 <span
-                  className={`line-clamp-2 text-[11px] leading-tight ${
-                    active
-                      ? "font-bold text-[#002b75]"
-                      : "font-medium text-gray-700"
-                  }`}
+                  className={`line-clamp-2 text-[11px] leading-tight ${active
+                    ? "font-bold text-[#002b75]"
+                    : "font-medium text-gray-700"
+                    }`}
                 >
                   {tab.label}
                 </span>
@@ -299,21 +294,21 @@ export default function HomePage() {
                   onlyOpen ||
                   onlyFreeDelivery ||
                   searchQuery) && (
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setSelectedType("all");
-                      setSelectedCity("Kaikki");
-                      setSelectedCuisine(null);
-                      setOnlyOpen(false);
-                      setOnlyFreeDelivery(false);
-                      setSearchQuery("");
-                    }}
-                    className="text-xs font-bold text-[#003da5] hover:underline"
-                  >
-                    Tyhjennä
-                  </button>
-                )}
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setSelectedType("all");
+                        setSelectedCity("Kaikki");
+                        setSelectedCuisine(null);
+                        setOnlyOpen(false);
+                        setOnlyFreeDelivery(false);
+                        setSearchQuery("");
+                      }}
+                      className="text-xs font-bold text-[#003da5] hover:underline"
+                    >
+                      Tyhjennä
+                    </button>
+                  )}
               </div>
 
               <div className="space-y-2">
@@ -382,11 +377,10 @@ export default function HomePage() {
                           prev === cuisine ? null : cuisine
                         )
                       }
-                      className={`rounded-full border px-2.5 py-1 text-[11px] font-semibold transition ${
-                        selectedCuisine === cuisine
-                          ? "border-[#003da5] bg-[#e8f0fe] text-[#002b75]"
-                          : "border-gray-200 text-gray-600 hover:bg-gray-50"
-                      }`}
+                      className={`rounded-full border px-2.5 py-1 text-[11px] font-semibold transition ${selectedCuisine === cuisine
+                        ? "border-[#003da5] bg-[#e8f0fe] text-[#002b75]"
+                        : "border-gray-200 text-gray-600 hover:bg-gray-50"
+                        }`}
                     >
                       {cuisine}
                     </button>
@@ -398,273 +392,268 @@ export default function HomePage() {
 
           {/* Right Main Feed */}
           <div className="min-w-0">
-        {/* Wolt-style quick filter bar & view toggle */}
-        <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex flex-wrap items-center gap-2">
-            <button
-              type="button"
-              onClick={() => setOnlyOpen((v) => !v)}
-              className={`rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
-                onlyOpen
-                  ? "border-[#003da5] bg-[#e8f0fe] text-[#002b75]"
-                  : "border-gray-200 bg-white text-gray-700 hover:bg-gray-50"
-              }`}
-            >
-              Avoinna nyt
-            </button>
-            <button
-              type="button"
-              onClick={() => setOnlyFreeDelivery((v) => !v)}
-              className={`rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
-                onlyFreeDelivery
-                  ? "border-[#003da5] bg-[#e8f0fe] text-[#002b75]"
-                  : "border-gray-200 bg-white text-gray-700 hover:bg-gray-50"
-              }`}
-            >
-              0 € kuljetus
-            </button>
+            {/* Wolt-style quick filter bar & view toggle */}
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => setOnlyOpen((v) => !v)}
+                  className={`rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${onlyOpen
+                    ? "border-[#003da5] bg-[#e8f0fe] text-[#002b75]"
+                    : "border-gray-200 bg-white text-gray-700 hover:bg-gray-50"
+                    }`}
+                >
+                  Avoinna nyt
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setOnlyFreeDelivery((v) => !v)}
+                  className={`rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${onlyFreeDelivery
+                    ? "border-[#003da5] bg-[#e8f0fe] text-[#002b75]"
+                    : "border-gray-200 bg-white text-gray-700 hover:bg-gray-50"
+                    }`}
+                >
+                  0 € kuljetus
+                </button>
 
-            <div className="flex items-center gap-1.5">
-              <SlidersHorizontal className="h-3.5 w-3.5 text-gray-400" />
-              <select
-                value={sortBy}
-                onChange={(e) => setSortBy(e.target.value as SortOption)}
-                className="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-semibold text-gray-700 focus:border-[#003da5] focus:outline-none"
-              >
-                <option value="popular">Lajittele: Suosituimmat</option>
-                <option value="fastest">Nopein toimitus</option>
-                <option value="cheapest">Edullisin kuljetus</option>
-                <option value="rating">Paras arvosana</option>
-              </select>
-            </div>
-
-            {(selectedType !== "all" ||
-              selectedCity !== "Kaikki" ||
-              selectedCuisine ||
-              onlyOpen ||
-              onlyFreeDelivery ||
-              searchQuery) && (
-              <button
-                type="button"
-                onClick={() => {
-                  setSelectedType("all");
-                  setSelectedCity("Kaikki");
-                  setSelectedCuisine(null);
-                  setOnlyOpen(false);
-                  setOnlyFreeDelivery(false);
-                  setSearchQuery("");
-                }}
-                className="px-2 py-1 text-xs font-semibold text-[#003da5] hover:underline"
-              >
-                Tyhjennä kaikki
-              </button>
-            )}
-          </div>
-
-          <div className="flex items-center gap-3">
-            <span className="text-sm font-bold text-gray-800">
-              {filtered.length} toimipaikkaa
-            </span>
-            <div className="flex rounded-lg border border-gray-200 bg-white p-0.5">
-              <button
-                type="button"
-                onClick={() => setViewMode("carousel")}
-                className={`rounded-md p-1.5 transition ${
-                  viewMode === "carousel"
-                    ? "bg-[#e8f0fe] text-[#002b75]"
-                    : "text-gray-400 hover:text-gray-700"
-                }`}
-                title="Annoskaruselli"
-              >
-                <List className="h-4 w-4" />
-              </button>
-              <button
-                type="button"
-                onClick={() => setViewMode("grid")}
-                className={`rounded-md p-1.5 transition ${
-                  viewMode === "grid"
-                    ? "bg-[#e8f0fe] text-[#002b75]"
-                    : "text-gray-400 hover:text-gray-700"
-                }`}
-                title="Korttinäkymä"
-              >
-                <LayoutGrid className="h-4 w-4" />
-              </button>
-            </div>
-          </div>
-        </div>
-
-        {/* Cuisine chips */}
-        <div className="no-scrollbar mb-6 flex flex-wrap gap-1.5">
-          {allCuisines.slice(0, 12).map((cuisine) => (
-            <button
-              key={cuisine}
-              type="button"
-              onClick={() =>
-                setSelectedCuisine((prev) =>
-                  prev === cuisine ? null : cuisine
-                )
-              }
-              className={`rounded-full border px-3 py-1 text-xs font-medium transition ${
-                selectedCuisine === cuisine
-                  ? "border-[#003da5] bg-[#e8f0fe] text-[#002b75]"
-                  : "border-gray-200 bg-white text-gray-600 hover:bg-gray-50"
-              }`}
-            >
-              {cuisine}
-            </button>
-          ))}
-        </div>
-
-        {/* Venue list: Wolt-style dish carousel OR grid */}
-        {filtered.length === 0 ? (
-          <div className="rounded-2xl border border-dashed border-gray-300 py-16 text-center text-gray-500">
-            <p className="text-lg font-semibold text-gray-700">
-              Ei hakutuloksia
-            </p>
-            <p className="mt-1 text-sm">
-              Kokeile eri hakusanaa tai tyhjennä suodattimet.
-            </p>
-          </div>
-        ) : viewMode === "carousel" ? (
-          <div className="space-y-8">
-            {filtered.map((venue) => {
-              const brand = getBrandStyle(venue);
-              const allItems = venue.categories.flatMap((c) => c.items).slice(0, 8);
-              return (
-                <section key={venue.id} className="space-y-3">
-                  <Link
-                    href={`/venue/${venue.slug}`}
-                    className="group flex items-center gap-3"
+                <div className="flex items-center gap-1.5">
+                  <SlidersHorizontal className="h-3.5 w-3.5 text-gray-400" />
+                  <select
+                    value={sortBy}
+                    onChange={(e) => setSortBy(e.target.value as SortOption)}
+                    className="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-semibold text-gray-700 focus:border-[#003da5] focus:outline-none"
                   >
-                    <div
-                      className={`flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-xl shadow-xs ${brand.bg} ${brand.text}`}
+                    <option value="popular">Lajittele: Suosituimmat</option>
+                    <option value="fastest">Nopein toimitus</option>
+                    <option value="cheapest">Edullisin kuljetus</option>
+                    <option value="rating">Paras arvosana</option>
+                  </select>
+                </div>
+
+                {(selectedType !== "all" ||
+                  selectedCity !== "Kaikki" ||
+                  selectedCuisine ||
+                  onlyOpen ||
+                  onlyFreeDelivery ||
+                  searchQuery) && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setSelectedType("all");
+                        setSelectedCity("Kaikki");
+                        setSelectedCuisine(null);
+                        setOnlyOpen(false);
+                        setOnlyFreeDelivery(false);
+                        setSearchQuery("");
+                      }}
+                      className="px-2 py-1 text-xs font-semibold text-[#003da5] hover:underline"
                     >
-                      {brand.domain ? (
-                        <img
-                          src={`https://www.google.com/s2/favicons?domain=${brand.domain}&sz=128`}
-                          alt={venue.name}
-                          className="h-8 w-8 object-contain"
-                        />
-                      ) : (
-                        <span className="text-sm font-black">
-                          {brand.shortLabel}
-                        </span>
-                      )}
-                    </div>
-                    <div className="min-w-0 flex-1">
-                      <div className="flex items-center gap-1">
-                        <h2 className="truncate text-base font-bold text-gray-900 group-hover:text-[#003da5]">
-                          {venue.name}
-                        </h2>
-                        <ChevronRight className="h-4 w-4 text-gray-400 transition group-hover:translate-x-0.5 group-hover:text-[#003da5]" />
+                      Tyhjennä kaikki
+                    </button>
+                  )}
+              </div>
+
+              <div className="flex items-center gap-3">
+                <span className="text-sm font-bold text-gray-800">
+                  {filtered.length} toimipaikkaa
+                </span>
+                <div className="flex rounded-lg border border-gray-200 bg-white p-0.5">
+                  <button
+                    type="button"
+                    onClick={() => setViewMode("carousel")}
+                    className={`rounded-md p-1.5 transition ${viewMode === "carousel"
+                      ? "bg-[#e8f0fe] text-[#002b75]"
+                      : "text-gray-400 hover:text-gray-700"
+                      }`}
+                    title="Annoskaruselli"
+                  >
+                    <List className="h-4 w-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setViewMode("grid")}
+                    className={`rounded-md p-1.5 transition ${viewMode === "grid"
+                      ? "bg-[#e8f0fe] text-[#002b75]"
+                      : "text-gray-400 hover:text-gray-700"
+                      }`}
+                    title="Korttinäkymä"
+                  >
+                    <LayoutGrid className="h-4 w-4" />
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            {/* Cuisine chips */}
+            <div className="no-scrollbar mb-6 flex flex-wrap gap-1.5">
+              {allCuisines.slice(0, 12).map((cuisine) => (
+                <button
+                  key={cuisine}
+                  type="button"
+                  onClick={() =>
+                    setSelectedCuisine((prev) =>
+                      prev === cuisine ? null : cuisine
+                    )
+                  }
+                  className={`rounded-full border px-3 py-1 text-xs font-medium transition ${selectedCuisine === cuisine
+                    ? "border-[#003da5] bg-[#e8f0fe] text-[#002b75]"
+                    : "border-gray-200 bg-white text-gray-600 hover:bg-gray-50"
+                    }`}
+                >
+                  {cuisine}
+                </button>
+              ))}
+            </div>
+
+            {/* Venue list: Wolt-style dish carousel OR grid */}
+            {filtered.length === 0 ? (
+              <div className="rounded-2xl border border-dashed border-gray-300 py-16 text-center text-gray-500">
+                <p className="text-lg font-semibold text-gray-700">
+                  Ei hakutuloksia
+                </p>
+                <p className="mt-1 text-sm">
+                  Kokeile eri hakusanaa tai tyhjennä suodattimet.
+                </p>
+              </div>
+            ) : viewMode === "carousel" ? (
+              <div className="space-y-8">
+                {filtered.map((venue) => {
+                  const brand = getBrandStyle(venue);
+                  const allItems = venue.categories.flatMap((c) => c.items).slice(0, 8);
+                  return (
+                    <section key={venue.id} className="space-y-3">
+                      <Link
+                        href={`/venue/${venue.slug}`}
+                        className="group flex items-center gap-3"
+                      >
+                        <div
+                          className={`flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-xl shadow-xs ${brand.bg} ${brand.text}`}
+                        >
+                          {brand.domain ? (
+                            <img
+                              src={`https://www.google.com/s2/favicons?domain=${brand.domain}&sz=128`}
+                              alt={venue.name}
+                              className="h-8 w-8 object-contain"
+                            />
+                          ) : (
+                            <span className="text-sm font-black">
+                              {brand.shortLabel}
+                            </span>
+                          )}
+                        </div>
+                        <div className="min-w-0 flex-1">
+                          <div className="flex items-center gap-1">
+                            <h2 className="truncate text-base font-bold text-gray-900 group-hover:text-[#003da5]">
+                              {venue.name}
+                            </h2>
+                            <ChevronRight className="h-4 w-4 text-gray-400 transition group-hover:translate-x-0.5 group-hover:text-[#003da5]" />
+                          </div>
+                          <div className="flex flex-wrap items-center gap-2 text-xs text-gray-500">
+                            <span>
+                              {venue.deliveryFeeCents === 0
+                                ? "0,00 €"
+                                : formatEur(venue.deliveryFeeCents)}
+                            </span>
+                            <span>•</span>
+                            <span>
+                              {venue.estimatedDeliveryMin}–{venue.estimatedDeliveryMax} min
+                            </span>
+                            <span>•</span>
+                            <span className="inline-flex items-center gap-0.5 font-semibold text-gray-700">
+                              <Star className="h-3 w-3 fill-amber-400 text-amber-400" />
+                              {venue.rating.toFixed(1)}
+                            </span>
+                            <span>•</span>
+                            <span>{venue.city}</span>
+                          </div>
+                        </div>
+                      </Link>
+
+                      <div className="no-scrollbar flex gap-3 overflow-x-auto pb-2">
+                        {allItems.map((item) => (
+                          <Link
+                            key={item.id}
+                            href={`/venue/${venue.slug}`}
+                            className="group flex w-56 shrink-0 flex-col overflow-hidden rounded-2xl border border-gray-200/70 bg-white shadow-xs transition hover:border-[#003da5]/40 hover:shadow-md"
+                          >
+                            <div className="px-3 pt-2.5 text-xs font-semibold text-gray-900">
+                              <span className="line-clamp-1">
+                                {item.nameFi} ·{" "}
+                                <span className="text-[#003da5]">
+                                  {formatEur(item.priceCents)}
+                                </span>
+                              </span>
+                            </div>
+                            <div className="mt-2 h-32 w-full overflow-hidden bg-gray-50">
+                              {item.imageUrl && (
+                                <img
+                                  src={item.imageUrl}
+                                  alt={item.nameFi}
+                                  className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                                />
+                              )}
+                            </div>
+                          </Link>
+                        ))}
                       </div>
-                      <div className="flex flex-wrap items-center gap-2 text-xs text-gray-500">
-                        <span>
+                    </section>
+                  );
+                })}
+              </div>
+            ) : (
+              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                {filtered.map((venue) => (
+                  <Link
+                    key={venue.id}
+                    href={`/venue/${venue.slug}`}
+                    className="group overflow-hidden rounded-2xl border border-gray-200/80 bg-white shadow-xs transition hover:-translate-y-0.5 hover:shadow-md"
+                  >
+                    <div className="relative aspect-[16/9] w-full overflow-hidden bg-gray-100">
+                      {venue.coverImageUrl && (
+                        <img
+                          src={venue.coverImageUrl}
+                          alt={venue.name}
+                          className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                        />
+                      )}
+                      <div className="absolute right-3 top-3 rounded-lg bg-white/95 px-2.5 py-1 text-xs font-bold text-gray-900 shadow-xs">
+                        {venue.estimatedDeliveryMin}–{venue.estimatedDeliveryMax} min
+                      </div>
+                    </div>
+
+                    <div className="p-4">
+                      <div className="flex items-start justify-between gap-2">
+                        <div className="min-w-0">
+                          <h2 className="truncate text-base font-bold text-gray-900 group-hover:text-[#003da5]">
+                            {venue.name}
+                          </h2>
+                          <p className="mt-0.5 truncate text-xs text-gray-500">
+                            {venue.cuisines.join(" • ")} • {venue.address}
+                          </p>
+                        </div>
+                        <div className="flex shrink-0 items-center gap-1 rounded-md bg-gray-100 px-2 py-0.5 text-xs font-bold text-gray-800">
+                          <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+                          <span>{venue.rating.toFixed(1)}</span>
+                        </div>
+                      </div>
+
+                      <div className="mt-3 flex items-center justify-between border-t border-gray-100 pt-2.5 text-xs text-gray-500">
+                        <span className="flex items-center gap-1 font-medium text-gray-700">
+                          <Truck className="h-3.5 w-3.5 text-[#003da5]" />
                           {venue.deliveryFeeCents === 0
-                            ? "0,00 €"
+                            ? "Ilmainen kuljetus"
                             : formatEur(venue.deliveryFeeCents)}
                         </span>
-                        <span>•</span>
-                        <span>
-                          {venue.estimatedDeliveryMin}–{venue.estimatedDeliveryMax} min
+                        <span className="flex items-center gap-1">
+                          <Clock className="h-3.5 w-3.5" />
+                          {"€".repeat(venue.priceRange)}
                         </span>
-                        <span>•</span>
-                        <span className="inline-flex items-center gap-0.5 font-semibold text-gray-700">
-                          <Star className="h-3 w-3 fill-amber-400 text-amber-400" />
-                          {venue.rating.toFixed(1)}
-                        </span>
-                        <span>•</span>
-                        <span>{venue.city}</span>
                       </div>
                     </div>
                   </Link>
-
-                  <div className="no-scrollbar flex gap-3 overflow-x-auto pb-2">
-                    {allItems.map((item) => (
-                      <Link
-                        key={item.id}
-                        href={`/venue/${venue.slug}`}
-                        className="group flex w-56 shrink-0 flex-col overflow-hidden rounded-2xl border border-gray-200/70 bg-white shadow-xs transition hover:border-[#003da5]/40 hover:shadow-md"
-                      >
-                        <div className="px-3 pt-2.5 text-xs font-semibold text-gray-900">
-                          <span className="line-clamp-1">
-                            {item.nameFi} ·{" "}
-                            <span className="text-[#003da5]">
-                              {formatEur(item.priceCents)}
-                            </span>
-                          </span>
-                        </div>
-                        <div className="mt-2 h-32 w-full overflow-hidden bg-gray-50">
-                          {item.imageUrl && (
-                            <img
-                              src={item.imageUrl}
-                              alt={item.nameFi}
-                              className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-                            />
-                          )}
-                        </div>
-                      </Link>
-                    ))}
-                  </div>
-                </section>
-              );
-            })}
-          </div>
-        ) : (
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {filtered.map((venue) => (
-              <Link
-                key={venue.id}
-                href={`/venue/${venue.slug}`}
-                className="group overflow-hidden rounded-2xl border border-gray-200/80 bg-white shadow-xs transition hover:-translate-y-0.5 hover:shadow-md"
-              >
-                <div className="relative aspect-[16/9] w-full overflow-hidden bg-gray-100">
-                  {venue.coverImageUrl && (
-                    <img
-                      src={venue.coverImageUrl}
-                      alt={venue.name}
-                      className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-                    />
-                  )}
-                  <div className="absolute right-3 top-3 rounded-lg bg-white/95 px-2.5 py-1 text-xs font-bold text-gray-900 shadow-xs">
-                    {venue.estimatedDeliveryMin}–{venue.estimatedDeliveryMax} min
-                  </div>
-                </div>
-
-                <div className="p-4">
-                  <div className="flex items-start justify-between gap-2">
-                    <div className="min-w-0">
-                      <h2 className="truncate text-base font-bold text-gray-900 group-hover:text-[#003da5]">
-                        {venue.name}
-                      </h2>
-                      <p className="mt-0.5 truncate text-xs text-gray-500">
-                        {venue.cuisines.join(" • ")} • {venue.address}
-                      </p>
-                    </div>
-                    <div className="flex shrink-0 items-center gap-1 rounded-md bg-gray-100 px-2 py-0.5 text-xs font-bold text-gray-800">
-                      <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
-                      <span>{venue.rating.toFixed(1)}</span>
-                    </div>
-                  </div>
-
-                  <div className="mt-3 flex items-center justify-between border-t border-gray-100 pt-2.5 text-xs text-gray-500">
-                    <span className="flex items-center gap-1 font-medium text-gray-700">
-                      <Truck className="h-3.5 w-3.5 text-[#003da5]" />
-                      {venue.deliveryFeeCents === 0
-                        ? "Ilmainen kuljetus"
-                        : formatEur(venue.deliveryFeeCents)}
-                    </span>
-                    <span className="flex items-center gap-1">
-                      <Clock className="h-3.5 w-3.5" />
-                      {"€".repeat(venue.priceRange)}
-                    </span>
-                  </div>
-                </div>
-              </Link>
-            ))}
-          </div>
-        )}
+                ))}
+              </div>
+            )}
           </div>
         </div>
       </main>

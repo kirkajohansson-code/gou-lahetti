@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState } from "react";
-import { addDoc, collection } from "firebase/firestore";
 import {
   Bike,
   Car,
@@ -12,7 +11,7 @@ import {
   Smartphone,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
-import { db, isFirebaseConfigured } from "@/lib/firebase";
+import { apiFetch, isApiConfigured } from "@/lib/apiClient";
 
 type VehicleType = "bike" | "scooter" | "car";
 
@@ -40,14 +39,10 @@ export default function CouriersPage() {
     e.preventDefault();
     setSubmitting(true);
     try {
-      if (isFirebaseConfigured && db) {
-        await addDoc(collection(db, "courier_applications"), {
-          fullName,
-          email,
-          phone,
-          city,
-          vehicle,
-          createdAt: new Date().toISOString(),
+      if (isApiConfigured) {
+        await apiFetch("/api/couriers/apply", {
+          method: "POST",
+          body: JSON.stringify({ fullName, email, phone, city, vehicle }),
         });
       }
       setSubmitted(true);
