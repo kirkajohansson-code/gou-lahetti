@@ -2,7 +2,7 @@
 
 import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { Star, Truck } from "lucide-react";
+import { Search, Star, Tag, Truck, X } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import {
   fetchVenues,
@@ -71,12 +71,15 @@ function getBrandStyle(venue: Venue): BrandLogoStyle {
 }
 
 function DiscoveryCard({ venue }: { venue: Venue }) {
+  const primaryCuisine = venue.cuisines[0] || "Ravintola";
+  const isFree = venue.deliveryFeeCents === 0;
+
   return (
     <Link
       href={`/venue/${venue.slug}`}
-      className="group overflow-hidden rounded-2xl border border-gray-200/70 bg-white shadow-xs transition hover:-translate-y-0.5 hover:shadow-md"
+      className="group flex flex-col overflow-hidden rounded-2xl bg-white transition"
     >
-      <div className="relative aspect-[16/10] w-full overflow-hidden bg-gray-100">
+      <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-gray-200/70 bg-gray-100 shadow-xs">
         {venue.coverImageUrl && (
           <img
             src={venue.coverImageUrl}
@@ -85,43 +88,65 @@ function DiscoveryCard({ venue }: { venue: Venue }) {
             className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
           />
         )}
-        {venue.deliveryFeeCents === 0 && (
-          <span className="absolute left-2.5 top-2.5 rounded-full bg-[#ffd100] px-2.5 py-0.5 text-[11px] font-extrabold text-[#002b75] shadow-xs">
-            0 € kuljetusmaksu
+        {!venue.isOpen && (
+          <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/50 p-3 text-center">
+            <span className="text-xs font-bold text-white/95">
+              Aukeaa klo 10:30
+            </span>
+            <span className="mt-2 rounded-full bg-white px-4 py-1.5 text-xs font-extrabold text-[#003da5] shadow-sm transition group-hover:bg-[#ffd100] group-hover:text-[#002b75]">
+              Tee ennakkotilaus
+            </span>
+          </div>
+        )}
+        {venue.isOpen && (
+          <span className="absolute bottom-2.5 right-2.5 rounded-full bg-white/95 px-2.5 py-0.5 text-[11px] font-extrabold text-gray-900 shadow-xs backdrop-blur-xs">
+            {venue.estimatedDeliveryMin}–{venue.estimatedDeliveryMax} min
           </span>
         )}
       </div>
 
-      <div className="p-3.5">
+      <div className="px-0.5 pt-2.5">
         <div className="flex items-start justify-between gap-2">
-          <div className="min-w-0">
-            <h3 className="truncate text-sm font-bold text-gray-900 group-hover:text-[#003da5]">
-              {venue.name}
-            </h3>
-            <p className="mt-0.5 truncate text-xs text-gray-500">
-              {venue.descriptionFi}
-            </p>
-          </div>
-          <span className="shrink-0 rounded-lg bg-[#e8f0fe] px-2 py-1 text-center text-[11px] font-extrabold leading-tight text-[#003da5]">
-            {venue.estimatedDeliveryMin}–{venue.estimatedDeliveryMax}
-            <br />
-            min
+          <h3 className="truncate text-[15px] font-extrabold text-gray-900 group-hover:text-[#003da5]">
+            {venue.name}
+          </h3>
+          <span className="inline-flex shrink-0 items-center gap-1 text-xs font-bold text-gray-900">
+            <Star className="h-3.5 w-3.5 fill-[#003da5] text-[#003da5]" />
+            {venue.rating.toFixed(1)}
+            <span className="font-normal text-gray-400">
+              ({venue.reviewCount > 100 ? "100+" : venue.reviewCount})
+            </span>
           </span>
         </div>
 
-        <div className="mt-2.5 flex items-center gap-2 border-t border-gray-100 pt-2 text-xs text-gray-500">
-          <span className="flex items-center gap-1 font-semibold text-gray-700">
-            <Truck className="h-3.5 w-3.5 text-[#003da5]" />
-            {venue.deliveryFeeCents === 0 ? "0,00 €" : formatEur(venue.deliveryFeeCents)}
-          </span>
-          <span>•</span>
-          <span>{"€".repeat(venue.priceRange)}</span>
-          <span>•</span>
-          <span className="inline-flex items-center gap-0.5 font-semibold text-gray-700">
-            <Star className="h-3 w-3 fill-amber-400 text-amber-400" />
-            {venue.rating.toFixed(1)}
-          </span>
+        <p className="mt-0.5 truncate text-xs text-gray-500">
+          {"€".repeat(venue.priceRange)} · {primaryCuisine}
+        </p>
+
+        <div className="mt-1.5 flex items-center gap-1.5 text-xs">
+          <Truck className="h-3.5 w-3.5 text-gray-400" />
+          {isFree ? (
+            <>
+              <span className="text-gray-400 line-through">2,90 €</span>
+              <span className="font-bold text-[#003da5]">
+                Ilmainen 1. tilaus
+              </span>
+            </>
+          ) : (
+            <span className="font-semibold text-gray-700">
+              {formatEur(venue.deliveryFeeCents)}
+            </span>
+          )}
         </div>
+
+        {isFree && (
+          <div className="mt-2">
+            <span className="inline-flex items-center gap-1 rounded-full bg-[#fff3b0] px-2.5 py-0.5 text-[11px] font-extrabold text-[#002b75]">
+              <Tag className="h-3 w-3 text-[#003da5]" />
+              0 € kuljetusmaksu
+            </span>
+          </div>
+        )}
       </div>
     </Link>
   );
@@ -165,6 +190,11 @@ export default function HomePage() {
   const [selectedDistrict, setSelectedDistrict] = useState<string>("Kaikki");
   const [selectedType, setSelectedType] = useState<"all" | VenueType>("all");
   const [onlyFreeDelivery, setOnlyFreeDelivery] = useState(false);
+  const [selectedCuisines, setSelectedCuisines] = useState<string[]>([]);
+  const [cuisineSearch, setCuisineSearch] = useState("");
+  const [showAllCuisines, setShowAllCuisines] = useState(false);
+  const [selectedPrice, setSelectedPrice] = useState<number | null>(null);
+  const [showPromoBar, setShowPromoBar] = useState(true);
   const [showAllMode, setShowAllMode] = useState(false);
   const [visibleCount, setVisibleCount] = useState(24);
 
@@ -188,11 +218,30 @@ export default function HomePage() {
     });
   }, [venues, selectedCity, selectedDistrict]);
 
+  const allCuisines = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const v of cityVenues) {
+      for (const c of v.cuisines) {
+        counts.set(c, (counts.get(c) ?? 0) + 1);
+      }
+    }
+    return [...counts.entries()]
+      .sort((a, b) => b[1] - a[1])
+      .map(([name]) => name);
+  }, [cityVenues]);
+
   const filtered = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return cityVenues.filter((v) => {
       if (selectedType !== "all" && v.venueType !== selectedType) return false;
       if (onlyFreeDelivery && v.deliveryFeeCents !== 0) return false;
+      if (selectedPrice !== null && v.priceRange !== selectedPrice) return false;
+      if (
+        selectedCuisines.length > 0 &&
+        !selectedCuisines.some((c) => v.cuisines.includes(c))
+      ) {
+        return false;
+      }
       if (!q) return true;
       return (
         v.name.toLowerCase().includes(q) ||
@@ -200,7 +249,14 @@ export default function HomePage() {
         v.cuisines.some((c) => c.toLowerCase().includes(q))
       );
     });
-  }, [cityVenues, searchQuery, selectedType, onlyFreeDelivery]);
+  }, [
+    cityVenues,
+    searchQuery,
+    selectedType,
+    onlyFreeDelivery,
+    selectedPrice,
+    selectedCuisines,
+  ]);
 
   const featuredBrands = useMemo(
     () =>
@@ -566,45 +622,193 @@ export default function HomePage() {
             </section>
           </>
         ) : (
-          /* Filtered Grid View (only shown when searching or clicking a category / "Kaikki") */
-          <section>
-            <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
-              <h2 className="text-2xl font-extrabold text-gray-900">
-                {filtered.length} toimipaikkaa
-              </h2>
-              <button
-                type="button"
-                onClick={() => setOnlyFreeDelivery((v) => !v)}
-                className={`rounded-full border px-3.5 py-1.5 text-xs font-bold transition ${
-                  onlyFreeDelivery
-                    ? "border-[#003da5] bg-[#e8f0fe] text-[#003da5]"
-                    : "border-gray-200 bg-white text-gray-700 hover:bg-gray-50"
-                }`}
-              >
-                0 € kuljetus
-              </button>
-            </div>
+          /* Filtered Grid View with fresh left sidebar + 3-column grid */
+          <section className="flex flex-col gap-8 lg:flex-row">
+            {/* Clean Left Filter Sidebar */}
+            <aside className="w-full shrink-0 lg:w-60">
+              <div className="sticky top-28 space-y-6 rounded-2xl border border-gray-100 bg-white p-4">
+                <div>
+                  <h3 className="text-[11px] font-extrabold uppercase tracking-wider text-gray-400">
+                    Tarjoukset
+                  </h3>
+                  <label className="mt-2.5 flex cursor-pointer items-center gap-2.5 text-sm font-medium text-gray-800">
+                    <input
+                      type="checkbox"
+                      checked={onlyFreeDelivery}
+                      onChange={(e) => setOnlyFreeDelivery(e.target.checked)}
+                      className="h-4 w-4 rounded border-gray-300 accent-[#003da5]"
+                    />
+                    <span>0 € kuljetusmaksu</span>
+                  </label>
+                </div>
 
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-              {filtered.slice(0, visibleCount).map((venue) => (
-                <DiscoveryCard key={venue.id} venue={venue} />
-              ))}
-            </div>
+                <div className="border-t border-gray-100 pt-5">
+                  <h3 className="text-[11px] font-extrabold uppercase tracking-wider text-gray-400">
+                    Keittiö
+                  </h3>
+                  <div className="relative mt-2.5">
+                    <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-gray-400" />
+                    <input
+                      type="text"
+                      value={cuisineSearch}
+                      onChange={(e) => setCuisineSearch(e.target.value)}
+                      placeholder="Hae keittiötyyppiä..."
+                      className="w-full rounded-full bg-gray-100 py-1.5 pl-8 pr-3 text-xs font-medium text-gray-800 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#003da5]/30"
+                    />
+                  </div>
+                  <div className="mt-3 space-y-2">
+                    {allCuisines
+                      .filter((c) =>
+                        c.toLowerCase().includes(cuisineSearch.trim().toLowerCase())
+                      )
+                      .slice(0, showAllCuisines ? 30 : 8)
+                      .map((cuisine) => {
+                        const checked = selectedCuisines.includes(cuisine);
+                        return (
+                          <label
+                            key={cuisine}
+                            className="flex cursor-pointer items-center gap-2.5 text-sm text-gray-700 hover:text-gray-950"
+                          >
+                            <input
+                              type="checkbox"
+                              checked={checked}
+                              onChange={() =>
+                                setSelectedCuisines((prev) =>
+                                  checked
+                                    ? prev.filter((x) => x !== cuisine)
+                                    : [...prev, cuisine]
+                                )
+                              }
+                              className="h-4 w-4 rounded border-gray-300 accent-[#003da5]"
+                            />
+                            <span className="truncate">{cuisine}</span>
+                          </label>
+                        );
+                      })}
+                  </div>
+                  {allCuisines.length > 8 && (
+                    <button
+                      type="button"
+                      onClick={() => setShowAllCuisines((v) => !v)}
+                      className="mt-2.5 text-xs font-bold text-[#003da5] hover:underline"
+                    >
+                      {showAllCuisines ? "Näytä vähemmän" : "Näytä lisää"}
+                    </button>
+                  )}
+                </div>
 
-            {visibleCount < filtered.length && (
-              <div className="mt-8 text-center">
-                <button
-                  type="button"
-                  onClick={() => setVisibleCount((c) => c + 24)}
-                  className="rounded-full border-2 border-[#003da5] bg-white px-6 py-2.5 text-sm font-extrabold text-[#003da5] transition hover:bg-[#003da5] hover:text-white"
-                >
-                  Näytä lisää ({filtered.length - visibleCount} jäljellä)
-                </button>
+                <div className="border-t border-gray-100 pt-5">
+                  <h3 className="text-[11px] font-extrabold uppercase tracking-wider text-gray-400">
+                    Hintataso
+                  </h3>
+                  <div className="mt-2.5 flex gap-2">
+                    {[1, 2, 3].map((tier) => (
+                      <button
+                        key={tier}
+                        type="button"
+                        onClick={() =>
+                          setSelectedPrice((p) => (p === tier ? null : tier))
+                        }
+                        className={`flex-1 rounded-full border py-1.5 text-xs font-extrabold transition ${
+                          selectedPrice === tier
+                            ? "border-[#003da5] bg-[#ffd100] text-[#002b75]"
+                            : "border-gray-200 bg-white text-gray-700 hover:bg-gray-50"
+                        }`}
+                      >
+                        {"€".repeat(tier)}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+
+                {(onlyFreeDelivery ||
+                  selectedCuisines.length > 0 ||
+                  selectedPrice !== null) && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setOnlyFreeDelivery(false);
+                      setSelectedCuisines([]);
+                      setSelectedPrice(null);
+                    }}
+                    className="w-full rounded-full border border-gray-200 py-1.5 text-xs font-bold text-gray-600 hover:bg-gray-50"
+                  >
+                    Tyhjennä suodattimet
+                  </button>
+                )}
               </div>
-            )}
+            </aside>
+
+            {/* 3-column crisp venue grid */}
+            <div className="min-w-0 flex-1">
+              <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
+                <h2 className="text-2xl font-extrabold text-gray-900">
+                  {filtered.length} toimipaikkaa
+                </h2>
+              </div>
+
+              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
+                {filtered.slice(0, visibleCount).map((venue) => (
+                  <DiscoveryCard key={venue.id} venue={venue} />
+                ))}
+              </div>
+
+              {visibleCount < filtered.length && (
+                <div className="mt-8 text-center">
+                  <button
+                    type="button"
+                    onClick={() => setVisibleCount((c) => c + 24)}
+                    className="rounded-full border-2 border-[#003da5] bg-white px-6 py-2.5 text-sm font-extrabold text-[#003da5] transition hover:bg-[#003da5] hover:text-white"
+                  >
+                    Näytä lisää ({filtered.length - visibleCount} jäljellä)
+                  </button>
+                </div>
+              )}
+            </div>
           </section>
         )}
       </main>
+
+      {/* Sleek floating bottom welcome bar in Gou brand colors */}
+      {showPromoBar && (
+        <div className="fixed bottom-4 left-1/2 z-40 w-[calc(100%-2rem)] max-w-4xl -translate-x-1/2">
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-full bg-[#0a1931] px-5 py-3 text-white shadow-2xl ring-1 ring-white/10">
+            <div className="flex items-center gap-3 text-xs sm:text-sm">
+              <span className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#ffd100] text-sm font-black text-[#002b75]">
+                G
+              </span>
+              <p className="font-medium">
+                Tervetuloa Gouhun! Nauti{" "}
+                <span className="font-extrabold text-[#ffd100]">
+                  ilmaisesta kuljetuksesta
+                </span>{" "}
+                ensimmäisessä tilauksessasi.
+              </p>
+            </div>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => {
+                  setOnlyFreeDelivery(true);
+                  setShowAllMode(true);
+                  setShowPromoBar(false);
+                }}
+                className="rounded-full bg-[#ffd100] px-4 py-1.5 text-xs font-extrabold text-[#002b75] transition hover:bg-[#ffdb33]"
+              >
+                Katso 0 € paikat
+              </button>
+              <button
+                type="button"
+                aria-label="Sulje"
+                onClick={() => setShowPromoBar(false)}
+                className="rounded-full p-1 text-white/70 hover:bg-white/10 hover:text-white"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
