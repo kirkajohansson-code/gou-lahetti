@@ -314,7 +314,22 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen bg-white">
-      <Navbar searchQuery={searchQuery} onSearchChange={setSearchQuery} />
+      <Navbar
+        searchQuery={searchQuery}
+        onSearchChange={setSearchQuery}
+        onLogoClick={() => {
+          setSearchQuery("");
+          setSelectedCity("Kaikki");
+          setSelectedDistrict("Kaikki");
+          setSelectedType("all");
+          setOnlyFreeDelivery(false);
+          setSelectedCuisines([]);
+          setCuisineSearch("");
+          setSelectedPrice(null);
+          setShowAllMode(false);
+          setVisibleCount(24);
+        }}
+      />
 
       <main className="mx-auto max-w-7xl px-4 py-5 sm:px-6">
         {/* Compact City + District bar */}

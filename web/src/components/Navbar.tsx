@@ -9,9 +9,14 @@ import { formatEur } from "@/lib/venues";
 interface NavbarProps {
   searchQuery?: string;
   onSearchChange?: (q: string) => void;
+  onLogoClick?: () => void;
 }
 
-export function Navbar({ searchQuery = "", onSearchChange }: NavbarProps) {
+export function Navbar({
+  searchQuery = "",
+  onSearchChange,
+  onLogoClick,
+}: NavbarProps) {
   const { totalCount, totalCents, setIsCartOpen } = useCart();
 
   return (
@@ -51,6 +56,12 @@ export function Navbar({ searchQuery = "", onSearchChange }: NavbarProps) {
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
           <Link
             href="/"
+            onClick={() => {
+              onLogoClick?.();
+              if (typeof window !== "undefined") {
+                window.scrollTo({ top: 0, behavior: "smooth" });
+              }
+            }}
             className="flex items-center gap-2 text-2xl font-black tracking-tight text-[#003da5]"
           >
             <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#ffd100] text-lg text-[#002b75] shadow-xs">
