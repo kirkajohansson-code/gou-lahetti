@@ -26,6 +26,13 @@ export function GuestWelcomeBar() {
     } catch {
       setIsRegistered(false);
     }
+
+    const openAuth = () => {
+      setAuthStep("choose");
+      setShowAuthModal(true);
+    };
+    window.addEventListener("gou:open-auth", openAuth);
+    return () => window.removeEventListener("gou:open-auth", openAuth);
   }, []);
 
   if (!mounted) return null;

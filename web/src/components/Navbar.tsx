@@ -88,21 +88,37 @@ export function Navbar({
             </div>
           )}
 
-          <button
-            type="button"
-            onClick={() => setIsCartOpen(true)}
-            className="flex items-center gap-2 rounded-full bg-[#003da5] px-4 py-2 text-sm font-bold text-white shadow-sm transition hover:bg-[#002b75]"
-          >
-            <ShoppingBag className="h-4 w-4" />
-            <span className="hidden sm:inline">Ostoskori</span>
-            {totalCount > 0 && (
-              <span className="flex items-center gap-1.5 rounded-full bg-[#ffd100] px-2 py-0.5 text-xs font-black text-[#002b75]">
-                <span>{totalCount}</span>
-                <span>•</span>
-                <span>{formatEur(totalCents)}</span>
-              </span>
-            )}
-          </button>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => window.dispatchEvent(new CustomEvent("gou:open-auth"))}
+              className="hidden rounded-full border border-gray-300 bg-white px-3.5 py-2 text-xs font-bold text-gray-800 transition hover:bg-gray-50 md:inline-flex"
+            >
+              Kirjaudu
+            </button>
+            <button
+              type="button"
+              onClick={() => window.dispatchEvent(new CustomEvent("gou:open-auth"))}
+              className="hidden rounded-full bg-[#ffd100] px-3.5 py-2 text-xs font-extrabold text-[#002b75] shadow-xs transition hover:bg-[#ffdb33] lg:inline-flex"
+            >
+              Rekisteröidy
+            </button>
+            <button
+              type="button"
+              onClick={() => setIsCartOpen(true)}
+              className="flex items-center gap-2 rounded-full bg-[#003da5] px-4 py-2 text-sm font-bold text-white shadow-sm transition hover:bg-[#002b75]"
+            >
+              <ShoppingBag className="h-4 w-4" />
+              <span className="hidden sm:inline">Ostoskori</span>
+              {totalCount > 0 && (
+                <span className="flex items-center gap-1.5 rounded-full bg-[#ffd100] px-2 py-0.5 text-xs font-black text-[#002b75]">
+                  <span>{totalCount}</span>
+                  <span>•</span>
+                  <span>{formatEur(totalCents)}</span>
+                </span>
+              )}
+            </button>
+          </div>
         </div>
       </header>
     </div>
