@@ -11,7 +11,115 @@ import {
   Smartphone,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { useLanguage, type Lang } from "@/context/LanguageContext";
 import { apiFetch, isApiConfigured } from "@/lib/apiClient";
+
+const RIDER_COPY: Record<
+  Lang,
+  {
+    badge: string;
+    heroTitle: string;
+    heroSubtitle: string;
+    stepsTitle: string;
+    steps: { num: string; title: string; desc: string }[];
+    reqTitle: string;
+    reqs: string[];
+  }
+> = {
+  fi: {
+    badge: "Gou-lähettikumppanit • Suomi",
+    heroTitle: "Ansaitse omassa tahdissasi lähettikumppanina",
+    heroSubtitle:
+      "Valitse itse milloin ja missä ajat. Toimita ruokaa ja kauppatilauksia Helsingissä, Espoossa, Vantaalla, Turussa ja Tampereella pyörällä, skootterilla tai autolla.",
+    stepsTitle: "Näin aloitat Gou-lähettinä",
+    steps: [
+      {
+        num: "1",
+        title: "Täytä hakemus 2 minuutissa",
+        desc: "Valitse kaupunkisi, ajoneuvosi ja syötä Y-tunnuksesi tai kevytyrittäjätietosi.",
+      },
+      {
+        num: "2",
+        title: "Aktivoi Gou-lähettisovellus",
+        desc: "Hyväksymisen jälkeen saat tunnukset sovellukseen ja näet aina palkkion etukäteen.",
+      },
+      {
+        num: "3",
+        title: "Mene online & ala tienata",
+        desc: "Aja silloin kun sinulle sopii — pikasiirto pankkitilille milloin tahansa.",
+      },
+    ],
+    reqTitle: "Mitä tarvitset aloittaaksesi",
+    reqs: [
+      "Vähintään 18 vuoden ikä",
+      "Älypuhelin (iOS tai Android) ja mobiilidata",
+      "Oma pyörä, sähköpyörä, skootteri tai auto",
+      "Y-tunnus tai laskutuspalvelu (kevytyrittäjä)",
+    ],
+  },
+  sv: {
+    badge: "Gou-budpartner • Finland",
+    heroTitle: "Tjäna pengar i din egen takt som Gou-bud",
+    heroSubtitle:
+      "Välj själv när och var du vill leverera. Leverera mat och butiksbeställningar i Helsingfors, Esbo, Vanda, Åbo och Tammerfors med cykel, moped eller bil.",
+    stepsTitle: "Så här börjar du som bud",
+    steps: [
+      {
+        num: "1",
+        title: "Skicka din ansökan på 2 minuter",
+        desc: "Välj din stad, ditt fordon och fyll i dina företagsuppgifter (FO-nummer).",
+      },
+      {
+        num: "2",
+        title: "Aktivera Gou-budappen",
+        desc: "När ansökan godkänts får du inloggning och ser alltid ersättningen före varje körning.",
+      },
+      {
+        num: "3",
+        title: "Gå online och börja tjäna",
+        desc: "Kör precis när det passar dig — med snabb utbetalning direkt till ditt konto.",
+      },
+    ],
+    reqTitle: "Vad du behöver för att börja",
+    reqs: [
+      "Minst 18 år gammal",
+      "Smartphone (iOS eller Android) med mobildata",
+      "Egen cykel, elcykel, moped eller bil",
+      "FO-nummer eller faktureringstjänst",
+    ],
+  },
+  en: {
+    badge: "Gou Courier Partners • Finland",
+    heroTitle: "Earn on your own schedule as a Gou courier",
+    heroSubtitle:
+      "Choose when and where you deliver. Deliver restaurant meals and groceries in Helsinki, Espoo, Vantaa, Turku, and Tampere by bike, scooter, or car.",
+    stepsTitle: "How to get started as a courier",
+    steps: [
+      {
+        num: "1",
+        title: "Apply in 2 minutes",
+        desc: "Pick your city and vehicle, and enter your Business ID (Y-tunnus).",
+      },
+      {
+        num: "2",
+        title: "Activate the Gou Courier App",
+        desc: "Once approved, log in and see transparent payout & distance before every delivery.",
+      },
+      {
+        num: "3",
+        title: "Go online & start earning",
+        desc: "Deliver whenever it suits you — with instant payouts straight to your bank.",
+      },
+    ],
+    reqTitle: "What you need to start",
+    reqs: [
+      "At least 18 years old",
+      "Smartphone (iOS or Android) with mobile data",
+      "Your own bike, e-bike, scooter, or car",
+      "Finnish Business ID (Y-tunnus) or invoicing service",
+    ],
+  },
+};
 
 type VehicleType = "bike" | "scooter" | "car";
 
@@ -22,6 +130,8 @@ const VEHICLE_RATE_EUR: Record<VehicleType, number> = {
 };
 
 export default function CouriersPage() {
+  const { lang } = useLanguage();
+  const copy = RIDER_COPY[lang];
   const [hoursPerWeek, setHoursPerWeek] = useState(20);
   const [vehicle, setVehicle] = useState<VehicleType>("bike");
 
@@ -72,16 +182,14 @@ export default function CouriersPage() {
       <section className="bg-gradient-to-br from-[#003da5] to-[#002b75] py-16 text-white">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2">
           <div>
-            <span className="inline-block rounded-full bg-white/15 px-3 py-1 text-xs font-bold uppercase tracking-wider">
-              Gou-lähettikumppanit • Helsinki
+            <span className="inline-block rounded-full bg-[#ffd100] px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-[#002b75]">
+              {copy.badge}
             </span>
             <h1 className="mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">
-              Ansaitse omassa tahdissasi lähettikumppanina
+              {copy.heroTitle}
             </h1>
             <p className="mt-4 text-base text-white/90 sm:text-lg">
-              Valitse itse milloin ja kuinka paljon teet kuljetuksia. Toimita
-              ruokaa ja kauppatilauksia Helsingin keskustassa pyörällä,
-              skootterilla tai autolla.
+              {copy.heroSubtitle}
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a
@@ -164,6 +272,45 @@ export default function CouriersPage() {
                   ~{monthlyEur} €
                 </p>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 3-Step Rider Onboarding & Requirements (FI / SV / EN) */}
+      <section className="border-b border-gray-100 bg-[#fffdf2] py-14">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6">
+          <h2 className="text-center text-3xl font-extrabold text-[#002b75]">
+            {copy.stepsTitle}
+          </h2>
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+            {copy.steps.map((s) => (
+              <div
+                key={s.num}
+                className="rounded-3xl border border-[#ffd100]/60 bg-white p-6 shadow-xs"
+              >
+                <span className="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-[#ffd100] text-lg font-black text-[#002b75]">
+                  {s.num}
+                </span>
+                <h3 className="mt-4 text-lg font-extrabold text-gray-900">
+                  {s.title}
+                </h3>
+                <p className="mt-1.5 text-sm text-gray-600">{s.desc}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-10 rounded-3xl border border-gray-200 bg-white p-6 sm:p-8">
+            <h3 className="text-xl font-extrabold text-gray-900">
+              {copy.reqTitle}
+            </h3>
+            <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+              {copy.reqs.map((req) => (
+                <div key={req} className="flex items-center gap-2.5 text-sm font-medium text-gray-800">
+                  <CheckCircle2 className="h-5 w-5 shrink-0 text-[#003da5]" />
+                  <span>{req}</span>
+                </div>
+              ))}
             </div>
           </div>
         </div>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { CartProvider } from "@/context/CartContext";
+import { LanguageProvider } from "@/context/LanguageContext";
 import { LiveOrdersProvider } from "@/context/LiveOrdersContext";
 import { CartDrawer } from "@/components/CartDrawer";
 import { Footer } from "@/components/Footer";
@@ -20,14 +21,16 @@ export default function RootLayout({
   return (
     <html lang="fi">
       <body className="min-h-screen bg-white text-[#202125]">
-        <LiveOrdersProvider>
-          <CartProvider>
-            {children}
-            <Footer />
-            <CartDrawer />
-            <GuestWelcomeBar />
-          </CartProvider>
-        </LiveOrdersProvider>
+        <LanguageProvider>
+          <LiveOrdersProvider>
+            <CartProvider>
+              {children}
+              <Footer />
+              <CartDrawer />
+              <GuestWelcomeBar />
+            </CartProvider>
+          </LiveOrdersProvider>
+        </LanguageProvider>
       </body>
     </html>
   );

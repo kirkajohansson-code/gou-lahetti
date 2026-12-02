@@ -2,8 +2,9 @@
 
 import React from "react";
 import Link from "next/link";
-import { MapPin, Search, ShoppingBag } from "lucide-react";
+import { Globe, MapPin, Search, ShoppingBag } from "lucide-react";
 import { useCart } from "@/context/CartContext";
+import { useLanguage, type Lang } from "@/context/LanguageContext";
 import { formatEur } from "@/lib/venues";
 
 interface NavbarProps {
@@ -12,12 +13,55 @@ interface NavbarProps {
   onLogoClick?: () => void;
 }
 
+const NAV_LABELS: Record<
+  Lang,
+  {
+    becomeCourier: string;
+    becomePartner: string;
+    courierApp: string;
+    searchPlaceholder: string;
+    login: string;
+    signup: string;
+    cart: string;
+  }
+> = {
+  fi: {
+    becomeCourier: "Ryhdy lähetiksi",
+    becomePartner: "Ravintolakumppaniksi",
+    courierApp: "Lähettisovellus",
+    searchPlaceholder: "Hae ravintoloita ja annoksia...",
+    login: "Kirjaudu",
+    signup: "Rekisteröidy",
+    cart: "Ostoskori",
+  },
+  sv: {
+    becomeCourier: "Bli bud",
+    becomePartner: "Bli restaurangpartner",
+    courierApp: "Budapp",
+    searchPlaceholder: "Sök efter restauranger och rätter...",
+    login: "Logga in",
+    signup: "Registrera dig",
+    cart: "Varukorg",
+  },
+  en: {
+    becomeCourier: "Become a courier",
+    becomePartner: "Restaurant partner",
+    courierApp: "Courier app",
+    searchPlaceholder: "Search restaurants and dishes...",
+    login: "Log in",
+    signup: "Sign up",
+    cart: "Cart",
+  },
+};
+
 export function Navbar({
   searchQuery = "",
   onSearchChange,
   onLogoClick,
 }: NavbarProps) {
   const { totalCount, totalCents, setIsCartOpen } = useCart();
+  const { lang, setLang } = useLanguage();
+  const t = NAV_LABELS[lang];
 
   return (
     <div className="sticky top-0 z-40">
@@ -28,19 +72,19 @@ export function Navbar({
             href="/couriers"
             className="rounded-lg border border-[#002b75]/40 px-3.5 py-1 uppercase tracking-wide transition hover:bg-[#002b75] hover:text-[#ffd100]"
           >
-            Ryhdy lähetiksi
+            {t.becomeCourier}
           </Link>
           <Link
             href="/merchant"
             className="rounded-lg border border-[#002b75]/40 px-3.5 py-1 uppercase tracking-wide transition hover:bg-[#002b75] hover:text-[#ffd100]"
           >
-            Ravintolakumppaniksi
+            {t.becomePartner}
           </Link>
           <Link
             href="/courier-app"
             className="hidden rounded-lg border border-[#002b75]/30 px-3 py-1 uppercase tracking-wide transition hover:bg-[#002b75] hover:text-[#ffd100] sm:inline-block"
           >
-            Lähettisovellus
+            {t.courierApp}
           </Link>
           <Link
             href="/admin"
@@ -82,26 +126,45 @@ export function Navbar({
                 type="search"
                 value={searchQuery}
                 onChange={(e) => onSearchChange(e.target.value)}
-                placeholder="Hae ravintoloita ja annoksia..."
+                placeholder={t.searchPlaceholder}
                 className="w-full rounded-full border border-gray-200 bg-gray-50 py-2 pl-10 pr-4 text-sm text-gray-900 placeholder:text-gray-400 focus:border-[#003da5] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#003da5]/15"
               />
             </div>
           )}
 
           <div className="flex items-center gap-2">
+            {/* Language switcher: FI / SV / EN */}
+            <div className="hidden items-center gap-1 rounded-full border border-gray-200 bg-gray-50 px-2 py-1 text-[11px] font-extrabold text-gray-700 sm:flex">
+              <Globe className="h-3.5 w-3.5 text-[#003da5]" />
+              {(["fi", "sv", "en"] as Lang[]).map((code) => (
+                <button
+                  key={code}
+                  type="button"
+                  onClick={() => setLang(code)}
+                  className={`rounded-full px-1.5 py-0.5 uppercase transition ${
+                    lang === code
+                      ? "bg-[#ffd100] text-[#002b75]"
+                      : "text-gray-500 hover:text-gray-900"
+                  }`}
+                >
+                  {code}
+                </button>
+              ))}
+            </div>
+
             <button
               type="button"
               onClick={() => window.dispatchEvent(new CustomEvent("gou:open-auth"))}
               className="hidden rounded-full border border-gray-300 bg-white px-3.5 py-2 text-xs font-bold text-gray-800 transition hover:bg-gray-50 md:inline-flex"
             >
-              Kirjaudu
+              {t.login}
             </button>
             <button
               type="button"
               onClick={() => window.dispatchEvent(new CustomEvent("gou:open-auth"))}
               className="hidden rounded-full bg-[#ffd100] px-3.5 py-2 text-xs font-extrabold text-[#002b75] shadow-xs transition hover:bg-[#ffdb33] lg:inline-flex"
             >
-              Rekisteröidy
+              {t.signup}
             </button>
             <button
               type="button"
@@ -109,7 +172,7 @@ export function Navbar({
               className="flex items-center gap-2 rounded-full bg-[#003da5] px-4 py-2 text-sm font-bold text-white shadow-sm transition hover:bg-[#002b75]"
             >
               <ShoppingBag className="h-4 w-4" />
-              <span className="hidden sm:inline">Ostoskori</span>
+              <span className="hidden sm:inline">{t.cart}</span>
               {totalCount > 0 && (
                 <span className="flex items-center gap-1.5 rounded-full bg-[#ffd100] px-2 py-0.5 text-xs font-black text-[#002b75]">
                   <span>{totalCount}</span>
