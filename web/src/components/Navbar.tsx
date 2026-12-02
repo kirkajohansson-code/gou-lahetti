@@ -75,7 +75,7 @@ export function Navbar({
             {t.becomeCourier}
           </Link>
           <Link
-            href="/merchant"
+            href="/partner"
             className="rounded-lg border border-[#002b75]/40 px-3.5 py-1 uppercase tracking-wide transition hover:bg-[#002b75] hover:text-[#ffd100]"
           >
             {t.becomePartner}
