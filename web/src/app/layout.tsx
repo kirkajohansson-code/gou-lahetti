@@ -4,6 +4,7 @@ import { CartProvider } from "@/context/CartContext";
 import { LiveOrdersProvider } from "@/context/LiveOrdersContext";
 import { CartDrawer } from "@/components/CartDrawer";
 import { Footer } from "@/components/Footer";
+import { GuestWelcomeBar } from "@/components/GuestWelcomeBar";
 
 export const metadata: Metadata = {
   title: "Gou Helsinki — Ruokaa ja tuotteita kotiovellesi",
@@ -24,6 +25,7 @@ export default function RootLayout({
             {children}
             <Footer />
             <CartDrawer />
+            <GuestWelcomeBar />
           </CartProvider>
         </LiveOrdersProvider>
       </body>
