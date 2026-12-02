@@ -95,6 +95,8 @@ export interface Venue {
   coordinates: Coordinates;
   website?: string | null;
   logoUrl?: string | null;
+  menuSource?: string | null;
+  auditContradiction?: string | null;
   coverImageUrl?: string | null;
   coverImageSearchQuery?: string | null;
   rating: number;
