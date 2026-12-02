@@ -11,6 +11,7 @@ export function GuestWelcomeBar() {
   const [isRegistered, setIsRegistered] = useState(true);
   const [dismissed, setDismissed] = useState(false);
   const [showAuthModal, setShowAuthModal] = useState(false);
+  const [authStep, setAuthStep] = useState<"choose" | "email">("choose");
   const [showHelp, setShowHelp] = useState(false);
 
   const [name, setName] = useState("");
@@ -29,13 +30,15 @@ export function GuestWelcomeBar() {
 
   if (!mounted) return null;
 
-  const handleRegister = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!email.trim()) return;
+  const completeAuth = (providerLabel: string, userEmail: string, userName?: string) => {
     try {
       window.localStorage.setItem(
         STORAGE_KEY,
-        JSON.stringify({ name: name.trim() || "Gou-käyttäjä", email: email.trim() })
+        JSON.stringify({
+          name: userName || providerLabel,
+          email: userEmail,
+          provider: providerLabel,
+        })
       );
     } catch {
       // ignore storage errors
@@ -44,8 +47,15 @@ export function GuestWelcomeBar() {
     setTimeout(() => {
       setIsRegistered(true);
       setShowAuthModal(false);
+      setAuthStep("choose");
       setJustRegistered(false);
-    }, 1400);
+    }, 1300);
+  };
+
+  const handleRegister = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!email.trim()) return;
+    completeAuth("email", email.trim(), name.trim() || "Gou-käyttäjä");
   };
 
   return (
@@ -198,8 +208,72 @@ export function GuestWelcomeBar() {
                   0 € kuljetus on aktivoitu ensimmäiseen tilaukseesi.
                 </p>
               </div>
+            ) : authStep === "choose" ? (
+              <div className="pt-1">
+                <h3 className="text-2xl font-black text-gray-900">Tervetuloa!</h3>
+                <p className="mt-1 text-sm text-gray-600">
+                  Luo tili tai kirjaudu sisään jatkaaksesi
+                </p>
+
+                <div className="mt-5 space-y-2.5">
+                  <button
+                    type="button"
+                    onClick={() => completeAuth("Facebook", "facebook@gou.fi", "Facebook-käyttäjä")}
+                    className="flex w-full items-center justify-center gap-2.5 rounded-xl bg-[#1877f2] py-2.5 text-sm font-bold text-white shadow-xs transition hover:bg-[#166fe5]"
+                  >
+                    Jatka Facebookilla
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => completeAuth("Google", "google@gou.fi", "Google-käyttäjä")}
+                    className="flex w-full items-center justify-center gap-2.5 rounded-xl border border-gray-300 bg-white py-2.5 text-sm font-bold text-gray-800 shadow-xs transition hover:bg-gray-50"
+                  >
+                    <span className="font-black text-[#4285F4]">G</span>
+                    Jatka Googlella
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => completeAuth("Apple", "apple@gou.fi", "Apple-käyttäjä")}
+                    className="flex w-full items-center justify-center gap-2.5 rounded-xl bg-black py-2.5 text-sm font-bold text-white shadow-xs transition hover:bg-gray-900"
+                  >
+                    Jatka Applella
+                  </button>
+                </div>
+
+                <div className="my-4 flex items-center gap-3 text-xs text-gray-400">
+                  <div className="h-px flex-1 bg-gray-200" />
+                  <span>tai</span>
+                  <div className="h-px flex-1 bg-gray-200" />
+                </div>
+
+                <div className="space-y-2.5">
+                  <button
+                    type="button"
+                    onClick={() => setAuthStep("email")}
+                    className="w-full rounded-xl bg-[#003da5] py-2.5 text-sm font-extrabold text-white shadow-xs transition hover:bg-[#002b75]"
+                  >
+                    Kirjaudu sisään
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setAuthStep("email")}
+                    className="w-full rounded-xl border border-gray-300 bg-white py-2.5 text-sm font-bold text-gray-800 transition hover:bg-gray-50"
+                  >
+                    Rekisteröidy
+                  </button>
+                </div>
+              </div>
             ) : (
               <>
+                <button
+                  type="button"
+                  onClick={() => setAuthStep("choose")}
+                  className="mb-2 text-xs font-bold text-[#003da5] hover:underline"
+                >
+                  ← Takaisin
+                </button>
                 <div className="inline-flex items-center gap-2 rounded-full bg-[#fff3b0] px-3 py-1 text-xs font-extrabold text-[#002b75]">
                   <span>0 € KULJETUS 1. TILAUKSEEN</span>
                 </div>
