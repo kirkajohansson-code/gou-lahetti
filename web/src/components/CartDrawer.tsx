@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { CheckCircle2, Minus, Plus, ShoppingBag, X } from "lucide-react";
 import { useCart } from "@/context/CartContext";
@@ -25,6 +25,7 @@ export function CartDrawer() {
   } = useCart();
   const { createLiveOrder } = useLiveOrders();
 
+  const [fulfillment, setFulfillment] = useState<"delivery" | "pickup">("delivery");
   const [address, setAddress] = useState("Mannerheimintie 10, 00100 Helsinki");
   const [notes, setNotes] = useState("");
   const [paymentMethod, setPaymentMethod] = useState<
@@ -37,11 +38,33 @@ export function CartDrawer() {
   const [submitting, setSubmitting] = useState(false);
   const [confirmedOrderId, setConfirmedOrderId] = useState<string | null>(null);
 
+  useEffect(() => {
+    if (!isCartOpen) return;
+    try {
+      const raw = window.localStorage.getItem("gou_delivery_address");
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed.street) {
+          setAddress(`${parsed.street}, ${parsed.city || "Helsinki"}`);
+        }
+        if (parsed.doorCode) {
+          setNotes(`Ovikoodi: ${parsed.doorCode}`);
+        }
+      }
+    } catch {
+      // ignore
+    }
+  }, [isCartOpen]);
+
   if (!isCartOpen) return null;
+
+  const effectiveDeliveryFeeCents = fulfillment === "pickup" ? 0 : deliveryFeeCents;
+  const effectiveTotalCents =
+    subtotalCents + effectiveDeliveryFeeCents + serviceFeeCents;
 
   const vatBreakdown = calculateVatBreakdown(
     items,
-    deliveryFeeCents,
+    effectiveDeliveryFeeCents,
     serviceFeeCents
   );
 
@@ -177,6 +200,32 @@ export function CartDrawer() {
             </div>
           ) : (
             <form id="checkout-form" onSubmit={handleCheckout} className="space-y-6">
+              {/* Delivery / Pickup Toggle */}
+              <div className="grid grid-cols-2 gap-2 rounded-2xl bg-gray-100 p-1">
+                <button
+                  type="button"
+                  onClick={() => setFulfillment("delivery")}
+                  className={`rounded-xl py-2 text-xs font-extrabold transition ${
+                    fulfillment === "delivery"
+                      ? "bg-white text-[#003da5] shadow-xs"
+                      : "text-gray-600 hover:text-gray-900"
+                  }`}
+                >
+                  Kotiinkuljetus ({formatEur(deliveryFeeCents)})
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setFulfillment("pickup")}
+                  className={`rounded-xl py-2 text-xs font-extrabold transition ${
+                    fulfillment === "pickup"
+                      ? "bg-[#ffd100] text-[#002b75] shadow-xs"
+                      : "text-gray-600 hover:text-gray-900"
+                  }`}
+                >
+                  Nouto itse (0,00 €)
+                </button>
+              </div>
+
               <div className="space-y-3">
                 {items.map((ci) => (
                   <div
