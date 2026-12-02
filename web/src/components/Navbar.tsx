@@ -1,8 +1,8 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
-import { Globe, MapPin, Search, ShoppingBag } from "lucide-react";
+import { Globe, MapPin, Search, ShoppingBag, X } from "lucide-react";
 import { useCart } from "@/context/CartContext";
 import { useLanguage, type Lang } from "@/context/LanguageContext";
 import { formatEur } from "@/lib/venues";
@@ -63,6 +63,49 @@ export function Navbar({
   const { lang, setLang } = useLanguage();
   const t = NAV_LABELS[lang];
 
+  const [savedAddress, setSavedAddress] = useState<string>("");
+  const [showAddressModal, setShowAddressModal] = useState(false);
+  const [addrStreet, setAddrStreet] = useState("");
+  const [addrCity, setAddrCity] = useState("Helsinki");
+  const [addrDoorCode, setAddrDoorCode] = useState("");
+
+  useEffect(() => {
+    try {
+      const raw = window.localStorage.getItem("gou_delivery_address");
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed.street) {
+          setSavedAddress(`${parsed.street}, ${parsed.city || "Helsinki"}`);
+          setAddrStreet(parsed.street);
+          setAddrCity(parsed.city || "Helsinki");
+          setAddrDoorCode(parsed.doorCode || "");
+        }
+      }
+    } catch {
+      // ignore
+    }
+  }, []);
+
+  const handleSaveAddress = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!addrStreet.trim()) return;
+    const label = `${addrStreet.trim()}, ${addrCity}`;
+    setSavedAddress(label);
+    try {
+      window.localStorage.setItem(
+        "gou_delivery_address",
+        JSON.stringify({
+          street: addrStreet.trim(),
+          city: addrCity,
+          doorCode: addrDoorCode.trim(),
+        })
+      );
+    } catch {
+      // ignore
+    }
+    setShowAddressModal(false);
+  };
+
   return (
     <div className="sticky top-0 z-40">
       {/* Foodora-style top banner in vibrant Chiquita Banana Yellow (#ffd100) */}
@@ -85,6 +128,12 @@ export function Navbar({
             className="hidden rounded-lg border border-[#002b75]/30 px-3 py-1 uppercase tracking-wide transition hover:bg-[#002b75] hover:text-[#ffd100] sm:inline-block"
           >
             {t.courierApp}
+          </Link>
+          <Link
+            href="/track"
+            className="hidden rounded-lg border border-[#002b75]/30 px-3 py-1 uppercase tracking-wide transition hover:bg-[#002b75] hover:text-[#ffd100] sm:inline-block"
+          >
+            Tilauksen seuranta
           </Link>
           <Link
             href="/admin"
@@ -115,10 +164,16 @@ export function Navbar({
             <span>Gou</span>
           </Link>
 
-          <div className="hidden items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-3.5 py-1.5 text-sm font-semibold text-gray-800 md:flex">
+          <button
+            type="button"
+            onClick={() => setShowAddressModal(true)}
+            className="hidden items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-3.5 py-1.5 text-sm font-semibold text-gray-800 transition hover:border-[#003da5] hover:bg-white md:flex"
+          >
             <MapPin className="h-4 w-4 text-[#003da5]" />
-            <span>Helsinki • Espoo • Vantaa • Turku • Tampere</span>
-          </div>
+            <span className="max-w-[240px] truncate">
+              {savedAddress || "Valitse toimitusosoite • Helsinki"}
+            </span>
+          </button>
 
           {onSearchChange && (
             <div className="relative hidden max-w-sm flex-1 lg:block">
@@ -184,6 +239,78 @@ export function Navbar({
           </div>
         </div>
       </header>
+
+      {/* Interactive Delivery Address Modal */}
+      {showAddressModal && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4 backdrop-blur-xs">
+          <div className="relative w-full max-w-md rounded-3xl bg-white p-6 shadow-2xl">
+            <button
+              type="button"
+              onClick={() => setShowAddressModal(false)}
+              className="absolute right-4 top-4 rounded-full p-1.5 text-gray-400 hover:bg-gray-100 hover:text-gray-700"
+            >
+              <X className="h-5 w-5" />
+            </button>
+            <h3 className="text-xl font-black text-gray-900">
+              Minne toimitetaan?
+            </h3>
+            <p className="mt-1 text-xs text-gray-500">
+              Osoite ja ovikoodi tallentuvat automaattisesti ostoskoriin ja lähetille.
+            </p>
+            <form onSubmit={handleSaveAddress} className="mt-4 space-y-3">
+              <div>
+                <label className="mb-1 block text-xs font-bold text-gray-700">
+                  Katuosoite *
+                </label>
+                <input
+                  type="text"
+                  required
+                  value={addrStreet}
+                  onChange={(e) => setAddrStreet(e.target.value)}
+                  placeholder="Esim. Mannerheimintie 20 A 12"
+                  className="w-full rounded-xl border border-gray-200 px-3.5 py-2.5 text-sm text-gray-900 focus:border-[#003da5] focus:outline-none focus:ring-2 focus:ring-[#003da5]/20"
+                />
+              </div>
+              <div className="grid grid-cols-2 gap-3">
+                <div>
+                  <label className="mb-1 block text-xs font-bold text-gray-700">
+                    Kaupunki
+                  </label>
+                  <select
+                    value={addrCity}
+                    onChange={(e) => setAddrCity(e.target.value)}
+                    className="w-full rounded-xl border border-gray-200 bg-white px-3 py-2.5 text-sm text-gray-900 focus:border-[#003da5] focus:outline-none"
+                  >
+                    {["Helsinki", "Espoo", "Vantaa", "Turku", "Tampere"].map((c) => (
+                      <option key={c} value={c}>
+                        {c}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                <div>
+                  <label className="mb-1 block text-xs font-bold text-gray-700">
+                    Ovikoodi / rappu
+                  </label>
+                  <input
+                    type="text"
+                    value={addrDoorCode}
+                    onChange={(e) => setAddrDoorCode(e.target.value)}
+                    placeholder="Esim. 1234#"
+                    className="w-full rounded-xl border border-gray-200 px-3.5 py-2.5 text-sm text-gray-900 focus:border-[#003da5] focus:outline-none focus:ring-2 focus:ring-[#003da5]/20"
+                  />
+                </div>
+              </div>
+              <button
+                type="submit"
+                className="mt-2 w-full rounded-full bg-[#003da5] py-3 text-sm font-extrabold text-white shadow-sm transition hover:bg-[#002b75]"
+              >
+                Tallenna toimitusosoite
+              </button>
+            </form>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

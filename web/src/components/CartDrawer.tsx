@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { CheckCircle2, Minus, Plus, ShoppingBag, X } from "lucide-react";
 import { useCart } from "@/context/CartContext";
 import { useLiveOrders } from "@/context/LiveOrdersContext";
@@ -145,13 +146,23 @@ export function CartDrawer() {
               <p className="mt-3 text-sm text-gray-500">
                 Toimitusosoite: {address}
               </p>
+              <Link
+                href="/track"
+                onClick={() => {
+                  setConfirmedOrderId(null);
+                  setIsCartOpen(false);
+                }}
+                className="mt-6 inline-flex rounded-full bg-[#ffd100] px-6 py-3 text-sm font-black text-[#002b75] shadow-sm transition hover:bg-[#ffdb33]"
+              >
+                Seuraa tilausta reaaliajassa →
+              </Link>
               <button
                 type="button"
                 onClick={() => {
                   setConfirmedOrderId(null);
                   setIsCartOpen(false);
                 }}
-                className="mt-6 rounded-xl bg-[#003da5] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#002b75]"
+                className="mt-3 text-xs font-bold text-gray-500 hover:text-gray-800"
               >
                 Palaa selaamaan
               </button>
