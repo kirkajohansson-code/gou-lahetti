@@ -2,7 +2,7 @@
 
 import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { Star, Tag, Truck } from "lucide-react";
+import { Heart, Star, Tag, Truck } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { BrandArtwork, hasBrandArtwork } from "@/components/BrandArtwork";
 import { VenueLogo } from "@/components/VenueLogo";
@@ -39,7 +39,15 @@ const VENUE_TYPE_TABS: {
 
 const CITIES = ["Kaikki", "Helsinki", "Espoo", "Vantaa", "Turku", "Tampere"] as const;
 
-function DiscoveryCard({ venue }: { venue: Venue }) {
+function DiscoveryCard({
+  venue,
+  isFavorite,
+  onToggleFavorite,
+}: {
+  venue: Venue;
+  isFavorite?: boolean;
+  onToggleFavorite?: (id: string) => void;
+}) {
   const primaryCuisine = venue.cuisines[0] || "Ravintola";
   const isFree = venue.deliveryFeeCents === 0;
   const useBrandBanner =
@@ -82,6 +90,24 @@ function DiscoveryCard({ venue }: { venue: Venue }) {
             alt={`${venue.name} logo`}
             className="absolute bottom-2.5 left-2.5 flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl border border-gray-200/80 bg-white p-1.5 shadow-sm"
           />
+        )}
+        {onToggleFavorite && (
+          <button
+            type="button"
+            aria-label={isFavorite ? "Poista suosikeista" : "Lisää suosikkeihin"}
+            onClick={(e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              onToggleFavorite(venue.id);
+            }}
+            className="absolute right-2.5 top-2.5 flex h-8 w-8 items-center justify-center rounded-full bg-white/90 text-gray-700 shadow-xs backdrop-blur-xs transition hover:scale-110 hover:bg-white"
+          >
+            <Heart
+              className={`h-4 w-4 ${
+                isFavorite ? "fill-rose-500 text-rose-500" : "text-gray-600"
+              }`}
+            />
+          </button>
         )}
         {venue.isOpen && (
           <span className="absolute bottom-2.5 right-2.5 rounded-full bg-white/95 px-2.5 py-0.5 text-[11px] font-extrabold text-gray-900 shadow-xs backdrop-blur-xs">
@@ -141,10 +167,14 @@ function SectionRow({
   title,
   venues,
   onSeeAll,
+  favorites,
+  onToggleFavorite,
 }: {
   title: string;
   venues: Venue[];
   onSeeAll: () => void;
+  favorites: Set<string>;
+  onToggleFavorite: (id: string) => void;
 }) {
   if (venues.length === 0) return null;
   return (
@@ -161,7 +191,12 @@ function SectionRow({
       </div>
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {venues.slice(0, 4).map((v) => (
-          <DiscoveryCard key={v.id} venue={v} />
+          <DiscoveryCard
+            key={v.id}
+            venue={v}
+            isFavorite={favorites.has(v.id)}
+            onToggleFavorite={onToggleFavorite}
+          />
         ))}
       </div>
     </section>
@@ -175,10 +210,35 @@ export default function HomePage() {
   const [selectedDistrict, setSelectedDistrict] = useState<string>("Kaikki");
   const [selectedType, setSelectedType] = useState<"all" | VenueType>("all");
   const [onlyFreeDelivery, setOnlyFreeDelivery] = useState(false);
+  const [onlyFavorites, setOnlyFavorites] = useState(false);
+  const [favorites, setFavorites] = useState<Set<string>>(() => new Set());
   const [selectedCuisines, setSelectedCuisines] = useState<string[]>([]);
   const [selectedPrice, setSelectedPrice] = useState<number | null>(null);
   const [showAllMode, setShowAllMode] = useState(false);
   const [visibleCount, setVisibleCount] = useState(24);
+
+  useEffect(() => {
+    try {
+      const raw = window.localStorage.getItem("gou_favorites");
+      if (raw) setFavorites(new Set(JSON.parse(raw)));
+    } catch {
+      // ignore
+    }
+  }, []);
+
+  const toggleFavorite = (id: string) => {
+    setFavorites((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      try {
+        window.localStorage.setItem("gou_favorites", JSON.stringify([...next]));
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  };
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -206,6 +266,7 @@ export default function HomePage() {
     return cityVenues.filter((v) => {
       if (selectedType !== "all" && v.venueType !== selectedType) return false;
       if (onlyFreeDelivery && v.deliveryFeeCents !== 0) return false;
+      if (onlyFavorites && !favorites.has(v.id)) return false;
       if (selectedPrice !== null && v.priceRange !== selectedPrice) return false;
       if (
         selectedCuisines.length > 0 &&
@@ -225,6 +286,8 @@ export default function HomePage() {
     searchQuery,
     selectedType,
     onlyFreeDelivery,
+    onlyFavorites,
+    favorites,
     selectedPrice,
     selectedCuisines,
   ]);
@@ -294,6 +357,7 @@ export default function HomePage() {
           setSelectedDistrict("Kaikki");
           setSelectedType("all");
           setOnlyFreeDelivery(false);
+          setOnlyFavorites(false);
           setSelectedCuisines([]);
           setSelectedPrice(null);
           setShowAllMode(false);
@@ -463,6 +527,8 @@ export default function HomePage() {
             <SectionRow
               title="Tarjouksia lähelläsi"
               venues={freeDeliveryRow}
+              favorites={favorites}
+              onToggleFavorite={toggleFavorite}
               onSeeAll={() => {
                 setOnlyFreeDelivery(true);
                 setShowAllMode(true);
@@ -472,6 +538,8 @@ export default function HomePage() {
             <SectionRow
               title="Nopein kuljetus"
               venues={fastestRow}
+              favorites={favorites}
+              onToggleFavorite={toggleFavorite}
               onSeeAll={() => setShowAllMode(true)}
             />
 
@@ -530,7 +598,12 @@ export default function HomePage() {
               </div>
               <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
                 {topRatedRow.map((v) => (
-                  <DiscoveryCard key={v.id} venue={v} />
+                  <DiscoveryCard
+                    key={v.id}
+                    venue={v}
+                    isFavorite={favorites.has(v.id)}
+                    onToggleFavorite={toggleFavorite}
+                  />
                 ))}
               </div>
             </section>
@@ -538,6 +611,8 @@ export default function HomePage() {
             <SectionRow
               title="Burgerifaneille"
               venues={burgerRow}
+              favorites={favorites}
+              onToggleFavorite={toggleFavorite}
               onSeeAll={() => {
                 setSelectedType("fast_food");
                 setShowAllMode(true);
@@ -547,6 +622,8 @@ export default function HomePage() {
             <SectionRow
               title="Parhaat ruokakaupat"
               venues={groceryRow}
+              favorites={favorites}
+              onToggleFavorite={toggleFavorite}
               onSeeAll={() => {
                 setSelectedType("grocery");
                 setShowAllMode(true);
@@ -655,7 +732,12 @@ export default function HomePage() {
 
             <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {filtered.slice(0, visibleCount).map((venue) => (
-                <DiscoveryCard key={venue.id} venue={venue} />
+                <DiscoveryCard
+                  key={venue.id}
+                  venue={venue}
+                  isFavorite={favorites.has(venue.id)}
+                  onToggleFavorite={toggleFavorite}
+                />
               ))}
             </div>
 
