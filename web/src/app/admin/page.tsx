@@ -105,7 +105,7 @@ export default function AdminDashboardPage() {
   const [selectedCity, setSelectedCity] = useState<string>("all");
   const [selectedDistrict, setSelectedDistrict] = useState<string>("all");
   const [gapFilter, setGapFilter] = useState<
-    "all" | "not_on_wolt" | "wolt_and_own_site" | "wolt_only"
+    "all" | "not_on_wolt" | "wolt_and_own_site" | "wolt_only" | "unverified"
   >("not_on_wolt");
   const [couriers, setCouriers] = useState<CourierRecord[]>(INITIAL_COURIERS);
 
@@ -186,24 +186,39 @@ export default function AdminDashboardPage() {
     );
   };
 
+  const getEffectiveGapBucket = (
+    v: Venue
+  ): "not_on_wolt" | "wolt_and_own_site" | "wolt_only" | "unverified" => {
+    if (v.woltStatus === "wolt_and_own_site") return "wolt_and_own_site";
+    if (v.woltStatus === "wolt_only") return "wolt_only";
+    if (
+      v.woltCheckMethod === "website_check" ||
+      v.woltCheckMethod === "search_api"
+    ) {
+      return "not_on_wolt";
+    }
+    return "unverified";
+  };
+
   const gapCounts = useMemo(() => {
-    return {
-      not_on_wolt: venues.filter(
-        (v) => (v.woltStatus ?? "not_on_wolt") === "not_on_wolt"
-      ).length,
-      wolt_and_own_site: venues.filter(
-        (v) => v.woltStatus === "wolt_and_own_site"
-      ).length,
-      wolt_only: venues.filter((v) => v.woltStatus === "wolt_only").length,
+    const counts = {
+      not_on_wolt: 0,
+      wolt_and_own_site: 0,
+      wolt_only: 0,
+      unverified: 0,
     };
+    for (const v of venues) {
+      counts[getEffectiveGapBucket(v)] += 1;
+    }
+    return counts;
   }, [venues]);
 
   const gapFilteredVenues = useMemo(() => {
     const q = venueQuery.trim().toLowerCase();
     return venues
       .filter((v) => {
-        const status = v.woltStatus ?? "not_on_wolt";
-        if (gapFilter !== "all" && status !== gapFilter) return false;
+        const bucket = getEffectiveGapBucket(v);
+        if (gapFilter !== "all" && bucket !== gapFilter) return false;
         if (selectedType !== "all" && v.venueType !== selectedType) return false;
         if (selectedCity !== "all" && v.city !== selectedCity) return false;
         if (
@@ -707,7 +722,7 @@ export default function AdminDashboardPage() {
         {/* Marketing / Wolt Gap Analysis Tab */}
         {tab === "marketing" && (
           <div className="space-y-6">
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
               <button
                 type="button"
                 onClick={() => setGapFilter("not_on_wolt")}
@@ -774,6 +789,29 @@ export default function AdminDashboardPage() {
                 </p>
                 <p className="mt-1 text-xs text-gray-600">
                   Valtakunnalliset ketjut ja Wolt-kumppanit
+                </p>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setGapFilter("unverified")}
+                className={`rounded-2xl border p-5 text-left transition ${
+                  gapFilter === "unverified"
+                    ? "border-amber-400 bg-amber-50 ring-2 ring-amber-200"
+                    : "border-gray-200 bg-white hover:bg-gray-50"
+                }`}
+              >
+                <div className="flex items-center justify-between">
+                  <span className="text-xs font-bold uppercase text-amber-800">
+                    Tarkistamaton
+                  </span>
+                  <Clock className="h-5 w-5 text-amber-600" />
+                </div>
+                <p className="mt-2 text-3xl font-extrabold text-gray-900">
+                  {gapCounts.unverified}
+                </p>
+                <p className="mt-1 text-xs text-gray-600">
+                  Ei kotisivua OSM:ssä — Wolt-tilaa ei ole vahvistettu
                 </p>
               </button>
             </div>
@@ -911,21 +949,30 @@ export default function AdminDashboardPage() {
                             </span>
                           </td>
                           <td className="px-4 py-3">
-                            <span
-                              className={`inline-flex rounded-full px-2.5 py-0.5 text-xs font-bold ${
-                                status === "not_on_wolt"
-                                  ? "bg-orange-50 text-orange-700"
-                                  : status === "wolt_and_own_site"
-                                    ? "bg-[#e8f0fe] text-[#002b75]"
-                                    : "bg-gray-100 text-gray-600"
-                              }`}
-                            >
-                              {status === "not_on_wolt"
-                                ? "Ei Woltissa"
-                                : status === "wolt_and_own_site"
-                                  ? "Wolt + oma tilaus"
-                                  : "Woltissa / Ketju"}
-                            </span>
+                            {(() => {
+                              const bucket = getEffectiveGapBucket(v);
+                              return (
+                                <span
+                                  className={`inline-flex rounded-full px-2.5 py-0.5 text-xs font-bold ${
+                                    bucket === "not_on_wolt"
+                                      ? "bg-orange-50 text-orange-700"
+                                      : bucket === "wolt_and_own_site"
+                                        ? "bg-[#e8f0fe] text-[#002b75]"
+                                        : bucket === "unverified"
+                                          ? "bg-amber-50 text-amber-800"
+                                          : "bg-gray-100 text-gray-600"
+                                  }`}
+                                >
+                                  {bucket === "not_on_wolt"
+                                    ? "Ei Woltissa (tarkistettu)"
+                                    : bucket === "wolt_and_own_site"
+                                      ? "Wolt + oma tilaus"
+                                      : bucket === "unverified"
+                                        ? "Tarkistamaton"
+                                        : "Woltissa / Ketju"}
+                                </span>
+                              );
+                            })()}
                           </td>
                           <td className="px-4 py-3 text-right">
                             <select
