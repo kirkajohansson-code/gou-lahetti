@@ -100,10 +100,11 @@ export function Navbar({
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
           <Link
             href="/"
+            scroll={true}
             onClick={() => {
               onLogoClick?.();
               if (typeof window !== "undefined") {
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                window.scrollTo({ top: 0, behavior: "instant" });
               }
             }}
             className="flex items-center gap-2 text-2xl font-black tracking-tight text-[#003da5]"
@@ -141,11 +142,10 @@ export function Navbar({
                   key={code}
                   type="button"
                   onClick={() => setLang(code)}
-                  className={`rounded-full px-1.5 py-0.5 uppercase transition ${
-                    lang === code
-                      ? "bg-[#ffd100] text-[#002b75]"
-                      : "text-gray-500 hover:text-gray-900"
-                  }`}
+                  className={`rounded-full px-1.5 py-0.5 uppercase transition ${lang === code
+                    ? "bg-[#ffd100] text-[#002b75]"
+                    : "text-gray-500 hover:text-gray-900"
+                    }`}
                 >
                   {code}
                 </button>

@@ -183,6 +183,7 @@ export default function HomePage() {
   const [visibleCount, setVisibleCount] = useState(24);
 
   useEffect(() => {
+    window.scrollTo(0, 0);
     fetchVenues().then((data) => {
       if (data.length > 0) setVenues(data);
     });
