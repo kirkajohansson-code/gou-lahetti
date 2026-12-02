@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { ArrowLeft, Clock, ExternalLink, MapPin, Plus, Search, Star, Truck } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { VenueLogo } from "@/components/VenueLogo";
 import { ItemModal } from "@/components/ItemModal";
 import { formatEur, getVenueBySlug } from "@/lib/venues";
 import type { MenuItem } from "@/types/schema";
@@ -57,15 +58,11 @@ export function VenueClient({ slug }: { slug: string }) {
             Kaikki toimipaikat
           </Link>
           <div className="flex items-center gap-4">
-            {venue.logoUrl && (
-              <div className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-white/40 bg-white p-2 shadow-lg">
-                <img
-                  src={venue.logoUrl}
-                  alt={`${venue.name} logo`}
-                  className="max-h-full max-w-full object-contain"
-                />
-              </div>
-            )}
+            <VenueLogo
+              src={venue.logoUrl}
+              alt={`${venue.name} logo`}
+              className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-white/40 bg-white p-2 shadow-lg"
+            />
             <div className="min-w-0">
               <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
                 {venue.name}

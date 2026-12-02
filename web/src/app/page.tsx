@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Star, Tag, Truck } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { BrandArtwork, hasBrandArtwork } from "@/components/BrandArtwork";
+import { VenueLogo } from "@/components/VenueLogo";
 import {
   fetchVenues,
   formatEur,
@@ -76,14 +77,11 @@ function DiscoveryCard({ venue }: { venue: Venue }) {
           </div>
         )}
         {venue.logoUrl && !useBrandBanner && (
-          <div className="absolute bottom-2.5 left-2.5 flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl border border-gray-200/80 bg-white p-1.5 shadow-sm">
-            <img
-              src={venue.logoUrl}
-              alt={`${venue.name} logo`}
-              loading="lazy"
-              className="max-h-full max-w-full object-contain"
-            />
-          </div>
+          <VenueLogo
+            src={venue.logoUrl}
+            alt={`${venue.name} logo`}
+            className="absolute bottom-2.5 left-2.5 flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl border border-gray-200/80 bg-white p-1.5 shadow-sm"
+          />
         )}
         {venue.isOpen && (
           <span className="absolute bottom-2.5 right-2.5 rounded-full bg-white/95 px-2.5 py-0.5 text-[11px] font-extrabold text-gray-900 shadow-xs backdrop-blur-xs">
