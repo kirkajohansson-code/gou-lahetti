@@ -57,9 +57,9 @@ function DiscoveryCard({
   return (
     <Link
       href={`/venue/${venue.slug}`}
-      className="group flex flex-col overflow-hidden rounded-2xl bg-white transition"
+      className="group flex flex-col overflow-hidden rounded-2xl border border-gray-200/80 bg-white shadow-xs transition hover:-translate-y-0.5 hover:shadow-md"
     >
-      <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-gray-200/70 bg-gray-100 shadow-xs">
+      <div className="relative aspect-[16/10] w-full overflow-hidden bg-gray-100">
         {useBrandBanner ? (
           <div className="h-full w-full transition duration-300 group-hover:scale-105">
             <BrandArtwork name={venue.name} />
@@ -74,15 +74,11 @@ function DiscoveryCard({
             />
           )
         )}
-        {!venue.isOpen && (
-          <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/50 p-3 text-center">
-            <span className="text-xs font-bold text-white/95">
-              Aukeaa klo 10:30
-            </span>
-            <span className="mt-2 rounded-full bg-white px-4 py-1.5 text-xs font-extrabold text-[#003da5] shadow-sm transition group-hover:bg-[#ffd100] group-hover:text-[#002b75]">
-              Tee ennakkotilaus
-            </span>
-          </div>
+        {isFree && (
+          <span className="absolute left-2.5 top-2.5 inline-flex items-center gap-1 rounded-full bg-[#ffd100] px-2.5 py-0.5 text-[11px] font-extrabold text-[#002b75] shadow-xs">
+            <Tag className="h-3 w-3 text-[#002b75]" />
+            0 € kuljetusmaksu
+          </span>
         )}
         {venue.logoUrl && !useBrandBanner && (
           <VenueLogo
@@ -109,55 +105,48 @@ function DiscoveryCard({
             />
           </button>
         )}
-        {venue.isOpen && (
-          <span className="absolute bottom-2.5 right-2.5 rounded-full bg-white/95 px-2.5 py-0.5 text-[11px] font-extrabold text-gray-900 shadow-xs backdrop-blur-xs">
-            {venue.estimatedDeliveryMin}–{venue.estimatedDeliveryMax} min
-          </span>
-        )}
-      </div>
-
-      <div className="px-0.5 pt-2.5">
-        <div className="flex items-start justify-between gap-2">
-          <h3 className="truncate text-[15px] font-extrabold text-gray-900 group-hover:text-[#003da5]">
-            {venue.name}
-          </h3>
-          <span className="inline-flex shrink-0 items-center gap-1 text-xs font-bold text-gray-900">
-            <Star className="h-3.5 w-3.5 fill-[#003da5] text-[#003da5]" />
-            {venue.rating.toFixed(1)}
-            <span className="font-normal text-gray-400">
-              ({venue.reviewCount > 100 ? "100+" : venue.reviewCount})
+        {!venue.isOpen && (
+          <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/50 p-3 text-center">
+            <span className="text-xs font-bold text-white/95">
+              Aukeaa klo 10:30
             </span>
-          </span>
-        </div>
-
-        <p className="mt-0.5 truncate text-xs text-gray-500">
-          {"€".repeat(venue.priceRange)} · {primaryCuisine}
-        </p>
-
-        <div className="mt-1.5 flex items-center gap-1.5 text-xs">
-          <Truck className="h-3.5 w-3.5 text-gray-400" />
-          {isFree ? (
-            <>
-              <span className="text-gray-400 line-through">2,90 €</span>
-              <span className="font-bold text-[#003da5]">
-                Ilmainen 1. tilaus
-              </span>
-            </>
-          ) : (
-            <span className="font-semibold text-gray-700">
-              {formatEur(venue.deliveryFeeCents)}
-            </span>
-          )}
-        </div>
-
-        {isFree && (
-          <div className="mt-2">
-            <span className="inline-flex items-center gap-1 rounded-full bg-[#fff3b0] px-2.5 py-0.5 text-[11px] font-extrabold text-[#002b75]">
-              <Tag className="h-3 w-3 text-[#003da5]" />
-              0 € kuljetusmaksu
+            <span className="mt-2 rounded-full bg-white px-4 py-1.5 text-xs font-extrabold text-[#003da5] shadow-sm transition group-hover:bg-[#ffd100] group-hover:text-[#002b75]">
+              Tee ennakkotilaus
             </span>
           </div>
         )}
+      </div>
+
+      <div className="flex flex-1 flex-col justify-between p-3.5">
+        <div className="flex items-start justify-between gap-2.5">
+          <div className="min-w-0">
+            <h3 className="truncate text-[15px] font-extrabold text-gray-900 group-hover:text-[#003da5]">
+              {venue.name}
+            </h3>
+            <p className="mt-0.5 truncate text-xs text-gray-500">
+              {venue.descriptionFi || primaryCuisine}
+            </p>
+          </div>
+          <span className="shrink-0 rounded-xl bg-[#e8f0fe] px-2.5 py-1 text-center text-[11px] font-extrabold leading-tight text-[#003da5]">
+            {venue.estimatedDeliveryMin}–{venue.estimatedDeliveryMax}
+            <br />
+            min
+          </span>
+        </div>
+
+        <div className="mt-3 flex items-center gap-2 border-t border-dashed border-gray-200 pt-2.5 text-xs text-gray-500">
+          <span className="inline-flex items-center gap-1 font-bold text-gray-800">
+            <Truck className="h-3.5 w-3.5 text-[#003da5]" />
+            {isFree ? "0,00 €" : formatEur(venue.deliveryFeeCents)}
+          </span>
+          <span className="text-gray-300">·</span>
+          <span>{"€".repeat(venue.priceRange)}</span>
+          <span className="text-gray-300">·</span>
+          <span className="inline-flex items-center gap-1 font-bold text-gray-800">
+            <Star className="h-3.5 w-3.5 fill-[#ffd100] text-[#d97706]" />
+            {venue.rating.toFixed(1)}
+          </span>
+        </div>
       </div>
     </Link>
   );
