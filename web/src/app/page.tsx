@@ -37,7 +37,21 @@ const VENUE_TYPE_TABS: {
   { id: "fashion", label: "Vaatteet", emoji: "👕", bg: "bg-cyan-50" },
 ];
 
-const CITIES = ["Kaikki", "Helsinki", "Espoo", "Vantaa", "Turku", "Tampere"] as const;
+const CITIES = [
+  "Kaikki",
+  "Helsinki",
+  "Espoo",
+  "Vantaa",
+  "Turku",
+  "Tampere",
+  "Oulu",
+  "Jyväskylä",
+  "Lahti",
+  "Kuopio",
+  "Pori",
+  "Vaasa",
+  "Rovaniemi",
+] as const;
 
 function DiscoveryCard({
   venue,
