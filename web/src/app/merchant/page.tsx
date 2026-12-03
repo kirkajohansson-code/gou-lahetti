@@ -118,6 +118,110 @@ export default function MerchantPortalPage() {
 
   const venue = venuesState[selectedVenueId] ?? allVenues[0];
 
+  const [editingOptionsItemId, setEditingOptionsItemId] = useState<string | null>(
+    null
+  );
+  const [newOptGroupType, setNewOptGroupType] = useState<"remove" | "extra">("extra");
+  const [newOptName, setNewOptName] = useState("");
+  const [newOptPrice, setNewOptPrice] = useState("1,50");
+
+  const addOptionToItem = (catId: string, itemId: string) => {
+    if (!venue) return;
+    const label = newOptName.trim();
+    if (!label) return;
+    const priceCents =
+      newOptGroupType === "remove"
+        ? 0
+        : Math.max(0, Math.round(parseFloat(newOptPrice.replace(",", ".") || "0") * 100));
+    const groupTitle =
+      newOptGroupType === "remove" ? "Poista annoksesta" : "Lisätäytteet";
+    const groupId = `${itemId}-${newOptGroupType}`;
+
+    setVenuesState((prev) => {
+      const current = prev[venue.id];
+      return {
+        ...prev,
+        [venue.id]: {
+          ...current,
+          categories: current.categories.map((c) => {
+            if (c.id !== catId) return c;
+            return {
+              ...c,
+              items: c.items.map((it) => {
+                if (it.id !== itemId) return it;
+                const groups = [...(it.optionGroups ?? [])];
+                const existingIdx = groups.findIndex(
+                  (g) => g.id === groupId || g.nameFi === groupTitle
+                );
+                const newChoice = {
+                  id: `${groupId}-${Date.now()}`,
+                  nameFi: label,
+                  nameEn: label,
+                  priceDeltaCents: priceCents,
+                  isDefault: false,
+                };
+                if (existingIdx >= 0) {
+                  groups[existingIdx] = {
+                    ...groups[existingIdx],
+                    options: [...groups[existingIdx].options, newChoice],
+                  };
+                } else {
+                  groups.push({
+                    id: groupId,
+                    nameFi: groupTitle,
+                    nameEn: newOptGroupType === "remove" ? "Remove ingredients" : "Extra toppings",
+                    minSelect: 0,
+                    maxSelect: 10,
+                    options: [newChoice],
+                  });
+                }
+                return { ...it, optionGroups: groups };
+              }),
+            };
+          }),
+        },
+      };
+    });
+    setNewOptName("");
+  };
+
+  const removeOptionFromItem = (
+    catId: string,
+    itemId: string,
+    groupId: string,
+    optId: string
+  ) => {
+    if (!venue) return;
+    setVenuesState((prev) => {
+      const current = prev[venue.id];
+      return {
+        ...prev,
+        [venue.id]: {
+          ...current,
+          categories: current.categories.map((c) => {
+            if (c.id !== catId) return c;
+            return {
+              ...c,
+              items: c.items.map((it) => {
+                if (it.id !== itemId) return it;
+                return {
+                  ...it,
+                  optionGroups: (it.optionGroups ?? [])
+                    .map((g) =>
+                      g.id === groupId
+                        ? { ...g, options: g.options.filter((o) => o.id !== optId) }
+                        : g
+                    )
+                    .filter((g) => g.options.length > 0),
+                };
+              }),
+            };
+          }),
+        },
+      };
+    });
+  };
+
   const toggleItemAvailability = (catId: string, itemId: string) => {
     if (!venue) return;
     setVenuesState((prev) => {
@@ -531,8 +635,8 @@ export default function MerchantPortalPage() {
                     </div>
                     <div className="divide-y divide-gray-100">
                       {cat.items.map((item) => (
+                        <div key={item.id}>
                         <div
-                          key={item.id}
                           className={`flex flex-wrap items-center justify-between gap-3 px-4 py-3 ${
                             !item.isAvailable ? "bg-rose-50/40 opacity-75" : ""
                           }`}
@@ -570,6 +674,18 @@ export default function MerchantPortalPage() {
                             <button
                               type="button"
                               onClick={() =>
+                                setEditingOptionsItemId((cur) =>
+                                  cur === item.id ? null : item.id
+                                )
+                              }
+                              className="rounded-xl border border-gray-200 bg-white px-2.5 py-1.5 text-xs font-bold text-[#003da5] hover:bg-[#e8f0fe]"
+                            >
+                              Täytteet ({(item.optionGroups ?? []).reduce((s, g) => s + g.options.length, 0)})
+                            </button>
+
+                            <button
+                              type="button"
+                              onClick={() =>
                                 toggleItemAvailability(cat.id, item.id)
                               }
                               className={`rounded-xl px-3 py-1.5 text-xs font-bold transition ${
@@ -581,6 +697,96 @@ export default function MerchantPortalPage() {
                               {item.isAvailable ? "Saatavilla" : "Loppu tänään"}
                             </button>
                           </div>
+                        </div>
+
+                        {editingOptionsItemId === item.id && (
+                          <div className="mt-2 rounded-2xl border border-[#003da5]/20 bg-[#f8faff] p-4">
+                            <p className="text-xs font-extrabold text-[#002b75]">
+                              Muokkaa annoksen täytteitä ja poistoja ({item.nameFi})
+                            </p>
+
+                            <div className="mt-3 space-y-2.5">
+                              {(item.optionGroups ?? []).map((g) => (
+                                <div key={g.id} className="rounded-xl bg-white p-3 shadow-2xs">
+                                  <p className="text-[11px] font-extrabold uppercase tracking-wide text-gray-500">
+                                    {g.nameFi}
+                                  </p>
+                                  <div className="mt-2 flex flex-wrap gap-1.5">
+                                    {g.options.map((opt) => (
+                                      <span
+                                        key={opt.id}
+                                        className="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-semibold text-gray-800"
+                                      >
+                                        <span>{opt.nameFi}</span>
+                                        {opt.priceDeltaCents > 0 && (
+                                          <span className="font-bold text-[#003da5]">
+                                            +{formatEur(opt.priceDeltaCents)}
+                                          </span>
+                                        )}
+                                        <button
+                                          type="button"
+                                          onClick={() =>
+                                            removeOptionFromItem(
+                                              cat.id,
+                                              item.id,
+                                              g.id,
+                                              opt.id
+                                            )
+                                          }
+                                          className="ml-0.5 text-gray-400 hover:text-rose-600"
+                                        >
+                                          ×
+                                        </button>
+                                      </span>
+                                    ))}
+                                  </div>
+                                </div>
+                              ))}
+                            </div>
+
+                            <div className="mt-3 flex flex-wrap items-center gap-2">
+                              <select
+                                value={newOptGroupType}
+                                onChange={(e) =>
+                                  setNewOptGroupType(
+                                    e.target.value as "remove" | "extra"
+                                  )
+                                }
+                                className="rounded-xl border border-gray-200 bg-white px-2.5 py-1.5 text-xs font-bold text-gray-800"
+                              >
+                                <option value="extra">Lisätäyte (+ €)</option>
+                                <option value="remove">Poista annoksesta (0 €)</option>
+                              </select>
+                              <input
+                                type="text"
+                                value={newOptName}
+                                onChange={(e) => setNewOptName(e.target.value)}
+                                placeholder={
+                                  newOptGroupType === "remove"
+                                    ? "Esim. Ilman sipulia"
+                                    : "Esim. Lisächeddar"
+                                }
+                                className="min-w-[160px] flex-1 rounded-xl border border-gray-200 bg-white px-3 py-1.5 text-xs text-gray-900"
+                              />
+                              {newOptGroupType === "extra" && (
+                                <input
+                                  type="text"
+                                  value={newOptPrice}
+                                  onChange={(e) => setNewOptPrice(e.target.value)}
+                                  placeholder="1,50"
+                                  className="w-16 rounded-xl border border-gray-200 bg-white px-2.5 py-1.5 text-right text-xs font-bold text-gray-900"
+                                />
+                              )}
+                              <button
+                                type="button"
+                                onClick={() => addOptionToItem(cat.id, item.id)}
+                                className="rounded-xl bg-[#003da5] px-3.5 py-1.5 text-xs font-extrabold text-white hover:bg-[#002b75]"
+                              >
+                                + Lisää
+                              </button>
+                            </div>
+                          </div>
+                        )}
                         </div>
                       ))}
                     </div>
