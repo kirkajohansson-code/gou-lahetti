@@ -96,3 +96,20 @@ python api/app.py
 # 3. Kytke frontend Honkion API:iin (web/.env.local)
 NEXT_PUBLIC_API_URL=https://<honkio-api-osoite>
 ```
+
+---
+
+## 5. Liiketoimintamalli, Stripe Connect Express & 66 kaupungin laajennus
+
+- **Hinnoittelumalli (ALV-erittely 2026):**
+  - Ravintolakomissio: **5 %** (ALV 25,5 %)
+  - Asiakkaan palvelumaksu: **1,00 €** (ALV 25,5 %)
+  - Alustan veroton liikevaihto: keskimäärin **2,05 € / tilaus** (25 € ruokakorilla), erillään GMV:stä.
+  - Maksuvirta: **Stripe Connect Express** (`application_fee_amount`, viikkotilitys 500 myyjälle + 250 Y-tunnuskuskille = 750 Express-tiliä).
+- **Tavoiteskaala (500 aktiivista myyjää):**
+  - 5 tilausta/pv/myyjä → 75 000 tilausta/kk → **1,84 M€ vuosiliikevaihto (alv 0 %)** → yli **+71 000 €/kk** liiketulos.
+  - 10 tilausta/pv/myyjä → 150 000 tilausta/kk → **3,68 M€ vuosiliikevaihto (alv 0 %)** → **+155 000 €/kk** liiketulos.
+- **Kaupunkilaajennus (66 kuntaa, tallennettu `web/src/data/rolloutCities.ts`):**
+  - **Aalto 1 & 2 (17 kpl):** Helsinki, Espoo, Vantaa, Kauniainen, Tampere, Pirkkala, Turku, Kaarina, Raisio, Oulu, Kempele, Jyväskylä, Lahti, Kuopio, Pori, Vaasa, Rovaniemi.
+  - **Aalto 3 (49 kpl):** Maakuntakeskukset, seutukaupungit ja Uudenmaan kehys (Forssa → Ylöjärvi).
+
