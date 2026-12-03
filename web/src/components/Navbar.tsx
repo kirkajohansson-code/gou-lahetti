@@ -158,9 +158,11 @@ export function Navbar({
             }}
             className="flex items-center gap-2 text-2xl font-black tracking-tight text-[#003da5]"
           >
-            <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#ffd100] text-lg text-[#002b75] shadow-xs">
-              G
-            </span>
+            <img
+              src="/images/gou-logo.jpg"
+              alt="Gou logo"
+              className="h-9 w-9 rounded-xl object-cover shadow-xs"
+            />
             <span>Gou</span>
           </Link>
 

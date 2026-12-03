@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   title: "Gou Helsinki — Ruokaa ja tuotteita kotiovellesi",
   description:
     "Helsingin ravintolat, kahvilat, kaupat ja apteekit nopeasti kotiovellesi.",
+  icons: {
+    icon: "/images/gou-logo.jpg",
+  },
 };
 
 export default function RootLayout({
