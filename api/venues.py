@@ -123,6 +123,26 @@ def lookup_prh() -> Any:
         return jsonify({"error": str(exc), "companies": []}), 502
 
 
+@venues_bp.post("/import-url")
+def import_menu_from_url() -> Any:
+    """Render a restaurant's JS website with Playwright + Groq/Gemma 4 and return real dishes & photos."""
+    body = request.get_json(silent=True) or {}
+    url = (body.get("url") or "").strip()
+    if not url:
+        return jsonify({"error": "url is required"}), 400
+    try:
+        import sys
+        pipeline_dir = str(Path(__file__).resolve().parent.parent / "pipeline")
+        if pipeline_dir not in sys.path:
+            sys.path.insert(0, pipeline_dir)
+        from fetch_js_menu import extract_menu_from_url
+
+        result = extract_menu_from_url(url)
+        return jsonify(result)
+    except Exception as exc:
+        return jsonify({"error": str(exc), "menuFound": False, "dishes": []}), 502
+
+
 @venues_bp.get("/<slug>")
 def get_venue(slug: str) -> Any:
     doc = _find_venue_by_slug(slug)

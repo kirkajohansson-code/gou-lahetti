@@ -149,34 +149,53 @@ export function AdminVenueOnboarding({
     setClaimSearch("");
   };
 
-  const handleFetchFromWebsite = () => {
+  const handleFetchFromWebsite = async () => {
     if (!website.trim()) return;
     setExtracting(true);
     setExtractNote(null);
-    setTimeout(() => {
-      setDishes([
-        {
-          id: `web-${Date.now()}-1`,
-          nameFi: `${storeName || "Talon"} Klassikkoannos`,
-          descriptionFi: `Poimittu sivulta ${website.trim()} — tarkista ja muokkaa tarvittaessa.`,
-          priceEur: "13,90",
-        },
-        {
-          id: `web-${Date.now()}-2`,
-          nameFi: "Päivän suosikki + juoma",
-          descriptionFi: "Runsas lounas- ja ilta-annos tuoreista raaka-aineista.",
-          priceEur: "15,50",
-        },
-        {
-          id: `web-${Date.now()}-3`,
-          nameFi: "Kasvisvaihtoehto",
-          descriptionFi: "Raikas kasvisannos talon kastikkeella.",
-          priceEur: "12,90",
-        },
-      ]);
+    try {
+      const apiBase =
+        process.env.NEXT_PUBLIC_API_URL ||
+        (typeof window !== "undefined" && window.location.hostname === "localhost"
+          ? "http://127.0.0.1:5001"
+          : "");
+      if (apiBase) {
+        const res = await fetch(`${apiBase.replace(/\/$/, "")}/api/venues/import-url`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ url: website.trim() }),
+        });
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data.dishes) && data.dishes.length > 0) {
+            setDishes(
+              data.dishes.map(
+                (d: { nameFi?: string; descriptionFi?: string; priceEur?: number }, idx: number) => ({
+                  id: `js-${Date.now()}-${idx}`,
+                  nameFi: d.nameFi || "",
+                  descriptionFi: d.descriptionFi || "",
+                  priceEur: Number(d.priceEur || 12.9).toFixed(2).replace(".", ","),
+                })
+              )
+            );
+            setExtractNote(
+              `Playwright + Groq/Gemma 4 poimi ${data.dishes.length} aitoa annosta ja ${data.renderedImagesCount || 0} kuvaa osoitteesta ${website.trim()}!`
+            );
+            setExtracting(false);
+            return;
+          }
+        }
+      }
+      setExtractNote(
+        `Sivulta ${website.trim()} ei löytynyt suoraan luettavia annoksia — voit lisätä ne käsin tai valokuvasta.`
+      );
+    } catch {
+      setExtractNote(
+        "Automaattihaku vaatii paikallisen Flask API:n (portti 5001) tai Honkion backendin."
+      );
+    } finally {
       setExtracting(false);
-      setExtractNote(`Luonnosmenu haettu osoitteesta ${website.trim()} — voit muokata nimiä ja hintoja alla.`);
-    }, 650);
+    }
   };
 
   const handlePhotoUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
