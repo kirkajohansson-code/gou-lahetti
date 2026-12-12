@@ -7,9 +7,11 @@ when MongoDB has not been seeded yet.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from typing import Any
 
+import httpx
 from flask import Blueprint, jsonify, request
 
 from db import db
@@ -97,6 +99,28 @@ def list_venues() -> Any:
     for d in docs:
         d.pop("_id", None)
     return jsonify({"venues": docs, "count": len(docs)})
+
+
+@venues_bp.get("/prh")
+def lookup_prh() -> Any:
+    """Server-side proxy to PRH YTJ Open Data API v3 (avoids browser CORS block)."""
+    q = (request.args.get("q") or "").strip()
+    if len(q) < 2:
+        return jsonify({"companies": []})
+
+    params = {"businessId": q} if re.match(r"^\d{7}-\d$", q) else {"name": q}
+    try:
+        r = httpx.get(
+            "https://avoindata.prh.fi/opendata-ytj-api/v3/companies",
+            params=params,
+            headers={"Accept": "application/json", "User-Agent": "OvikkoPRHProxy/1.0"},
+            timeout=10.0,
+        )
+        if r.status_code != 200:
+            return jsonify({"companies": [], "status": r.status_code}), 502
+        return jsonify(r.json())
+    except Exception as exc:
+        return jsonify({"error": str(exc), "companies": []}), 502
 
 
 @venues_bp.get("/<slug>")

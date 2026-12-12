@@ -18,14 +18,21 @@ export async function searchPrhCompanies(query: string): Promise<PrhCompanyResul
   const q = query.trim();
   if (q.length < 2) return [];
 
-  const param = BUSINESS_ID_RE.test(q)
-    ? `businessId=${encodeURIComponent(q)}`
-    : `name=${encodeURIComponent(q)}`;
+  const apiBase =
+    process.env.NEXT_PUBLIC_API_URL ||
+    (typeof window !== "undefined" && window.location.hostname === "localhost"
+      ? "http://127.0.0.1:5001"
+      : "");
 
-  const res = await fetch(
-    `https://avoindata.prh.fi/opendata-ytj-api/v3/companies?${param}`,
-    { headers: { Accept: "application/json" } }
-  );
+  const url = apiBase
+    ? `${apiBase.replace(/\/$/, "")}/api/venues/prh?q=${encodeURIComponent(q)}`
+    : `https://avoindata.prh.fi/opendata-ytj-api/v3/companies?${
+        BUSINESS_ID_RE.test(q)
+          ? `businessId=${encodeURIComponent(q)}`
+          : `name=${encodeURIComponent(q)}`
+      }`;
+
+  const res = await fetch(url, { headers: { Accept: "application/json" } });
   if (!res.ok) return [];
 
   const data = await res.json();
