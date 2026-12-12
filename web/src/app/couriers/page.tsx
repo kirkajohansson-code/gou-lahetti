@@ -13,6 +13,7 @@ import {
 import { Navbar } from "@/components/Navbar";
 import { useLanguage, type Lang } from "@/context/LanguageContext";
 import { apiFetch, isApiConfigured } from "@/lib/apiClient";
+import { searchPrhCompanies } from "@/lib/prh";
 
 const RIDER_COPY: Record<
   Lang,
@@ -139,7 +140,32 @@ export default function CouriersPage() {
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
   const [businessId, setBusinessId] = useState("");
+  const [prhLoading, setPrhLoading] = useState(false);
+  const [prhStatus, setPrhStatus] = useState<string | null>(null);
   const [vatRegistered, setVatRegistered] = useState(false);
+
+  const handleCourierPrhLookup = async () => {
+    const q = (businessId || fullName).trim();
+    if (q.length < 2) return;
+    setPrhLoading(true);
+    setPrhStatus(null);
+    try {
+      const results = await searchPrhCompanies(q);
+      if (results.length > 0) {
+        const c = results[0];
+        if (c.businessId) setBusinessId(c.businessId);
+        if (c.legalName && !fullName) setFullName(c.legalName);
+        if (c.city) setCity(c.city);
+        setPrhStatus(`Haettu PRH:sta: ${c.legalName} (${c.businessId})`);
+      } else {
+        setPrhStatus("Ei osumia PRH-rekisterissä — voit syöttää tiedot käsin.");
+      }
+    } catch {
+      setPrhStatus("PRH-haku ei juuri nyt vastannut — voit syöttää tiedot käsin.");
+    } finally {
+      setPrhLoading(false);
+    }
+  };
   const [city, setCity] = useState("Helsinki");
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -425,16 +451,31 @@ export default function CouriersPage() {
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                   <div>
                     <label className="mb-1 block text-xs font-semibold text-gray-700">
-                      Y-tunnus
+                      Y-tunnus (tai toiminimi)
                     </label>
-                    <input
-                      type="text"
-                      required
-                      value={businessId}
-                      onChange={(e) => setBusinessId(e.target.value)}
-                      placeholder="1234567-8"
-                      className="w-full rounded-xl border border-gray-200 px-3.5 py-2.5 text-sm focus:border-[#003da5] focus:outline-none"
-                    />
+                    <div className="flex gap-2">
+                      <input
+                        type="text"
+                        required
+                        value={businessId}
+                        onChange={(e) => setBusinessId(e.target.value)}
+                        placeholder="1234567-8"
+                        className="flex-1 rounded-xl border border-gray-200 px-3.5 py-2.5 text-sm focus:border-[#003da5] focus:outline-none"
+                      />
+                      <button
+                        type="button"
+                        onClick={handleCourierPrhLookup}
+                        disabled={prhLoading}
+                        className="shrink-0 rounded-xl bg-[#e8f0fe] px-3 py-2 text-xs font-extrabold text-[#003da5] hover:bg-[#d2e3fc] disabled:opacity-50"
+                      >
+                        {prhLoading ? "..." : "Hae PRH"}
+                      </button>
+                    </div>
+                    {prhStatus && (
+                      <p className="mt-1 text-[11px] font-semibold text-[#003da5]">
+                        {prhStatus}
+                      </p>
+                    )}
                   </div>
                   <div>
                     <label className="mb-1 block text-xs font-semibold text-gray-700">
