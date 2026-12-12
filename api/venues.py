@@ -103,10 +103,45 @@ def list_venues() -> Any:
 
 @venues_bp.get("/prh")
 def lookup_prh() -> Any:
-    """Server-side proxy to PRH YTJ Open Data API v3 (avoids browser CORS block)."""
+    """Lookup Finnish companies from local PRH YTJ SQLite (466k+ companies, <1ms) with live API fallback."""
     q = (request.args.get("q") or "").strip()
     if len(q) < 2:
         return jsonify({"companies": []})
+
+    sqlite_path = Path(__file__).resolve().parent.parent / "data" / "prh_companies.sqlite"
+    if sqlite_path.exists():
+        import sqlite3
+        conn = sqlite3.connect(sqlite_path)
+        cur = conn.cursor()
+        if re.match(r"^\d{7}-\d$", q):
+            rows = cur.execute(
+                "SELECT business_id, legal_name, street, postal_code, city, website FROM companies WHERE business_id = ? LIMIT 8",
+                (q,),
+            ).fetchall()
+        else:
+            low = q.lower()
+            rows = cur.execute(
+                "SELECT business_id, legal_name, street, postal_code, city, website FROM companies WHERE legal_name_lower LIKE ? ORDER BY length(legal_name) ASC LIMIT 8",
+                (low + "%",),
+            ).fetchall()
+            if not rows:
+                rows = cur.execute(
+                    "SELECT business_id, legal_name, street, postal_code, city, website FROM companies WHERE legal_name_lower LIKE ? ORDER BY length(legal_name) ASC LIMIT 8",
+                    ("%" + low + "%",),
+                ).fetchall()
+        conn.close()
+        out = [
+            {
+                "businessId": r[0],
+                "legalName": r[1],
+                "street": r[2] or "",
+                "postalCode": r[3] or "",
+                "city": r[4] or "",
+                "website": r[5] or "",
+            }
+            for r in rows
+        ]
+        return jsonify({"companies": out, "source": "local_prh_sqlite"})
 
     params = {"businessId": q} if re.match(r"^\d{7}-\d$", q) else {"name": q}
     try:
