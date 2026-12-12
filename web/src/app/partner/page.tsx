@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { useLanguage, type Lang } from "@/context/LanguageContext";
+import { searchPrhCompanies, type PrhCompanyResult } from "@/lib/prh";
 
 const PARTNER_COPY: Record<
   Lang,
@@ -177,7 +178,38 @@ export default function PartnerPage() {
 
   const [venueName, setVenueName] = useState("");
   const [businessId, setBusinessId] = useState("");
+  const [prhLoading, setPrhLoading] = useState(false);
+  const [prhMatches, setPrhMatches] = useState<PrhCompanyResult[]>([]);
+  const [prhMsg, setPrhMsg] = useState<string | null>(null);
   const [vertical, setVertical] = useState("Ravintola");
+
+  const handlePartnerPrhLookup = async () => {
+    const q = (businessId || venueName).trim();
+    if (q.length < 2) return;
+    setPrhLoading(true);
+    setPrhMsg(null);
+    try {
+      const results = await searchPrhCompanies(q);
+      if (results.length === 1) {
+        const c = results[0];
+        if (c.businessId) setBusinessId(c.businessId);
+        if (c.legalName) setVenueName(c.legalName);
+        if (c.city) setCity(c.city);
+        setPrhMatches([]);
+        setPrhMsg(`Haettu PRH:sta: ${c.legalName} (${c.businessId})`);
+      } else if (results.length > 1) {
+        setPrhMatches(results);
+        setPrhMsg(`Löytyi ${results.length} yritystä — valitse omasi:`);
+      } else {
+        setPrhMatches([]);
+        setPrhMsg("Ei osumia PRH-rekisterissä — voit syöttää tiedot käsin.");
+      }
+    } catch {
+      setPrhMsg("PRH-haku ei juuri nyt vastannut — voit syöttää tiedot käsin.");
+    } finally {
+      setPrhLoading(false);
+    }
+  };
   const [city, setCity] = useState("Helsinki");
   const [contactName, setContactName] = useState("");
   const [email, setEmail] = useState("");
@@ -263,14 +295,52 @@ export default function PartnerPage() {
                   </p>
 
                   <form onSubmit={handleSubmit} className="mt-5 space-y-3">
-                    <input
-                      type="text"
-                      required
-                      value={venueName}
-                      onChange={(e) => setVenueName(e.target.value)}
-                      placeholder="Ravintolan tai kaupan nimi *"
-                      className="w-full rounded-xl border border-gray-200 px-3.5 py-2.5 text-sm focus:border-[#003da5] focus:outline-none focus:ring-2 focus:ring-[#003da5]/20"
-                    />
+                    <div className="flex gap-2">
+                      <input
+                        type="text"
+                        required
+                        value={venueName}
+                        onChange={(e) => setVenueName(e.target.value)}
+                        placeholder="Ravintolan / yrityksen nimi tai Y-tunnus *"
+                        className="flex-1 rounded-xl border border-gray-200 px-3.5 py-2.5 text-sm focus:border-[#003da5] focus:outline-none focus:ring-2 focus:ring-[#003da5]/20"
+                      />
+                      <button
+                        type="button"
+                        onClick={handlePartnerPrhLookup}
+                        disabled={prhLoading}
+                        className="shrink-0 rounded-xl bg-[#e8f0fe] px-3 py-2 text-xs font-extrabold text-[#003da5] hover:bg-[#d2e3fc] disabled:opacity-50"
+                      >
+                        {prhLoading ? "..." : "Hae PRH"}
+                      </button>
+                    </div>
+                    {prhMsg && (
+                      <p className="text-[11px] font-semibold text-[#003da5]">
+                        {prhMsg}
+                      </p>
+                    )}
+                    {prhMatches.length > 0 && (
+                      <div className="max-h-36 divide-y divide-gray-100 overflow-y-auto rounded-xl border border-gray-200 bg-gray-50">
+                        {prhMatches.map((c) => (
+                          <button
+                            key={c.businessId}
+                            type="button"
+                            onClick={() => {
+                              setBusinessId(c.businessId);
+                              setVenueName(c.legalName);
+                              if (c.city) setCity(c.city);
+                              setPrhMatches([]);
+                              setPrhMsg(`Valittu PRH:sta: ${c.legalName} (${c.businessId})`);
+                            }}
+                            className="flex w-full items-center justify-between px-3 py-2 text-left text-xs hover:bg-[#e8f0fe]"
+                          >
+                            <span className="font-bold text-gray-900">
+                              {c.legalName} ({c.businessId})
+                            </span>
+                            <span className="font-extrabold text-[#003da5]">Valitse</span>
+                          </button>
+                        ))}
+                      </div>
+                    )}
                     <div className="grid grid-cols-2 gap-3">
                       <input
                         type="text"

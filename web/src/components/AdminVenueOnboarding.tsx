@@ -12,6 +12,7 @@ import {
   Trash2,
 } from "lucide-react";
 import type { Venue, VenueType } from "@/types/schema";
+import { searchPrhCompanies, type PrhCompanyResult } from "@/lib/prh";
 
 interface DraftDish {
   id: string;
@@ -36,7 +37,51 @@ export function AdminVenueOnboarding({
   // Legal YTJ & storefront fields (supports different legal company name vs storefront name)
   const [businessId, setBusinessId] = useState("");
   const [legalName, setLegalName] = useState("");
+  const [prhQuery, setPrhQuery] = useState("");
+  const [prhLoading, setPrhLoading] = useState(false);
+  const [prhResults, setPrhResults] = useState<PrhCompanyResult[]>([]);
+  const [prhStatus, setPrhStatus] = useState<string | null>(null);
   const [storeName, setStoreName] = useState("");
+
+  const handlePrhLookup = async () => {
+    const q = (prhQuery || businessId || legalName || storeName).trim();
+    if (q.length < 2) return;
+    setPrhLoading(true);
+    setPrhStatus(null);
+    try {
+      const results = await searchPrhCompanies(q);
+      if (results.length === 1) {
+        applyPrhCompany(results[0]);
+        setPrhResults([]);
+      } else if (results.length > 1) {
+        setPrhResults(results);
+        setPrhStatus(`Löytyi ${results.length} yritystä PRH:sta — valitse oikea alta.`);
+      } else {
+        setPrhResults([]);
+        setPrhStatus("PRH-rekisteristä ei löytynyt osumia tällä haulla.");
+      }
+    } catch {
+      setPrhStatus("PRH-haku epäonnistui tilapäisesti — voit syöttää tiedot käsin.");
+    } finally {
+      setPrhLoading(false);
+    }
+  };
+
+  const applyPrhCompany = (c: PrhCompanyResult) => {
+    if (c.businessId) setBusinessId(c.businessId);
+    if (c.legalName) {
+      setLegalName(c.legalName);
+      if (!storeName) setStoreName(c.legalName);
+    }
+    if (c.street) setAddress(c.street);
+    if (c.postalCode) setPostalCode(c.postalCode);
+    if (c.city) setCity(c.city);
+    if (c.website && !website) {
+      setWebsite(c.website.startsWith("http") ? c.website : `https://${c.website}`);
+    }
+    setPrhResults([]);
+    setPrhStatus(`Tiedot haettu PRH:sta: ${c.legalName} (${c.businessId})`);
+  };
   const [venueType, setVenueType] = useState<VenueType>("restaurant");
   const [address, setAddress] = useState("");
   const [postalCode, setPostalCode] = useState("00100");
@@ -351,6 +396,61 @@ export function AdminVenueOnboarding({
           <div className="flex items-center gap-2 text-base font-extrabold text-gray-900">
             <Store className="h-5 w-5 text-[#003da5]" />
             <span>Yrityksen &amp; toimipaikan tiedot</span>
+          </div>
+
+          {/* Live PRH YTJ Autofill Box */}
+          <div className="rounded-xl border border-[#003da5]/20 bg-[#f8faff] p-3">
+            <label className="mb-1 block text-xs font-extrabold text-[#002b75]">
+              Hae yrityksen tiedot automaattisesti PRH:sta (Y-tunnus tai nimi)
+            </label>
+            <div className="flex gap-2">
+              <input
+                type="text"
+                value={prhQuery}
+                onChange={(e) => setPrhQuery(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter") {
+                    e.preventDefault();
+                    handlePrhLookup();
+                  }
+                }}
+                placeholder="Esim. 0107536-2 tai Ekberg"
+                className="flex-1 rounded-xl border border-gray-200 bg-white px-3 py-2 text-sm focus:border-[#003da5] focus:outline-none"
+              />
+              <button
+                type="button"
+                onClick={handlePrhLookup}
+                disabled={prhLoading}
+                className="shrink-0 rounded-xl bg-[#003da5] px-3.5 py-2 text-xs font-extrabold text-white hover:bg-[#002b75] disabled:opacity-50"
+              >
+                {prhLoading ? "Haetaan..." : "Hae PRH:sta"}
+              </button>
+            </div>
+            {prhStatus && (
+              <p className="mt-1.5 text-[11px] font-semibold text-[#003da5]">
+                {prhStatus}
+              </p>
+            )}
+            {prhResults.length > 0 && (
+              <div className="mt-2 max-h-40 divide-y divide-gray-100 overflow-y-auto rounded-lg border border-gray-200 bg-white">
+                {prhResults.map((c) => (
+                  <button
+                    key={c.businessId}
+                    type="button"
+                    onClick={() => applyPrhCompany(c)}
+                    className="flex w-full items-center justify-between px-3 py-2 text-left text-xs hover:bg-[#e8f0fe]"
+                  >
+                    <div>
+                      <p className="font-bold text-gray-900">{c.legalName}</p>
+                      <p className="text-[11px] text-gray-500">
+                        {c.businessId} {c.street ? `• ${c.street}` : ""} {c.city}
+                      </p>
+                    </div>
+                    <span className="font-extrabold text-[#003da5]">Valitse</span>
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
 
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
