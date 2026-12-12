@@ -21,21 +21,21 @@ const VENUE_TYPE_TABS: {
   emoji: string;
   bg: string;
 }[] = [
-  { id: "all", label: "Kaikki", emoji: "✨", bg: "bg-sky-50" },
-  { id: "restaurant", label: "Ravintolat", emoji: "🍝", bg: "bg-amber-50" },
-  { id: "fast_food", label: "Pikaruoka", emoji: "🍔", bg: "bg-orange-50" },
-  { id: "grocery", label: "Kaupat", emoji: "🥑", bg: "bg-lime-50" },
-  { id: "pharmacy", label: "Apteekit", emoji: "💊", bg: "bg-rose-50" },
-  { id: "cafe", label: "Kahvilat", emoji: "☕", bg: "bg-stone-100" },
-  { id: "bakery", label: "Leipomot", emoji: "🥐", bg: "bg-yellow-50" },
-  { id: "beauty", label: "Kauneus", emoji: "🧴", bg: "bg-purple-50" },
-  { id: "pets", label: "Lemmikit", emoji: "🐾", bg: "bg-orange-50" },
-  { id: "electronics", label: "Elektroniikka", emoji: "🎧", bg: "bg-indigo-50" },
-  { id: "toys", label: "Lelut", emoji: "🧸", bg: "bg-pink-50" },
-  { id: "home", label: "Koti & DIY", emoji: "🪴", bg: "bg-emerald-50" },
-  { id: "flowers", label: "Kukat", emoji: "💐", bg: "bg-green-50" },
-  { id: "fashion", label: "Vaatteet", emoji: "👕", bg: "bg-cyan-50" },
-];
+    { id: "all", label: "Kaikki", emoji: "✨", bg: "bg-sky-50" },
+    { id: "restaurant", label: "Ravintolat", emoji: "🍝", bg: "bg-amber-50" },
+    { id: "fast_food", label: "Pikaruoka", emoji: "🍔", bg: "bg-orange-50" },
+    { id: "grocery", label: "Kaupat", emoji: "🥑", bg: "bg-lime-50" },
+    { id: "pharmacy", label: "Apteekit", emoji: "💊", bg: "bg-rose-50" },
+    { id: "cafe", label: "Kahvilat", emoji: "☕", bg: "bg-stone-100" },
+    { id: "bakery", label: "Leipomot", emoji: "🥐", bg: "bg-yellow-50" },
+    { id: "beauty", label: "Kauneus", emoji: "🧴", bg: "bg-purple-50" },
+    { id: "pets", label: "Lemmikit", emoji: "🐾", bg: "bg-orange-50" },
+    { id: "electronics", label: "Elektroniikka", emoji: "🎧", bg: "bg-indigo-50" },
+    { id: "toys", label: "Lelut", emoji: "🧸", bg: "bg-pink-50" },
+    { id: "home", label: "Koti & DIY", emoji: "🪴", bg: "bg-emerald-50" },
+    { id: "flowers", label: "Kukat", emoji: "💐", bg: "bg-green-50" },
+    { id: "fashion", label: "Vaatteet", emoji: "👕", bg: "bg-cyan-50" },
+  ];
 
 const CITIES = [
   "Kaikki",
@@ -113,9 +113,8 @@ function DiscoveryCard({
             className="absolute right-2.5 top-2.5 flex h-8 w-8 items-center justify-center rounded-full bg-white/90 text-gray-700 shadow-xs backdrop-blur-xs transition hover:scale-110 hover:bg-white"
           >
             <Heart
-              className={`h-4 w-4 ${
-                isFavorite ? "fill-rose-500 text-rose-500" : "text-gray-600"
-              }`}
+              className={`h-4 w-4 ${isFavorite ? "fill-rose-500 text-rose-500" : "text-gray-600"
+                }`}
             />
           </button>
         )}
@@ -380,11 +379,10 @@ export default function HomePage() {
                   setSelectedCity(city);
                   setSelectedDistrict("Kaikki");
                 }}
-                className={`rounded-full px-3.5 py-1 text-xs font-extrabold transition ${
-                  selectedCity === city
+                className={`rounded-full px-3.5 py-1 text-xs font-extrabold transition ${selectedCity === city
                     ? "bg-[#ffd100] text-[#002b75] shadow-xs"
                     : "bg-gray-100 text-gray-700 hover:bg-gray-200"
-                }`}
+                  }`}
               >
                 {city}
               </button>
@@ -411,11 +409,10 @@ export default function HomePage() {
             <button
               type="button"
               onClick={() => setSelectedDistrict("Kaikki")}
-              className={`rounded-full border px-3 py-1 text-[11px] font-bold transition ${
-                selectedDistrict === "Kaikki"
+              className={`rounded-full border px-3 py-1 text-[11px] font-bold transition ${selectedDistrict === "Kaikki"
                   ? "border-[#003da5] bg-[#e8f0fe] text-[#003da5]"
                   : "border-gray-200 bg-white text-gray-600 hover:bg-gray-50"
-              }`}
+                }`}
             >
               Kaikki kaupunginosat
             </button>
@@ -424,11 +421,10 @@ export default function HomePage() {
                 key={d}
                 type="button"
                 onClick={() => setSelectedDistrict(d)}
-                className={`rounded-full border px-3 py-1 text-[11px] font-bold transition ${
-                  selectedDistrict === d
+                className={`rounded-full border px-3 py-1 text-[11px] font-bold transition ${selectedDistrict === d
                     ? "border-[#003da5] bg-[#e8f0fe] text-[#003da5]"
                     : "border-gray-200 bg-white text-gray-600 hover:bg-gray-50"
-                }`}
+                  }`}
               >
                 {d}
               </button>
@@ -452,16 +448,14 @@ export default function HomePage() {
                 className="group flex flex-col items-center gap-1.5 text-center"
               >
                 <div
-                  className={`flex h-14 w-14 items-center justify-center rounded-2xl text-2xl transition ${tab.bg} ${
-                    active ? "ring-2 ring-[#003da5] ring-offset-2" : "group-hover:scale-105"
-                  }`}
+                  className={`flex h-14 w-14 items-center justify-center rounded-2xl text-2xl transition ${tab.bg} ${active ? "ring-2 ring-[#003da5] ring-offset-2" : "group-hover:scale-105"
+                    }`}
                 >
                   {tab.emoji}
                 </div>
                 <span
-                  className={`text-[11px] leading-tight ${
-                    active ? "font-bold text-[#002b75]" : "font-medium text-gray-700"
-                  }`}
+                  className={`text-[11px] leading-tight ${active ? "font-bold text-[#002b75]" : "font-medium text-gray-700"
+                    }`}
                 >
                   {tab.label}
                 </span>
@@ -580,12 +574,12 @@ export default function HomePage() {
               </section>
             )}
 
-            {/* Soft Banana Yellow Highlight Strip: Esittelyssä Goussa */}
+            {/* Soft Banana Yellow Highlight Strip: Esittelyssä Ovikossa */}
             <section className="mb-10 rounded-3xl bg-[#fff9db] p-6">
               <div className="mb-4 flex items-center justify-between">
                 <div>
                   <h2 className="text-xl font-extrabold text-[#002b75]">
-                    Esittelyssä Goussa
+                    Esittelyssä Ovikossa
                   </h2>
                   <p className="text-xs font-semibold text-[#002b75]/70">
                     Paikallisia suosikkeja suoraan lähelläsi
@@ -633,10 +627,10 @@ export default function HomePage() {
               }}
             />
 
-            {/* Gou pähkinänkuoressa - 3 Editorial Cards */}
+            {/* Ovikko pähkinänkuoressa - 3 Editorial Cards */}
             <section className="mb-6">
               <h2 className="mb-4 text-xl font-extrabold text-gray-900">
-                Gou pähkinänkuoressa
+                Ovikko pähkinänkuoressa
               </h2>
               <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
                 {[
@@ -656,7 +650,7 @@ export default function HomePage() {
                   },
                   {
                     tag: "YRITYKSILLE",
-                    title: "Gou Yrityksille & lounasedut",
+                    title: "Ovikko Yrityksille & lounasedut",
                     desc: "Tilaa kokoustarjoilut ja lounaat yhdelle kuukausilaskulle.",
                     href: "/info/gou-yrityksille",
                     bg: "from-[#0052cc] to-[#003da5]",
@@ -689,11 +683,10 @@ export default function HomePage() {
                 <button
                   type="button"
                   onClick={() => setOnlyFreeDelivery((v) => !v)}
-                  className={`rounded-full border px-3.5 py-1.5 text-xs font-extrabold transition ${
-                    onlyFreeDelivery
+                  className={`rounded-full border px-3.5 py-1.5 text-xs font-extrabold transition ${onlyFreeDelivery
                       ? "border-[#003da5] bg-[#ffd100] text-[#002b75]"
                       : "border-gray-200 bg-white text-gray-700 hover:bg-gray-50"
-                  }`}
+                    }`}
                 >
                   0 € kuljetus
                 </button>
@@ -705,11 +698,10 @@ export default function HomePage() {
                     onClick={() =>
                       setSelectedPrice((p) => (p === tier ? null : tier))
                     }
-                    className={`rounded-full border px-3 py-1.5 text-xs font-extrabold transition ${
-                      selectedPrice === tier
+                    className={`rounded-full border px-3 py-1.5 text-xs font-extrabold transition ${selectedPrice === tier
                         ? "border-[#003da5] bg-[#ffd100] text-[#002b75]"
                         : "border-gray-200 bg-white text-gray-700 hover:bg-gray-50"
-                    }`}
+                      }`}
                   >
                     {"€".repeat(tier)}
                   </button>
@@ -718,18 +710,18 @@ export default function HomePage() {
                 {(onlyFreeDelivery ||
                   selectedCuisines.length > 0 ||
                   selectedPrice !== null) && (
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setOnlyFreeDelivery(false);
-                      setSelectedCuisines([]);
-                      setSelectedPrice(null);
-                    }}
-                    className="rounded-full border border-gray-200 px-3 py-1.5 text-xs font-bold text-gray-500 hover:bg-gray-50"
-                  >
-                    Tyhjennä
-                  </button>
-                )}
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setOnlyFreeDelivery(false);
+                        setSelectedCuisines([]);
+                        setSelectedPrice(null);
+                      }}
+                      className="rounded-full border border-gray-200 px-3 py-1.5 text-xs font-bold text-gray-500 hover:bg-gray-50"
+                    >
+                      Tyhjennä
+                    </button>
+                  )}
               </div>
             </div>
 

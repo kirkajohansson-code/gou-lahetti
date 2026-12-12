@@ -3,7 +3,7 @@ import Link from "next/link";
 
 const FOOTER_COLUMNS = [
   {
-    title: "Gou-kumppaniksi",
+    title: "Ovikko-kumppaniksi",
     links: [
       { label: "Läheteille", href: "/couriers" },
       { label: "Kauppiaille", href: "/merchant" },
@@ -26,10 +26,10 @@ const FOOTER_COLUMNS = [
   {
     title: "Palvelut",
     links: [
-      { label: "Gou Express", href: "/info/gou-express" },
-      { label: "Gou Market", href: "/info/gou-market" },
+      { label: "Ovikko Express", href: "/info/gou-express" },
+      { label: "Ovikko Market", href: "/info/gou-market" },
       { label: "Gou+ -jäsenyys", href: "/info/gou-plus" },
-      { label: "Gou Yrityksille", href: "/info/gou-yrityksille" },
+      { label: "Ovikko Yrityksille", href: "/info/gou-yrityksille" },
       { label: "Lahjakortit", href: "/info/lahjakortit" },
     ],
   },
@@ -62,7 +62,7 @@ export function Footer() {
               <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#ffd100] text-lg text-[#002b75]">
                 G
               </span>
-              <span>Gou</span>
+              <span>Ovikko</span>
             </Link>
             <p className="mt-3 text-xs leading-relaxed text-gray-400">
               Suomalainen, reilumpi ruoka- ja kauppakuljetusalusta. 5 % komissio
@@ -117,7 +117,7 @@ export function Footer() {
             <Link href="/info/tietosuoja" className="hover:text-white">
               Tietosuojaseloste
             </Link>
-            <span className="font-semibold text-white">© Gou 2026</span>
+            <span className="font-semibold text-white">© Ovikko 2026</span>
           </div>
         </div>
       </div>

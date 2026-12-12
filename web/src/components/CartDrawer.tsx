@@ -205,22 +205,20 @@ export function CartDrawer() {
                 <button
                   type="button"
                   onClick={() => setFulfillment("delivery")}
-                  className={`rounded-xl py-2 text-xs font-extrabold transition ${
-                    fulfillment === "delivery"
-                      ? "bg-white text-[#003da5] shadow-xs"
-                      : "text-gray-600 hover:text-gray-900"
-                  }`}
+                  className={`rounded-xl py-2 text-xs font-extrabold transition ${fulfillment === "delivery"
+                    ? "bg-white text-[#003da5] shadow-xs"
+                    : "text-gray-600 hover:text-gray-900"
+                    }`}
                 >
                   Kotiinkuljetus ({formatEur(deliveryFeeCents)})
                 </button>
                 <button
                   type="button"
                   onClick={() => setFulfillment("pickup")}
-                  className={`rounded-xl py-2 text-xs font-extrabold transition ${
-                    fulfillment === "pickup"
-                      ? "bg-[#ffd100] text-[#002b75] shadow-xs"
-                      : "text-gray-600 hover:text-gray-900"
-                  }`}
+                  className={`rounded-xl py-2 text-xs font-extrabold transition ${fulfillment === "pickup"
+                    ? "bg-[#ffd100] text-[#002b75] shadow-xs"
+                    : "text-gray-600 hover:text-gray-900"
+                    }`}
                 >
                   Nouto itse (0,00 €)
                 </button>
@@ -315,11 +313,10 @@ export function CartDrawer() {
                         key={m.id}
                         type="button"
                         onClick={() => setPaymentMethod(m.id)}
-                        className={`rounded-lg border px-2 py-2 text-xs font-semibold transition ${
-                          paymentMethod === m.id
-                            ? "border-[#003da5] bg-[#e8f0fe] text-[#002b75]"
-                            : "border-gray-200 text-gray-700 hover:bg-gray-50"
-                        }`}
+                        className={`rounded-lg border px-2 py-2 text-xs font-semibold transition ${paymentMethod === m.id
+                          ? "border-[#003da5] bg-[#e8f0fe] text-[#002b75]"
+                          : "border-gray-200 text-gray-700 hover:bg-gray-50"
+                          }`}
                       >
                         {m.label}
                       </button>

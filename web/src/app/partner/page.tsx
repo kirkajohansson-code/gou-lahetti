@@ -32,18 +32,18 @@ const PARTNER_COPY: Record<
   }
 > = {
   fi: {
-    badge: "Gou Kumppaneille • Vain 5 % komissio",
+    badge: "Ovikko Kumppaneille • Vain 5 % komissio",
     heroTitle: "Kasvata ravintolasi tai kauppasi myyntiä reilulla mallilla",
     heroSubtitle:
       "Tavoita tuhansia uusia asiakkaita Helsingissä, Espoossa, Vantaalla, Turussa ja Tampereella — ilman 30 % alustakomissioita tai sitovia määräaikoja.",
     openKitchen: "Avaa kauppiaan keittiönäyttö →",
-    formTitle: "Liity Gou-kumppaniksi",
+    formTitle: "Liity Ovikko-kumppaniksi",
     formSubtitle: "0 € aloitusmaksu • Avaus jopa 24 tunnissa",
     submitBtn: "Lähetä kumppanihakemus",
     successTitle: "Hakemus vastaanotettu!",
     successBody:
-      "Gou-kumppanitiimi on sinuun yhteydessä 24 tunnin sisällä menun ja keittiönäytön aktivoinnista.",
-    benefitsTitle: "Miksi yli 1 700 toimipaikkaa valitsee Gou:n?",
+      "Ovikko-kumppanitiimi on sinuun yhteydessä 24 tunnin sisällä menun ja keittiönäytön aktivoinnista.",
+    benefitsTitle: "Miksi yli 1 700 toimipaikkaa valitsee Ovikon?",
     benefits: [
       {
         title: "Vain 5 % reilu komissio",
@@ -68,28 +68,28 @@ const PARTNER_COPY: Record<
       {
         num: "2",
         title: "Menu & kuvat kuntoon",
-        desc: "Tuomme ruokalistasi ja logosi suoraan Gou-alustalle — voit muokata hintoja milloin vain.",
+        desc: "Tuomme ruokalistasi ja logosi suoraan Ovikko-alustalle — voit muokata hintoja milloin vain.",
       },
       {
         num: "3",
         title: "Ala vastaanottaa tilauksia",
-        desc: "Avaa keittiönäyttö tabletilla tai selaimessa ja Gou-lähetit hoitavat kuljetuksen.",
+        desc: "Avaa keittiönäyttö tabletilla tai selaimessa ja Ovikko-lähetit hoitavat kuljetuksen.",
       },
     ],
   },
   sv: {
-    badge: "För Gou-partners • Endast 5 % provision",
+    badge: "För Ovikko-partners • Endast 5 % provision",
     heroTitle: "Öka din restaurangs eller butiks försäljning med Gou",
     heroSubtitle:
       "Nå tusentals nya kunder i Helsingfors, Esbo, Vanda, Åbo och Tammerfors — utan höga plattformsavgifter eller bindningstid.",
     openKitchen: "Öppna köksdisplayen →",
-    formTitle: "Bli Gou-partner",
+    formTitle: "Bli Ovikko-partner",
     formSubtitle: "0 € startavgift • Igång inom 24 timmar",
     submitBtn: "Skicka partneransökan",
     successTitle: "Ansökan mottagen!",
     successBody:
       "Vårt partnerteam kontaktar dig inom 24 timmar för att aktivera din meny och köksdisplay.",
-    benefitsTitle: "Varför välja Gou som partner?",
+    benefitsTitle: "Varför välja Ovikko som partner?",
     benefits: [
       {
         title: "Endast 5 % rättvis provision",
@@ -119,17 +119,17 @@ const PARTNER_COPY: Record<
       {
         num: "3",
         title: "Börja ta emot beställningar",
-        desc: "Öppna köksdisplayen i webbläsaren så sköter Gou-buden leveransen.",
+        desc: "Öppna köksdisplayen i webbläsaren så sköter Ovikko-buden leveransen.",
       },
     ],
   },
   en: {
-    badge: "For Gou Partners • Only 5% commission",
+    badge: "For Ovikko Partners • Only 5% commission",
     heroTitle: "Grow your restaurant or store sales with fair fees",
     heroSubtitle:
       "Reach thousands of local customers across Helsinki, Espoo, Vantaa, Turku, and Tampere — without 30% platform commissions or lock-in contracts.",
     openKitchen: "Open Merchant Kitchen Display →",
-    formTitle: "Become a Gou Partner",
+    formTitle: "Become a Ovikko Partner",
     formSubtitle: "€0 setup fee • Live in 24 hours",
     submitBtn: "Submit partner application",
     successTitle: "Application received!",
@@ -165,7 +165,7 @@ const PARTNER_COPY: Record<
       {
         num: "3",
         title: "Start receiving orders",
-        desc: "Open the Kitchen Display on any tablet or browser while Gou couriers deliver.",
+        desc: "Open the Kitchen Display on any tablet or browser while Ovikko couriers deliver.",
       },
     ],
   },

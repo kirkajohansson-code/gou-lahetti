@@ -8,11 +8,11 @@ import { Footer } from "@/components/Footer";
 import { GuestWelcomeBar } from "@/components/GuestWelcomeBar";
 
 export const metadata: Metadata = {
-  title: "Gou Helsinki — Ruokaa ja tuotteita kotiovellesi",
+  title: "Ovikko Helsinki — Ruokaa ja tuotteita kotiovellesi",
   description:
     "Helsingin ravintolat, kahvilat, kaupat ja apteekit nopeasti kotiovellesi.",
   icons: {
-    icon: "/images/gou-logo.jpg",
+    icon: "/images/ovikko-logo.jpg",
   },
 };
 

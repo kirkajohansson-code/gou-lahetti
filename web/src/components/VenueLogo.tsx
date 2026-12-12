@@ -11,7 +11,7 @@ interface VenueLogoProps {
 /**
  * Renders an official, unaltered venue logo.
  * Automatically hides itself if the remote image fails to load (hotlink block / 404)
- * so a broken image icon never appears anywhere in Gou.
+ * so a broken image icon never appears anywhere in Ovikko.
  */
 export function VenueLogo({ src, alt, className = "" }: VenueLogoProps) {
   const [failed, setFailed] = useState(false);

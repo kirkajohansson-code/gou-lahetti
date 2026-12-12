@@ -88,7 +88,7 @@ export default function CourierAppPage() {
         <div className="mb-5 flex items-center justify-between rounded-2xl border border-gray-200 bg-white p-4 shadow-sm">
           <div>
             <p className="text-xs font-bold uppercase tracking-wider text-gray-400">
-              Gou Lähettisovellus • Y-tunnuskuriiri
+              Ovikko Lähettisovellus • Y-tunnuskuriiri
             </p>
             <p className="mt-0.5 text-lg font-extrabold text-gray-900">
               {isOnline ? "Linjoilla (Vapaa)" : "Offline (Tauolla)"}

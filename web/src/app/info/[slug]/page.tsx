@@ -11,12 +11,12 @@ interface InfoPageContent {
 
 const INFO_PAGES: Record<string, InfoPageContent> = {
   "kumppaneille": {
-    title: "Gou yrityskumppaneille",
+    title: "Ovikko yrityskumppaneille",
     subtitle: "Liitä ravintolasi, kahvilasi, apteekkisi tai kivijalkaliikkeesi mukaan ilman raskaita 30 % komissioita.",
     sections: [
       {
         heading: "Läpinäkyvä hinnoittelu",
-        body: "Gou perii vain 5 % komission tilauksen arvosta. Haluamme, että kate jää sinne minne se kuuluu — paikalliselle yrittäjälle.",
+        body: "Ovikko perii vain 5 % komission tilauksen arvosta. Haluamme, että kate jää sinne minne se kuuluu — paikalliselle yrittäjälle.",
       },
       {
         heading: "Helppo käyttöönotto",
@@ -29,8 +29,8 @@ const INFO_PAGES: Record<string, InfoPageContent> = {
     subtitle: "Suomalainen teknologiayritys, joka rakentaa reilumpaa paikalliskauppaa ja kotiinkuljetusta.",
     sections: [
       {
-        heading: "Miksi Gou perustettiin?",
-        body: "Huomasimme, että perinteisten kuljetusalustojen korkeat komissiot syövät pienten ravintoloiden ja kivijalkaliikkeiden kannattavuuden. Gou syntyi tarjoamaan modernin, kevyen ja reilun vaihtoehdon Helsingissä, Espoossa, Vantaalla, Turussa ja Tampereella.",
+        heading: "Miksi Ovikko perustettiin?",
+        body: "Huomasimme, että perinteisten kuljetusalustojen korkeat komissiot syövät pienten ravintoloiden ja kivijalkaliikkeiden kannattavuuden. Ovikko syntyi tarjoamaan modernin, kevyen ja reilun vaihtoehdon Helsingissä, Espoossa, Vantaalla, Turussa ja Tampereella.",
       },
       {
         heading: "Paikallinen ekosysteemi",
@@ -53,7 +53,7 @@ const INFO_PAGES: Record<string, InfoPageContent> = {
     ],
   },
   "tyopaikat": {
-    title: "Työpaikat Goussa",
+    title: "Työpaikat Ovikossa",
     subtitle: "Tule rakentamaan Suomen raikkainta paikalliskaupan alustaa.",
     sections: [
       {
@@ -62,7 +62,7 @@ const INFO_PAGES: Record<string, InfoPageContent> = {
       },
       {
         heading: "Lähetä avoin hakemus",
-        body: "Kerro itsestäsi osoitteeseen rekry@gou.fi — vastaamme jokaiselle hakijalle henkilökohtaisesti.",
+        body: "Kerro itsestäsi osoitteeseen rekry@ovikko.fi — vastaamme jokaiselle hakijalle henkilökohtaisesti.",
       },
     ],
   },
@@ -100,11 +100,11 @@ const INFO_PAGES: Record<string, InfoPageContent> = {
     sections: [
       {
         heading: "Liiketoimintamalli",
-        body: "Gou hyödyntää tekoälyavusteista kauppiasonboardingia ja kevyttä pilviarkkitehtuuria, mikä mahdollistaa kannattavan kasvun huomattavasti pienemmällä pääomalla kuin perinteiset alustat.",
+        body: "Ovikko hyödyntää tekoälyavusteista kauppiasonboardingia ja kevyttä pilviarkkitehtuuria, mikä mahdollistaa kannattavan kasvun huomattavasti pienemmällä pääomalla kuin perinteiset alustat.",
       },
       {
         heading: "Yhteydenotot",
-        body: "Sijoittajakyselyt: investors@gou.fi.",
+        body: "Sijoittajakyselyt: investors@ovikko.fi.",
       },
     ],
   },
@@ -123,17 +123,17 @@ const INFO_PAGES: Record<string, InfoPageContent> = {
     ],
   },
   "gou-express": {
-    title: "Gou Express -kuljetuspalvelu",
+    title: "Ovikko Express -kuljetuspalvelu",
     subtitle: "Nopea saman tunnin kuriirikuljetus verkkokaupoille ja ravintoloiden omille tilauskanaville.",
     sections: [
       {
         heading: "Oma verkkokauppa, Goun kuljetus",
-        body: "Yritykset voivat tilata Gou-lähetin suoraan API-rajapinnan kautta toimittamaan oman verkkokauppansa tilaukset asiakkaalle 30–60 minuutissa.",
+        body: "Yritykset voivat tilata Ovikko-lähetin suoraan API-rajapinnan kautta toimittamaan oman verkkokauppansa tilaukset asiakkaalle 30–60 minuutissa.",
       },
     ],
   },
   "gou-market": {
-    title: "Gou Market",
+    title: "Ovikko Market",
     subtitle: "Päivittäistavarat, lähikaupat ja arjen tarvikkeet kotiovellesi nopeasti.",
     sections: [
       {
@@ -153,7 +153,7 @@ const INFO_PAGES: Record<string, InfoPageContent> = {
     ],
   },
   "gou-yrityksille": {
-    title: "Gou Yrityksille",
+    title: "Ovikko Yrityksille",
     subtitle: "Helpot lounastilaukset, kokoustarjoilut ja yhteislaskutus tiimeille.",
     sections: [
       {
@@ -163,12 +163,12 @@ const INFO_PAGES: Record<string, InfoPageContent> = {
     ],
   },
   "lahjakortit": {
-    title: "Gou-lahjakortit",
+    title: "Ovikko-lahjakortit",
     subtitle: "Anna lahjaksi hyvää ruokaa ja vapaa-aikaa.",
     sections: [
       {
         heading: "Digitaalinen lahjakortti heti sähköpostiin",
-        body: "Gou-lahjakortti käy maksuvälineenä kaikissa palvelun ravintoloissa ja kaupoissa viidessä kaupungissa.",
+        body: "Ovikko-lahjakortti käy maksuvälineenä kaikissa palvelun ravintoloissa ja kaupoissa viidessä kaupungissa.",
       },
     ],
   },
@@ -178,7 +178,7 @@ const INFO_PAGES: Record<string, InfoPageContent> = {
     sections: [
       {
         heading: "Yhteydenotto",
-        body: "Tavoitat suomenkielisen tukemme osoitteesta tuki@gou.fi joka päivä klo 09–23. Liitäthän viestiin tilauskoodisi (esim. #A42).",
+        body: "Tavoitat suomenkielisen tukemme osoitteesta tuki@ovikko.fi joka päivä klo 09–23. Liitäthän viestiin tilauskoodisi (esim. #A42).",
       },
     ],
   },
@@ -188,17 +188,17 @@ const INFO_PAGES: Record<string, InfoPageContent> = {
     sections: [
       {
         heading: "Lehdistöyhteydet",
-        body: "Median yhteydenotot ja kuvapyynnöt: media@gou.fi.",
+        body: "Median yhteydenotot ja kuvapyynnöt: media@ovikko.fi.",
       },
     ],
   },
   "yhteystiedot": {
     title: "Yhteystiedot",
-    subtitle: "Ota yhteyttä Gou-tiimiin Helsingissä.",
+    subtitle: "Ota yhteyttä Ovikko-tiimiin Helsingissä.",
     sections: [
       {
         heading: "Asiakaspalvelu & kumppanit",
-        body: "Asiakastuki: tuki@gou.fi • Kauppiaat: kauppiaat@gou.fi • Lähetit: lahetit@gou.fi • Toimisto: Helsinki, Suomi.",
+        body: "Asiakastuki: tuki@ovikko.fi • Kauppiaat: kauppiaat@ovikko.fi • Lähetit: lahetit@ovikko.fi • Toimisto: Helsinki, Suomi.",
       },
     ],
   },
@@ -218,13 +218,13 @@ const INFO_PAGES: Record<string, InfoPageContent> = {
     sections: [
       {
         heading: "Miten ilmoitus käsitellään?",
-        body: "Kaikki ilmoitukset osoitteeseen compliance@gou.fi käsitellään luottamuksellisesti ja viipymättä.",
+        body: "Kaikki ilmoitukset osoitteeseen compliance@ovikko.fi käsitellään luottamuksellisesti ja viipymättä.",
       },
     ],
   },
   "alennuskoodit": {
     title: "Alennuskoodit ja kampanjat",
-    subtitle: "Näin hyödynnät Gou-etukoodit tilauksessasi.",
+    subtitle: "Näin hyödynnät Ovikko-etukoodit tilauksessasi.",
     sections: [
       {
         heading: "Ensimmäinen tilaus 0 € kuljetuksella",
@@ -238,7 +238,7 @@ const INFO_PAGES: Record<string, InfoPageContent> = {
     sections: [
       {
         heading: "Kassaintegraatiot",
-        body: "Gou tarjoaa dokumentoidun JSON-rajapinnan ruokalistojen synkronointiin, tilausten vastaanottoon ja reaaliaikaiseen saatavuuden hallintaan.",
+        body: "Ovikko tarjoaa dokumentoidun JSON-rajapinnan ruokalistojen synkronointiin, tilausten vastaanottoon ja reaaliaikaiseen saatavuuden hallintaan.",
       },
     ],
   },
@@ -248,23 +248,23 @@ const INFO_PAGES: Record<string, InfoPageContent> = {
     sections: [
       {
         heading: "Ajantasaiset takaisinvedot",
-        body: "Jos olet ostanut tuotteen, jota koskee Ruokaviraston tai Tukesin takaisinveto, ota yhteyttä asiakastukeemme (tuki@gou.fi) täyden hyvityksen saamiseksi.",
+        body: "Jos olet ostanut tuotteen, jota koskee Ruokaviraston tai Tukesin takaisinveto, ota yhteyttä asiakastukeemme (tuki@ovikko.fi) täyden hyvityksen saamiseksi.",
       },
     ],
   },
   "saavutettavuus": {
     title: "Saavutettavuusseloste",
-    subtitle: "Pyrimme takaamaan Gou-verkkopalvelun saavutettavuuden WCAG 2.1 AA -tason mukaisesti.",
+    subtitle: "Pyrimme takaamaan Ovikko-verkkopalvelun saavutettavuuden WCAG 2.1 AA -tason mukaisesti.",
     sections: [
       {
         heading: "Saavutettavuuspalaute",
-        body: "Kehitämme palvelun kontrastia, näppäimistökäyttöä ja ruudunlukijatukea jatkuvasti. Jos havaitset puutteita, ilmoita niistä osoitteeseen tuki@gou.fi.",
+        body: "Kehitämme palvelun kontrastia, näppäimistökäyttöä ja ruudunlukijatukea jatkuvasti. Jos havaitset puutteita, ilmoita niistä osoitteeseen tuki@ovikko.fi.",
       },
     ],
   },
   "kayttoehdot": {
     title: "Käyttöehdot",
-    subtitle: "Selkeät pelisäännöt Gou-palvelun tilauksille, maksuille ja peruutuksille.",
+    subtitle: "Selkeät pelisäännöt Ovikko-palvelun tilauksille, maksuille ja peruutuksille.",
     sections: [
       {
         heading: "Tilaukset ja hinnat",
@@ -286,7 +286,7 @@ const INFO_PAGES: Record<string, InfoPageContent> = {
       },
       {
         heading: "Oikeutesi",
-        body: "Sinulla on oikeus tarkastaa, oikaista tai pyytää tietojesi poistamista ottamalla yhteyttä osoitteeseen tietosuoja@gou.fi.",
+        body: "Sinulla on oikeus tarkastaa, oikaista tai pyytää tietojesi poistamista ottamalla yhteyttä osoitteeseen tietosuoja@ovikko.fi.",
       },
     ],
   },

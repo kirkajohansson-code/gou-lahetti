@@ -62,7 +62,7 @@ export function GuestWelcomeBar() {
   const handleRegister = (e: React.FormEvent) => {
     e.preventDefault();
     if (!email.trim()) return;
-    completeAuth("email", email.trim(), name.trim() || "Gou-käyttäjä");
+    completeAuth("email", email.trim(), name.trim() || "Ovikko-käyttäjä");
   };
 
   return (
@@ -94,14 +94,14 @@ export function GuestWelcomeBar() {
         <div className="gou-slide-up fixed bottom-4 left-1/2 z-40 w-[calc(100%-2rem)] max-w-5xl">
           <div className="relative flex flex-wrap items-center justify-between gap-3 rounded-full bg-[#0a1931] px-5 py-2.5 text-white shadow-2xl ring-1 ring-white/15">
             <div className="flex items-center gap-3.5 text-xs sm:text-sm">
-              {/* Animated waving Gou mascot badge */}
+              {/* Animated waving Ovikko mascot badge */}
               <div className="relative -my-3 flex h-12 w-12 shrink-0 items-center justify-center rounded-full border-2 border-[#ffd100] bg-[#003da5] shadow-md">
                 <span className="gou-wave text-2xl" role="img" aria-label="Moikka">
                   👋
                 </span>
               </div>
               <p className="font-medium leading-snug">
-                Tervetuloa Gouhun! Nauti{" "}
+                Tervetuloa Ovikkoon! Nauti{" "}
                 <span className="font-extrabold text-[#ffd100]">
                   ilmaisesta kuljetuksesta
                 </span>{" "}
@@ -150,7 +150,7 @@ export function GuestWelcomeBar() {
               </button>
             </div>
             <p className="mt-1.5 text-xs text-gray-600">
-              Gou-tuki auttaa tilauksissa, rekisteröitymisessä ja maksuissa joka päivä.
+              Ovikko-tuki auttaa tilauksissa, rekisteröitymisessä ja maksuissa joka päivä.
             </p>
             <div className="mt-3 space-y-1.5 text-xs font-bold">
               {!isRegistered && (
@@ -177,7 +177,7 @@ export function GuestWelcomeBar() {
                 onClick={() => setShowHelp(false)}
                 className="block rounded-xl bg-gray-50 px-3 py-2 text-gray-800 hover:bg-[#e8f0fe] hover:text-[#003da5]"
               >
-                Ota yhteyttä Gou-tiimiin →
+                Ota yhteyttä Ovikko-tiimiin →
               </Link>
             </div>
           </div>
@@ -209,7 +209,7 @@ export function GuestWelcomeBar() {
               <div className="py-8 text-center">
                 <CheckCircle2 className="mx-auto h-12 w-12 text-emerald-500" />
                 <h3 className="mt-3 text-xl font-extrabold text-gray-900">
-                  Tervetuloa Gouhun!
+                  Tervetuloa Ovikkoon!
                 </h3>
                 <p className="mt-1 text-sm text-gray-600">
                   0 € kuljetus on aktivoitu ensimmäiseen tilaukseesi.
@@ -225,7 +225,7 @@ export function GuestWelcomeBar() {
                 <div className="mt-5 space-y-2.5">
                   <button
                     type="button"
-                    onClick={() => completeAuth("Facebook", "facebook@gou.fi", "Facebook-käyttäjä")}
+                    onClick={() => completeAuth("Facebook", "facebook@ovikko.fi", "Facebook-käyttäjä")}
                     className="flex w-full items-center justify-center gap-2.5 rounded-xl bg-[#1877f2] py-2.5 text-sm font-bold text-white shadow-xs transition hover:bg-[#166fe5]"
                   >
                     Jatka Facebookilla
@@ -233,7 +233,7 @@ export function GuestWelcomeBar() {
 
                   <button
                     type="button"
-                    onClick={() => completeAuth("Google", "google@gou.fi", "Google-käyttäjä")}
+                    onClick={() => completeAuth("Google", "google@ovikko.fi", "Google-käyttäjä")}
                     className="flex w-full items-center justify-center gap-2.5 rounded-xl border border-gray-300 bg-white py-2.5 text-sm font-bold text-gray-800 shadow-xs transition hover:bg-gray-50"
                   >
                     <span className="font-black text-[#4285F4]">G</span>
@@ -242,7 +242,7 @@ export function GuestWelcomeBar() {
 
                   <button
                     type="button"
-                    onClick={() => completeAuth("Apple", "apple@gou.fi", "Apple-käyttäjä")}
+                    onClick={() => completeAuth("Apple", "apple@ovikko.fi", "Apple-käyttäjä")}
                     className="flex w-full items-center justify-center gap-2.5 rounded-xl bg-black py-2.5 text-sm font-bold text-white shadow-xs transition hover:bg-gray-900"
                   >
                     Jatka Applella
@@ -285,7 +285,7 @@ export function GuestWelcomeBar() {
                   <span>0 € KULJETUS 1. TILAUKSEEN</span>
                 </div>
                 <h3 className="mt-3 text-2xl font-black text-gray-900">
-                  Luo Gou-tili sekunneissa
+                  Luo Ovikko-tili sekunneissa
                 </h3>
                 <p className="mt-1 text-sm text-gray-600">
                   Tallenna osoitteesi, seuraa toimitusta reaaliajassa ja hyödynnä uuden käyttäjän edut.

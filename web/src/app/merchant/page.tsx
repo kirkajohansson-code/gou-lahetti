@@ -383,7 +383,7 @@ export default function MerchantPortalPage() {
           <div>
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#003da5]">
               <ChefHat className="h-4 w-4" />
-              <span>Gou Kauppiasportaali & Keittiötabletti</span>
+              <span>Ovikko Kauppiasportaali & Keittiötabletti</span>
             </div>
             <h1 className="mt-1 text-3xl font-extrabold text-gray-900">
               {venue.name}
@@ -983,7 +983,7 @@ export default function MerchantPortalPage() {
                 Tilitykset & kirjanpito (Stripe Connect Express)
               </h2>
               <p className="mt-1 text-xs text-gray-500">
-                Kuukausittainen koontiraportti tilitoimistolle: myynnit, 5 % Gou-komissio ja Suomen ALV-kannat.
+                Kuukausittainen koontiraportti tilitoimistolle: myynnit, 5 % Ovikko-komissio ja Suomen ALV-kannat.
               </p>
 
               <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-3">
@@ -992,7 +992,7 @@ export default function MerchantPortalPage() {
                   <p className="mt-1 text-2xl font-black text-gray-900">4 280,00 €</p>
                 </div>
                 <div className="rounded-xl bg-[#e8f0fe] p-4">
-                  <p className="text-xs font-semibold text-[#003da5]">Gou-komissio (5 %)</p>
+                  <p className="text-xs font-semibold text-[#003da5]">Ovikko-komissio (5 %)</p>
                   <p className="mt-1 text-2xl font-black text-[#003da5]">214,00 €</p>
                 </div>
                 <div className="rounded-xl bg-emerald-50 p-4">

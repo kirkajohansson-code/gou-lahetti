@@ -294,7 +294,7 @@ export default function AdminDashboardPage() {
       {
         id: `c-${Date.now()}`,
         fullName: newName.trim(),
-        email: newEmail.trim() || "lahetti@gou.fi",
+        email: newEmail.trim() || "lahetti@ovikko.fi",
         phone: newPhone.trim() || "+358 40 000 0000",
         city: "Helsinki",
         vehicle: newVehicle,
@@ -318,7 +318,7 @@ export default function AdminDashboardPage() {
           <div>
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#003da5]">
               <Shield className="h-4 w-4" />
-              <span>Gou Hallintapaneeli</span>
+              <span>Ovikko Hallintapaneeli</span>
             </div>
             <h1 className="mt-1 text-3xl font-extrabold text-gray-900">
               Admin Dashboard

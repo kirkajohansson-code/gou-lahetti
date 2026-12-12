@@ -37,7 +37,7 @@ const STEPS: {
   {
     key: "ready",
     label: "Valmis noudettavaksi",
-    desc: "Tilaus odottaa Gou-lähettiä",
+    desc: "Tilaus odottaa Ovikko-lähettiä",
     icon: Package,
   },
   {

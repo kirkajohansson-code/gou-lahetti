@@ -27,11 +27,11 @@ const RIDER_COPY: Record<
   }
 > = {
   fi: {
-    badge: "Gou-lähettikumppanit • Suomi",
+    badge: "Ovikko-lähettikumppanit • Suomi",
     heroTitle: "Ansaitse omassa tahdissasi lähettikumppanina",
     heroSubtitle:
       "Valitse itse milloin ja missä ajat. Toimita ruokaa ja kauppatilauksia Helsingissä, Espoossa, Vantaalla, Turussa ja Tampereella pyörällä, skootterilla tai autolla.",
-    stepsTitle: "Näin aloitat Gou-lähettinä",
+    stepsTitle: "Näin aloitat Ovikko-lähettinä",
     steps: [
       {
         num: "1",
@@ -40,7 +40,7 @@ const RIDER_COPY: Record<
       },
       {
         num: "2",
-        title: "Aktivoi Gou-lähettisovellus",
+        title: "Aktivoi Ovikko-lähettisovellus",
         desc: "Hyväksymisen jälkeen saat tunnukset sovellukseen ja näet aina palkkion etukäteen.",
       },
       {
@@ -58,8 +58,8 @@ const RIDER_COPY: Record<
     ],
   },
   sv: {
-    badge: "Gou-budpartner • Finland",
-    heroTitle: "Tjäna pengar i din egen takt som Gou-bud",
+    badge: "Ovikko-budpartner • Finland",
+    heroTitle: "Tjäna pengar i din egen takt som Ovikko-bud",
     heroSubtitle:
       "Välj själv när och var du vill leverera. Leverera mat och butiksbeställningar i Helsingfors, Esbo, Vanda, Åbo och Tammerfors med cykel, moped eller bil.",
     stepsTitle: "Så här börjar du som bud",
@@ -71,7 +71,7 @@ const RIDER_COPY: Record<
       },
       {
         num: "2",
-        title: "Aktivera Gou-budappen",
+        title: "Aktivera Ovikko-budappen",
         desc: "När ansökan godkänts får du inloggning och ser alltid ersättningen före varje körning.",
       },
       {
@@ -89,8 +89,8 @@ const RIDER_COPY: Record<
     ],
   },
   en: {
-    badge: "Gou Courier Partners • Finland",
-    heroTitle: "Earn on your own schedule as a Gou courier",
+    badge: "Ovikko Courier Partners • Finland",
+    heroTitle: "Earn on your own schedule as a Ovikko courier",
     heroSubtitle:
       "Choose when and where you deliver. Deliver restaurant meals and groceries in Helsinki, Espoo, Vantaa, Turku, and Tampere by bike, scooter, or car.",
     stepsTitle: "How to get started as a courier",
@@ -102,7 +102,7 @@ const RIDER_COPY: Record<
       },
       {
         num: "2",
-        title: "Activate the Gou Courier App",
+        title: "Activate the Ovikko Courier App",
         desc: "Once approved, log in and see transparent payout & distance before every delivery.",
       },
       {
@@ -319,7 +319,7 @@ export default function CouriersPage() {
       {/* Benefits */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6">
         <h2 className="text-center text-3xl font-extrabold text-gray-900">
-          Miksi ajaa Gou-lähettinä?
+          Miksi ajaa Ovikko-lähettinä?
         </h2>
         <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {[

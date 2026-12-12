@@ -159,11 +159,11 @@ export function Navbar({
             className="flex items-center gap-2 text-2xl font-black tracking-tight text-[#003da5]"
           >
             <img
-              src="/images/gou-logo.jpg"
-              alt="Gou logo"
+              src="/images/ovikko-logo.jpg"
+              alt="Ovikko logo"
               className="h-9 w-9 rounded-xl object-cover shadow-xs"
             />
-            <span>Gou</span>
+            <span>Ovikko</span>
           </Link>
 
           <button
