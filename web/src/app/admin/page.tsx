@@ -517,8 +517,26 @@ export default function AdminDashboardPage() {
                     );
                     return (
                       <tr key={v.id} className="hover:bg-gray-50/70">
-                        <td className="px-4 py-3 font-semibold text-gray-900">
-                          {v.name}
+                        <td className="px-4 py-3">
+                          <div className="font-semibold text-gray-900">
+                            {v.name}
+                          </div>
+                          {v.businessId ? (
+                            <div className="mt-0.5 flex flex-wrap items-center gap-1.5 text-[11px]">
+                              <span className="rounded bg-[#fff3b0] px-1.5 py-0.5 font-mono font-bold text-[#002b75]">
+                                Y-tunnus: {v.businessId}
+                              </span>
+                              {v.legalName && v.legalName !== v.name && (
+                                <span className="text-gray-500">
+                                  ({v.legalName})
+                                </span>
+                              )}
+                            </div>
+                          ) : (
+                            <div className="mt-0.5 text-[11px] text-gray-400">
+                              Y-tunnus: —
+                            </div>
+                          )}
                         </td>
                         <td className="px-4 py-3">
                           <span className="rounded-md bg-[#e8f0fe] px-2 py-0.5 text-xs font-bold text-[#003da5]">
@@ -917,8 +935,18 @@ export default function AdminDashboardPage() {
                             <div className="font-semibold text-gray-900">
                               {v.name}
                             </div>
-                            <div className="text-xs capitalize text-gray-500">
-                              {v.venueType}
+                            <div className="mt-0.5 flex flex-wrap items-center gap-1.5 text-xs text-gray-500">
+                              <span className="capitalize">{v.venueType}</span>
+                              {v.businessId && (
+                                <span className="rounded bg-[#fff3b0] px-1.5 py-0.5 font-mono text-[11px] font-bold text-[#002b75]">
+                                  {v.businessId}
+                                </span>
+                              )}
+                              {v.legalName && v.legalName !== v.name && (
+                                <span className="text-[11px] text-gray-400">
+                                  ({v.legalName})
+                                </span>
+                              )}
                             </div>
                           </td>
                           <td className="px-4 py-3 text-gray-600">
