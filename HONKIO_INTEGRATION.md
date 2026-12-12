@@ -56,6 +56,8 @@ flowchart LR
 | `POST` | `/auth/logout` | Mitätöi refresh-tokenin tietokannasta ja tyhjentää evästeen | Refresh-eväste |
 | `GET` | `/api/venues` | Listaa toimipaikat (`?city=`, `?type=`, `?q=`) | Julkinen |
 | `GET` | `/api/venues/<slug>` | Yksittäisen toimipaikan tiedot ja menu | Julkinen |
+| `GET` | `/api/venues/<slug>/menu` | Yksittäisen ravintolan ruokalista, täyte-/poisto-optiot ja hinnat (`?available_only=true`) | Julkinen |
+| `GET` | `/api/venues/<slug>/items/<item_id>` | Yksittäinen annos + kaikki täyteoptiot ja lisähinnat | Julkinen |
 | `GET` | `/api/orders` | Listaa tilaukset (`?status=`, `?venueId=`) | Bearer JWT |
 | `POST` | `/api/orders` | Luo uuden tilauksen + `#A42`-noutokoodin | Bearer JWT / Asiakas |
 | `PATCH` | `/api/orders/<id>/status` | Päivittää tilauksen vaiheen (`preparing`, `ready`, `picked_up`, `delivered`) | Bearer JWT |
