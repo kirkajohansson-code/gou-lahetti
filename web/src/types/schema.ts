@@ -94,6 +94,8 @@ export interface Venue {
   city: string;
   coordinates: Coordinates;
   website?: string | null;
+  businessId?: string | null;
+  legalName?: string | null;
   logoUrl?: string | null;
   menuSource?: string | null;
   auditContradiction?: string | null;
