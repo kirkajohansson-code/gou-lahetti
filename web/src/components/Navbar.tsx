@@ -124,22 +124,28 @@ export function Navbar({
             {t.becomePartner}
           </Link>
           <Link
-            href="/courier-app"
-            className="hidden rounded-lg border border-[#002b75]/30 px-3 py-1 uppercase tracking-wide transition hover:bg-[#002b75] hover:text-[#ffd100] sm:inline-block"
+            href="/merchant"
+            className="hidden rounded-lg border border-[#002b75]/40 bg-[#002b75]/10 px-3 py-1 uppercase tracking-wide transition hover:bg-[#002b75] hover:text-[#ffd100] sm:inline-block"
           >
-            {t.courierApp}
+            Myyjän dashboard
+          </Link>
+          <Link
+            href="/courier-app"
+            className="hidden rounded-lg border border-[#002b75]/40 bg-[#002b75]/10 px-3 py-1 uppercase tracking-wide transition hover:bg-[#002b75] hover:text-[#ffd100] sm:inline-block"
+          >
+            Kuljettajan dashboard
           </Link>
           <Link
             href="/track"
-            className="hidden rounded-lg border border-[#002b75]/30 px-3 py-1 uppercase tracking-wide transition hover:bg-[#002b75] hover:text-[#ffd100] sm:inline-block"
+            className="hidden rounded-lg border border-[#002b75]/30 px-3 py-1 uppercase tracking-wide transition hover:bg-[#002b75] hover:text-[#ffd100] lg:inline-block"
           >
             Tilauksen seuranta
           </Link>
           <Link
             href="/admin"
-            className="hidden rounded-lg border border-[#002b75]/30 px-3 py-1 uppercase tracking-wide transition hover:bg-[#002b75] hover:text-[#ffd100] md:inline-block"
+            className="hidden rounded-lg border border-[#002b75]/40 bg-[#002b75] px-3 py-1 uppercase tracking-wide text-[#ffd100] transition hover:bg-[#003da5] md:inline-block"
           >
-            Admin
+            Ovikko Admin
           </Link>
         </div>
       </div>

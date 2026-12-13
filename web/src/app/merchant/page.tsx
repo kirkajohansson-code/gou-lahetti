@@ -18,6 +18,11 @@ import {
   Volume2,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { AdminVenueOnboarding } from "@/components/AdminVenueOnboarding";
+import {
+  MerchantMenuBuilder,
+  loadMerchantCategories,
+} from "@/components/MerchantMenuBuilder";
 import { useLiveOrders } from "@/context/LiveOrdersContext";
 import { formatEur, getLocalVenues } from "@/lib/venues";
 import type { MenuItem, Venue } from "@/types/schema";
@@ -46,7 +51,20 @@ export default function MerchantPortalPage() {
     markReadyForPickup,
   } = useLiveOrders();
 
-  const [tab, setTab] = useState<"kitchen" | "campaigns" | "ai" | "payouts">("kitchen");
+  const [tab, setTab] = useState<"kitchen" | "menu" | "setup" | "campaigns" | "ai" | "payouts">("kitchen");
+
+  // Hydrate any merchant-edited menu from localStorage
+  useEffect(() => {
+    if (!selectedVenueId) return;
+    const saved = loadMerchantCategories(selectedVenueId);
+    if (saved && saved.length > 0) {
+      setVenuesState((prev) => {
+        const cur = prev[selectedVenueId];
+        if (!cur) return prev;
+        return { ...prev, [selectedVenueId]: { ...cur, categories: saved } };
+      });
+    }
+  }, [selectedVenueId]);
   const [paused30Min, setPaused30Min] = useState(false);
   const [soundEnabled, setSoundEnabled] = useState(true);
   const [wakeLockActive, setWakeLockActive] = useState(false);
@@ -383,7 +401,7 @@ export default function MerchantPortalPage() {
           <div>
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#003da5]">
               <ChefHat className="h-4 w-4" />
-              <span>Ovikko Kauppiasportaali & Keittiötabletti</span>
+              <span>Ovikko · Myyjän & Ravintolan Dashboard</span>
             </div>
             <h1 className="mt-1 text-3xl font-extrabold text-gray-900">
               {venue.name}
@@ -414,6 +432,30 @@ export default function MerchantPortalPage() {
                 }`}
               >
                 Keittiö & Pikamuutos
+              </button>
+              <button
+                type="button"
+                onClick={() => setTab("menu")}
+                className={`flex items-center gap-1 rounded-lg px-3.5 py-1.5 text-xs font-bold transition ${
+                  tab === "menu"
+                    ? "bg-[#003da5] text-white"
+                    : "text-gray-600 hover:bg-gray-100"
+                }`}
+              >
+                <UtensilsCrossed className="h-3.5 w-3.5" />
+                <span>Menu & Tuotteet</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setTab("setup")}
+                className={`flex items-center gap-1 rounded-lg px-3.5 py-1.5 text-xs font-bold transition ${
+                  tab === "setup"
+                    ? "bg-[#ffd100] text-[#002b75]"
+                    : "text-gray-600 hover:bg-gray-100"
+                }`}
+              >
+                <Plus className="h-3.5 w-3.5" />
+                <span>Perusta / Tuo menu</span>
               </button>
               <button
                 type="button"
@@ -493,6 +535,34 @@ export default function MerchantPortalPage() {
             </strong>
           </span>
         </div>
+
+        {/* Perusta ravintola / Tuo menu URL:sta tai valokuvasta */}
+        {tab === "setup" && (
+          <AdminVenueOnboarding
+            existingVenues={Object.values(venuesState)}
+            onSaveVenue={(newVenue) => {
+              setVenuesState((prev) => ({
+                ...prev,
+                [newVenue.id]: newVenue,
+              }));
+              setSelectedVenueId(newVenue.id);
+              setTab("menu");
+            }}
+          />
+        )}
+
+        {/* Menu & Products Builder with Image Upload */}
+        {tab === "menu" && (
+          <MerchantMenuBuilder
+            venue={venue}
+            onUpdateCategories={(nextCategories) =>
+              setVenuesState((prev) => ({
+                ...prev,
+                [venue.id]: { ...prev[venue.id], categories: nextCategories },
+              }))
+            }
+          />
+        )}
 
         {/* Kitchen & 1-click Sold Out + Quick Price */}
         {tab === "kitchen" && (

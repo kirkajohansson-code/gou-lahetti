@@ -1,19 +1,33 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { ArrowLeft, Clock, ExternalLink, MapPin, Plus, Search, Star, Truck } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { VenueLogo } from "@/components/VenueLogo";
 import { ItemModal } from "@/components/ItemModal";
+import { loadMerchantCategories } from "@/components/MerchantMenuBuilder";
 import { formatEur, getVenueBySlug } from "@/lib/venues";
-import type { MenuItem } from "@/types/schema";
+import type { MenuCategory, MenuItem } from "@/types/schema";
 
 export function VenueClient({ slug }: { slug: string }) {
-  const venue = getVenueBySlug(slug);
+  const baseVenue = getVenueBySlug(slug);
+  const [customCategories, setCustomCategories] = useState<MenuCategory[] | null>(null);
   const [activeItem, setActiveItem] = useState<MenuItem | null>(null);
   const [activeCategory, setActiveCategory] = useState<string | null>(null);
   const [menuSearch, setMenuSearch] = useState("");
+
+  useEffect(() => {
+    if (!baseVenue) return;
+    const saved = loadMerchantCategories(baseVenue.id);
+    if (saved && saved.length > 0) {
+      setCustomCategories(saved);
+    }
+  }, [baseVenue]);
+
+  const venue = baseVenue
+    ? { ...baseVenue, categories: customCategories ?? baseVenue.categories }
+    : undefined;
 
   if (!venue) {
     return (

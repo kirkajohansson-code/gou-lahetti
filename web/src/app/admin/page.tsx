@@ -19,7 +19,6 @@ import {
   Utensils,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
-import { AdminVenueOnboarding } from "@/components/AdminVenueOnboarding";
 import {
   formatEur,
   getHelsinkiDistrict,
@@ -99,7 +98,7 @@ const VENUE_TYPE_LABELS: Record<string, string> = {
 };
 
 export default function AdminDashboardPage() {
-  const [tab, setTab] = useState<"venues" | "couriers" | "marketing" | "onboarding">("venues");
+  const [tab, setTab] = useState<"venues" | "couriers" | "marketing">("venues");
   const [venues, setVenues] = useState<Venue[]>(() => getLocalVenues());
   const [venueQuery, setVenueQuery] = useState("");
   const [selectedType, setSelectedType] = useState<string>("all");
@@ -362,18 +361,6 @@ export default function AdminDashboardPage() {
             >
               <Target className="h-4 w-4" />
               <span>Gap-analyysi ({gapCounts.not_on_wolt})</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => setTab("onboarding")}
-              className={`flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition ${
-                tab === "onboarding"
-                  ? "bg-[#ffd100] text-[#002b75]"
-                  : "text-gray-600 hover:bg-gray-100"
-              }`}
-            >
-              <Plus className="h-4 w-4" />
-              <span>Perusta / Ota haltuun</span>
             </button>
           </div>
         </div>
@@ -1045,20 +1032,6 @@ export default function AdminDashboardPage() {
               </div>
             </div>
           </div>
-        )}
-        {/* Merchant Onboarding / Claim Venue + Photo Menu Builder Tab */}
-        {tab === "onboarding" && (
-          <AdminVenueOnboarding
-            existingVenues={venues}
-            onSaveVenue={(newVenue) => {
-              setVenues((prev) => {
-                const exists = prev.some((v) => v.id === newVenue.id);
-                return exists
-                  ? prev.map((v) => (v.id === newVenue.id ? newVenue : v))
-                  : [newVenue, ...prev];
-              });
-            }}
-          />
         )}
       </main>
     </div>
